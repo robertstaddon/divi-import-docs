@@ -1,0 +1,2016 @@
+{
+  "schemaVersion": 1,
+  "source": "blog/module.json",
+  "name": "divi/blog",
+  "slug": "blog",
+  "title": "Blog",
+  "titles": "Blogs",
+  "category": "module",
+  "d4Shortcode": "et_pb_blog",
+  "childrenName": [],
+  "elements": [
+    "module",
+    "post",
+    "image",
+    "readMore",
+    "pagination",
+    "meta",
+    "title",
+    "content",
+    "overlay",
+    "overlayIcon",
+    "fullwidth",
+    "blogGrid",
+    "masonry"
+  ],
+  "groups": [
+    {
+      "path": "module.advanced.elements",
+      "element": "module",
+      "area": "advanced",
+      "group": "elements",
+      "groupType": "group-item"
+    },
+    {
+      "path": "module.advanced.html",
+      "element": "module",
+      "area": "advanced",
+      "group": "html"
+    },
+    {
+      "path": "module.advanced.link",
+      "element": "module",
+      "area": "advanced",
+      "group": "link"
+    },
+    {
+      "path": "module.advanced.text",
+      "element": "module",
+      "area": "advanced",
+      "group": "text"
+    },
+    {
+      "path": "module.decoration.animation",
+      "element": "module",
+      "area": "decoration",
+      "group": "animation"
+    },
+    {
+      "path": "module.decoration.attributes",
+      "element": "module",
+      "area": "decoration",
+      "group": "attributes"
+    },
+    {
+      "path": "module.decoration.background",
+      "element": "module",
+      "area": "decoration",
+      "group": "background",
+      "groupType": "group-item"
+    },
+    {
+      "path": "module.decoration.conditions",
+      "element": "module",
+      "area": "decoration",
+      "group": "conditions"
+    },
+    {
+      "path": "module.decoration.disabledOn",
+      "element": "module",
+      "area": "decoration",
+      "group": "disabledOn"
+    },
+    {
+      "path": "module.decoration.filters",
+      "element": "module",
+      "area": "decoration",
+      "group": "filters"
+    },
+    {
+      "path": "module.decoration.interactions",
+      "element": "module",
+      "area": "decoration",
+      "group": "interactions"
+    },
+    {
+      "path": "module.decoration.overflow",
+      "element": "module",
+      "area": "decoration",
+      "group": "overflow"
+    },
+    {
+      "path": "module.decoration.order",
+      "element": "module",
+      "area": "decoration",
+      "group": "order"
+    },
+    {
+      "path": "module.decoration.position",
+      "element": "module",
+      "area": "decoration",
+      "group": "position"
+    },
+    {
+      "path": "module.decoration.scroll",
+      "element": "module",
+      "area": "decoration",
+      "group": "scroll",
+      "groupType": "group-item"
+    },
+    {
+      "path": "module.decoration.sizing",
+      "element": "module",
+      "area": "decoration",
+      "group": "sizing"
+    },
+    {
+      "path": "module.decoration.spacing",
+      "element": "module",
+      "area": "decoration",
+      "group": "spacing"
+    },
+    {
+      "path": "module.decoration.sticky",
+      "element": "module",
+      "area": "decoration",
+      "group": "sticky"
+    },
+    {
+      "path": "module.decoration.boxShadow",
+      "element": "module",
+      "area": "decoration",
+      "group": "boxShadow"
+    },
+    {
+      "path": "module.decoration.transform",
+      "element": "module",
+      "area": "decoration",
+      "group": "transform"
+    },
+    {
+      "path": "module.decoration.transition",
+      "element": "module",
+      "area": "decoration",
+      "group": "transition"
+    },
+    {
+      "path": "module.decoration.zIndex",
+      "element": "module",
+      "area": "decoration",
+      "group": "zIndex"
+    },
+    {
+      "path": "module.meta.meta",
+      "element": "module",
+      "area": "meta",
+      "group": "meta"
+    },
+    {
+      "path": "post.advanced.useCurrentLoop",
+      "element": "post",
+      "area": "advanced",
+      "group": "useCurrentLoop",
+      "groupType": "group-item"
+    },
+    {
+      "path": "post.advanced.type",
+      "element": "post",
+      "area": "advanced",
+      "group": "type",
+      "groupType": "group-item"
+    },
+    {
+      "path": "post.advanced.number",
+      "element": "post",
+      "area": "advanced",
+      "group": "number",
+      "groupType": "group-item"
+    },
+    {
+      "path": "post.advanced.categories",
+      "element": "post",
+      "area": "advanced",
+      "group": "categories",
+      "groupType": "group-item"
+    },
+    {
+      "path": "post.advanced.dateFormat",
+      "element": "post",
+      "area": "advanced",
+      "group": "dateFormat",
+      "groupType": "group-item"
+    },
+    {
+      "path": "post.advanced.excerptContent",
+      "element": "post",
+      "area": "advanced",
+      "group": "excerptContent",
+      "groupType": "group-item"
+    },
+    {
+      "path": "post.advanced.excerptManual",
+      "element": "post",
+      "area": "advanced",
+      "group": "excerptManual",
+      "groupType": "group-item"
+    },
+    {
+      "path": "post.advanced.excerptLength",
+      "element": "post",
+      "area": "advanced",
+      "group": "excerptLength",
+      "groupType": "group-item"
+    },
+    {
+      "path": "post.advanced.offset",
+      "element": "post",
+      "area": "advanced",
+      "group": "offset",
+      "groupType": "group-item"
+    },
+    {
+      "path": "post.advanced.showExcerpt",
+      "element": "post",
+      "area": "advanced",
+      "group": "showExcerpt",
+      "groupType": "group-item"
+    },
+    {
+      "path": "post.decoration.border",
+      "element": "post",
+      "area": "decoration",
+      "group": "border",
+      "groupType": "group-item"
+    },
+    {
+      "path": "image.advanced.enable",
+      "element": "image",
+      "area": "advanced",
+      "group": "enable",
+      "groupType": "group-item"
+    },
+    {
+      "path": "image.decoration.image",
+      "element": "image",
+      "area": "decoration",
+      "group": "image",
+      "groupType": "group",
+      "component": "divi/image"
+    },
+    {
+      "path": "readMore.advanced.enable",
+      "element": "readMore",
+      "area": "advanced",
+      "group": "enable",
+      "groupType": "group-item"
+    },
+    {
+      "path": "readMore.decoration.font",
+      "element": "readMore",
+      "area": "decoration",
+      "group": "font"
+    },
+    {
+      "path": "pagination.advanced.enable",
+      "element": "pagination",
+      "area": "advanced",
+      "group": "enable",
+      "groupType": "group-item"
+    },
+    {
+      "path": "pagination.decoration.font",
+      "element": "pagination",
+      "area": "decoration",
+      "group": "font"
+    },
+    {
+      "path": "meta.advanced.showAuthor",
+      "element": "meta",
+      "area": "advanced",
+      "group": "showAuthor",
+      "groupType": "group-item"
+    },
+    {
+      "path": "meta.advanced.showDate",
+      "element": "meta",
+      "area": "advanced",
+      "group": "showDate",
+      "groupType": "group-item"
+    },
+    {
+      "path": "meta.advanced.showCategories",
+      "element": "meta",
+      "area": "advanced",
+      "group": "showCategories",
+      "groupType": "group-item"
+    },
+    {
+      "path": "meta.advanced.showComments",
+      "element": "meta",
+      "area": "advanced",
+      "group": "showComments",
+      "groupType": "group-item"
+    },
+    {
+      "path": "meta.decoration.font",
+      "element": "meta",
+      "area": "decoration",
+      "group": "font"
+    },
+    {
+      "path": "title.decoration.font",
+      "element": "title",
+      "area": "decoration",
+      "group": "font"
+    },
+    {
+      "path": "content.decoration.bodyFont",
+      "element": "content",
+      "area": "decoration",
+      "group": "bodyFont"
+    },
+    {
+      "path": "overlay.advanced.enable",
+      "element": "overlay",
+      "area": "advanced",
+      "group": "enable",
+      "groupType": "group-item"
+    },
+    {
+      "path": "overlay.decoration.background",
+      "element": "overlay",
+      "area": "decoration",
+      "group": "background",
+      "groupType": "group-item"
+    },
+    {
+      "path": "overlayIcon.decoration.icon",
+      "element": "overlayIcon",
+      "area": "decoration",
+      "group": "icon",
+      "groupType": "group-items"
+    },
+    {
+      "path": "fullwidth.decoration.border",
+      "element": "fullwidth",
+      "area": "decoration",
+      "group": "border",
+      "groupType": "group-item"
+    },
+    {
+      "path": "blogGrid.decoration.layout",
+      "element": "blogGrid",
+      "area": "decoration",
+      "group": "layout",
+      "groupType": "group-item"
+    },
+    {
+      "path": "masonry.decoration.background",
+      "element": "masonry",
+      "area": "decoration",
+      "group": "background",
+      "groupType": "group-item"
+    }
+  ],
+  "fields": [
+    {
+      "path": "fullwidth.decoration.border",
+      "attrName": "fullwidth.decoration.border",
+      "traversalPath": "fullwidth.settings.decoration.border.item",
+      "groupSlug": "designBorder",
+      "component": "divi/border",
+      "componentType": "group",
+      "render": true,
+      "priority": 10
+    },
+    {
+      "path": "image",
+      "attrName": "image",
+      "traversalPath": "image.settings.decoration.image.component.props"
+    },
+    {
+      "path": "image.advanced.enable",
+      "attrName": "image.advanced.enable",
+      "traversalPath": "image.settings.advanced.enable.item",
+      "label": "Show Featured Image",
+      "description": "This will turn thumbnails on and off.",
+      "category": "configuration",
+      "groupSlug": "contentElements",
+      "component": "divi/toggle",
+      "componentType": "field",
+      "features": {
+        "sticky": false,
+        "preset": [
+          "html"
+        ]
+      },
+      "render": true,
+      "priority": 10
+    },
+    {
+      "path": "masonry.decoration.background.color",
+      "attrName": "masonry.decoration.background",
+      "subName": "color",
+      "traversalPath": "masonry.settings.decoration.background.item",
+      "label": "Grid Tile Background Color",
+      "groupSlug": "contentBackground",
+      "component": "divi/color-picker",
+      "componentType": "field",
+      "features": {
+        "dynamicContent": {
+          "type": "color"
+        }
+      },
+      "render": true,
+      "priority": 5
+    },
+    {
+      "path": "meta.advanced.showAuthor",
+      "attrName": "meta.advanced.showAuthor",
+      "traversalPath": "meta.settings.advanced.showAuthor.item",
+      "label": "Show Author",
+      "description": "Turn on or off the author link.",
+      "category": "configuration",
+      "groupSlug": "contentElements",
+      "component": "divi/toggle",
+      "componentType": "field",
+      "features": {
+        "sticky": false,
+        "preset": [
+          "html"
+        ]
+      },
+      "render": true,
+      "priority": 30
+    },
+    {
+      "path": "meta.advanced.showCategories",
+      "attrName": "meta.advanced.showCategories",
+      "traversalPath": "meta.settings.advanced.showCategories.item",
+      "label": "Show Categories",
+      "description": "Turn the category links on or off.",
+      "category": "configuration",
+      "groupSlug": "contentElements",
+      "component": "divi/toggle",
+      "componentType": "field",
+      "features": {
+        "sticky": false,
+        "preset": [
+          "html"
+        ]
+      },
+      "render": true,
+      "priority": 50
+    },
+    {
+      "path": "meta.advanced.showComments",
+      "attrName": "meta.advanced.showComments",
+      "traversalPath": "meta.settings.advanced.showComments.item",
+      "label": "Show Comment Count",
+      "description": "Turn comment count on and off.",
+      "category": "configuration",
+      "groupSlug": "contentElements",
+      "component": "divi/toggle",
+      "componentType": "field",
+      "features": {
+        "sticky": false,
+        "preset": [
+          "html"
+        ]
+      },
+      "render": true,
+      "priority": 60
+    },
+    {
+      "path": "meta.advanced.showDate",
+      "attrName": "meta.advanced.showDate",
+      "traversalPath": "meta.settings.advanced.showDate.item",
+      "label": "Show Date",
+      "description": "Turn the date on or off.",
+      "category": "configuration",
+      "groupSlug": "contentElements",
+      "component": "divi/toggle",
+      "componentType": "field",
+      "features": {
+        "sticky": false,
+        "preset": [
+          "html"
+        ]
+      },
+      "render": true,
+      "priority": 40
+    },
+    {
+      "path": "overlay.advanced.enable",
+      "attrName": "overlay.advanced.enable",
+      "traversalPath": "overlay.settings.advanced.enable.item",
+      "label": "Featured Image Overlay",
+      "description": "If enabled, an overlay color and icon will be displayed when a visitors hovers over the featured image of a post.",
+      "category": "layout",
+      "groupSlug": "designOverlay",
+      "component": "divi/toggle",
+      "componentType": "field",
+      "features": {
+        "hover": false,
+        "sticky": false,
+        "responsive": false
+      },
+      "render": true,
+      "priority": 10
+    },
+    {
+      "path": "overlay.decoration.background.color",
+      "attrName": "overlay.decoration.background",
+      "subName": "color",
+      "traversalPath": "overlay.settings.decoration.background.item",
+      "label": "Overlay Background Color",
+      "description": "Here you can define a custom color for the overlay",
+      "groupSlug": "designOverlay",
+      "component": "divi/color-picker",
+      "componentType": "field",
+      "features": {
+        "hover": false,
+        "dynamicContent": {
+          "type": "color"
+        }
+      },
+      "render": true,
+      "priority": 30
+    },
+    {
+      "path": "overlayIcon.decoration.icon",
+      "attrName": "overlayIcon.decoration.icon",
+      "traversalPath": "overlayIcon.settings.decoration.icon.items.icon",
+      "label": "Overlay Icon",
+      "description": "Here you can define a custom icon for the overlay",
+      "category": "configuration",
+      "groupSlug": "designOverlay",
+      "component": "divi/icon-picker",
+      "componentType": "field",
+      "features": {
+        "hover": false
+      },
+      "render": true,
+      "priority": 40
+    },
+    {
+      "path": "overlayIcon.decoration.icon.color",
+      "attrName": "overlayIcon.decoration.icon",
+      "subName": "color",
+      "traversalPath": "overlayIcon.settings.decoration.icon.items.color",
+      "label": "Overlay Icon Color",
+      "description": "Here you can define a custom color for the overlay icon",
+      "groupSlug": "designOverlay",
+      "component": "divi/color-picker",
+      "componentType": "field",
+      "features": {
+        "hover": false,
+        "dynamicContent": {
+          "type": "color"
+        }
+      },
+      "render": true,
+      "priority": 20
+    },
+    {
+      "path": "pagination.advanced.enable",
+      "attrName": "pagination.advanced.enable",
+      "traversalPath": "pagination.settings.advanced.enable.item",
+      "label": "Show Pagination",
+      "description": "Turn pagination on and off.",
+      "category": "configuration",
+      "groupSlug": "contentElements",
+      "component": "divi/toggle",
+      "componentType": "field",
+      "features": {
+        "sticky": false,
+        "preset": [
+          "html"
+        ]
+      },
+      "render": true,
+      "priority": 80
+    },
+    {
+      "path": "post.advanced.categories",
+      "attrName": "post.advanced.categories",
+      "traversalPath": "post.settings.advanced.categories.item",
+      "label": "Included Categories",
+      "description": "Choose which categories you would like to include in the feed.",
+      "category": "basic_option",
+      "groupSlug": "content",
+      "component": "divi/checkboxes",
+      "componentType": "field",
+      "options": [],
+      "features": {
+        "hover": false,
+        "sticky": false,
+        "responsive": false,
+        "preset": "content"
+      },
+      "render": true,
+      "priority": 30
+    },
+    {
+      "path": "post.advanced.dateFormat",
+      "attrName": "post.advanced.dateFormat",
+      "traversalPath": "post.settings.advanced.dateFormat.item",
+      "label": "Date Format",
+      "description": "If you would like to adjust the date format, input the appropriate PHP date format here.",
+      "category": "configuration",
+      "groupSlug": "content",
+      "component": "divi/text",
+      "componentType": "field",
+      "features": {
+        "hover": false,
+        "sticky": false,
+        "responsive": false,
+        "preset": "content"
+      },
+      "render": true,
+      "priority": 30
+    },
+    {
+      "path": "post.advanced.excerptContent",
+      "attrName": "post.advanced.excerptContent",
+      "traversalPath": "post.settings.advanced.excerptContent.item",
+      "label": "Content Length",
+      "description": "Showing the full content will not truncate your posts on the index page. Showing the excerpt will only display your excerpt text.",
+      "groupSlug": "content",
+      "component": "divi/select",
+      "componentType": "field",
+      "options": [
+        "off",
+        "on"
+      ],
+      "features": {
+        "sticky": false,
+        "preset": "content"
+      },
+      "render": true,
+      "priority": 50
+    },
+    {
+      "path": "post.advanced.excerptLength",
+      "attrName": "post.advanced.excerptLength",
+      "traversalPath": "post.settings.advanced.excerptLength.item",
+      "label": "Excerpt Length",
+      "description": "Define the length of automatically generated excerpts. Leave blank for default ( 270 ) ",
+      "category": "configuration",
+      "groupSlug": "content",
+      "component": "divi/text",
+      "componentType": "field",
+      "features": {
+        "hover": false,
+        "sticky": false,
+        "responsive": false,
+        "preset": "content"
+      },
+      "render": true,
+      "priority": 70
+    },
+    {
+      "path": "post.advanced.excerptManual",
+      "attrName": "post.advanced.excerptManual",
+      "traversalPath": "post.settings.advanced.excerptManual.item",
+      "label": "Use Post Excerpts",
+      "description": "Disable this option if you want to ignore manually defined excerpts and always generate it automatically.",
+      "category": "configuration",
+      "groupSlug": "content",
+      "component": "divi/toggle",
+      "componentType": "field",
+      "features": {
+        "hover": false,
+        "sticky": false,
+        "responsive": false,
+        "preset": "content"
+      },
+      "render": true,
+      "priority": 60
+    },
+    {
+      "path": "post.advanced.number",
+      "attrName": "post.advanced.number",
+      "traversalPath": "post.settings.advanced.number.item",
+      "label": "Post Count",
+      "description": "Choose how much posts you would like to display per page.",
+      "category": "configuration",
+      "groupSlug": "content",
+      "component": "divi/text",
+      "componentType": "field",
+      "features": {
+        "hover": false,
+        "sticky": false,
+        "responsive": false,
+        "preset": "content"
+      },
+      "render": true,
+      "priority": 20
+    },
+    {
+      "path": "post.advanced.offset",
+      "attrName": "post.advanced.offset",
+      "traversalPath": "post.settings.advanced.offset.item",
+      "label": "Post Offset Number",
+      "description": "Choose how many posts you would like to skip. These posts will not be shown in the feed.",
+      "category": "configuration",
+      "groupSlug": "content",
+      "component": "divi/text",
+      "componentType": "field",
+      "features": {
+        "hover": false,
+        "sticky": false,
+        "responsive": false,
+        "preset": "content"
+      },
+      "render": true,
+      "priority": 80
+    },
+    {
+      "path": "post.advanced.showExcerpt",
+      "attrName": "post.advanced.showExcerpt",
+      "traversalPath": "post.settings.advanced.showExcerpt.item",
+      "label": "Show Excerpt",
+      "description": "Turn excerpt on and off.",
+      "category": "configuration",
+      "groupSlug": "contentElements",
+      "component": "divi/toggle",
+      "componentType": "field",
+      "features": {
+        "sticky": false,
+        "preset": [
+          "html"
+        ]
+      },
+      "render": true,
+      "priority": 70
+    },
+    {
+      "path": "post.advanced.type",
+      "attrName": "post.advanced.type",
+      "traversalPath": "post.settings.advanced.type.item",
+      "label": "Post Type",
+      "description": "Choose posts of which post type you would like to display.",
+      "category": "configuration",
+      "groupSlug": "content",
+      "component": "divi/select",
+      "componentType": "field",
+      "options": [],
+      "features": {
+        "hover": false,
+        "sticky": false,
+        "responsive": false,
+        "preset": "content"
+      },
+      "render": true,
+      "priority": 10
+    },
+    {
+      "path": "post.advanced.useCurrentLoop",
+      "attrName": "post.advanced.useCurrentLoop",
+      "traversalPath": "post.settings.advanced.useCurrentLoop.item",
+      "label": "Posts For Current Page",
+      "description": "Display posts for the current page. Useful on archive and index pages.",
+      "category": "configuration",
+      "groupSlug": "content",
+      "component": "divi/toggle",
+      "componentType": "field",
+      "features": {
+        "hover": false,
+        "sticky": false,
+        "responsive": false,
+        "preset": "content"
+      },
+      "render": true,
+      "priority": 10
+    },
+    {
+      "path": "post.decoration.border",
+      "attrName": "post.decoration.border",
+      "traversalPath": "post.settings.decoration.border.item",
+      "groupSlug": "designBorder",
+      "component": "divi/border",
+      "componentType": "group",
+      "render": true,
+      "priority": 10
+    },
+    {
+      "path": "readMore.advanced.enable",
+      "attrName": "readMore.advanced.enable",
+      "traversalPath": "readMore.settings.advanced.enable.item",
+      "label": "Show Read More Button",
+      "description": "Here you can define whether to show \"read more\" link after the excerpts or not.",
+      "category": "configuration",
+      "groupSlug": "contentElements",
+      "component": "divi/toggle",
+      "componentType": "field",
+      "features": {
+        "sticky": false,
+        "preset": [
+          "html"
+        ]
+      },
+      "render": true,
+      "priority": 20
+    }
+  ],
+  "attributeDefinitions": {
+    "module": {
+      "type": "object",
+      "selector": "{{selector}}",
+      "styleProps": {
+        "boxShadow": {
+          "selector": "{{selector}} article.et_pb_post"
+        }
+      },
+      "settings": {
+        "meta": {
+          "meta": {}
+        },
+        "advanced": {
+          "elements": {
+            "groupType": "group-item",
+            "item": {
+              "groupSlug": "contentElements",
+              "priority": 5,
+              "render": true,
+              "component": {
+                "type": "group",
+                "name": "divi/elements",
+                "props": {
+                  "grouped": false
+                }
+              }
+            }
+          },
+          "html": {},
+          "link": {},
+          "text": {
+            "priority": 10,
+            "component": {
+              "props": {
+                "fields": {
+                  "color": {
+                    "render": true
+                  }
+                }
+              }
+            }
+          }
+        },
+        "decoration": {
+          "animation": {},
+          "attributes": {},
+          "background": {
+            "groupType": "group-item",
+            "item": {
+              "groupSlug": "contentBackground",
+              "priority": 10,
+              "render": true,
+              "component": {
+                "type": "group",
+                "name": "divi/background",
+                "props": {
+                  "grouped": false
+                }
+              }
+            }
+          },
+          "conditions": {},
+          "disabledOn": {},
+          "filters": {},
+          "interactions": {},
+          "overflow": {},
+          "order": {},
+          "position": {},
+          "scroll": {
+            "groupType": "group-item",
+            "item": {
+              "priority": 20,
+              "render": true,
+              "groupSlug": "advancedScrollModule",
+              "component": {
+                "name": "divi/scroll",
+                "type": "group",
+                "props": {
+                  "grouped": false,
+                  "fields": {
+                    "gridMotion": {
+                      "render": true
+                    }
+                  }
+                }
+              }
+            }
+          },
+          "sizing": {},
+          "spacing": {},
+          "sticky": {},
+          "boxShadow": {},
+          "transform": {},
+          "transition": {},
+          "zIndex": {}
+        }
+      }
+    },
+    "post": {
+      "type": "object",
+      "selector": "{{selector}} .et_grid_module article.et_pb_post",
+      "settings": {
+        "advanced": {
+          "useCurrentLoop": {
+            "groupType": "group-item",
+            "item": {
+              "groupSlug": "content",
+              "attrName": "post.advanced.useCurrentLoop",
+              "label": "Posts For Current Page",
+              "description": "Display posts for the current page. Useful on archive and index pages.",
+              "category": "configuration",
+              "priority": 10,
+              "render": true,
+              "features": {
+                "hover": false,
+                "sticky": false,
+                "responsive": false,
+                "preset": "content"
+              },
+              "component": {
+                "type": "field",
+                "name": "divi/toggle"
+              }
+            }
+          },
+          "type": {
+            "groupType": "group-item",
+            "item": {
+              "groupSlug": "content",
+              "attrName": "post.advanced.type",
+              "label": "Post Type",
+              "description": "Choose posts of which post type you would like to display.",
+              "category": "configuration",
+              "priority": 10,
+              "render": true,
+              "features": {
+                "hover": false,
+                "sticky": false,
+                "responsive": false,
+                "preset": "content"
+              },
+              "component": {
+                "type": "field",
+                "name": "divi/select",
+                "props": {
+                  "options": {}
+                }
+              }
+            }
+          },
+          "number": {
+            "groupType": "group-item",
+            "item": {
+              "groupSlug": "content",
+              "attrName": "post.advanced.number",
+              "label": "Post Count",
+              "description": "Choose how much posts you would like to display per page.",
+              "category": "configuration",
+              "priority": 20,
+              "render": true,
+              "features": {
+                "hover": false,
+                "sticky": false,
+                "responsive": false,
+                "preset": "content"
+              },
+              "component": {
+                "type": "field",
+                "name": "divi/text",
+                "props": {
+                  "showPlaceholderOnEmpty": true
+                }
+              }
+            }
+          },
+          "categories": {
+            "groupType": "group-item",
+            "item": {
+              "groupSlug": "content",
+              "attrName": "post.advanced.categories",
+              "label": "Included Categories",
+              "description": "Choose which categories you would like to include in the feed.",
+              "category": "basic_option",
+              "priority": 30,
+              "render": true,
+              "features": {
+                "hover": false,
+                "sticky": false,
+                "responsive": false,
+                "preset": "content"
+              },
+              "component": {
+                "type": "field",
+                "name": "divi/checkboxes",
+                "props": {
+                  "options": []
+                }
+              }
+            }
+          },
+          "dateFormat": {
+            "groupType": "group-item",
+            "item": {
+              "groupSlug": "content",
+              "attrName": "post.advanced.dateFormat",
+              "label": "Date Format",
+              "description": "If you would like to adjust the date format, input the appropriate PHP date format here.",
+              "category": "configuration",
+              "priority": 30,
+              "render": true,
+              "features": {
+                "hover": false,
+                "sticky": false,
+                "responsive": false,
+                "preset": "content"
+              },
+              "component": {
+                "type": "field",
+                "name": "divi/text"
+              }
+            }
+          },
+          "excerptContent": {
+            "groupType": "group-item",
+            "item": {
+              "groupSlug": "content",
+              "attrName": "post.advanced.excerptContent",
+              "label": "Content Length",
+              "description": "Showing the full content will not truncate your posts on the index page. Showing the excerpt will only display your excerpt text.",
+              "priority": 50,
+              "render": true,
+              "features": {
+                "sticky": false,
+                "preset": "content"
+              },
+              "component": {
+                "type": "field",
+                "name": "divi/select",
+                "props": {
+                  "options": {
+                    "off": {
+                      "label": "Show Excerpt"
+                    },
+                    "on": {
+                      "label": "Show Content"
+                    }
+                  }
+                }
+              }
+            }
+          },
+          "excerptManual": {
+            "groupType": "group-item",
+            "item": {
+              "groupSlug": "content",
+              "attrName": "post.advanced.excerptManual",
+              "label": "Use Post Excerpts",
+              "description": "Disable this option if you want to ignore manually defined excerpts and always generate it automatically.",
+              "category": "configuration",
+              "priority": 60,
+              "render": true,
+              "features": {
+                "hover": false,
+                "sticky": false,
+                "responsive": false,
+                "preset": "content"
+              },
+              "component": {
+                "type": "field",
+                "name": "divi/toggle"
+              }
+            }
+          },
+          "excerptLength": {
+            "groupType": "group-item",
+            "item": {
+              "groupSlug": "content",
+              "attrName": "post.advanced.excerptLength",
+              "label": "Excerpt Length",
+              "description": "Define the length of automatically generated excerpts. Leave blank for default ( 270 ) ",
+              "category": "configuration",
+              "priority": 70,
+              "render": true,
+              "features": {
+                "hover": false,
+                "sticky": false,
+                "responsive": false,
+                "preset": "content"
+              },
+              "component": {
+                "type": "field",
+                "name": "divi/text"
+              }
+            }
+          },
+          "offset": {
+            "groupType": "group-item",
+            "item": {
+              "groupSlug": "content",
+              "attrName": "post.advanced.offset",
+              "label": "Post Offset Number",
+              "description": "Choose how many posts you would like to skip. These posts will not be shown in the feed.",
+              "category": "configuration",
+              "priority": 80,
+              "render": true,
+              "features": {
+                "hover": false,
+                "sticky": false,
+                "responsive": false,
+                "preset": "content"
+              },
+              "component": {
+                "type": "field",
+                "name": "divi/text"
+              }
+            }
+          },
+          "showExcerpt": {
+            "groupType": "group-item",
+            "item": {
+              "groupSlug": "contentElements",
+              "attrName": "post.advanced.showExcerpt",
+              "label": "Show Excerpt",
+              "description": "Turn excerpt on and off.",
+              "category": "configuration",
+              "priority": 70,
+              "render": true,
+              "features": {
+                "sticky": false,
+                "preset": [
+                  "html"
+                ]
+              },
+              "component": {
+                "type": "field",
+                "name": "divi/toggle"
+              }
+            }
+          }
+        },
+        "decoration": {
+          "border": {
+            "groupType": "group-item",
+            "item": {
+              "groupSlug": "designBorder",
+              "attrName": "post.decoration.border",
+              "priority": 10,
+              "render": true,
+              "component": {
+                "type": "group",
+                "name": "divi/border",
+                "props": {
+                  "grouped": false,
+                  "fieldLabel": "Grid Layout"
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "image": {
+      "type": "object",
+      "selector": "{{selector}} .et_pb_post .entry-featured-image-url,{{selector}} .et_pb_post .et_pb_slides,{{selector}} .et_pb_post .et_pb_video_overlay",
+      "supportsCustomAttributes": true,
+      "scriptDataProps": {
+        "animation": {
+          "selector": "{{selector}} .entry-featured-image-url img"
+        }
+      },
+      "styleProps": {
+        "boxShadow": {
+          "selector": "{{selector}} .et_pb_post .entry-featured-image-url,{{selector}} .et_pb_post img,{{selector}} .et_pb_post .et_pb_slides,{{selector}} .et_pb_post .et_pb_video_overlay"
+        },
+        "filters": {
+          "selector": "{{selector}} img,{{selector}} .et_pb_slides,{{selector}} .et_pb_video_overlay"
+        },
+        "fit": {
+          "selector": "{{selector}} .et_pb_post .entry-featured-image-url img"
+        }
+      },
+      "settings": {
+        "advanced": {
+          "enable": {
+            "groupType": "group-item",
+            "item": {
+              "groupSlug": "contentElements",
+              "attrName": "image.advanced.enable",
+              "label": "Show Featured Image",
+              "description": "This will turn thumbnails on and off.",
+              "category": "configuration",
+              "priority": 10,
+              "render": true,
+              "features": {
+                "sticky": false,
+                "preset": [
+                  "html"
+                ]
+              },
+              "component": {
+                "type": "field",
+                "name": "divi/toggle"
+              }
+            }
+          }
+        },
+        "decoration": {
+          "image": {
+            "panel": "design",
+            "groupType": "group",
+            "groupName": "image",
+            "priority": 10,
+            "component": {
+              "type": "group",
+              "name": "divi/image",
+              "props": {
+                "attrName": "image",
+                "groupLabel": "Image",
+                "grouped": true,
+                "dynamicSubgroupHost": true,
+                "presetGroup": "divi/image"
+              }
+            }
+          }
+        }
+      }
+    },
+    "readMore": {
+      "type": "object",
+      "selector": "{{selector}} .et_pb_post div.post-content a.more-link",
+      "supportsCustomAttributes": true,
+      "styleProps": {
+        "font": {
+          "important": {
+            "font": {
+              "desktop": {
+                "value": {
+                  "color": true
+                }
+              }
+            }
+          }
+        }
+      },
+      "settings": {
+        "advanced": {
+          "enable": {
+            "groupType": "group-item",
+            "item": {
+              "groupSlug": "contentElements",
+              "attrName": "readMore.advanced.enable",
+              "label": "Show Read More Button",
+              "description": "Here you can define whether to show \"read more\" link after the excerpts or not.",
+              "category": "configuration",
+              "priority": 20,
+              "render": true,
+              "features": {
+                "sticky": false,
+                "preset": [
+                  "html"
+                ]
+              },
+              "component": {
+                "type": "field",
+                "name": "divi/toggle"
+              }
+            }
+          }
+        },
+        "decoration": {
+          "font": {
+            "priority": 50,
+            "component": {
+              "props": {
+                "groupLabel": "Read More Text",
+                "fieldLabel": "Read More",
+                "dynamicSubgroupHost": true
+              }
+            }
+          }
+        }
+      }
+    },
+    "pagination": {
+      "type": "object",
+      "selector": "{{selector}} .wp-pagenavi a, {{selector}} .wp-pagenavi span, {{selector}} .pagination a",
+      "styleProps": {
+        "font": {
+          "propertySelectors": {
+            "font": {
+              "desktop": {
+                "value": {
+                  "text-align": "{{selector}} .wp-pagenavi"
+                }
+              }
+            }
+          },
+          "important": {
+            "font": {
+              "desktop": {
+                "value": {
+                  "color": true,
+                  "font-size": true,
+                  "font-weight": true
+                }
+              }
+            }
+          }
+        }
+      },
+      "settings": {
+        "advanced": {
+          "enable": {
+            "groupType": "group-item",
+            "item": {
+              "groupSlug": "contentElements",
+              "attrName": "pagination.advanced.enable",
+              "label": "Show Pagination",
+              "description": "Turn pagination on and off.",
+              "category": "configuration",
+              "priority": 80,
+              "render": true,
+              "features": {
+                "sticky": false,
+                "preset": [
+                  "html"
+                ]
+              },
+              "component": {
+                "type": "field",
+                "name": "divi/toggle"
+              }
+            }
+          }
+        },
+        "decoration": {
+          "font": {
+            "priority": 50,
+            "component": {
+              "props": {
+                "groupLabel": "Pagination Text",
+                "fieldLabel": "Pagination",
+                "dynamicSubgroupHost": true
+              }
+            }
+          }
+        }
+      }
+    },
+    "meta": {
+      "type": "object",
+      "selector": "{{selector}} .et_pb_post .post-meta, {{selector}} .et_pb_post .post-meta a, #left-area {{selector}} .et_pb_post .post-meta, #left-area {{selector}} .et_pb_post .post-meta a",
+      "supportsCustomAttributes": true,
+      "styleProps": {
+        "font": {
+          "important": {
+            "font": {
+              "desktop": {
+                "value": {
+                  "color": true
+                }
+              }
+            }
+          }
+        }
+      },
+      "settings": {
+        "advanced": {
+          "showAuthor": {
+            "groupType": "group-item",
+            "item": {
+              "groupSlug": "contentElements",
+              "attrName": "meta.advanced.showAuthor",
+              "label": "Show Author",
+              "description": "Turn on or off the author link.",
+              "category": "configuration",
+              "priority": 30,
+              "render": true,
+              "features": {
+                "sticky": false,
+                "preset": [
+                  "html"
+                ]
+              },
+              "component": {
+                "type": "field",
+                "name": "divi/toggle"
+              }
+            }
+          },
+          "showDate": {
+            "groupType": "group-item",
+            "item": {
+              "groupSlug": "contentElements",
+              "attrName": "meta.advanced.showDate",
+              "label": "Show Date",
+              "description": "Turn the date on or off.",
+              "category": "configuration",
+              "priority": 40,
+              "render": true,
+              "features": {
+                "sticky": false,
+                "preset": [
+                  "html"
+                ]
+              },
+              "component": {
+                "type": "field",
+                "name": "divi/toggle"
+              }
+            }
+          },
+          "showCategories": {
+            "groupType": "group-item",
+            "item": {
+              "groupSlug": "contentElements",
+              "attrName": "meta.advanced.showCategories",
+              "label": "Show Categories",
+              "description": "Turn the category links on or off.",
+              "category": "configuration",
+              "priority": 50,
+              "render": true,
+              "features": {
+                "sticky": false,
+                "preset": [
+                  "html"
+                ]
+              },
+              "component": {
+                "type": "field",
+                "name": "divi/toggle"
+              }
+            }
+          },
+          "showComments": {
+            "groupType": "group-item",
+            "item": {
+              "groupSlug": "contentElements",
+              "attrName": "meta.advanced.showComments",
+              "label": "Show Comment Count",
+              "description": "Turn comment count on and off.",
+              "category": "configuration",
+              "priority": 60,
+              "render": true,
+              "features": {
+                "sticky": false,
+                "preset": [
+                  "html"
+                ]
+              },
+              "component": {
+                "type": "field",
+                "name": "divi/toggle"
+              }
+            }
+          }
+        },
+        "decoration": {
+          "font": {
+            "priority": 40,
+            "component": {
+              "props": {
+                "fieldLabel": "Meta",
+                "groupLabel": "Meta Text",
+                "presetGroup": "divi/font-body",
+                "dynamicSubgroupHost": true
+              }
+            }
+          }
+        }
+      }
+    },
+    "title": {
+      "type": "object",
+      "selector": "{{selector}} .et_pb_post .entry-title, {{selector}} .not-found-title",
+      "supportsCustomAttributes": true,
+      "styleProps": {
+        "selector": "{{selector}} .et_pb_post .entry-title, {{selector}} .et_pb_post .entry-title a, {{selector}} .not-found-title",
+        "font": {
+          "propertySelectors": {
+            "font": {
+              "desktop": {
+                "value": {
+                  "font-family": "{{selector}} .et_pb_post .entry-title a, {{selector}} .not-found-title",
+                  "font-weight": "{{selector}} .et_pb_post .entry-title a, {{selector}} .not-found-title",
+                  "text-transform": "{{selector}} .et_pb_post .entry-title a, {{selector}} .not-found-title",
+                  "color": "{{selector}} .et_pb_post .entry-title a, {{selector}} .not-found-title"
+                }
+              }
+            }
+          }
+        }
+      },
+      "settings": {
+        "decoration": {
+          "font": {
+            "priority": 20,
+            "component": {
+              "props": {
+                "groupLabel": "Title Text",
+                "fieldLabel": "Title",
+                "dynamicSubgroupHost": true,
+                "fields": {
+                  "headingLevel": {
+                    "render": true
+                  }
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "content": {
+      "type": "object",
+      "selector": "{{selector}} .et_pb_post .post-content, {{selector}}.et_pb_bg_layout_light .et_pb_post .post-content p, {{selector}}.et_pb_bg_layout_dark .et_pb_post .post-content p",
+      "supportsCustomAttributes": true,
+      "styleProps": {
+        "bodyFont": {
+          "propertySelectors": {
+            "body": {
+              "font": {
+                "desktop": {
+                  "value": {
+                    "color": "{{selector}} .et_pb_post,{{selector}} .et_pb_post .post-content * ",
+                    "line-height": "{{selector}} .et_pb_post p"
+                  }
+                }
+              }
+            }
+          },
+          "important": {
+            "body": {
+              "font": {
+                "desktop": {
+                  "value": {
+                    "color": true
+                  }
+                }
+              }
+            },
+            "link": {
+              "font": {
+                "desktop": {
+                  "value": {
+                    "color": true
+                  }
+                }
+              }
+            }
+          }
+        }
+      },
+      "settings": {
+        "decoration": {
+          "bodyFont": {
+            "priority": 30,
+            "component": {
+              "props": {
+                "dynamicSubgroupHost": true,
+                "groups": {
+                  "body": {
+                    "groupLabel": "Body Text",
+                    "fieldLabel": "Body"
+                  }
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "overlay": {
+      "type": "object",
+      "selector": "{{selector}} .et_overlay",
+      "settings": {
+        "decoration": {
+          "background": {
+            "groupType": "group-item",
+            "item": {
+              "groupSlug": "designOverlay",
+              "attrName": "overlay.decoration.background",
+              "subName": "color",
+              "label": "Overlay Background Color",
+              "description": "Here you can define a custom color for the overlay",
+              "priority": 30,
+              "render": true,
+              "features": {
+                "hover": false,
+                "dynamicContent": {
+                  "type": "color"
+                }
+              },
+              "component": {
+                "type": "field",
+                "name": "divi/color-picker"
+              }
+            }
+          }
+        },
+        "advanced": {
+          "enable": {
+            "groupType": "group-item",
+            "item": {
+              "groupSlug": "designOverlay",
+              "attrName": "overlay.advanced.enable",
+              "label": "Featured Image Overlay",
+              "description": "If enabled, an overlay color and icon will be displayed when a visitors hovers over the featured image of a post.",
+              "category": "layout",
+              "priority": 10,
+              "render": true,
+              "features": {
+                "hover": false,
+                "sticky": false,
+                "responsive": false
+              },
+              "component": {
+                "type": "field",
+                "name": "divi/toggle"
+              }
+            }
+          }
+        }
+      }
+    },
+    "overlayIcon": {
+      "type": "object",
+      "selector": "{{selector}} .et_overlay::before",
+      "styleProps": {
+        "icon": {
+          "important": true
+        }
+      },
+      "settings": {
+        "decoration": {
+          "icon": {
+            "groupType": "group-items",
+            "items": {
+              "color": {
+                "groupSlug": "designOverlay",
+                "attrName": "overlayIcon.decoration.icon",
+                "subName": "color",
+                "label": "Overlay Icon Color",
+                "description": "Here you can define a custom color for the overlay icon",
+                "priority": 20,
+                "render": true,
+                "features": {
+                  "hover": false,
+                  "dynamicContent": {
+                    "type": "color"
+                  }
+                },
+                "component": {
+                  "type": "field",
+                  "name": "divi/color-picker"
+                }
+              },
+              "icon": {
+                "groupSlug": "designOverlay",
+                "attrName": "overlayIcon.decoration.icon",
+                "label": "Overlay Icon",
+                "description": "Here you can define a custom icon for the overlay",
+                "category": "configuration",
+                "priority": 40,
+                "render": true,
+                "features": {
+                  "hover": false
+                },
+                "component": {
+                  "type": "field",
+                  "name": "divi/icon-picker"
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "fullwidth": {
+      "type": "object",
+      "selector": "{{selector}}:not(.et_pb_blog_grid_wrapper) article.et_pb_post",
+      "settings": {
+        "decoration": {
+          "border": {
+            "groupType": "group-item",
+            "item": {
+              "groupSlug": "designBorder",
+              "attrName": "fullwidth.decoration.border",
+              "priority": 10,
+              "render": true,
+              "component": {
+                "type": "group",
+                "name": "divi/border",
+                "props": {
+                  "grouped": false
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "blogGrid": {
+      "type": "object",
+      "selector": "{{selector}} .et_pb_blog_posts",
+      "settings": {
+        "decoration": {
+          "layout": {
+            "groupType": "group-item",
+            "item": {
+              "groupSlug": "designLayout",
+              "priority": 10,
+              "render": true,
+              "component": {
+                "type": "group",
+                "name": "divi/layout",
+                "props": {
+                  "grouped": false,
+                  "defaultGroupAttr": {
+                    "desktop": {
+                      "value": {
+                        "display": "grid",
+                        "gridColumnCount": "3",
+                        "flexDirection": "column"
+                      }
+                    }
+                  },
+                  "fields": {
+                    "gridColumnCount": {
+                      "baseFieldDefault": "3"
+                    }
+                  }
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "masonry": {
+      "type": "object",
+      "selector": "{{selector}} .et_grid_module .et_pb_post",
+      "settings": {
+        "decoration": {
+          "background": {
+            "groupType": "group-item",
+            "item": {
+              "groupSlug": "contentBackground",
+              "attrName": "masonry.decoration.background",
+              "subName": "color",
+              "label": "Grid Tile Background Color",
+              "priority": 5,
+              "render": true,
+              "features": {
+                "dynamicContent": {
+                  "type": "color"
+                }
+              },
+              "component": {
+                "type": "field",
+                "name": "divi/color-picker",
+                "props": {
+                  "showPickerPalettes": false,
+                  "addTitle": "Add Background Color",
+                  "showPaletteOnPickerActive": true
+                }
+              }
+            }
+          }
+        }
+      }
+    }
+  },
+  "defaults": {
+    "render": {
+      "_comment": "!!! THIS IS AN AUTOMATICALLY GENERATED FILE - DO NOT EDIT !!!",
+      "module": {
+        "advanced": {
+          "text": {
+            "text": {
+              "desktop": {
+                "value": {
+                  "color": "light"
+                }
+              }
+            }
+          }
+        },
+        "meta": {
+          "adminLabel": {
+            "desktop": {
+              "value": "Blog"
+            }
+          }
+        }
+      },
+      "post": {
+        "advanced": {
+          "type": {
+            "desktop": {
+              "value": "post"
+            }
+          },
+          "number": {
+            "desktop": {
+              "value": "10"
+            }
+          },
+          "dateFormat": {
+            "desktop": {
+              "value": "M j, Y"
+            }
+          },
+          "offset": {
+            "desktop": {
+              "value": "0"
+            }
+          },
+          "excerptContent": {
+            "desktop": {
+              "value": "off"
+            }
+          },
+          "excerptManual": {
+            "desktop": {
+              "value": "on"
+            }
+          },
+          "showExcerpt": {
+            "desktop": {
+              "value": "on"
+            }
+          },
+          "excerptLength": {
+            "desktop": {
+              "value": "270"
+            }
+          }
+        }
+      },
+      "image": {
+        "advanced": {
+          "enable": {
+            "desktop": {
+              "value": "on"
+            }
+          }
+        }
+      },
+      "readMore": {
+        "advanced": {
+          "enable": {
+            "desktop": {
+              "value": "off"
+            }
+          }
+        }
+      },
+      "pagination": {
+        "advanced": {
+          "enable": {
+            "desktop": {
+              "value": "on"
+            }
+          }
+        }
+      },
+      "meta": {
+        "advanced": {
+          "showAuthor": {
+            "desktop": {
+              "value": "on"
+            }
+          },
+          "showDate": {
+            "desktop": {
+              "value": "on"
+            }
+          },
+          "showCategories": {
+            "desktop": {
+              "value": "on"
+            }
+          },
+          "showComments": {
+            "desktop": {
+              "value": "off"
+            }
+          }
+        }
+      },
+      "title": {
+        "decoration": {
+          "font": {
+            "font": {
+              "desktop": {
+                "value": {
+                  "headingLevel": "h2"
+                }
+              }
+            }
+          }
+        }
+      },
+      "overlayIcon": {
+        "decoration": {
+          "icon": {
+            "desktop": {
+              "value": {
+                "unicode": "&#xe050;",
+                "type": "divi",
+                "weight": "400"
+              }
+            }
+          }
+        }
+      },
+      "fullwidth": {
+        "advanced": {
+          "enable": {
+            "desktop": {
+              "value": "on"
+            }
+          }
+        }
+      },
+      "blogGrid": {
+        "decoration": {
+          "layout": {
+            "desktop": {
+              "value": {
+                "display": "grid",
+                "gridColumnCount": "3"
+              }
+            }
+          }
+        }
+      }
+    },
+    "printedStyle": {
+      "_comment": "!!! THIS IS AN AUTOMATICALLY GENERATED FILE - DO NOT EDIT !!!",
+      "blogGrid": {
+        "decoration": {
+          "layout": {
+            "desktop": {
+              "value": {
+                "display": "grid",
+                "gridColumnCount": "3",
+                "columnGap": "60px",
+                "flexDirection": "column"
+              }
+            }
+          }
+        }
+      },
+      "title": {
+        "decoration": {
+          "font": {
+            "font": {
+              "desktop": {
+                "value": {
+                  "size": "18px",
+                  "lineHeight": "1em"
+                }
+              }
+            }
+          }
+        }
+      },
+      "post": {
+        "decoration": {
+          "border": {
+            "desktop": {
+              "value": {
+                "styles": {
+                  "all": {
+                    "width": "1px"
+                  }
+                }
+              }
+            }
+          }
+        }
+      },
+      "image": {
+        "decoration": {
+          "fit": {
+            "desktop": {
+              "value": {
+                "objectFit": "fill",
+                "objectPosition": "center center"
+              }
+            }
+          }
+        }
+      }
+    }
+  }
+}

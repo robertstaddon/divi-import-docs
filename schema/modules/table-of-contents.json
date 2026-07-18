@@ -1,0 +1,1016 @@
+{
+  "schemaVersion": 1,
+  "source": "table-of-contents/module.json",
+  "name": "divi/table-of-contents",
+  "slug": "table-of-contents",
+  "title": "Table of Contents",
+  "titles": "Table of Contents",
+  "category": "module",
+  "d4Shortcode": "et_pb_table_of_contents",
+  "childrenName": [],
+  "moduleClassName": "et_pb_table_of_contents",
+  "elements": [
+    "module",
+    "title",
+    "list",
+    "list1",
+    "list2",
+    "list3",
+    "list4",
+    "list5",
+    "list6",
+    "marker",
+    "emptyState"
+  ],
+  "groups": [
+    {
+      "path": "module.advanced.elements",
+      "element": "module",
+      "area": "advanced",
+      "group": "elements"
+    },
+    {
+      "path": "module.advanced.html",
+      "element": "module",
+      "area": "advanced",
+      "group": "html"
+    },
+    {
+      "path": "module.advanced.link",
+      "element": "module",
+      "area": "advanced",
+      "group": "link"
+    },
+    {
+      "path": "module.advanced.loop",
+      "element": "module",
+      "area": "advanced",
+      "group": "loop"
+    },
+    {
+      "path": "module.decoration.layout",
+      "element": "module",
+      "area": "decoration",
+      "group": "layout"
+    },
+    {
+      "path": "module.decoration.animation",
+      "element": "module",
+      "area": "decoration",
+      "group": "animation"
+    },
+    {
+      "path": "module.decoration.attributes",
+      "element": "module",
+      "area": "decoration",
+      "group": "attributes"
+    },
+    {
+      "path": "module.decoration.background",
+      "element": "module",
+      "area": "decoration",
+      "group": "background"
+    },
+    {
+      "path": "module.decoration.border",
+      "element": "module",
+      "area": "decoration",
+      "group": "border"
+    },
+    {
+      "path": "module.decoration.boxShadow",
+      "element": "module",
+      "area": "decoration",
+      "group": "boxShadow"
+    },
+    {
+      "path": "module.decoration.conditions",
+      "element": "module",
+      "area": "decoration",
+      "group": "conditions"
+    },
+    {
+      "path": "module.decoration.disabledOn",
+      "element": "module",
+      "area": "decoration",
+      "group": "disabledOn"
+    },
+    {
+      "path": "module.decoration.filters",
+      "element": "module",
+      "area": "decoration",
+      "group": "filters"
+    },
+    {
+      "path": "module.decoration.interactions",
+      "element": "module",
+      "area": "decoration",
+      "group": "interactions"
+    },
+    {
+      "path": "module.decoration.overflow",
+      "element": "module",
+      "area": "decoration",
+      "group": "overflow"
+    },
+    {
+      "path": "module.decoration.order",
+      "element": "module",
+      "area": "decoration",
+      "group": "order"
+    },
+    {
+      "path": "module.decoration.position",
+      "element": "module",
+      "area": "decoration",
+      "group": "position"
+    },
+    {
+      "path": "module.decoration.scroll",
+      "element": "module",
+      "area": "decoration",
+      "group": "scroll"
+    },
+    {
+      "path": "module.decoration.sizing",
+      "element": "module",
+      "area": "decoration",
+      "group": "sizing"
+    },
+    {
+      "path": "module.decoration.spacing",
+      "element": "module",
+      "area": "decoration",
+      "group": "spacing"
+    },
+    {
+      "path": "module.decoration.sticky",
+      "element": "module",
+      "area": "decoration",
+      "group": "sticky"
+    },
+    {
+      "path": "module.decoration.transform",
+      "element": "module",
+      "area": "decoration",
+      "group": "transform"
+    },
+    {
+      "path": "module.decoration.transition",
+      "element": "module",
+      "area": "decoration",
+      "group": "transition"
+    },
+    {
+      "path": "module.decoration.zIndex",
+      "element": "module",
+      "area": "decoration",
+      "group": "zIndex"
+    },
+    {
+      "path": "module.meta.meta",
+      "element": "module",
+      "area": "meta",
+      "group": "meta"
+    },
+    {
+      "path": "title.innerContent.groupType",
+      "element": "title",
+      "area": "innerContent",
+      "group": "groupType"
+    },
+    {
+      "path": "title.innerContent.item",
+      "element": "title",
+      "area": "innerContent",
+      "group": "item",
+      "component": "divi/text"
+    },
+    {
+      "path": "title.decoration.font",
+      "element": "title",
+      "area": "decoration",
+      "group": "font"
+    },
+    {
+      "path": "list.innerContent.groupType",
+      "element": "list",
+      "area": "innerContent",
+      "group": "groupType"
+    },
+    {
+      "path": "list.innerContent.items",
+      "element": "list",
+      "area": "innerContent",
+      "group": "items"
+    },
+    {
+      "path": "list.advanced.interaction",
+      "element": "list",
+      "area": "advanced",
+      "group": "interaction",
+      "groupType": "group-items"
+    },
+    {
+      "path": "list.decoration.font",
+      "element": "list",
+      "area": "decoration",
+      "group": "font"
+    },
+    {
+      "path": "list1.decoration.font",
+      "element": "list1",
+      "area": "decoration",
+      "group": "font"
+    },
+    {
+      "path": "list2.decoration.font",
+      "element": "list2",
+      "area": "decoration",
+      "group": "font"
+    },
+    {
+      "path": "list3.decoration.font",
+      "element": "list3",
+      "area": "decoration",
+      "group": "font"
+    },
+    {
+      "path": "list4.decoration.font",
+      "element": "list4",
+      "area": "decoration",
+      "group": "font"
+    },
+    {
+      "path": "list5.decoration.font",
+      "element": "list5",
+      "area": "decoration",
+      "group": "font"
+    },
+    {
+      "path": "list6.decoration.font",
+      "element": "list6",
+      "area": "decoration",
+      "group": "font"
+    },
+    {
+      "path": "marker.decoration.font",
+      "element": "marker",
+      "area": "decoration",
+      "group": "font"
+    },
+    {
+      "path": "emptyState.innerContent.groupType",
+      "element": "emptyState",
+      "area": "innerContent",
+      "group": "groupType"
+    },
+    {
+      "path": "emptyState.innerContent.item",
+      "element": "emptyState",
+      "area": "innerContent",
+      "group": "item",
+      "component": "divi/text"
+    },
+    {
+      "path": "emptyState.decoration.font",
+      "element": "emptyState",
+      "area": "decoration",
+      "group": "font"
+    }
+  ],
+  "fields": [
+    {
+      "path": "emptyState.innerContent",
+      "attrName": "emptyState.innerContent",
+      "traversalPath": "emptyState.settings.innerContent.item",
+      "label": "Empty State Message",
+      "description": "Message shown when no headings are found.",
+      "category": "basic_option",
+      "groupSlug": "contentContent",
+      "component": "divi/text",
+      "componentType": "field",
+      "features": {
+        "dynamicContent": {
+          "type": "text"
+        },
+        "preset": "content"
+      },
+      "render": true,
+      "priority": 30
+    },
+    {
+      "path": "list.advanced.interaction.scrollOffsetPx",
+      "attrName": "list.advanced.interaction",
+      "subName": "scrollOffsetPx",
+      "traversalPath": "list.settings.advanced.interaction.items.scrollOffsetPx",
+      "label": "Scroll Offset",
+      "description": "Offset in pixels used when scrolling to a section.",
+      "category": "configuration",
+      "groupSlug": "designScroll",
+      "component": "divi/range",
+      "componentType": "field",
+      "features": {
+        "responsive": false,
+        "hover": false,
+        "sticky": false,
+        "preset": "content"
+      },
+      "render": true,
+      "priority": 25
+    },
+    {
+      "path": "list.advanced.interaction.smoothScroll",
+      "attrName": "list.advanced.interaction",
+      "subName": "smoothScroll",
+      "traversalPath": "list.settings.advanced.interaction.items.smoothScroll",
+      "label": "Smooth Scroll",
+      "description": "Enable smooth scrolling when clicking table links.",
+      "category": "configuration",
+      "groupSlug": "designScroll",
+      "component": "divi/toggle",
+      "componentType": "field",
+      "options": [
+        "off",
+        "on"
+      ],
+      "features": {
+        "responsive": false,
+        "hover": false,
+        "sticky": false,
+        "preset": "content"
+      },
+      "render": true,
+      "priority": 20
+    },
+    {
+      "path": "list.innerContent.includedHeadings",
+      "attrName": "list.innerContent",
+      "subName": "includedHeadings",
+      "traversalPath": "list.settings.innerContent.items.includedHeadings",
+      "label": "Included Headings",
+      "description": "Select heading levels to include in the generated table of contents.",
+      "category": "basic_option",
+      "groupSlug": "contentContent",
+      "component": "divi/checkboxes",
+      "componentType": "field",
+      "options": [
+        "0",
+        "1",
+        "2",
+        "3",
+        "4",
+        "5"
+      ],
+      "features": {
+        "responsive": false,
+        "hover": false,
+        "sticky": false,
+        "preset": "content"
+      },
+      "render": true,
+      "priority": 5
+    },
+    {
+      "path": "list.innerContent.includeOwnTitle",
+      "attrName": "list.innerContent",
+      "subName": "includeOwnTitle",
+      "traversalPath": "list.settings.innerContent.items.includeOwnTitle",
+      "label": "Include Module Title",
+      "description": "Include this module title as a heading in the generated table.",
+      "category": "configuration",
+      "groupSlug": "contentContent",
+      "component": "divi/toggle",
+      "componentType": "field",
+      "options": [
+        "off",
+        "on"
+      ],
+      "features": {
+        "responsive": false,
+        "hover": false,
+        "sticky": false,
+        "preset": "content"
+      },
+      "render": true,
+      "priority": 10
+    },
+    {
+      "path": "title.innerContent",
+      "attrName": "title.innerContent",
+      "traversalPath": "title.settings.innerContent.item",
+      "label": "Title",
+      "description": "Set the title shown above the table of contents.",
+      "category": "basic_option",
+      "groupSlug": "contentContent",
+      "component": "divi/text",
+      "componentType": "field",
+      "features": {
+        "dynamicContent": {
+          "type": "text"
+        },
+        "preset": "content"
+      },
+      "render": true,
+      "priority": 1
+    }
+  ],
+  "attributeDefinitions": {
+    "module": {
+      "type": "object",
+      "selector": "{{selector}}",
+      "settings": {
+        "meta": {
+          "meta": {}
+        },
+        "advanced": {
+          "elements": {},
+          "html": {},
+          "link": {},
+          "loop": {}
+        },
+        "decoration": {
+          "layout": {},
+          "animation": {},
+          "attributes": {},
+          "background": {},
+          "border": {},
+          "boxShadow": {},
+          "conditions": {},
+          "disabledOn": {},
+          "filters": {},
+          "interactions": {},
+          "overflow": {},
+          "order": {},
+          "position": {},
+          "scroll": {},
+          "sizing": {},
+          "spacing": {},
+          "sticky": {},
+          "transform": {},
+          "transition": {},
+          "zIndex": {}
+        }
+      }
+    },
+    "title": {
+      "type": "object",
+      "label": "Title",
+      "selector": "{{selector}} .et_pb_table_of_contents__title",
+      "supportsCustomAttributes": true,
+      "attributes": {
+        "class": "et_pb_table_of_contents__title"
+      },
+      "tagName": "h2",
+      "inlineEditor": "plainText",
+      "elementType": "heading",
+      "childrenSanitizer": "et_core_esc_previously",
+      "settings": {
+        "innerContent": {
+          "groupType": "group-item",
+          "item": {
+            "groupSlug": "contentContent",
+            "priority": 1,
+            "render": true,
+            "attrName": "title.innerContent",
+            "label": "Title",
+            "description": "Set the title shown above the table of contents.",
+            "category": "basic_option",
+            "features": {
+              "dynamicContent": {
+                "type": "text"
+              },
+              "preset": "content"
+            },
+            "component": {
+              "name": "divi/text",
+              "type": "field"
+            }
+          }
+        },
+        "decoration": {
+          "font": {
+            "component": {
+              "props": {
+                "dynamicSubgroupHost": true,
+                "fields": {
+                  "headingLevel": {
+                    "render": true
+                  }
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "list": {
+      "type": "object",
+      "label": "List",
+      "selector": "{{selector}} .et_pb_table_of_contents__nav .et_pb_table_of_contents__link",
+      "supportsCustomAttributes": true,
+      "elementType": "element",
+      "attributes": {
+        "class": "et_pb_table_of_contents__nav"
+      },
+      "settings": {
+        "innerContent": {
+          "groupType": "group-items",
+          "items": {
+            "includedHeadings": {
+              "groupSlug": "contentContent",
+              "priority": 5,
+              "render": true,
+              "attrName": "list.innerContent",
+              "subName": "includedHeadings",
+              "label": "Included Headings",
+              "description": "Select heading levels to include in the generated table of contents.",
+              "category": "basic_option",
+              "features": {
+                "responsive": false,
+                "hover": false,
+                "sticky": false,
+                "preset": "content"
+              },
+              "component": {
+                "name": "divi/checkboxes",
+                "type": "field",
+                "props": {
+                  "options": [
+                    {
+                      "value": "h1",
+                      "label": "Heading 1"
+                    },
+                    {
+                      "value": "h2",
+                      "label": "Heading 2"
+                    },
+                    {
+                      "value": "h3",
+                      "label": "Heading 3"
+                    },
+                    {
+                      "value": "h4",
+                      "label": "Heading 4"
+                    },
+                    {
+                      "value": "h5",
+                      "label": "Heading 5"
+                    },
+                    {
+                      "value": "h6",
+                      "label": "Heading 6"
+                    }
+                  ]
+                }
+              }
+            },
+            "includeOwnTitle": {
+              "groupSlug": "contentContent",
+              "priority": 10,
+              "render": true,
+              "attrName": "list.innerContent",
+              "subName": "includeOwnTitle",
+              "label": "Include Module Title",
+              "description": "Include this module title as a heading in the generated table.",
+              "category": "configuration",
+              "features": {
+                "responsive": false,
+                "hover": false,
+                "sticky": false,
+                "preset": "content"
+              },
+              "component": {
+                "type": "field",
+                "name": "divi/toggle",
+                "props": {
+                  "options": {
+                    "off": "Off",
+                    "on": "On"
+                  }
+                }
+              }
+            }
+          }
+        },
+        "decoration": {
+          "font": {
+            "component": {
+              "props": {
+                "dynamicSubgroupHost": true
+              }
+            }
+          }
+        },
+        "advanced": {
+          "interaction": {
+            "groupType": "group-items",
+            "items": {
+              "smoothScroll": {
+                "groupSlug": "designScroll",
+                "priority": 20,
+                "render": true,
+                "attrName": "list.advanced.interaction",
+                "subName": "smoothScroll",
+                "label": "Smooth Scroll",
+                "description": "Enable smooth scrolling when clicking table links.",
+                "category": "configuration",
+                "features": {
+                  "responsive": false,
+                  "hover": false,
+                  "sticky": false,
+                  "preset": "content"
+                },
+                "component": {
+                  "type": "field",
+                  "name": "divi/toggle",
+                  "props": {
+                    "options": {
+                      "off": "Off",
+                      "on": "On"
+                    }
+                  }
+                }
+              },
+              "scrollOffsetPx": {
+                "groupSlug": "designScroll",
+                "priority": 25,
+                "render": true,
+                "attrName": "list.advanced.interaction",
+                "subName": "scrollOffsetPx",
+                "label": "Scroll Offset",
+                "description": "Offset in pixels used when scrolling to a section.",
+                "category": "configuration",
+                "features": {
+                  "responsive": false,
+                  "hover": false,
+                  "sticky": false,
+                  "preset": "content"
+                },
+                "component": {
+                  "type": "field",
+                  "name": "divi/range",
+                  "props": {
+                    "cssProperty": "scroll-margin-top",
+                    "max": 2000,
+                    "step": 1,
+                    "defaultUnit": "px"
+                  }
+                }
+              }
+            }
+          }
+        }
+      },
+      "styleProps": {
+        "font": {
+          "propertySelectors": {
+            "font": {
+              "desktop": {
+                "value": {
+                  "text-align": "{{selector}} .et_pb_table_of_contents__nav .et_pb_table_of_contents__item",
+                  "text-decoration-line": "{{selector}} .et_pb_table_of_contents__nav .et_pb_table_of_contents__link-text",
+                  "text-decoration-color": "{{selector}} .et_pb_table_of_contents__nav .et_pb_table_of_contents__link-text",
+                  "text-decoration-style": "{{selector}} .et_pb_table_of_contents__nav .et_pb_table_of_contents__link-text"
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "list1": {
+      "type": "object",
+      "label": "List Level 1",
+      "selector": "{{selector}} .et_pb_table_of_contents__list--level-1 > .et_pb_table_of_contents__link",
+      "elementType": "element",
+      "styleProps": {
+        "font": {
+          "propertySelectors": {
+            "font": {
+              "desktop": {
+                "value": {
+                  "text-align": "{{selector}} .et_pb_table_of_contents__nav .et_pb_table_of_contents__item.et_pb_table_of_contents__list--level-1",
+                  "text-decoration-line": "{{selector}} .et_pb_table_of_contents__nav .et_pb_table_of_contents__item.et_pb_table_of_contents__list--level-1 > .et_pb_table_of_contents__link > .et_pb_table_of_contents__link-text",
+                  "text-decoration-color": "{{selector}} .et_pb_table_of_contents__nav .et_pb_table_of_contents__item.et_pb_table_of_contents__list--level-1 > .et_pb_table_of_contents__link > .et_pb_table_of_contents__link-text",
+                  "text-decoration-style": "{{selector}} .et_pb_table_of_contents__nav .et_pb_table_of_contents__item.et_pb_table_of_contents__list--level-1 > .et_pb_table_of_contents__link > .et_pb_table_of_contents__link-text"
+                }
+              }
+            }
+          }
+        }
+      },
+      "settings": {
+        "decoration": {
+          "font": {
+            "component": {
+              "props": {
+                "dynamicSubgroupHost": true
+              }
+            }
+          }
+        }
+      }
+    },
+    "list2": {
+      "type": "object",
+      "label": "List Level 2",
+      "selector": "{{selector}} .et_pb_table_of_contents__list--level-2 > .et_pb_table_of_contents__link",
+      "elementType": "element",
+      "styleProps": {
+        "font": {
+          "propertySelectors": {
+            "font": {
+              "desktop": {
+                "value": {
+                  "text-align": "{{selector}} .et_pb_table_of_contents__nav .et_pb_table_of_contents__item.et_pb_table_of_contents__list--level-2",
+                  "text-decoration-line": "{{selector}} .et_pb_table_of_contents__nav .et_pb_table_of_contents__item.et_pb_table_of_contents__list--level-2 > .et_pb_table_of_contents__link > .et_pb_table_of_contents__link-text",
+                  "text-decoration-color": "{{selector}} .et_pb_table_of_contents__nav .et_pb_table_of_contents__item.et_pb_table_of_contents__list--level-2 > .et_pb_table_of_contents__link > .et_pb_table_of_contents__link-text",
+                  "text-decoration-style": "{{selector}} .et_pb_table_of_contents__nav .et_pb_table_of_contents__item.et_pb_table_of_contents__list--level-2 > .et_pb_table_of_contents__link > .et_pb_table_of_contents__link-text"
+                }
+              }
+            }
+          }
+        }
+      },
+      "settings": {
+        "decoration": {
+          "font": {
+            "component": {
+              "props": {
+                "dynamicSubgroupHost": true
+              }
+            }
+          }
+        }
+      }
+    },
+    "list3": {
+      "type": "object",
+      "label": "List Level 3",
+      "selector": "{{selector}} .et_pb_table_of_contents__list--level-3 > .et_pb_table_of_contents__link",
+      "elementType": "element",
+      "styleProps": {
+        "font": {
+          "propertySelectors": {
+            "font": {
+              "desktop": {
+                "value": {
+                  "text-align": "{{selector}} .et_pb_table_of_contents__nav .et_pb_table_of_contents__item.et_pb_table_of_contents__list--level-3",
+                  "text-decoration-line": "{{selector}} .et_pb_table_of_contents__nav .et_pb_table_of_contents__item.et_pb_table_of_contents__list--level-3 > .et_pb_table_of_contents__link > .et_pb_table_of_contents__link-text",
+                  "text-decoration-color": "{{selector}} .et_pb_table_of_contents__nav .et_pb_table_of_contents__item.et_pb_table_of_contents__list--level-3 > .et_pb_table_of_contents__link > .et_pb_table_of_contents__link-text",
+                  "text-decoration-style": "{{selector}} .et_pb_table_of_contents__nav .et_pb_table_of_contents__item.et_pb_table_of_contents__list--level-3 > .et_pb_table_of_contents__link > .et_pb_table_of_contents__link-text"
+                }
+              }
+            }
+          }
+        }
+      },
+      "settings": {
+        "decoration": {
+          "font": {
+            "component": {
+              "props": {
+                "dynamicSubgroupHost": true
+              }
+            }
+          }
+        }
+      }
+    },
+    "list4": {
+      "type": "object",
+      "label": "List Level 4",
+      "selector": "{{selector}} .et_pb_table_of_contents__list--level-4 > .et_pb_table_of_contents__link",
+      "elementType": "element",
+      "styleProps": {
+        "font": {
+          "propertySelectors": {
+            "font": {
+              "desktop": {
+                "value": {
+                  "text-align": "{{selector}} .et_pb_table_of_contents__nav .et_pb_table_of_contents__item.et_pb_table_of_contents__list--level-4",
+                  "text-decoration-line": "{{selector}} .et_pb_table_of_contents__nav .et_pb_table_of_contents__item.et_pb_table_of_contents__list--level-4 > .et_pb_table_of_contents__link > .et_pb_table_of_contents__link-text",
+                  "text-decoration-color": "{{selector}} .et_pb_table_of_contents__nav .et_pb_table_of_contents__item.et_pb_table_of_contents__list--level-4 > .et_pb_table_of_contents__link > .et_pb_table_of_contents__link-text",
+                  "text-decoration-style": "{{selector}} .et_pb_table_of_contents__nav .et_pb_table_of_contents__item.et_pb_table_of_contents__list--level-4 > .et_pb_table_of_contents__link > .et_pb_table_of_contents__link-text"
+                }
+              }
+            }
+          }
+        }
+      },
+      "settings": {
+        "decoration": {
+          "font": {
+            "component": {
+              "props": {
+                "dynamicSubgroupHost": true
+              }
+            }
+          }
+        }
+      }
+    },
+    "list5": {
+      "type": "object",
+      "label": "List Level 5",
+      "selector": "{{selector}} .et_pb_table_of_contents__list--level-5 > .et_pb_table_of_contents__link",
+      "elementType": "element",
+      "styleProps": {
+        "font": {
+          "propertySelectors": {
+            "font": {
+              "desktop": {
+                "value": {
+                  "text-align": "{{selector}} .et_pb_table_of_contents__nav .et_pb_table_of_contents__item.et_pb_table_of_contents__list--level-5",
+                  "text-decoration-line": "{{selector}} .et_pb_table_of_contents__nav .et_pb_table_of_contents__item.et_pb_table_of_contents__list--level-5 > .et_pb_table_of_contents__link > .et_pb_table_of_contents__link-text",
+                  "text-decoration-color": "{{selector}} .et_pb_table_of_contents__nav .et_pb_table_of_contents__item.et_pb_table_of_contents__list--level-5 > .et_pb_table_of_contents__link > .et_pb_table_of_contents__link-text",
+                  "text-decoration-style": "{{selector}} .et_pb_table_of_contents__nav .et_pb_table_of_contents__item.et_pb_table_of_contents__list--level-5 > .et_pb_table_of_contents__link > .et_pb_table_of_contents__link-text"
+                }
+              }
+            }
+          }
+        }
+      },
+      "settings": {
+        "decoration": {
+          "font": {
+            "component": {
+              "props": {
+                "dynamicSubgroupHost": true
+              }
+            }
+          }
+        }
+      }
+    },
+    "list6": {
+      "type": "object",
+      "label": "List Level 6",
+      "selector": "{{selector}} .et_pb_table_of_contents__list--level-6 > .et_pb_table_of_contents__link",
+      "elementType": "element",
+      "styleProps": {
+        "font": {
+          "propertySelectors": {
+            "font": {
+              "desktop": {
+                "value": {
+                  "text-align": "{{selector}} .et_pb_table_of_contents__nav .et_pb_table_of_contents__item.et_pb_table_of_contents__list--level-6",
+                  "text-decoration-line": "{{selector}} .et_pb_table_of_contents__nav .et_pb_table_of_contents__item.et_pb_table_of_contents__list--level-6 > .et_pb_table_of_contents__link > .et_pb_table_of_contents__link-text",
+                  "text-decoration-color": "{{selector}} .et_pb_table_of_contents__nav .et_pb_table_of_contents__item.et_pb_table_of_contents__list--level-6 > .et_pb_table_of_contents__link > .et_pb_table_of_contents__link-text",
+                  "text-decoration-style": "{{selector}} .et_pb_table_of_contents__nav .et_pb_table_of_contents__item.et_pb_table_of_contents__list--level-6 > .et_pb_table_of_contents__link > .et_pb_table_of_contents__link-text"
+                }
+              }
+            }
+          }
+        }
+      },
+      "settings": {
+        "decoration": {
+          "font": {
+            "component": {
+              "props": {
+                "dynamicSubgroupHost": true
+              }
+            }
+          }
+        }
+      }
+    },
+    "marker": {
+      "type": "object",
+      "label": "Marker",
+      "selector": "{{selector}} .et_pb_table_of_contents__marker",
+      "elementType": "element",
+      "settings": {
+        "decoration": {
+          "font": {
+            "component": {
+              "props": {
+                "dynamicSubgroupHost": true
+              }
+            }
+          }
+        }
+      }
+    },
+    "emptyState": {
+      "type": "object",
+      "label": "Empty State",
+      "selector": "{{selector}} .et_pb_table_of_contents__empty",
+      "supportsCustomAttributes": true,
+      "elementType": "content",
+      "attributes": {
+        "class": "et_pb_table_of_contents__empty"
+      },
+      "tagName": "div",
+      "inlineEditor": "plainText",
+      "childrenSanitizer": "et_core_esc_previously",
+      "settings": {
+        "innerContent": {
+          "groupType": "group-item",
+          "item": {
+            "groupSlug": "contentContent",
+            "priority": 30,
+            "render": true,
+            "attrName": "emptyState.innerContent",
+            "label": "Empty State Message",
+            "description": "Message shown when no headings are found.",
+            "category": "basic_option",
+            "features": {
+              "dynamicContent": {
+                "type": "text"
+              },
+              "preset": "content"
+            },
+            "component": {
+              "name": "divi/text",
+              "type": "field"
+            }
+          }
+        },
+        "decoration": {
+          "font": {
+            "component": {
+              "props": {
+                "dynamicSubgroupHost": true
+              }
+            }
+          }
+        }
+      }
+    }
+  },
+  "defaults": {
+    "render": {
+      "_comment": "!!! THIS IS AN AUTOMATICALLY GENERATED FILE - DO NOT EDIT !!!",
+      "module": {
+        "meta": {
+          "adminLabel": {
+            "desktop": {
+              "value": "Table of Contents"
+            }
+          }
+        }
+      },
+      "title": {
+        "decoration": {
+          "font": {
+            "font": {
+              "desktop": {
+                "value": {
+                  "headingLevel": "h2"
+                }
+              }
+            }
+          }
+        },
+        "innerContent": {
+          "desktop": {
+            "value": "Table of Contents"
+          }
+        }
+      },
+      "list": {
+        "advanced": {
+          "layout": {
+            "desktop": {
+              "value": {
+                "markerStyle": "ordered"
+              }
+            }
+          },
+          "interaction": {
+            "desktop": {
+              "value": {
+                "smoothScroll": "on",
+                "scrollOffsetPx": "0"
+              }
+            }
+          }
+        }
+      },
+      "emptyState": {
+        "innerContent": {
+          "desktop": {
+            "value": "No headings found in this post."
+          }
+        }
+      }
+    },
+    "printedStyle": {
+      "_comment": "!!! THIS IS AN AUTOMATICALLY GENERATED FILE - DO NOT EDIT !!!",
+      "module": {
+        "decoration": {
+          "layout": {
+            "desktop": {
+              "value": {
+                "flexDirection": "column"
+              }
+            }
+          }
+        }
+      }
+    }
+  }
+}

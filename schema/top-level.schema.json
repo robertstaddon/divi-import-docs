@@ -1,0 +1,263 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://github.com/abundantdesigns/divi-import-docs/schema/top-level.schema.json",
+  "title": "Divi 5 Visual Builder portability import",
+  "description": "Agent-oriented schema for a JSON file imported from Divi 5 Visual Builder > Portability. Keys observed in a native export are required so generated files match Divi output, although the PHP importer tolerates some omissions.",
+  "type": "object",
+  "required": [
+    "context",
+    "data",
+    "presets",
+    "global_colors",
+    "global_variables",
+    "page_settings_meta",
+    "canvases",
+    "images",
+    "thumbnails"
+  ],
+  "properties": {
+    "context": {
+      "const": "et_builder",
+      "description": "Required by the Visual Builder portability REST import route."
+    },
+    "data": {
+      "type": "object",
+      "minProperties": 1,
+      "description": "Map with an arbitrary numeric-looking layout ID. For et_builder each value is one serialized Divi block string.",
+      "additionalProperties": {
+        "type": "string",
+        "pattern": "^\\s*<!--\\s+wp:divi/placeholder(?:\\s|-->)"
+      },
+      "examples": [
+        {
+          "1": "<!-- wp:divi/placeholder --><!-- wp:divi/section {\"builderVersion\":\"5.0.0-public-beta.1\",\"modulePreset\":[\"default\"]} --><!-- wp:divi/row {\"builderVersion\":\"5.0.0-public-beta.1\",\"modulePreset\":[\"default\"]} --><!-- wp:divi/column {\"module\":{\"advanced\":{\"type\":{\"desktop\":{\"value\":\"4_4\"}}}},\"builderVersion\":\"5.0.0-public-beta.1\",\"modulePreset\":[\"default\"]} --><!-- wp:divi/text {\"content\":{\"innerContent\":{\"desktop\":{\"value\":\"\\u003cp\\u003eHello\\u003c/p\\u003e\"}}},\"builderVersion\":\"5.0.0-public-beta.1\",\"modulePreset\":[\"default\"]} /--><!-- /wp:divi/column --><!-- /wp:divi/row --><!-- /wp:divi/section --><!-- /wp:divi/placeholder -->"
+        }
+      ]
+    },
+    "presets": {
+      "$ref": "#/$defs/presets"
+    },
+    "global_colors": {
+      "type": "array",
+      "items": {
+        "$ref": "#/$defs/globalColorTuple"
+      }
+    },
+    "global_variables": {
+      "type": "array",
+      "description": "Design variable export entries. Use [] when no variables are exported."
+    },
+    "page_settings_meta": {
+      "oneOf": [
+        {
+          "type": "null"
+        },
+        {
+          "type": "object",
+          "properties": {
+            "_et_pb_custom_css": {
+              "type": "array",
+              "items": {
+                "type": "string"
+              }
+            }
+          },
+          "additionalProperties": true
+        }
+      ]
+    },
+    "canvases": {
+      "type": "object",
+      "required": [
+        "local",
+        "global"
+      ],
+      "properties": {
+        "local": {
+          "oneOf": [
+            {
+              "type": "array"
+            },
+            {
+              "type": "object"
+            }
+          ]
+        },
+        "global": {
+          "oneOf": [
+            {
+              "type": "array"
+            },
+            {
+              "type": "object"
+            }
+          ]
+        }
+      },
+      "additionalProperties": false
+    },
+    "images": {
+      "type": "object",
+      "description": "Map keyed by original absolute source URL. Keep {} when externally hosted URLs should remain remote.",
+      "additionalProperties": {
+        "$ref": "#/$defs/image"
+      }
+    },
+    "thumbnails": {
+      "oneOf": [
+        {
+          "type": "array"
+        },
+        {
+          "type": "object"
+        }
+      ]
+    }
+  },
+  "additionalProperties": true,
+  "$defs": {
+    "presetItem": {
+      "type": "object",
+      "required": [
+        "id",
+        "moduleName",
+        "name",
+        "attrs",
+        "styleAttrs",
+        "renderAttrs",
+        "version",
+        "type"
+      ],
+      "properties": {
+        "id": {
+          "type": "string"
+        },
+        "moduleName": {
+          "type": "string",
+          "pattern": "^divi/"
+        },
+        "name": {
+          "type": "string"
+        },
+        "attrs": {
+          "type": "object"
+        },
+        "styleAttrs": {
+          "type": "object"
+        },
+        "renderAttrs": {
+          "type": "object"
+        },
+        "version": {
+          "type": "string"
+        },
+        "type": {
+          "enum": [
+            "module",
+            "group"
+          ]
+        },
+        "created": {
+          "type": "integer"
+        },
+        "updated": {
+          "type": "integer"
+        }
+      },
+      "additionalProperties": true
+    },
+    "presetCollection": {
+      "type": "object",
+      "required": [
+        "default",
+        "items"
+      ],
+      "properties": {
+        "default": {
+          "type": "string"
+        },
+        "items": {
+          "type": "object",
+          "additionalProperties": {
+            "$ref": "#/$defs/presetItem"
+          }
+        }
+      },
+      "additionalProperties": true
+    },
+    "presets": {
+      "type": "object",
+      "properties": {
+        "module": {
+          "type": "object",
+          "additionalProperties": {
+            "$ref": "#/$defs/presetCollection"
+          }
+        },
+        "group": {
+          "type": "object",
+          "additionalProperties": {
+            "$ref": "#/$defs/presetCollection"
+          }
+        }
+      },
+      "additionalProperties": false
+    },
+    "globalColorTuple": {
+      "type": "array",
+      "prefixItems": [
+        {
+          "type": "string",
+          "pattern": "^gcid-"
+        },
+        {
+          "type": "object",
+          "required": [
+            "color",
+            "status",
+            "label"
+          ],
+          "properties": {
+            "color": {
+              "type": "string"
+            },
+            "status": {
+              "enum": [
+                "active",
+                "inactive"
+              ]
+            },
+            "label": {
+              "type": "string"
+            }
+          },
+          "additionalProperties": true
+        }
+      ],
+      "minItems": 2,
+      "maxItems": 2
+    },
+    "image": {
+      "type": "object",
+      "required": [
+        "encoded",
+        "url",
+        "id"
+      ],
+      "properties": {
+        "encoded": {
+          "type": "string",
+          "description": "Raw base64 payload without a data: prefix."
+        },
+        "url": {
+          "type": "string",
+          "format": "uri"
+        },
+        "id": {
+          "type": "integer"
+        }
+      },
+      "additionalProperties": true
+    }
+  }
+}

@@ -1,0 +1,469 @@
+{
+  "schemaVersion": 1,
+  "source": "woocommerce/product-stock/module.json",
+  "name": "divi/woocommerce-product-stock",
+  "slug": "woocommerce-product-stock",
+  "title": "Woo Product Stock",
+  "titles": "Woo Product Stock",
+  "category": "module",
+  "d4Shortcode": "et_pb_wc_stock",
+  "childrenName": [],
+  "moduleClassName": "et_pb_wc_stock",
+  "elements": [
+    "module",
+    "content",
+    "inStock",
+    "onBackorder",
+    "outOfStock"
+  ],
+  "groups": [
+    {
+      "path": "module.advanced.html",
+      "element": "module",
+      "area": "advanced",
+      "group": "html"
+    },
+    {
+      "path": "module.advanced.link",
+      "element": "module",
+      "area": "advanced",
+      "group": "link"
+    },
+    {
+      "path": "module.advanced.loop",
+      "element": "module",
+      "area": "advanced",
+      "group": "loop"
+    },
+    {
+      "path": "module.advanced.text",
+      "element": "module",
+      "area": "advanced",
+      "group": "text",
+      "groupType": "group-item"
+    },
+    {
+      "path": "module.decoration.animation",
+      "element": "module",
+      "area": "decoration",
+      "group": "animation"
+    },
+    {
+      "path": "module.decoration.attributes",
+      "element": "module",
+      "area": "decoration",
+      "group": "attributes"
+    },
+    {
+      "path": "module.decoration.background",
+      "element": "module",
+      "area": "decoration",
+      "group": "background"
+    },
+    {
+      "path": "module.decoration.border",
+      "element": "module",
+      "area": "decoration",
+      "group": "border"
+    },
+    {
+      "path": "module.decoration.boxShadow",
+      "element": "module",
+      "area": "decoration",
+      "group": "boxShadow"
+    },
+    {
+      "path": "module.decoration.conditions",
+      "element": "module",
+      "area": "decoration",
+      "group": "conditions"
+    },
+    {
+      "path": "module.decoration.disabledOn",
+      "element": "module",
+      "area": "decoration",
+      "group": "disabledOn"
+    },
+    {
+      "path": "module.decoration.filters",
+      "element": "module",
+      "area": "decoration",
+      "group": "filters"
+    },
+    {
+      "path": "module.decoration.interactions",
+      "element": "module",
+      "area": "decoration",
+      "group": "interactions"
+    },
+    {
+      "path": "module.decoration.overflow",
+      "element": "module",
+      "area": "decoration",
+      "group": "overflow"
+    },
+    {
+      "path": "module.decoration.order",
+      "element": "module",
+      "area": "decoration",
+      "group": "order"
+    },
+    {
+      "path": "module.decoration.position",
+      "element": "module",
+      "area": "decoration",
+      "group": "position"
+    },
+    {
+      "path": "module.decoration.scroll",
+      "element": "module",
+      "area": "decoration",
+      "group": "scroll"
+    },
+    {
+      "path": "module.decoration.sizing",
+      "element": "module",
+      "area": "decoration",
+      "group": "sizing"
+    },
+    {
+      "path": "module.decoration.spacing",
+      "element": "module",
+      "area": "decoration",
+      "group": "spacing"
+    },
+    {
+      "path": "module.decoration.sticky",
+      "element": "module",
+      "area": "decoration",
+      "group": "sticky"
+    },
+    {
+      "path": "module.decoration.transform",
+      "element": "module",
+      "area": "decoration",
+      "group": "transform"
+    },
+    {
+      "path": "module.decoration.transition",
+      "element": "module",
+      "area": "decoration",
+      "group": "transition"
+    },
+    {
+      "path": "module.decoration.zIndex",
+      "element": "module",
+      "area": "decoration",
+      "group": "zIndex"
+    },
+    {
+      "path": "module.meta.meta",
+      "element": "module",
+      "area": "meta",
+      "group": "meta"
+    },
+    {
+      "path": "content.advanced.product",
+      "element": "content",
+      "area": "advanced",
+      "group": "product",
+      "groupType": "group-item"
+    },
+    {
+      "path": "inStock.decoration.font",
+      "element": "inStock",
+      "area": "decoration",
+      "group": "font",
+      "groupType": "group-item"
+    },
+    {
+      "path": "onBackorder.decoration.font",
+      "element": "onBackorder",
+      "area": "decoration",
+      "group": "font",
+      "groupType": "group-item"
+    },
+    {
+      "path": "outOfStock.decoration.font",
+      "element": "outOfStock",
+      "area": "decoration",
+      "group": "font",
+      "groupType": "group-item"
+    }
+  ],
+  "fields": [
+    {
+      "path": "content.advanced.product",
+      "attrName": "content.advanced.product",
+      "traversalPath": "content.settings.advanced.product.item",
+      "label": "Product",
+      "description": "Here you can select the Product.",
+      "groupSlug": "contentMainContent",
+      "componentType": "field",
+      "features": {
+        "sticky": false,
+        "hover": false
+      },
+      "render": true,
+      "priority": 10
+    }
+  ],
+  "attributeDefinitions": {
+    "module": {
+      "type": "object",
+      "selector": "{{selector}}",
+      "settings": {
+        "advanced": {
+          "html": {},
+          "link": {},
+          "loop": {},
+          "text": {
+            "groupType": "group-item",
+            "item": {
+              "groupSlug": "designText",
+              "priority": 90,
+              "render": true,
+              "component": {
+                "type": "group",
+                "name": "divi/text",
+                "props": {
+                  "grouped": false,
+                  "fields": {
+                    "textShadowGroup": {
+                      "render": false
+                    },
+                    "color": {
+                      "render": false
+                    },
+                    "orientation": {
+                      "render": true
+                    }
+                  }
+                }
+              }
+            }
+          }
+        },
+        "decoration": {
+          "animation": {},
+          "attributes": {},
+          "background": {},
+          "border": {},
+          "boxShadow": {},
+          "conditions": {},
+          "disabledOn": {},
+          "filters": {},
+          "interactions": {},
+          "overflow": {},
+          "order": {},
+          "position": {},
+          "scroll": {},
+          "sizing": {},
+          "spacing": {},
+          "sticky": {},
+          "transform": {},
+          "transition": {},
+          "zIndex": {}
+        },
+        "meta": {
+          "meta": {}
+        }
+      },
+      "styleProps": {
+        "border": {
+          "propertySelectors": {
+            "desktop": {
+              "value": {
+                "border-radius": "{{selector}}.et_pb_featured_bg,{{selector}}",
+                "border-style": "{{selector}}.et_pb_featured_bg,{{selector}}"
+              }
+            }
+          }
+        },
+        "background": {
+          "selector": "{{selector}}, {{selector}}.et_pb_featured_bg"
+        }
+      }
+    },
+    "content": {
+      "type": "object",
+      "settings": {
+        "advanced": {
+          "product": {
+            "groupType": "group-item",
+            "item": {
+              "groupSlug": "contentMainContent",
+              "attrName": "content.advanced.product",
+              "label": "Product",
+              "description": "Here you can select the Product.",
+              "priority": 10,
+              "render": true,
+              "features": {
+                "sticky": false,
+                "hover": false
+              },
+              "component": {
+                "type": "field"
+              }
+            }
+          }
+        }
+      }
+    },
+    "inStock": {
+      "type": "object",
+      "settings": {
+        "decoration": {
+          "font": {
+            "groupType": "group-item",
+            "item": {
+              "groupSlug": "designInStockText",
+              "priority": 10,
+              "render": true,
+              "component": {
+                "type": "group",
+                "name": "divi/font",
+                "props": {
+                  "grouped": false,
+                  "groupLabel": "In Stock",
+                  "fieldLabel": "In Stock"
+                }
+              }
+            }
+          }
+        }
+      },
+      "styleProps": {
+        "font": {
+          "selector": "{{selector}} .et_pb_module_inner .stock.in-stock"
+        }
+      }
+    },
+    "onBackorder": {
+      "type": "object",
+      "settings": {
+        "decoration": {
+          "font": {
+            "groupType": "group-item",
+            "item": {
+              "groupSlug": "designOnBackorderText",
+              "priority": 10,
+              "render": true,
+              "component": {
+                "type": "group",
+                "name": "divi/font",
+                "props": {
+                  "grouped": false,
+                  "groupLabel": "On Backorder",
+                  "fieldLabel": "On Backorder"
+                }
+              }
+            }
+          }
+        }
+      },
+      "styleProps": {
+        "font": {
+          "selector": "{{selector}} .available-on-backorder"
+        }
+      }
+    },
+    "outOfStock": {
+      "type": "object",
+      "settings": {
+        "decoration": {
+          "font": {
+            "groupType": "group-item",
+            "item": {
+              "groupSlug": "designOutOfStockText",
+              "priority": 10,
+              "render": true,
+              "component": {
+                "type": "group",
+                "name": "divi/font",
+                "props": {
+                  "grouped": false,
+                  "groupLabel": "Out Of Stock",
+                  "fieldLabel": "Out Of Stock"
+                }
+              }
+            }
+          }
+        }
+      },
+      "styleProps": {
+        "font": {
+          "selector": "{{selector}} .et_pb_module_inner .stock.out-of-stock"
+        }
+      }
+    }
+  },
+  "defaults": {
+    "render": {
+      "_comment": "!!! THIS IS AN AUTOMATICALLY GENERATED FILE - DO NOT EDIT !!!",
+      "module": {
+        "meta": {
+          "adminLabel": {
+            "desktop": {
+              "value": "Woo Product Stock"
+            }
+          }
+        }
+      },
+      "content": {
+        "advanced": {
+          "product": {
+            "desktop": {
+              "value": "dynamic"
+            }
+          }
+        }
+      }
+    },
+    "printedStyle": {
+      "_comment": "!!! THIS IS AN AUTOMATICALLY GENERATED FILE - DO NOT EDIT !!!",
+      "inStock": {
+        "decoration": {
+          "font": {
+            "font": {
+              "desktop": {
+                "value": {
+                  "lineHeight": "1.7em",
+                  "size": "13px"
+                }
+              }
+            }
+          }
+        }
+      },
+      "onBackorder": {
+        "decoration": {
+          "font": {
+            "font": {
+              "desktop": {
+                "value": {
+                  "lineHeight": "1.7em",
+                  "size": "13px"
+                }
+              }
+            }
+          }
+        }
+      },
+      "outOfStock": {
+        "decoration": {
+          "font": {
+            "font": {
+              "desktop": {
+                "value": {
+                  "lineHeight": "1.7em",
+                  "size": "13px"
+                }
+              }
+            }
+          }
+        }
+      }
+    }
+  }
+}

@@ -1,0 +1,776 @@
+{
+  "schemaVersion": 1,
+  "source": "post-nav/module.json",
+  "name": "divi/post-nav",
+  "slug": "post-nav",
+  "title": "Pagination",
+  "titles": "Paginations",
+  "category": "module",
+  "d4Shortcode": "et_pb_post_nav",
+  "childrenName": [],
+  "moduleClassName": "et_pb_posts_nav",
+  "elements": [
+    "module",
+    "links"
+  ],
+  "groups": [
+    {
+      "path": "module.advanced.elements",
+      "element": "module",
+      "area": "advanced",
+      "group": "elements"
+    },
+    {
+      "path": "module.advanced.html",
+      "element": "module",
+      "area": "advanced",
+      "group": "html"
+    },
+    {
+      "path": "module.advanced.inSameTerm",
+      "element": "module",
+      "area": "advanced",
+      "group": "inSameTerm",
+      "groupType": "group-item"
+    },
+    {
+      "path": "module.advanced.taxonomyName",
+      "element": "module",
+      "area": "advanced",
+      "group": "taxonomyName",
+      "groupType": "group-item"
+    },
+    {
+      "path": "module.advanced.targetLoop",
+      "element": "module",
+      "area": "advanced",
+      "group": "targetLoop",
+      "groupType": "group-item"
+    },
+    {
+      "path": "module.decoration.layout",
+      "element": "module",
+      "area": "decoration",
+      "group": "layout"
+    },
+    {
+      "path": "module.decoration.animation",
+      "element": "module",
+      "area": "decoration",
+      "group": "animation"
+    },
+    {
+      "path": "module.decoration.attributes",
+      "element": "module",
+      "area": "decoration",
+      "group": "attributes"
+    },
+    {
+      "path": "module.decoration.conditions",
+      "element": "module",
+      "area": "decoration",
+      "group": "conditions"
+    },
+    {
+      "path": "module.decoration.disabledOn",
+      "element": "module",
+      "area": "decoration",
+      "group": "disabledOn"
+    },
+    {
+      "path": "module.decoration.filters",
+      "element": "module",
+      "area": "decoration",
+      "group": "filters"
+    },
+    {
+      "path": "module.decoration.interactions",
+      "element": "module",
+      "area": "decoration",
+      "group": "interactions"
+    },
+    {
+      "path": "module.decoration.overflow",
+      "element": "module",
+      "area": "decoration",
+      "group": "overflow"
+    },
+    {
+      "path": "module.decoration.order",
+      "element": "module",
+      "area": "decoration",
+      "group": "order"
+    },
+    {
+      "path": "module.decoration.position",
+      "element": "module",
+      "area": "decoration",
+      "group": "position"
+    },
+    {
+      "path": "module.decoration.scroll",
+      "element": "module",
+      "area": "decoration",
+      "group": "scroll"
+    },
+    {
+      "path": "module.decoration.sizing",
+      "element": "module",
+      "area": "decoration",
+      "group": "sizing"
+    },
+    {
+      "path": "module.decoration.sticky",
+      "element": "module",
+      "area": "decoration",
+      "group": "sticky"
+    },
+    {
+      "path": "module.decoration.transform",
+      "element": "module",
+      "area": "decoration",
+      "group": "transform"
+    },
+    {
+      "path": "module.decoration.transition",
+      "element": "module",
+      "area": "decoration",
+      "group": "transition"
+    },
+    {
+      "path": "module.decoration.zIndex",
+      "element": "module",
+      "area": "decoration",
+      "group": "zIndex"
+    },
+    {
+      "path": "module.meta.meta",
+      "element": "module",
+      "area": "meta",
+      "group": "meta"
+    },
+    {
+      "path": "links.advanced.prevText",
+      "element": "links",
+      "area": "advanced",
+      "group": "prevText",
+      "groupType": "group-item"
+    },
+    {
+      "path": "links.advanced.nextText",
+      "element": "links",
+      "area": "advanced",
+      "group": "nextText",
+      "groupType": "group-item"
+    },
+    {
+      "path": "links.advanced.showPrev",
+      "element": "links",
+      "area": "advanced",
+      "group": "showPrev",
+      "groupType": "group-item"
+    },
+    {
+      "path": "links.advanced.showNext",
+      "element": "links",
+      "area": "advanced",
+      "group": "showNext",
+      "groupType": "group-item"
+    },
+    {
+      "path": "links.decoration.font",
+      "element": "links",
+      "area": "decoration",
+      "group": "font"
+    },
+    {
+      "path": "links.decoration.spacing",
+      "element": "links",
+      "area": "decoration",
+      "group": "spacing",
+      "groupType": "group-item"
+    },
+    {
+      "path": "links.decoration.border",
+      "element": "links",
+      "area": "decoration",
+      "group": "border",
+      "groupType": "group-item"
+    },
+    {
+      "path": "links.decoration.boxShadow",
+      "element": "links",
+      "area": "decoration",
+      "group": "boxShadow",
+      "groupType": "group-item"
+    },
+    {
+      "path": "links.decoration.background",
+      "element": "links",
+      "area": "decoration",
+      "group": "background",
+      "groupType": "group-item"
+    }
+  ],
+  "fields": [
+    {
+      "path": "links.advanced.nextText",
+      "attrName": "links.advanced.nextText",
+      "traversalPath": "links.settings.advanced.nextText.item",
+      "label": "Next Link",
+      "description": "Define custom text for the next link. You can use the <strong>%title</strong> variable to include the post title. Leave blank for default.",
+      "category": "configuration",
+      "groupSlug": "contentText",
+      "component": "divi/text",
+      "componentType": "field",
+      "features": {
+        "sticky": false,
+        "preset": "content",
+        "dynamicContent": {
+          "type": "text"
+        }
+      },
+      "render": true,
+      "priority": 10
+    },
+    {
+      "path": "links.advanced.prevText",
+      "attrName": "links.advanced.prevText",
+      "traversalPath": "links.settings.advanced.prevText.item",
+      "label": "Previous Link",
+      "description": "Define custom text for the previous link. You can use the <strong>%title</strong> variable to include the post title. Leave blank for default.",
+      "category": "configuration",
+      "groupSlug": "contentText",
+      "component": "divi/text",
+      "componentType": "field",
+      "features": {
+        "sticky": false,
+        "preset": "content",
+        "dynamicContent": {
+          "type": "text"
+        }
+      },
+      "render": true,
+      "priority": 10
+    },
+    {
+      "path": "links.advanced.showNext",
+      "attrName": "links.advanced.showNext",
+      "traversalPath": "links.settings.advanced.showNext.item",
+      "label": "Show Next Post Link",
+      "description": "Turn this on to show the next post link.",
+      "category": "configuration",
+      "groupSlug": "contentNavigation",
+      "component": "divi/toggle",
+      "componentType": "field",
+      "features": {
+        "sticky": false,
+        "preset": [
+          "html"
+        ]
+      },
+      "render": true,
+      "priority": 10
+    },
+    {
+      "path": "links.advanced.showPrev",
+      "attrName": "links.advanced.showPrev",
+      "traversalPath": "links.settings.advanced.showPrev.item",
+      "label": "Show Previous Post Link",
+      "description": "Turn this on to show the previous post link.",
+      "category": "configuration",
+      "groupSlug": "contentNavigation",
+      "component": "divi/toggle",
+      "componentType": "field",
+      "features": {
+        "sticky": false,
+        "preset": [
+          "html"
+        ]
+      },
+      "render": true,
+      "priority": 10
+    },
+    {
+      "path": "links.decoration.background",
+      "attrName": "links.decoration.background",
+      "traversalPath": "links.settings.decoration.background.item",
+      "groupSlug": "contentLinksBackground",
+      "component": "divi/background",
+      "componentType": "group",
+      "render": true,
+      "priority": 10
+    },
+    {
+      "path": "links.decoration.border",
+      "attrName": "links.decoration.border",
+      "traversalPath": "links.settings.decoration.border.item",
+      "groupSlug": "designLinksBorder",
+      "component": "divi/border",
+      "componentType": "group",
+      "render": true,
+      "priority": 10
+    },
+    {
+      "path": "links.decoration.boxShadow",
+      "attrName": "links.decoration.boxShadow",
+      "traversalPath": "links.settings.decoration.boxShadow.item",
+      "groupSlug": "designLinkBoxShadow",
+      "component": "divi/box-shadow",
+      "componentType": "group",
+      "render": true,
+      "priority": 10
+    },
+    {
+      "path": "links.decoration.spacing",
+      "attrName": "links.decoration.spacing",
+      "traversalPath": "links.settings.decoration.spacing.item",
+      "groupSlug": "designSpacing",
+      "component": "divi/spacing",
+      "componentType": "group",
+      "render": true,
+      "priority": 10
+    },
+    {
+      "path": "module.advanced.inSameTerm",
+      "attrName": "module.advanced.inSameTerm",
+      "traversalPath": "module.settings.advanced.inSameTerm.item",
+      "label": "Navigate Within Current Category",
+      "description": "Here you can define whether previous and next posts must be within the same taxonomy term as the current post.",
+      "category": "configuration",
+      "groupSlug": "contentCategories",
+      "component": "divi/toggle",
+      "componentType": "field",
+      "features": {
+        "responsive": false,
+        "hover": false,
+        "sticky": false,
+        "preset": "content"
+      },
+      "render": true,
+      "priority": 10
+    },
+    {
+      "path": "module.advanced.targetLoop",
+      "attrName": "module.advanced.targetLoop",
+      "traversalPath": "module.settings.advanced.targetLoop.item",
+      "label": "Target Loop",
+      "description": "Choose which loop on the page this pagination should connect to. Select \"Main Query\" to use the default post navigation behavior.",
+      "groupSlug": "contentTarget",
+      "component": "divi/select",
+      "componentType": "field",
+      "options": [
+        "main_query"
+      ],
+      "features": {
+        "responsive": false,
+        "hover": false,
+        "sticky": false,
+        "preset": "content"
+      },
+      "render": true,
+      "priority": 10
+    },
+    {
+      "path": "module.advanced.taxonomyName",
+      "attrName": "module.advanced.taxonomyName",
+      "traversalPath": "module.settings.advanced.taxonomyName.item",
+      "label": "Custom Taxonomy Name",
+      "description": "Leave blank if you're using this module on a Project or Post. Otherwise type the taxonomy name to make the 'In the Same Category' option work correctly.",
+      "category": "configuration",
+      "groupSlug": "contentCategories",
+      "component": "divi/text",
+      "componentType": "field",
+      "features": {
+        "responsive": false,
+        "hover": false,
+        "sticky": false,
+        "preset": "content"
+      },
+      "render": true,
+      "priority": 10
+    }
+  ],
+  "attributeDefinitions": {
+    "module": {
+      "type": "object",
+      "selector": "{{selector}}",
+      "styleProps": {
+        "sizing": {
+          "important": {
+            "desktop": {
+              "value": {
+                "margin-left": true,
+                "margin-right": true
+              }
+            }
+          }
+        }
+      },
+      "settings": {
+        "meta": {
+          "meta": {}
+        },
+        "advanced": {
+          "elements": {},
+          "html": {},
+          "inSameTerm": {
+            "groupType": "group-item",
+            "item": {
+              "groupSlug": "contentCategories",
+              "attrName": "module.advanced.inSameTerm",
+              "label": "Navigate Within Current Category",
+              "description": "Here you can define whether previous and next posts must be within the same taxonomy term as the current post.",
+              "category": "configuration",
+              "priority": 10,
+              "render": true,
+              "features": {
+                "responsive": false,
+                "hover": false,
+                "sticky": false,
+                "preset": "content"
+              },
+              "component": {
+                "type": "field",
+                "name": "divi/toggle"
+              }
+            }
+          },
+          "taxonomyName": {
+            "groupType": "group-item",
+            "item": {
+              "groupSlug": "contentCategories",
+              "attrName": "module.advanced.taxonomyName",
+              "label": "Custom Taxonomy Name",
+              "description": "Leave blank if you're using this module on a Project or Post. Otherwise type the taxonomy name to make the 'In the Same Category' option work correctly.",
+              "category": "configuration",
+              "priority": 10,
+              "render": true,
+              "features": {
+                "responsive": false,
+                "hover": false,
+                "sticky": false,
+                "preset": "content"
+              },
+              "component": {
+                "type": "field",
+                "name": "divi/text"
+              }
+            }
+          },
+          "targetLoop": {
+            "groupType": "group-item",
+            "item": {
+              "groupSlug": "contentTarget",
+              "attrName": "module.advanced.targetLoop",
+              "label": "Target Loop",
+              "description": "Choose which loop on the page this pagination should connect to. Select \"Main Query\" to use the default post navigation behavior.",
+              "priority": 10,
+              "render": true,
+              "features": {
+                "responsive": false,
+                "hover": false,
+                "sticky": false,
+                "preset": "content"
+              },
+              "defaultAttr": {
+                "desktop": {
+                  "value": "main_query"
+                }
+              },
+              "component": {
+                "type": "field",
+                "name": "divi/select",
+                "props": {
+                  "options": {
+                    "main_query": {
+                      "label": "Main Query"
+                    }
+                  }
+                }
+              }
+            }
+          }
+        },
+        "decoration": {
+          "layout": {},
+          "animation": {},
+          "attributes": {},
+          "conditions": {},
+          "disabledOn": {},
+          "filters": {},
+          "interactions": {},
+          "overflow": {},
+          "order": {},
+          "position": {},
+          "scroll": {},
+          "sizing": {},
+          "sticky": {},
+          "transform": {},
+          "transition": {},
+          "zIndex": {}
+        }
+      }
+    },
+    "links": {
+      "type": "object",
+      "selector": "{{selector}} .wp-pagenavi a, {{selector}} .wp-pagenavi span, {{selector}} .pagination a, {{selectorPrefix}}.et_pb_posts_nav{{baseSelector}} span a, {{selectorPrefix}}.et_pb_posts_nav{{baseSelector}} span a span",
+      "styleProps": {
+        "font": {
+          "important": {
+            "font": {
+              "desktop": {
+                "value": {
+                  "color": true,
+                  "font-size": true,
+                  "font-weight": true
+                }
+              }
+            }
+          }
+        },
+        "background": {
+          "selector": "{{selectorPrefix}}.et_pb_posts_nav{{baseSelector}} a"
+        },
+        "spacing": {
+          "selector": "{{selectorPrefix}}.et_pb_posts_nav{{baseSelector}} span.nav-previous a, {{selectorPrefix}}.et_pb_posts_nav{{baseSelector}} span.nav-next a"
+        },
+        "border": {
+          "selector": "{{selectorPrefix}}.et_pb_posts_nav{{baseSelector}} span.nav-previous a, {{selectorPrefix}}.et_pb_posts_nav{{baseSelector}} span.nav-next a"
+        },
+        "boxShadow": {
+          "selector": "{{selector}} .nav-previous a, {{selector}} .nav-next a",
+          "important": true
+        }
+      },
+      "settings": {
+        "advanced": {
+          "prevText": {
+            "groupType": "group-item",
+            "item": {
+              "groupSlug": "contentText",
+              "attrName": "links.advanced.prevText",
+              "label": "Previous Link",
+              "description": "Define custom text for the previous link. You can use the <strong>%title</strong> variable to include the post title. Leave blank for default.",
+              "category": "configuration",
+              "priority": 10,
+              "render": true,
+              "features": {
+                "sticky": false,
+                "preset": "content",
+                "dynamicContent": {
+                  "type": "text"
+                }
+              },
+              "component": {
+                "type": "field",
+                "name": "divi/text"
+              }
+            }
+          },
+          "nextText": {
+            "groupType": "group-item",
+            "item": {
+              "groupSlug": "contentText",
+              "attrName": "links.advanced.nextText",
+              "label": "Next Link",
+              "description": "Define custom text for the next link. You can use the <strong>%title</strong> variable to include the post title. Leave blank for default.",
+              "category": "configuration",
+              "priority": 10,
+              "render": true,
+              "features": {
+                "sticky": false,
+                "preset": "content",
+                "dynamicContent": {
+                  "type": "text"
+                }
+              },
+              "component": {
+                "type": "field",
+                "name": "divi/text"
+              }
+            }
+          },
+          "showPrev": {
+            "groupType": "group-item",
+            "item": {
+              "groupSlug": "contentNavigation",
+              "attrName": "links.advanced.showPrev",
+              "label": "Show Previous Post Link",
+              "description": "Turn this on to show the previous post link.",
+              "category": "configuration",
+              "priority": 10,
+              "render": true,
+              "features": {
+                "sticky": false,
+                "preset": [
+                  "html"
+                ]
+              },
+              "component": {
+                "type": "field",
+                "name": "divi/toggle"
+              }
+            }
+          },
+          "showNext": {
+            "groupType": "group-item",
+            "item": {
+              "groupSlug": "contentNavigation",
+              "attrName": "links.advanced.showNext",
+              "label": "Show Next Post Link",
+              "description": "Turn this on to show the next post link.",
+              "category": "configuration",
+              "priority": 10,
+              "render": true,
+              "features": {
+                "sticky": false,
+                "preset": [
+                  "html"
+                ]
+              },
+              "component": {
+                "type": "field",
+                "name": "divi/toggle"
+              }
+            }
+          }
+        },
+        "decoration": {
+          "font": {
+            "priority": 10,
+            "component": {
+              "props": {
+                "fieldLabel": "Links",
+                "groupLabel": "Links Text",
+                "dynamicSubgroupHost": true,
+                "fields": {
+                  "textAlign": {
+                    "render": false
+                  }
+                }
+              }
+            }
+          },
+          "spacing": {
+            "groupType": "group-item",
+            "item": {
+              "groupSlug": "designSpacing",
+              "attrName": "links.decoration.spacing",
+              "priority": 10,
+              "render": true,
+              "component": {
+                "type": "group",
+                "name": "divi/spacing",
+                "props": {
+                  "grouped": false
+                }
+              }
+            }
+          },
+          "border": {
+            "groupType": "group-item",
+            "item": {
+              "groupSlug": "designLinksBorder",
+              "attrName": "links.decoration.border",
+              "priority": 10,
+              "render": true,
+              "component": {
+                "type": "group",
+                "name": "divi/border",
+                "props": {
+                  "grouped": false
+                }
+              }
+            }
+          },
+          "boxShadow": {
+            "groupType": "group-item",
+            "item": {
+              "groupSlug": "designLinkBoxShadow",
+              "attrName": "links.decoration.boxShadow",
+              "priority": 10,
+              "render": true,
+              "component": {
+                "type": "group",
+                "name": "divi/box-shadow",
+                "props": {
+                  "grouped": false
+                }
+              }
+            }
+          },
+          "background": {
+            "groupType": "group-item",
+            "item": {
+              "groupSlug": "contentLinksBackground",
+              "attrName": "links.decoration.background",
+              "priority": 10,
+              "render": true,
+              "component": {
+                "type": "group",
+                "name": "divi/background",
+                "props": {
+                  "grouped": false
+                }
+              }
+            }
+          }
+        }
+      }
+    }
+  },
+  "defaults": {
+    "render": {
+      "_comment": "!!! THIS IS AN AUTOMATICALLY GENERATED FILE - DO NOT EDIT !!!",
+      "module": {
+        "meta": {
+          "adminLabel": {
+            "desktop": {
+              "value": "Pagination"
+            }
+          }
+        },
+        "advanced": {
+          "inSameTerm": {
+            "desktop": {
+              "value": "off"
+            }
+          }
+        }
+      },
+      "links": {
+        "advanced": {
+          "showPrev": {
+            "desktop": {
+              "value": "on"
+            }
+          },
+          "showNext": {
+            "desktop": {
+              "value": "on"
+            }
+          }
+        }
+      }
+    },
+    "printedStyle": {
+      "_comment": "!!! THIS IS AN AUTOMATICALLY GENERATED FILE - DO NOT EDIT !!!",
+      "links": {
+        "decoration": {
+          "font": {
+            "font": {
+              "desktop": {
+                "value": {
+                  "size": "14px",
+                  "lineHeight": "1em",
+                  "letterSpacing": "0px"
+                }
+              }
+            }
+          }
+        }
+      }
+    }
+  }
+}

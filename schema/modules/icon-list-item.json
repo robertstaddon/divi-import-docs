@@ -1,0 +1,610 @@
+{
+  "schemaVersion": 1,
+  "source": "icon-list-item/module.json",
+  "name": "divi/icon-list-item",
+  "slug": "icon-list-item",
+  "title": "Icon List Item",
+  "titles": "Icon List Items",
+  "category": "child-module",
+  "d4Shortcode": "et_pb_icon_list_item",
+  "childrenName": [],
+  "moduleClassName": "et_pb_icon_list_item",
+  "elements": [
+    "module",
+    "content",
+    "icon"
+  ],
+  "groups": [
+    {
+      "path": "module.advanced.elements",
+      "element": "module",
+      "area": "advanced",
+      "group": "elements"
+    },
+    {
+      "path": "module.advanced.html",
+      "element": "module",
+      "area": "advanced",
+      "group": "html"
+    },
+    {
+      "path": "module.advanced.link",
+      "element": "module",
+      "area": "advanced",
+      "group": "link"
+    },
+    {
+      "path": "module.advanced.loop",
+      "element": "module",
+      "area": "advanced",
+      "group": "loop"
+    },
+    {
+      "path": "module.advanced.text",
+      "element": "module",
+      "area": "advanced",
+      "group": "text"
+    },
+    {
+      "path": "module.decoration.layout",
+      "element": "module",
+      "area": "decoration",
+      "group": "layout"
+    },
+    {
+      "path": "module.decoration.animation",
+      "element": "module",
+      "area": "decoration",
+      "group": "animation"
+    },
+    {
+      "path": "module.decoration.attributes",
+      "element": "module",
+      "area": "decoration",
+      "group": "attributes"
+    },
+    {
+      "path": "module.decoration.background",
+      "element": "module",
+      "area": "decoration",
+      "group": "background"
+    },
+    {
+      "path": "module.decoration.border",
+      "element": "module",
+      "area": "decoration",
+      "group": "border"
+    },
+    {
+      "path": "module.decoration.boxShadow",
+      "element": "module",
+      "area": "decoration",
+      "group": "boxShadow"
+    },
+    {
+      "path": "module.decoration.conditions",
+      "element": "module",
+      "area": "decoration",
+      "group": "conditions"
+    },
+    {
+      "path": "module.decoration.disabledOn",
+      "element": "module",
+      "area": "decoration",
+      "group": "disabledOn"
+    },
+    {
+      "path": "module.decoration.filters",
+      "element": "module",
+      "area": "decoration",
+      "group": "filters"
+    },
+    {
+      "path": "module.decoration.interactions",
+      "element": "module",
+      "area": "decoration",
+      "group": "interactions"
+    },
+    {
+      "path": "module.decoration.overflow",
+      "element": "module",
+      "area": "decoration",
+      "group": "overflow"
+    },
+    {
+      "path": "module.decoration.order",
+      "element": "module",
+      "area": "decoration",
+      "group": "order"
+    },
+    {
+      "path": "module.decoration.position",
+      "element": "module",
+      "area": "decoration",
+      "group": "position"
+    },
+    {
+      "path": "module.decoration.scroll",
+      "element": "module",
+      "area": "decoration",
+      "group": "scroll"
+    },
+    {
+      "path": "module.decoration.sizing",
+      "element": "module",
+      "area": "decoration",
+      "group": "sizing"
+    },
+    {
+      "path": "module.decoration.spacing",
+      "element": "module",
+      "area": "decoration",
+      "group": "spacing"
+    },
+    {
+      "path": "module.decoration.sticky",
+      "element": "module",
+      "area": "decoration",
+      "group": "sticky"
+    },
+    {
+      "path": "module.decoration.transform",
+      "element": "module",
+      "area": "decoration",
+      "group": "transform"
+    },
+    {
+      "path": "module.decoration.transition",
+      "element": "module",
+      "area": "decoration",
+      "group": "transition"
+    },
+    {
+      "path": "module.decoration.zIndex",
+      "element": "module",
+      "area": "decoration",
+      "group": "zIndex"
+    },
+    {
+      "path": "module.meta.meta",
+      "element": "module",
+      "area": "meta",
+      "group": "meta"
+    },
+    {
+      "path": "content.innerContent.groupType",
+      "element": "content",
+      "area": "innerContent",
+      "group": "groupType"
+    },
+    {
+      "path": "content.innerContent.item",
+      "element": "content",
+      "area": "innerContent",
+      "group": "item",
+      "component": "divi/text"
+    },
+    {
+      "path": "content.decoration.font",
+      "element": "content",
+      "area": "decoration",
+      "group": "font",
+      "groupType": "group-item"
+    },
+    {
+      "path": "icon.innerContent.groupType",
+      "element": "icon",
+      "area": "innerContent",
+      "group": "groupType"
+    },
+    {
+      "path": "icon.innerContent.item",
+      "element": "icon",
+      "area": "innerContent",
+      "group": "item",
+      "component": "divi/icon-picker"
+    },
+    {
+      "path": "icon.advanced.color",
+      "element": "icon",
+      "area": "advanced",
+      "group": "color",
+      "groupType": "group-item"
+    },
+    {
+      "path": "icon.advanced.size",
+      "element": "icon",
+      "area": "advanced",
+      "group": "size",
+      "groupType": "group-item"
+    },
+    {
+      "path": "icon.decoration.background",
+      "element": "icon",
+      "area": "decoration",
+      "group": "background",
+      "groupType": "group-item"
+    },
+    {
+      "path": "icon.decoration.border",
+      "element": "icon",
+      "area": "decoration",
+      "group": "border",
+      "groupType": "group-item"
+    },
+    {
+      "path": "icon.decoration.boxShadow",
+      "element": "icon",
+      "area": "decoration",
+      "group": "boxShadow",
+      "groupType": "group-item"
+    },
+    {
+      "path": "icon.decoration.spacing",
+      "element": "icon",
+      "area": "decoration",
+      "group": "spacing",
+      "groupType": "group-item"
+    }
+  ],
+  "fields": [
+    {
+      "path": "content.innerContent",
+      "attrName": "content.innerContent",
+      "traversalPath": "content.settings.innerContent.item",
+      "label": "Text",
+      "description": "Enter the text for this list item.",
+      "groupSlug": "contentText",
+      "component": "divi/text",
+      "componentType": "field",
+      "features": {
+        "dynamicContent": {
+          "type": "text"
+        },
+        "preset": "content"
+      },
+      "render": true,
+      "priority": 10
+    },
+    {
+      "path": "icon.innerContent",
+      "attrName": "icon.innerContent",
+      "traversalPath": "icon.settings.innerContent.item",
+      "label": "Icon",
+      "description": "Choose an icon for this list item.",
+      "groupSlug": "contentIcon",
+      "component": "divi/icon-picker",
+      "componentType": "field",
+      "features": {
+        "preset": "content"
+      },
+      "render": true,
+      "priority": 20
+    }
+  ],
+  "attributeDefinitions": {
+    "module": {
+      "type": "object",
+      "selector": "{{selector}}",
+      "styleProps": {
+        "layout": {
+          "selectors": {
+            "desktop": {
+              "value": "{{selectorPrefix}}.et_pb_icon_list {{baseSelector}}"
+            }
+          },
+          "important": true
+        },
+        "spacing": {
+          "important": true
+        }
+      },
+      "settings": {
+        "meta": {
+          "meta": {}
+        },
+        "advanced": {
+          "elements": {},
+          "html": {},
+          "link": {},
+          "loop": {},
+          "text": {
+            "priority": 15
+          }
+        },
+        "decoration": {
+          "layout": {},
+          "animation": {},
+          "attributes": {},
+          "background": {},
+          "border": {},
+          "boxShadow": {},
+          "conditions": {},
+          "disabledOn": {},
+          "filters": {},
+          "interactions": {},
+          "overflow": {},
+          "order": {},
+          "position": {},
+          "scroll": {},
+          "sizing": {},
+          "spacing": {},
+          "sticky": {},
+          "transform": {},
+          "transition": {},
+          "zIndex": {}
+        }
+      }
+    },
+    "content": {
+      "type": "object",
+      "selector": "{{selector}}.et_pb_icon_list_item .et_pb_icon_list_text",
+      "supportsCustomAttributes": true,
+      "attributes": {
+        "class": "et_pb_icon_list_text"
+      },
+      "inlineEditor": "plainText",
+      "allowHtml": true,
+      "childrenSanitizer": "et_core_esc_previously",
+      "styleProps": {
+        "font": {
+          "selectors": {
+            "desktop": {
+              "value": "{{selector}}.et_pb_icon_list_item .et_pb_icon_list_text",
+              "hover": "{{selector}}.et_pb_icon_list_item{{:hover}} .et_pb_icon_list_text"
+            }
+          },
+          "important": {
+            "font": {
+              "desktop": {
+                "value": {
+                  "color": true
+                }
+              }
+            }
+          }
+        }
+      },
+      "settings": {
+        "innerContent": {
+          "groupType": "group-item",
+          "item": {
+            "groupSlug": "contentText",
+            "attrName": "content.innerContent",
+            "label": "Text",
+            "description": "Enter the text for this list item.",
+            "render": true,
+            "priority": 10,
+            "features": {
+              "dynamicContent": {
+                "type": "text"
+              },
+              "preset": "content"
+            },
+            "component": {
+              "type": "field",
+              "name": "divi/text"
+            }
+          }
+        },
+        "decoration": {
+          "font": {
+            "groupType": "group-item",
+            "item": {
+              "groupSlug": "designListItem",
+              "priority": 10,
+              "render": true,
+              "component": {
+                "type": "group",
+                "name": "divi/font",
+                "props": {
+                  "grouped": false
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "icon": {
+      "type": "object",
+      "selector": "{{selector}}.et_pb_icon_list_item .et-pb-icon",
+      "supportsCustomAttributes": true,
+      "styleProps": {
+        "background": {},
+        "border": {},
+        "boxShadow": {},
+        "spacing": {
+          "selector": ".et_pb_icon_list {{selector}}.et_pb_icon_list_item .et-pb-icon"
+        }
+      },
+      "settings": {
+        "innerContent": {
+          "groupType": "group-item",
+          "item": {
+            "groupSlug": "contentIcon",
+            "attrName": "icon.innerContent",
+            "label": "Icon",
+            "description": "Choose an icon for this list item.",
+            "render": true,
+            "priority": 20,
+            "features": {
+              "preset": "content"
+            },
+            "component": {
+              "type": "field",
+              "name": "divi/icon-picker"
+            }
+          }
+        },
+        "advanced": {
+          "color": {
+            "groupType": "group-item",
+            "item": {
+              "groupSlug": "designIcon",
+              "label": "Icon Color",
+              "description": "Here you can define a custom color for your icon.",
+              "render": true,
+              "priority": 10,
+              "features": {
+                "dynamicContent": {
+                  "type": "color"
+                }
+              },
+              "component": {
+                "type": "field",
+                "name": "divi/color-picker"
+              }
+            }
+          },
+          "size": {
+            "groupType": "group-item",
+            "item": {
+              "groupSlug": "designIcon",
+              "label": "Icon Size",
+              "description": "Here you can choose icon size.",
+              "render": true,
+              "priority": 20,
+              "features": {
+                "dynamicContent": {
+                  "type": "number"
+                }
+              },
+              "component": {
+                "type": "field",
+                "name": "divi/range",
+                "props": {
+                  "cssProperty": "font-size",
+                  "min": 1,
+                  "max": 120
+                }
+              }
+            }
+          }
+        },
+        "decoration": {
+          "background": {
+            "groupType": "group-item",
+            "item": {
+              "groupSlug": "designIcon",
+              "priority": 30,
+              "render": true,
+              "component": {
+                "type": "group",
+                "name": "divi/background",
+                "props": {
+                  "grouped": true,
+                  "fieldLabel": "Icon"
+                }
+              }
+            }
+          },
+          "border": {
+            "groupType": "group-item",
+            "item": {
+              "groupSlug": "designIcon",
+              "priority": 40,
+              "render": true,
+              "component": {
+                "type": "group",
+                "name": "divi/border",
+                "props": {
+                  "grouped": true,
+                  "fieldLabel": "Icon"
+                }
+              }
+            }
+          },
+          "boxShadow": {
+            "groupType": "group-item",
+            "item": {
+              "groupSlug": "designIcon",
+              "priority": 50,
+              "render": true,
+              "component": {
+                "type": "group",
+                "name": "divi/box-shadow",
+                "props": {
+                  "grouped": true,
+                  "fieldLabel": "Icon"
+                }
+              }
+            }
+          },
+          "spacing": {
+            "groupType": "group-item",
+            "item": {
+              "groupSlug": "designIcon",
+              "priority": 60,
+              "render": true,
+              "component": {
+                "type": "group",
+                "name": "divi/spacing",
+                "props": {
+                  "grouped": true,
+                  "fieldLabel": "Icon"
+                }
+              }
+            }
+          }
+        }
+      }
+    }
+  },
+  "defaults": {
+    "render": {
+      "_comment": "!!! THIS IS AN AUTOMATICALLY GENERATED FILE - DO NOT EDIT !!!",
+      "module": {
+        "meta": {
+          "adminLabel": {
+            "desktop": {
+              "value": "Icon List Item"
+            }
+          }
+        },
+        "advanced": {
+          "html": {
+            "desktop": {
+              "value": {
+                "elementType": "li"
+              }
+            }
+          }
+        }
+      },
+      "content": {
+        "innerContent": {
+          "desktop": {
+            "value": "List item text"
+          }
+        }
+      },
+      "icon": {
+        "innerContent": {
+          "desktop": {
+            "value": {
+              "unicode": "&#x21;",
+              "type": "divi",
+              "weight": "400",
+              "target": "off"
+            }
+          }
+        }
+      }
+    },
+    "printedStyle": {
+      "_comment": "!!! THIS IS AN AUTOMATICALLY GENERATED FILE - DO NOT EDIT !!!",
+      "module": {
+        "decoration": {
+          "layout": {
+            "desktop": {
+              "value": {
+                "columnGap": "10px"
+              }
+            }
+          }
+        }
+      }
+    }
+  }
+}

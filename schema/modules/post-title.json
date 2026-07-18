@@ -1,0 +1,929 @@
+{
+  "schemaVersion": 1,
+  "source": "post-title/module.json",
+  "name": "divi/post-title",
+  "slug": "post-title",
+  "title": "Post Title",
+  "titles": "Post Titles",
+  "category": "module",
+  "d4Shortcode": "et_pb_post_title",
+  "childrenName": [],
+  "moduleClassName": "et_pb_post_title",
+  "elements": [
+    "module",
+    "title",
+    "meta",
+    "textWrapper",
+    "image"
+  ],
+  "groups": [
+    {
+      "path": "module.advanced.elements",
+      "element": "module",
+      "area": "advanced",
+      "group": "elements",
+      "groupType": "group-item"
+    },
+    {
+      "path": "module.advanced.html",
+      "element": "module",
+      "area": "advanced",
+      "group": "html"
+    },
+    {
+      "path": "module.advanced.link",
+      "element": "module",
+      "area": "advanced",
+      "group": "link"
+    },
+    {
+      "path": "module.advanced.loop",
+      "element": "module",
+      "area": "advanced",
+      "group": "loop"
+    },
+    {
+      "path": "module.advanced.text",
+      "element": "module",
+      "area": "advanced",
+      "group": "text",
+      "groupType": "group-item"
+    },
+    {
+      "path": "module.decoration.layout",
+      "element": "module",
+      "area": "decoration",
+      "group": "layout"
+    },
+    {
+      "path": "module.decoration.animation",
+      "element": "module",
+      "area": "decoration",
+      "group": "animation"
+    },
+    {
+      "path": "module.decoration.attributes",
+      "element": "module",
+      "area": "decoration",
+      "group": "attributes"
+    },
+    {
+      "path": "module.decoration.background",
+      "element": "module",
+      "area": "decoration",
+      "group": "background"
+    },
+    {
+      "path": "module.decoration.border",
+      "element": "module",
+      "area": "decoration",
+      "group": "border"
+    },
+    {
+      "path": "module.decoration.boxShadow",
+      "element": "module",
+      "area": "decoration",
+      "group": "boxShadow"
+    },
+    {
+      "path": "module.decoration.conditions",
+      "element": "module",
+      "area": "decoration",
+      "group": "conditions"
+    },
+    {
+      "path": "module.decoration.disabledOn",
+      "element": "module",
+      "area": "decoration",
+      "group": "disabledOn"
+    },
+    {
+      "path": "module.decoration.filters",
+      "element": "module",
+      "area": "decoration",
+      "group": "filters"
+    },
+    {
+      "path": "module.decoration.interactions",
+      "element": "module",
+      "area": "decoration",
+      "group": "interactions"
+    },
+    {
+      "path": "module.decoration.overflow",
+      "element": "module",
+      "area": "decoration",
+      "group": "overflow"
+    },
+    {
+      "path": "module.decoration.order",
+      "element": "module",
+      "area": "decoration",
+      "group": "order"
+    },
+    {
+      "path": "module.decoration.position",
+      "element": "module",
+      "area": "decoration",
+      "group": "position"
+    },
+    {
+      "path": "module.decoration.scroll",
+      "element": "module",
+      "area": "decoration",
+      "group": "scroll"
+    },
+    {
+      "path": "module.decoration.sizing",
+      "element": "module",
+      "area": "decoration",
+      "group": "sizing",
+      "groupType": "group-item"
+    },
+    {
+      "path": "module.decoration.spacing",
+      "element": "module",
+      "area": "decoration",
+      "group": "spacing"
+    },
+    {
+      "path": "module.decoration.sticky",
+      "element": "module",
+      "area": "decoration",
+      "group": "sticky"
+    },
+    {
+      "path": "module.decoration.transform",
+      "element": "module",
+      "area": "decoration",
+      "group": "transform"
+    },
+    {
+      "path": "module.decoration.transition",
+      "element": "module",
+      "area": "decoration",
+      "group": "transition"
+    },
+    {
+      "path": "module.decoration.zIndex",
+      "element": "module",
+      "area": "decoration",
+      "group": "zIndex"
+    },
+    {
+      "path": "module.meta.meta",
+      "element": "module",
+      "area": "meta",
+      "group": "meta"
+    },
+    {
+      "path": "title.advanced.showTitle",
+      "element": "title",
+      "area": "advanced",
+      "group": "showTitle",
+      "groupType": "group-item"
+    },
+    {
+      "path": "title.decoration.font",
+      "element": "title",
+      "area": "decoration",
+      "group": "font"
+    },
+    {
+      "path": "meta.advanced.showMeta",
+      "element": "meta",
+      "area": "advanced",
+      "group": "showMeta",
+      "groupType": "group-item"
+    },
+    {
+      "path": "meta.advanced.showAuthor",
+      "element": "meta",
+      "area": "advanced",
+      "group": "showAuthor",
+      "groupType": "group-item"
+    },
+    {
+      "path": "meta.advanced.showDate",
+      "element": "meta",
+      "area": "advanced",
+      "group": "showDate",
+      "groupType": "group-item"
+    },
+    {
+      "path": "meta.advanced.dateFormat",
+      "element": "meta",
+      "area": "advanced",
+      "group": "dateFormat",
+      "groupType": "group-item"
+    },
+    {
+      "path": "meta.advanced.showCategories",
+      "element": "meta",
+      "area": "advanced",
+      "group": "showCategories",
+      "groupType": "group-item"
+    },
+    {
+      "path": "meta.advanced.showCommentsCount",
+      "element": "meta",
+      "area": "advanced",
+      "group": "showCommentsCount",
+      "groupType": "group-item"
+    },
+    {
+      "path": "meta.decoration.font",
+      "element": "meta",
+      "area": "decoration",
+      "group": "font"
+    },
+    {
+      "path": "textWrapper.advanced.useBackground",
+      "element": "textWrapper",
+      "area": "advanced",
+      "group": "useBackground",
+      "groupType": "group-item"
+    },
+    {
+      "path": "textWrapper.decoration.background",
+      "element": "textWrapper",
+      "area": "decoration",
+      "group": "background",
+      "groupType": "group-item"
+    },
+    {
+      "path": "image.advanced.enabled",
+      "element": "image",
+      "area": "advanced",
+      "group": "enabled",
+      "groupType": "group-item"
+    },
+    {
+      "path": "image.advanced.placement",
+      "element": "image",
+      "area": "advanced",
+      "group": "placement",
+      "groupType": "group-item"
+    },
+    {
+      "path": "image.decoration.image",
+      "element": "image",
+      "area": "decoration",
+      "group": "image",
+      "groupType": "group",
+      "component": "divi/image"
+    }
+  ],
+  "fields": [
+    {
+      "path": "image",
+      "attrName": "image",
+      "traversalPath": "image.settings.decoration.image.component.props"
+    }
+  ],
+  "attributeDefinitions": {
+    "module": {
+      "type": "object",
+      "selector": "{{selector}}",
+      "styleProps": {
+        "spacing": {
+          "important": true,
+          "selector": "{{selectorPrefix}}.et_pb_section {{baseSelector}}.et_pb_post_title"
+        },
+        "sizing": {
+          "propertySelectors": {
+            "desktop": {
+              "value": {
+                "margin-left": "{{selectorPrefix}}.et_pb_section {{baseSelector}}.et_pb_post_title.et_pb_module",
+                "margin-right": "{{selectorPrefix}}.et_pb_section {{baseSelector}}.et_pb_post_title.et_pb_module"
+              }
+            }
+          },
+          "important": {
+            "desktop": {
+              "value": {
+                "margin-left": true,
+                "margin-right": true
+              }
+            }
+          }
+        },
+        "border": {
+          "propertySelectors": {
+            "desktop": {
+              "value": {
+                "border-radius": "{{selector}}.et_pb_featured_bg,{{selector}}",
+                "border-style": "{{selector}}.et_pb_featured_bg,{{selector}}"
+              }
+            }
+          }
+        },
+        "background": {
+          "selector": "{{selector}}, {{selector}}.et_pb_featured_bg"
+        }
+      },
+      "settings": {
+        "meta": {
+          "meta": {}
+        },
+        "advanced": {
+          "elements": {
+            "groupType": "group-item",
+            "item": {
+              "groupSlug": "contentElements",
+              "priority": 40,
+              "render": true,
+              "component": {
+                "type": "group",
+                "name": "divi/elements",
+                "props": {
+                  "grouped": false
+                }
+              }
+            }
+          },
+          "html": {},
+          "link": {},
+          "loop": {},
+          "text": {
+            "groupType": "group-item",
+            "item": {
+              "groupSlug": "designText",
+              "priority": 5,
+              "render": true,
+              "component": {
+                "type": "group",
+                "name": "divi/text",
+                "props": {
+                  "grouped": false
+                }
+              }
+            }
+          }
+        },
+        "decoration": {
+          "layout": {},
+          "animation": {},
+          "attributes": {},
+          "background": {},
+          "border": {},
+          "boxShadow": {},
+          "conditions": {},
+          "disabledOn": {},
+          "filters": {},
+          "interactions": {},
+          "overflow": {},
+          "order": {},
+          "position": {},
+          "scroll": {},
+          "sizing": {
+            "groupType": "group-item",
+            "item": {
+              "groupSlug": "designSizing",
+              "priority": 30,
+              "render": true,
+              "component": {
+                "type": "group",
+                "name": "divi/sizing",
+                "props": {
+                  "grouped": false
+                }
+              }
+            }
+          },
+          "spacing": {},
+          "sticky": {},
+          "transform": {},
+          "transition": {},
+          "zIndex": {}
+        }
+      }
+    },
+    "title": {
+      "type": "object",
+      "selector": "{{selector}} .et_pb_title_container h1.entry-title,{{selector}} .et_pb_title_container h2.entry-title,{{selector}} .et_pb_title_container h3.entry-title,{{selector}} .et_pb_title_container h4.entry-title,{{selector}} .et_pb_title_container h5.entry-title,{{selector}} .et_pb_title_container h6.entry-title",
+      "supportsCustomAttributes": true,
+      "attributes": {
+        "class": "entry-title"
+      },
+      "styleProps": {
+        "font": {
+          "important": true
+        }
+      },
+      "settings": {
+        "advanced": {
+          "showTitle": {
+            "groupType": "group-item",
+            "item": {
+              "groupSlug": "contentElements",
+              "priority": 5,
+              "render": true,
+              "label": "Show Title",
+              "description": "Here you can choose whether or not display the Post Title.",
+              "category": "configuration",
+              "features": {
+                "sticky": false,
+                "preset": [
+                  "html"
+                ]
+              },
+              "component": {
+                "type": "field",
+                "name": "divi/toggle"
+              }
+            }
+          }
+        },
+        "decoration": {
+          "font": {
+            "priority": 20,
+            "component": {
+              "props": {
+                "groupLabel": "Title Text",
+                "fieldLabel": "Title",
+                "dynamicSubgroupHost": true,
+                "fields": {
+                  "headingLevel": {
+                    "render": true
+                  }
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "meta": {
+      "type": "object",
+      "selector": "{{selector}} .et_pb_title_container .et_pb_title_meta_container, {{selector}} .et_pb_title_container .et_pb_title_meta_container a",
+      "supportsCustomAttributes": true,
+      "attributes": {
+        "class": "et_pb_title_meta_container"
+      },
+      "styleProps": {
+        "font": {
+          "important": {
+            "font": {
+              "desktop": {
+                "value": {
+                  "color": true
+                }
+              }
+            }
+          }
+        }
+      },
+      "settings": {
+        "advanced": {
+          "showMeta": {
+            "groupType": "group-item",
+            "item": {
+              "groupSlug": "contentElements",
+              "priority": 10,
+              "render": true,
+              "label": "Show Meta",
+              "description": "Here you can choose whether or not display the Post Meta.",
+              "category": "configuration",
+              "features": {
+                "sticky": false,
+                "preset": [
+                  "html"
+                ]
+              },
+              "component": {
+                "type": "field",
+                "name": "divi/toggle"
+              }
+            }
+          },
+          "showAuthor": {
+            "groupType": "group-item",
+            "item": {
+              "groupSlug": "contentElements",
+              "priority": 15,
+              "render": true,
+              "label": "Show Author",
+              "description": "Here you can choose whether or not display the Author Name in Post Meta.",
+              "category": "configuration",
+              "features": {
+                "sticky": false,
+                "preset": [
+                  "html"
+                ]
+              },
+              "component": {
+                "type": "field",
+                "name": "divi/toggle"
+              }
+            }
+          },
+          "showDate": {
+            "groupType": "group-item",
+            "item": {
+              "groupSlug": "contentElements",
+              "priority": 20,
+              "render": true,
+              "label": "Show Date",
+              "description": "Here you can choose whether or not display the Date in Post Meta.",
+              "category": "configuration",
+              "features": {
+                "sticky": false,
+                "preset": [
+                  "html"
+                ]
+              },
+              "component": {
+                "type": "field",
+                "name": "divi/toggle"
+              }
+            }
+          },
+          "dateFormat": {
+            "groupType": "group-item",
+            "item": {
+              "groupSlug": "contentElements",
+              "priority": 25,
+              "render": true,
+              "label": "Date Format",
+              "description": "Here you can define the Date Format in Post Meta. Default is 'M j, Y'.",
+              "category": "configuration",
+              "features": {
+                "hover": false,
+                "sticky": false,
+                "responsive": false,
+                "preset": [
+                  "html"
+                ]
+              },
+              "component": {
+                "name": "divi/text",
+                "type": "field",
+                "props": {
+                  "showPlaceholderOnEmpty": true
+                }
+              }
+            }
+          },
+          "showCategories": {
+            "groupType": "group-item",
+            "item": {
+              "groupSlug": "contentElements",
+              "priority": 30,
+              "render": true,
+              "label": "Show Post Categories",
+              "description": "Here you can choose whether or not display the Categories in Post Meta. Note: This option doesn't work with custom post types.",
+              "category": "configuration",
+              "features": {
+                "sticky": false,
+                "preset": [
+                  "html"
+                ]
+              },
+              "component": {
+                "type": "field",
+                "name": "divi/toggle"
+              }
+            }
+          },
+          "showCommentsCount": {
+            "groupType": "group-item",
+            "item": {
+              "groupSlug": "contentElements",
+              "priority": 35,
+              "render": true,
+              "label": "Show Comments Count",
+              "description": "Here you can choose whether or not display the Comments Count in Post Meta.",
+              "category": "configuration",
+              "features": {
+                "sticky": false,
+                "preset": [
+                  "html"
+                ]
+              },
+              "component": {
+                "type": "field",
+                "name": "divi/toggle"
+              }
+            }
+          }
+        },
+        "decoration": {
+          "font": {
+            "priority": 25,
+            "component": {
+              "props": {
+                "groupLabel": "Meta Text",
+                "fieldLabel": "Meta",
+                "dynamicSubgroupHost": true,
+                "fields": {}
+              }
+            }
+          }
+        }
+      }
+    },
+    "textWrapper": {
+      "type": "object",
+      "selector": "{{selector}} .et_pb_title_container",
+      "settings": {
+        "advanced": {
+          "useBackground": {
+            "groupType": "group-item",
+            "item": {
+              "groupSlug": "designText",
+              "priority": 5,
+              "render": true,
+              "label": "Use Text Background Color",
+              "description": "Here you can choose whether or not use the background color for the Title/Meta text.",
+              "features": {
+                "sticky": false,
+                "responsive": false,
+                "hover": false
+              },
+              "component": {
+                "type": "field",
+                "name": "divi/toggle"
+              }
+            }
+          }
+        },
+        "decoration": {
+          "background": {
+            "groupType": "group-item",
+            "item": {
+              "groupSlug": "designText",
+              "priority": 5,
+              "render": true,
+              "subName": "color",
+              "label": "Text Background Color",
+              "description": "Pick a color to use behind the post title text. Reducing the color's opacity will allow the background image to show through while still increasing text readability.",
+              "features": {
+                "dynamicContent": {
+                  "type": "color"
+                }
+              },
+              "component": {
+                "name": "divi/color-picker",
+                "type": "field"
+              }
+            }
+          }
+        }
+      }
+    },
+    "image": {
+      "type": "object",
+      "selector": "{{selector}} .et_pb_title_featured_container img",
+      "supportsCustomAttributes": true,
+      "styleProps": {
+        "layout": {
+          "selector": "{{selector}} .et_pb_image_wrap"
+        }
+      },
+      "settings": {
+        "advanced": {
+          "enabled": {
+            "groupType": "group-item",
+            "item": {
+              "groupSlug": "contentElements",
+              "priority": 40,
+              "render": true,
+              "label": "Show Featured Image",
+              "description": "Here you can choose whether or not display the Featured Image.",
+              "category": "configuration",
+              "features": {
+                "sticky": false,
+                "preset": [
+                  "html"
+                ]
+              },
+              "component": {
+                "type": "field",
+                "name": "divi/toggle"
+              }
+            }
+          },
+          "placement": {
+            "groupType": "group-item",
+            "item": {
+              "groupSlug": "contentElements",
+              "priority": 45,
+              "render": true,
+              "label": "Featured Image Placement",
+              "description": "Here you can choose where to place the Featured Image.",
+              "category": "configuration",
+              "features": {
+                "responsive": false,
+                "hover": false,
+                "sticky": false,
+                "preset": [
+                  "html"
+                ]
+              },
+              "component": {
+                "name": "divi/select",
+                "type": "field",
+                "props": {
+                  "options": {
+                    "below": {
+                      "label": "Below Title"
+                    },
+                    "above": {
+                      "label": "Above Title"
+                    },
+                    "background": {
+                      "label": "Title/Meta Background Image"
+                    }
+                  }
+                }
+              }
+            }
+          }
+        },
+        "decoration": {
+          "image": {
+            "panel": "design",
+            "groupType": "group",
+            "groupName": "image",
+            "priority": 10,
+            "component": {
+              "type": "group",
+              "name": "divi/image",
+              "props": {
+                "attrName": "image",
+                "groupLabel": "Image",
+                "grouped": true,
+                "dynamicSubgroupHost": true,
+                "presetGroup": "divi/image"
+              }
+            }
+          }
+        }
+      }
+    }
+  },
+  "defaults": {
+    "render": {
+      "_comment": "!!! THIS IS AN AUTOMATICALLY GENERATED FILE - DO NOT EDIT !!!",
+      "module": {
+        "meta": {
+          "adminLabel": {
+            "desktop": {
+              "value": "Post Title"
+            }
+          }
+        },
+        "advanced": {
+          "text": {
+            "text": {
+              "desktop": {
+                "value": {
+                  "color": "light"
+                }
+              }
+            }
+          }
+        }
+      },
+      "title": {
+        "decoration": {
+          "font": {
+            "font": {
+              "desktop": {
+                "value": {
+                  "headingLevel": "h1"
+                }
+              }
+            }
+          }
+        },
+        "advanced": {
+          "showTitle": {
+            "desktop": {
+              "value": "on"
+            }
+          }
+        }
+      },
+      "meta": {
+        "advanced": {
+          "showMeta": {
+            "desktop": {
+              "value": "on"
+            }
+          },
+          "showAuthor": {
+            "desktop": {
+              "value": "on"
+            }
+          },
+          "showDate": {
+            "desktop": {
+              "value": "on"
+            }
+          },
+          "dateFormat": {
+            "desktop": {
+              "value": "M j, Y"
+            }
+          },
+          "showCommentsCount": {
+            "desktop": {
+              "value": "on"
+            }
+          },
+          "showCategories": {
+            "desktop": {
+              "value": "on"
+            }
+          }
+        }
+      },
+      "textWrapper": {
+        "decoration": {
+          "background": {
+            "desktop": {
+              "value": {
+                "color": "rgba(255,255,255,0.9)"
+              }
+            }
+          }
+        },
+        "advanced": {
+          "useBackground": {
+            "desktop": {
+              "value": "off"
+            }
+          }
+        }
+      },
+      "image": {
+        "advanced": {
+          "enabled": {
+            "desktop": {
+              "value": "on"
+            }
+          },
+          "placement": {
+            "desktop": {
+              "value": "below"
+            }
+          }
+        }
+      }
+    },
+    "printedStyle": {
+      "_comment": "!!! THIS IS AN AUTOMATICALLY GENERATED FILE - DO NOT EDIT !!!",
+      "module": {
+        "decoration": {
+          "layout": {
+            "desktop": {
+              "value": {
+                "flexDirection": "column"
+              }
+            }
+          }
+        }
+      },
+      "title": {
+        "decoration": {
+          "font": {
+            "font": {
+              "desktop": {
+                "value": {
+                  "size": "26px",
+                  "lineHeight": "1em"
+                }
+              }
+            }
+          }
+        }
+      },
+      "meta": {
+        "decoration": {
+          "font": {
+            "font": {
+              "desktop": {
+                "value": {
+                  "lineHeight": "1em"
+                }
+              }
+            }
+          }
+        }
+      },
+      "image": {
+        "decoration": {
+          "sizing": {
+            "desktop": {
+              "value": {
+                "alignSelf": "stretch"
+              }
+            }
+          }
+        }
+      }
+    }
+  }
+}

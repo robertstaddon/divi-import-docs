@@ -1,0 +1,1321 @@
+{
+  "schemaVersion": 1,
+  "source": "fullwidth-portfolio/module.json",
+  "name": "divi/fullwidth-portfolio",
+  "slug": "fullwidth-portfolio",
+  "title": "Post Carousel",
+  "titles": "Post Carousels",
+  "category": "fullwidth-module",
+  "d4Shortcode": "et_pb_fullwidth_portfolio",
+  "childrenName": [],
+  "elements": [
+    "module",
+    "portfolio",
+    "title",
+    "overlay",
+    "image",
+    "meta",
+    "portfolioGrid",
+    "portfolioItemTitle"
+  ],
+  "groups": [
+    {
+      "path": "module.advanced.elements",
+      "element": "module",
+      "area": "advanced",
+      "group": "elements",
+      "groupType": "group-item"
+    },
+    {
+      "path": "module.advanced.html",
+      "element": "module",
+      "area": "advanced",
+      "group": "html"
+    },
+    {
+      "path": "module.advanced.link",
+      "element": "module",
+      "area": "advanced",
+      "group": "link"
+    },
+    {
+      "path": "module.advanced.text",
+      "element": "module",
+      "area": "advanced",
+      "group": "text"
+    },
+    {
+      "path": "module.advanced.autoRotate",
+      "element": "module",
+      "area": "advanced",
+      "group": "autoRotate",
+      "groupType": "group-item"
+    },
+    {
+      "path": "module.advanced.autoRotateSpeed",
+      "element": "module",
+      "area": "advanced",
+      "group": "autoRotateSpeed",
+      "groupType": "group-item"
+    },
+    {
+      "path": "module.decoration.layout",
+      "element": "module",
+      "area": "decoration",
+      "group": "layout",
+      "groupType": "group-item"
+    },
+    {
+      "path": "module.decoration.animation",
+      "element": "module",
+      "area": "decoration",
+      "group": "animation",
+      "groupType": "group-item"
+    },
+    {
+      "path": "module.decoration.attributes",
+      "element": "module",
+      "area": "decoration",
+      "group": "attributes"
+    },
+    {
+      "path": "module.decoration.background",
+      "element": "module",
+      "area": "decoration",
+      "group": "background"
+    },
+    {
+      "path": "module.decoration.conditions",
+      "element": "module",
+      "area": "decoration",
+      "group": "conditions"
+    },
+    {
+      "path": "module.decoration.disabledOn",
+      "element": "module",
+      "area": "decoration",
+      "group": "disabledOn"
+    },
+    {
+      "path": "module.decoration.filters",
+      "element": "module",
+      "area": "decoration",
+      "group": "filters"
+    },
+    {
+      "path": "module.decoration.interactions",
+      "element": "module",
+      "area": "decoration",
+      "group": "interactions"
+    },
+    {
+      "path": "module.decoration.overflow",
+      "element": "module",
+      "area": "decoration",
+      "group": "overflow"
+    },
+    {
+      "path": "module.decoration.order",
+      "element": "module",
+      "area": "decoration",
+      "group": "order"
+    },
+    {
+      "path": "module.decoration.border",
+      "element": "module",
+      "area": "decoration",
+      "group": "border"
+    },
+    {
+      "path": "module.decoration.position",
+      "element": "module",
+      "area": "decoration",
+      "group": "position"
+    },
+    {
+      "path": "module.decoration.scroll",
+      "element": "module",
+      "area": "decoration",
+      "group": "scroll",
+      "groupType": "group-item"
+    },
+    {
+      "path": "module.decoration.sizing",
+      "element": "module",
+      "area": "decoration",
+      "group": "sizing"
+    },
+    {
+      "path": "module.decoration.spacing",
+      "element": "module",
+      "area": "decoration",
+      "group": "spacing"
+    },
+    {
+      "path": "module.decoration.sticky",
+      "element": "module",
+      "area": "decoration",
+      "group": "sticky"
+    },
+    {
+      "path": "module.decoration.boxShadow",
+      "element": "module",
+      "area": "decoration",
+      "group": "boxShadow"
+    },
+    {
+      "path": "module.decoration.transform",
+      "element": "module",
+      "area": "decoration",
+      "group": "transform"
+    },
+    {
+      "path": "module.decoration.transition",
+      "element": "module",
+      "area": "decoration",
+      "group": "transition"
+    },
+    {
+      "path": "module.decoration.zIndex",
+      "element": "module",
+      "area": "decoration",
+      "group": "zIndex"
+    },
+    {
+      "path": "module.meta.meta",
+      "element": "module",
+      "area": "meta",
+      "group": "meta"
+    },
+    {
+      "path": "portfolio.innerContent.groupType",
+      "element": "portfolio",
+      "area": "innerContent",
+      "group": "groupType"
+    },
+    {
+      "path": "portfolio.innerContent.items",
+      "element": "portfolio",
+      "area": "innerContent",
+      "group": "items"
+    },
+    {
+      "path": "portfolio.advanced.layout",
+      "element": "portfolio",
+      "area": "advanced",
+      "group": "layout",
+      "groupType": "group-item"
+    },
+    {
+      "path": "portfolio.advanced.showTitle",
+      "element": "portfolio",
+      "area": "advanced",
+      "group": "showTitle",
+      "groupType": "group-item"
+    },
+    {
+      "path": "portfolio.advanced.showDate",
+      "element": "portfolio",
+      "area": "advanced",
+      "group": "showDate",
+      "groupType": "group-item"
+    },
+    {
+      "path": "portfolio.decoration.font",
+      "element": "portfolio",
+      "area": "decoration",
+      "group": "font",
+      "groupType": "group-item"
+    },
+    {
+      "path": "title.innerContent.groupType",
+      "element": "title",
+      "area": "innerContent",
+      "group": "groupType"
+    },
+    {
+      "path": "title.innerContent.item",
+      "element": "title",
+      "area": "innerContent",
+      "group": "item",
+      "component": "divi/text"
+    },
+    {
+      "path": "title.decoration.font",
+      "element": "title",
+      "area": "decoration",
+      "group": "font",
+      "groupType": "group-item"
+    },
+    {
+      "path": "overlay.decoration.background",
+      "element": "overlay",
+      "area": "decoration",
+      "group": "background",
+      "groupType": "group-item"
+    },
+    {
+      "path": "overlay.decoration.icon",
+      "element": "overlay",
+      "area": "decoration",
+      "group": "icon",
+      "groupType": "group-items"
+    },
+    {
+      "path": "image.decoration.image",
+      "element": "image",
+      "area": "decoration",
+      "group": "image",
+      "groupType": "group",
+      "component": "divi/image"
+    },
+    {
+      "path": "meta.decoration.font",
+      "element": "meta",
+      "area": "decoration",
+      "group": "font"
+    }
+  ],
+  "fields": [
+    {
+      "path": "image",
+      "attrName": "image",
+      "traversalPath": "image.settings.decoration.image.component.props"
+    },
+    {
+      "path": "module.advanced.autoRotate",
+      "attrName": "module.advanced.autoRotate",
+      "traversalPath": "module.settings.advanced.autoRotate.item",
+      "label": "Automatic Carousel Rotation",
+      "description": "If you the carousel layout option is chosen and you would like the carousel to slide automatically, without the visitor having to click the next button, enable this option and then adjust the rotation speed below if desired.",
+      "groupSlug": "designAnimation",
+      "component": "divi/toggle",
+      "componentType": "field",
+      "features": {
+        "hover": false,
+        "sticky": false,
+        "preset": [
+          "script"
+        ]
+      },
+      "render": true,
+      "priority": 50
+    },
+    {
+      "path": "module.advanced.autoRotateSpeed",
+      "attrName": "module.advanced.autoRotateSpeed",
+      "traversalPath": "module.settings.advanced.autoRotateSpeed.item",
+      "label": "Automatic Carousel Rotation Speed (in ms)",
+      "description": "Here you can designate how fast the carousel rotates, if 'Automatic Carousel Rotation' option is enabled above. The higher the number the longer the pause between each rotation. (Ex. 1000 = 1 sec)",
+      "groupSlug": "designAnimation",
+      "component": "divi/text",
+      "componentType": "field",
+      "features": {
+        "hover": false,
+        "sticky": false,
+        "preset": [
+          "script"
+        ]
+      },
+      "render": true,
+      "priority": 50
+    },
+    {
+      "path": "overlay.decoration.background.color",
+      "attrName": "overlay.decoration.background",
+      "subName": "color",
+      "traversalPath": "overlay.settings.decoration.background.item",
+      "label": "Overlay Background Color",
+      "description": "Pick a color to use for the icon that appears when hovering over a Carousel Item.",
+      "groupSlug": "designOverlay",
+      "component": "divi/color-picker",
+      "componentType": "field",
+      "features": {
+        "dynamicContent": {
+          "type": "color"
+        }
+      },
+      "render": true,
+      "priority": 20
+    },
+    {
+      "path": "overlay.decoration.icon",
+      "attrName": "overlay.decoration.icon",
+      "traversalPath": "overlay.settings.decoration.icon.items.icon",
+      "label": "Overlay Icon",
+      "category": "configuration",
+      "groupSlug": "designOverlay",
+      "component": "divi/icon",
+      "componentType": "group",
+      "render": true,
+      "priority": 30
+    },
+    {
+      "path": "overlay.decoration.icon.color",
+      "attrName": "overlay.decoration.icon",
+      "subName": "color",
+      "traversalPath": "overlay.settings.decoration.icon.items.color",
+      "label": "Overlay Icon Color",
+      "groupSlug": "designOverlay",
+      "component": "divi/color-picker",
+      "componentType": "field",
+      "features": {
+        "dynamicContent": {
+          "type": "color"
+        }
+      },
+      "render": true,
+      "priority": 10
+    },
+    {
+      "path": "portfolio.advanced.layout",
+      "attrName": "portfolio.advanced.layout",
+      "traversalPath": "portfolio.settings.advanced.layout.item",
+      "label": "Layout",
+      "description": "Choose your desired portfolio layout style.",
+      "category": "layout",
+      "groupSlug": "designLayout",
+      "component": "divi/select",
+      "componentType": "field",
+      "options": [
+        "on",
+        "off"
+      ],
+      "features": {
+        "responsive": false,
+        "hover": false,
+        "sticky": false,
+        "preset": [
+          "html"
+        ]
+      },
+      "render": true,
+      "priority": 10
+    },
+    {
+      "path": "portfolio.advanced.showDate",
+      "attrName": "portfolio.advanced.showDate",
+      "traversalPath": "portfolio.settings.advanced.showDate.item",
+      "label": "Show Date",
+      "description": "Turn the date display on or off.",
+      "category": "configuration",
+      "groupSlug": "contentElements",
+      "component": "divi/toggle",
+      "componentType": "field",
+      "features": {
+        "sticky": false,
+        "preset": [
+          "html"
+        ]
+      },
+      "render": true,
+      "priority": 10
+    },
+    {
+      "path": "portfolio.advanced.showTitle",
+      "attrName": "portfolio.advanced.showTitle",
+      "traversalPath": "portfolio.settings.advanced.showTitle.item",
+      "label": "Show Title",
+      "description": "Turn project titles on or off.",
+      "category": "configuration",
+      "groupSlug": "contentElements",
+      "component": "divi/toggle",
+      "componentType": "field",
+      "features": {
+        "sticky": false,
+        "preset": [
+          "html"
+        ]
+      },
+      "render": true,
+      "priority": 10
+    },
+    {
+      "path": "portfolio.decoration.font",
+      "attrName": "portfolio.decoration.font",
+      "traversalPath": "portfolio.settings.decoration.font.item",
+      "groupSlug": "designPortfolioItemTitleText",
+      "component": "divi/font",
+      "componentType": "group",
+      "render": true,
+      "priority": 10
+    },
+    {
+      "path": "portfolio.innerContent.includedCategories",
+      "attrName": "portfolio.innerContent",
+      "subName": "includedCategories",
+      "traversalPath": "portfolio.settings.innerContent.items.includedCategories",
+      "label": "Included Categories",
+      "description": "Select the categories that you would like to include in the feed.",
+      "category": "basic_option",
+      "groupSlug": "content",
+      "component": "divi/checkboxes",
+      "componentType": "field",
+      "options": [],
+      "features": {
+        "responsive": false,
+        "hover": false,
+        "sticky": false,
+        "preset": "content"
+      },
+      "render": true,
+      "priority": 20
+    },
+    {
+      "path": "portfolio.innerContent.postsNumber",
+      "attrName": "portfolio.innerContent",
+      "subName": "postsNumber",
+      "traversalPath": "portfolio.settings.innerContent.items.postsNumber",
+      "label": "Post Count",
+      "description": "Control how many projects are displayed. Leave blank or use 0 to not limit the amount.",
+      "category": "configuration",
+      "groupSlug": "content",
+      "component": "divi/text",
+      "componentType": "field",
+      "features": {
+        "responsive": false,
+        "hover": false,
+        "sticky": false,
+        "preset": "content"
+      },
+      "render": true,
+      "priority": 30
+    },
+    {
+      "path": "portfolio.innerContent.type",
+      "attrName": "portfolio.innerContent",
+      "subName": "type",
+      "traversalPath": "portfolio.settings.innerContent.items.type",
+      "label": "Post Type",
+      "description": "Choose posts of which post type you would like to display.",
+      "groupSlug": "content",
+      "component": "divi/select",
+      "componentType": "field",
+      "options": [],
+      "features": {
+        "responsive": false,
+        "hover": false,
+        "sticky": false,
+        "preset": "content"
+      },
+      "render": true,
+      "priority": 10
+    },
+    {
+      "path": "title.decoration.font",
+      "attrName": "title.decoration.font",
+      "traversalPath": "title.settings.decoration.font.item",
+      "groupSlug": "designTitleText",
+      "component": "divi/font",
+      "componentType": "group",
+      "render": true,
+      "priority": 10
+    },
+    {
+      "path": "title.innerContent",
+      "attrName": "title.innerContent",
+      "traversalPath": "title.settings.innerContent.item",
+      "label": "Carousel Title",
+      "description": "Title displayed above the portfolio.",
+      "category": "basic_option",
+      "groupSlug": "content",
+      "component": "divi/text",
+      "componentType": "field",
+      "features": {
+        "dynamicContent": {
+          "type": "text"
+        },
+        "sticky": false,
+        "preset": "content"
+      },
+      "render": true,
+      "priority": 10
+    }
+  ],
+  "attributeDefinitions": {
+    "module": {
+      "type": "object",
+      "selector": "{{selector}}",
+      "styleProps": {
+        "layout": {
+          "selector": "{{selector}} .et_pb_portfolio_items"
+        }
+      },
+      "settings": {
+        "meta": {
+          "meta": {}
+        },
+        "advanced": {
+          "elements": {
+            "groupType": "group-item",
+            "item": {
+              "groupSlug": "contentElements",
+              "priority": 20,
+              "render": true,
+              "component": {
+                "type": "group",
+                "name": "divi/elements",
+                "props": {
+                  "grouped": false
+                }
+              }
+            }
+          },
+          "html": {},
+          "link": {},
+          "text": {
+            "priority": 10
+          },
+          "autoRotate": {
+            "groupType": "group-item",
+            "item": {
+              "groupSlug": "designAnimation",
+              "attrName": "module.advanced.autoRotate",
+              "label": "Automatic Carousel Rotation",
+              "description": "If you the carousel layout option is chosen and you would like the carousel to slide automatically, without the visitor having to click the next button, enable this option and then adjust the rotation speed below if desired.",
+              "priority": 50,
+              "render": true,
+              "features": {
+                "hover": false,
+                "sticky": false,
+                "preset": [
+                  "script"
+                ]
+              },
+              "component": {
+                "type": "field",
+                "name": "divi/toggle"
+              }
+            }
+          },
+          "autoRotateSpeed": {
+            "groupType": "group-item",
+            "item": {
+              "groupSlug": "designAnimation",
+              "attrName": "module.advanced.autoRotateSpeed",
+              "label": "Automatic Carousel Rotation Speed (in ms)",
+              "description": "Here you can designate how fast the carousel rotates, if 'Automatic Carousel Rotation' option is enabled above. The higher the number the longer the pause between each rotation. (Ex. 1000 = 1 sec)",
+              "priority": 50,
+              "render": true,
+              "features": {
+                "hover": false,
+                "sticky": false,
+                "preset": [
+                  "script"
+                ]
+              },
+              "component": {
+                "type": "field",
+                "name": "divi/text"
+              }
+            }
+          }
+        },
+        "decoration": {
+          "layout": {
+            "groupType": "group-item",
+            "item": {
+              "groupSlug": "designLayout",
+              "priority": 20,
+              "render": true,
+              "component": {
+                "type": "group",
+                "name": "divi/layout",
+                "props": {
+                  "grouped": false
+                }
+              }
+            }
+          },
+          "animation": {
+            "groupType": "group-item",
+            "item": {
+              "priority": 10,
+              "render": true,
+              "groupSlug": "designAnimation",
+              "component": {
+                "type": "group",
+                "name": "divi/animation",
+                "props": {
+                  "grouped": false
+                }
+              }
+            }
+          },
+          "attributes": {},
+          "background": {},
+          "conditions": {},
+          "disabledOn": {},
+          "filters": {},
+          "interactions": {},
+          "overflow": {},
+          "order": {},
+          "border": {},
+          "position": {},
+          "scroll": {
+            "groupType": "group-item",
+            "item": {
+              "priority": 20,
+              "render": true,
+              "groupSlug": "advancedScrollModule",
+              "component": {
+                "name": "divi/scroll",
+                "type": "group",
+                "props": {
+                  "grouped": false,
+                  "fields": {
+                    "gridMotion": {
+                      "render": true
+                    }
+                  }
+                }
+              }
+            }
+          },
+          "sizing": {},
+          "spacing": {},
+          "sticky": {},
+          "boxShadow": {},
+          "transform": {},
+          "transition": {},
+          "zIndex": {}
+        }
+      }
+    },
+    "portfolio": {
+      "type": "object",
+      "selector": "{{selector}}",
+      "styleProps": {
+        "font": {
+          "selector": "{{selector}} h3,{{selector}} h1.et_pb_module_header,{{selector}} h2.et_pb_module_header,{{selector}} h4.et_pb_module_header,{{selector}} h5.et_pb_module_header,{{selector}} h6.et_pb_module_header",
+          "important": true
+        }
+      },
+      "settings": {
+        "innerContent": {
+          "groupType": "group-items",
+          "items": {
+            "includedCategories": {
+              "groupSlug": "content",
+              "attrName": "portfolio.innerContent",
+              "subName": "includedCategories",
+              "label": "Included Categories",
+              "description": "Select the categories that you would like to include in the feed.",
+              "category": "basic_option",
+              "priority": 20,
+              "render": true,
+              "features": {
+                "responsive": false,
+                "hover": false,
+                "sticky": false,
+                "preset": "content"
+              },
+              "component": {
+                "type": "field",
+                "name": "divi/checkboxes",
+                "props": {
+                  "options": [],
+                  "value": []
+                }
+              }
+            },
+            "type": {
+              "groupSlug": "content",
+              "attrName": "portfolio.innerContent",
+              "subName": "type",
+              "label": "Post Type",
+              "description": "Choose posts of which post type you would like to display.",
+              "priority": 10,
+              "render": true,
+              "features": {
+                "responsive": false,
+                "hover": false,
+                "sticky": false,
+                "preset": "content"
+              },
+              "component": {
+                "type": "field",
+                "name": "divi/select",
+                "props": {
+                  "options": {}
+                }
+              }
+            },
+            "postsNumber": {
+              "groupSlug": "content",
+              "attrName": "portfolio.innerContent",
+              "subName": "postsNumber",
+              "label": "Post Count",
+              "description": "Control how many projects are displayed. Leave blank or use 0 to not limit the amount.",
+              "category": "configuration",
+              "priority": 30,
+              "render": true,
+              "features": {
+                "responsive": false,
+                "hover": false,
+                "sticky": false,
+                "preset": "content"
+              },
+              "component": {
+                "type": "field",
+                "name": "divi/text",
+                "props": {
+                  "showPlaceholderOnEmpty": true
+                }
+              }
+            }
+          }
+        },
+        "advanced": {
+          "layout": {
+            "groupType": "group-item",
+            "item": {
+              "groupSlug": "designLayout",
+              "attrName": "portfolio.advanced.layout",
+              "label": "Layout",
+              "description": "Choose your desired portfolio layout style.",
+              "category": "layout",
+              "priority": 10,
+              "render": true,
+              "features": {
+                "responsive": false,
+                "hover": false,
+                "sticky": false,
+                "preset": [
+                  "html"
+                ]
+              },
+              "component": {
+                "type": "field",
+                "name": "divi/select",
+                "props": {
+                  "options": {
+                    "on": {
+                      "label": "Carousel"
+                    },
+                    "off": {
+                      "label": "Grid"
+                    }
+                  }
+                }
+              }
+            }
+          },
+          "showTitle": {
+            "groupType": "group-item",
+            "item": {
+              "groupSlug": "contentElements",
+              "attrName": "portfolio.advanced.showTitle",
+              "label": "Show Title",
+              "description": "Turn project titles on or off.",
+              "category": "configuration",
+              "priority": 10,
+              "render": true,
+              "features": {
+                "sticky": false,
+                "preset": [
+                  "html"
+                ]
+              },
+              "component": {
+                "type": "field",
+                "name": "divi/toggle"
+              }
+            }
+          },
+          "showDate": {
+            "groupType": "group-item",
+            "item": {
+              "groupSlug": "contentElements",
+              "attrName": "portfolio.advanced.showDate",
+              "label": "Show Date",
+              "description": "Turn the date display on or off.",
+              "category": "configuration",
+              "priority": 10,
+              "render": true,
+              "features": {
+                "sticky": false,
+                "preset": [
+                  "html"
+                ]
+              },
+              "component": {
+                "type": "field",
+                "name": "divi/toggle"
+              }
+            }
+          }
+        },
+        "decoration": {
+          "font": {
+            "groupType": "group-item",
+            "item": {
+              "groupSlug": "designPortfolioItemTitleText",
+              "attrName": "portfolio.decoration.font",
+              "priority": 10,
+              "render": true,
+              "component": {
+                "type": "group",
+                "name": "divi/font",
+                "props": {
+                  "grouped": false,
+                  "groupLabel": "Carousel Item Title Text",
+                  "fieldLabel": "Carousel Item Title",
+                  "dynamicSubgroupHost": true,
+                  "fields": {
+                    "headingLevel": {
+                      "render": true
+                    }
+                  }
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "title": {
+      "type": "object",
+      "label": "Title",
+      "selector": "{{selector}} .et_pb_portfolio_title",
+      "supportsCustomAttributes": true,
+      "attributes": {
+        "class": "et_pb_portfolio_title"
+      },
+      "tagName": "h2",
+      "inlineEditor": "plainText",
+      "allowHtml": true,
+      "elementType": "heading",
+      "childrenSanitizer": "et_core_esc_previously",
+      "styleProps": {
+        "selector": "{{selector}} .et_pb_portfolio_title",
+        "font": {
+          "important": true
+        }
+      },
+      "settings": {
+        "innerContent": {
+          "groupType": "group-item",
+          "item": {
+            "groupSlug": "content",
+            "attrName": "title.innerContent",
+            "label": "Carousel Title",
+            "description": "Title displayed above the portfolio.",
+            "category": "basic_option",
+            "priority": 10,
+            "render": true,
+            "features": {
+              "dynamicContent": {
+                "type": "text"
+              },
+              "sticky": false,
+              "preset": "content"
+            },
+            "component": {
+              "type": "field",
+              "name": "divi/text",
+              "props": {
+                "showPlaceholderOnEmpty": true
+              }
+            }
+          }
+        },
+        "decoration": {
+          "font": {
+            "groupType": "group-item",
+            "item": {
+              "groupSlug": "designTitleText",
+              "attrName": "title.decoration.font",
+              "priority": 10,
+              "render": true,
+              "component": {
+                "type": "group",
+                "name": "divi/font",
+                "props": {
+                  "grouped": false,
+                  "fieldLabel": "Title",
+                  "groupLabel": "Title Text",
+                  "dynamicSubgroupHost": true,
+                  "fields": {
+                    "headingLevel": {
+                      "render": true
+                    }
+                  }
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "overlay": {
+      "type": "object",
+      "selector": "{{selector}} .et_pb_portfolio_item .et_overlay",
+      "styleProps": {
+        "background": {
+          "selector": "{{selectorPrefix}}.et_pb_fullwidth_portfolio{{baseSelector}} .et_pb_portfolio_image .et_overlay"
+        },
+        "icon": {
+          "selector": "{{selectorPrefix}}.et_pb_fullwidth_portfolio{{baseSelector}} .et_pb_portfolio_image .et_overlay:before",
+          "important": {
+            "desktop": {
+              "value": {
+                "color": true,
+                "font-family": true,
+                "content": true,
+                "font-weight": true
+              }
+            }
+          }
+        }
+      },
+      "settings": {
+        "decoration": {
+          "background": {
+            "groupType": "group-item",
+            "item": {
+              "groupSlug": "designOverlay",
+              "attrName": "overlay.decoration.background",
+              "subName": "color",
+              "label": "Overlay Background Color",
+              "description": "Pick a color to use for the icon that appears when hovering over a Carousel Item.",
+              "priority": 20,
+              "render": true,
+              "features": {
+                "dynamicContent": {
+                  "type": "color"
+                }
+              },
+              "component": {
+                "type": "field",
+                "name": "divi/color-picker"
+              }
+            }
+          },
+          "icon": {
+            "groupType": "group-items",
+            "items": {
+              "color": {
+                "groupSlug": "designOverlay",
+                "attrName": "overlay.decoration.icon",
+                "subName": "color",
+                "label": "Overlay Icon Color",
+                "priority": 10,
+                "render": true,
+                "features": {
+                  "dynamicContent": {
+                    "type": "color"
+                  }
+                },
+                "component": {
+                  "type": "field",
+                  "name": "divi/color-picker"
+                }
+              },
+              "icon": {
+                "groupSlug": "designOverlay",
+                "attrName": "overlay.decoration.icon",
+                "label": "Overlay Icon",
+                "category": "configuration",
+                "priority": 30,
+                "render": true,
+                "component": {
+                  "type": "group",
+                  "name": "divi/icon",
+                  "props": {
+                    "grouped": false,
+                    "fieldLabel": "Overlay Icon",
+                    "fields": {
+                      "color": {
+                        "render": false
+                      },
+                      "icon": {
+                        "render": true
+                      },
+                      "useSize": {
+                        "render": false
+                      },
+                      "size": {
+                        "features": {
+                          "preset": "content"
+                        }
+                      }
+                    }
+                  }
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "image": {
+      "type": "object",
+      "selector": "{{selector}} .et_pb_portfolio_image",
+      "scriptDataProps": {
+        "animation": {
+          "selector": "{{selector}} .et_pb_portfolio_image"
+        }
+      },
+      "styleProps": {
+        "fit": {
+          "selector": "{{selector}} .et_pb_portfolio_image img"
+        },
+        "sizing": {
+          "propertySelectors": {
+            "desktop": {
+              "value": {
+                "aspect-ratio": "{{selector}} .et_pb_portfolio_image img"
+              }
+            }
+          }
+        },
+        "boxShadow": {
+          "useOverlay": true
+        }
+      },
+      "styleComponentsProps": {
+        "background": false,
+        "boxShadow": {
+          "settings": {
+            "overlay": true
+          }
+        }
+      },
+      "settings": {
+        "decoration": {
+          "image": {
+            "panel": "design",
+            "groupType": "group",
+            "groupName": "image",
+            "priority": 10,
+            "component": {
+              "type": "group",
+              "name": "divi/image",
+              "props": {
+                "attrName": "image",
+                "groupLabel": "Image",
+                "grouped": true,
+                "dynamicSubgroupHost": true,
+                "presetGroup": "divi/image"
+              }
+            }
+          }
+        }
+      }
+    },
+    "meta": {
+      "type": "object",
+      "selector": "{{selector}} .post-meta, {{selector}} .post-meta a",
+      "supportsCustomAttributes": true,
+      "attributes": {
+        "class": "post-meta"
+      },
+      "styleProps": {
+        "font": {
+          "propertySelectors": {
+            "font": {
+              "desktop": {
+                "value": {
+                  "text-align": "{{selector}} .et_pb_portfolio_image p.post-meta"
+                }
+              }
+            }
+          },
+          "important": {
+            "font": {
+              "desktop": {
+                "value": {
+                  "color": true
+                }
+              }
+            }
+          }
+        }
+      },
+      "settings": {
+        "decoration": {
+          "font": {
+            "component": {
+              "props": {
+                "fieldLabel": "Meta",
+                "groupLabel": "Meta Text",
+                "dynamicSubgroupHost": true
+              }
+            }
+          }
+        }
+      }
+    },
+    "portfolioGrid": {
+      "type": "object",
+      "selector": "{{selector}} .et_pb_portfolio_items",
+      "settings": {
+        "advanced": {}
+      }
+    },
+    "portfolioItemTitle": {
+      "type": "object",
+      "selector": "{{selector}} .et_pb_module_header",
+      "supportsCustomAttributes": true,
+      "tagName": "h3",
+      "elementType": "heading",
+      "attributes": {
+        "class": "et_pb_module_header"
+      }
+    }
+  },
+  "defaults": {
+    "render": {
+      "_comment": "!!! THIS IS AN AUTOMATICALLY GENERATED FILE - DO NOT EDIT !!!",
+      "module": {
+        "meta": {
+          "adminLabel": {
+            "desktop": {
+              "value": "Post Carousel"
+            }
+          }
+        },
+        "advanced": {
+          "text": {
+            "text": {
+              "desktop": {
+                "value": {
+                  "color": "light",
+                  "orientation": "center"
+                }
+              }
+            }
+          },
+          "autoRotate": {
+            "desktop": {
+              "value": "off"
+            }
+          },
+          "autoRotateSpeed": {
+            "desktop": {
+              "value": "7000"
+            }
+          }
+        }
+      },
+      "portfolio": {
+        "innerContent": {
+          "desktop": {
+            "value": {
+              "postsNumber": "",
+              "type": "post"
+            }
+          }
+        },
+        "advanced": {
+          "showTitle": {
+            "desktop": {
+              "value": "on"
+            }
+          },
+          "showDate": {
+            "desktop": {
+              "value": "on"
+            }
+          },
+          "layout": {
+            "desktop": {
+              "value": "on"
+            }
+          }
+        },
+        "decoration": {
+          "font": {
+            "font": {
+              "desktop": {
+                "value": {
+                  "headingLevel": "h3"
+                }
+              }
+            }
+          }
+        }
+      },
+      "title": {
+        "decoration": {
+          "font": {
+            "font": {
+              "desktop": {
+                "value": {
+                  "headingLevel": "h2"
+                }
+              }
+            }
+          }
+        }
+      },
+      "overlay": {
+        "decoration": {
+          "icon": {
+            "desktop": {
+              "value": {
+                "unicode": ""
+              }
+            }
+          }
+        }
+      },
+      "portfolioGrid": {
+        "advanced": {
+          "flexType": {
+            "desktop": {
+              "value": "6_24"
+            },
+            "tabletWide": {
+              "value": "12_24"
+            },
+            "tablet": {
+              "value": "12_24"
+            },
+            "phoneWide": {
+              "value": "24_24"
+            },
+            "phone": {
+              "value": "24_24"
+            }
+          }
+        }
+      }
+    },
+    "printedStyle": {
+      "_comment": "!!! THIS IS AN AUTOMATICALLY GENERATED FILE - DO NOT EDIT !!!",
+      "module": {
+        "decoration": {
+          "position": {
+            "desktop": {
+              "value": {
+                "mode": "relative",
+                "offset": {
+                  "horizontal": "0px",
+                  "vertical": "0px"
+                },
+                "origin": {
+                  "relative": "top left"
+                }
+              }
+            }
+          }
+        }
+      },
+      "title": {
+        "decoration": {
+          "font": {
+            "font": {
+              "desktop": {
+                "value": {
+                  "lineHeight": "1em"
+                }
+              }
+            }
+          }
+        }
+      }
+    }
+  }
+}

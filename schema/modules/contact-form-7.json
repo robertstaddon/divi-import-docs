@@ -1,0 +1,893 @@
+{
+  "schemaVersion": 1,
+  "source": "contact-form-7/module.json",
+  "name": "divi/contact-form-7",
+  "slug": "contact-form-7",
+  "title": "Contact Form 7 Styler",
+  "titles": "Contact Form 7 Stylers",
+  "category": "module",
+  "d4Shortcode": "et_pb_contact_form_7",
+  "childrenName": [],
+  "moduleClassName": "et_pb_contact_form_7",
+  "elements": [
+    "module",
+    "form",
+    "field",
+    "radioButton",
+    "checkbox",
+    "button",
+    "messageValidation",
+    "messageSuccess",
+    "messageInvalid",
+    "messageAcceptance",
+    "messageSpam",
+    "messageFailure"
+  ],
+  "groups": [
+    {
+      "path": "module.advanced.elements",
+      "element": "module",
+      "area": "advanced",
+      "group": "elements",
+      "groupType": "group-item"
+    },
+    {
+      "path": "module.advanced.html",
+      "element": "module",
+      "area": "advanced",
+      "group": "html"
+    },
+    {
+      "path": "module.advanced.loop",
+      "element": "module",
+      "area": "advanced",
+      "group": "loop"
+    },
+    {
+      "path": "module.decoration.animation",
+      "element": "module",
+      "area": "decoration",
+      "group": "animation"
+    },
+    {
+      "path": "module.decoration.attributes",
+      "element": "module",
+      "area": "decoration",
+      "group": "attributes"
+    },
+    {
+      "path": "module.decoration.background",
+      "element": "module",
+      "area": "decoration",
+      "group": "background"
+    },
+    {
+      "path": "module.decoration.border",
+      "element": "module",
+      "area": "decoration",
+      "group": "border"
+    },
+    {
+      "path": "module.decoration.boxShadow",
+      "element": "module",
+      "area": "decoration",
+      "group": "boxShadow"
+    },
+    {
+      "path": "module.decoration.conditions",
+      "element": "module",
+      "area": "decoration",
+      "group": "conditions"
+    },
+    {
+      "path": "module.decoration.disabledOn",
+      "element": "module",
+      "area": "decoration",
+      "group": "disabledOn"
+    },
+    {
+      "path": "module.decoration.filters",
+      "element": "module",
+      "area": "decoration",
+      "group": "filters"
+    },
+    {
+      "path": "module.decoration.interactions",
+      "element": "module",
+      "area": "decoration",
+      "group": "interactions"
+    },
+    {
+      "path": "module.decoration.layout",
+      "element": "module",
+      "area": "decoration",
+      "group": "layout"
+    },
+    {
+      "path": "module.decoration.order",
+      "element": "module",
+      "area": "decoration",
+      "group": "order"
+    },
+    {
+      "path": "module.decoration.overflow",
+      "element": "module",
+      "area": "decoration",
+      "group": "overflow"
+    },
+    {
+      "path": "module.decoration.position",
+      "element": "module",
+      "area": "decoration",
+      "group": "position"
+    },
+    {
+      "path": "module.decoration.scroll",
+      "element": "module",
+      "area": "decoration",
+      "group": "scroll"
+    },
+    {
+      "path": "module.decoration.sizing",
+      "element": "module",
+      "area": "decoration",
+      "group": "sizing"
+    },
+    {
+      "path": "module.decoration.spacing",
+      "element": "module",
+      "area": "decoration",
+      "group": "spacing"
+    },
+    {
+      "path": "module.decoration.sticky",
+      "element": "module",
+      "area": "decoration",
+      "group": "sticky"
+    },
+    {
+      "path": "module.decoration.transform",
+      "element": "module",
+      "area": "decoration",
+      "group": "transform"
+    },
+    {
+      "path": "module.decoration.transition",
+      "element": "module",
+      "area": "decoration",
+      "group": "transition"
+    },
+    {
+      "path": "module.decoration.zIndex",
+      "element": "module",
+      "area": "decoration",
+      "group": "zIndex"
+    },
+    {
+      "path": "module.meta.meta",
+      "element": "module",
+      "area": "meta",
+      "group": "meta"
+    },
+    {
+      "path": "form.advanced.formId",
+      "element": "form",
+      "area": "advanced",
+      "group": "formId",
+      "groupType": "group-item"
+    },
+    {
+      "path": "button.decoration.background",
+      "element": "button",
+      "area": "decoration",
+      "group": "background"
+    },
+    {
+      "path": "button.decoration.border",
+      "element": "button",
+      "area": "decoration",
+      "group": "border"
+    },
+    {
+      "path": "button.decoration.boxShadow",
+      "element": "button",
+      "area": "decoration",
+      "group": "boxShadow"
+    },
+    {
+      "path": "button.decoration.button",
+      "element": "button",
+      "area": "decoration",
+      "group": "button"
+    },
+    {
+      "path": "button.decoration.font",
+      "element": "button",
+      "area": "decoration",
+      "group": "font"
+    },
+    {
+      "path": "button.decoration.sizing",
+      "element": "button",
+      "area": "decoration",
+      "group": "sizing"
+    },
+    {
+      "path": "button.decoration.spacing",
+      "element": "button",
+      "area": "decoration",
+      "group": "spacing"
+    },
+    {
+      "path": "messageValidation.decoration.background",
+      "element": "messageValidation",
+      "area": "decoration",
+      "group": "background",
+      "groupType": "group-item"
+    },
+    {
+      "path": "messageValidation.decoration.border",
+      "element": "messageValidation",
+      "area": "decoration",
+      "group": "border",
+      "groupType": "group-item"
+    },
+    {
+      "path": "messageValidation.decoration.bodyFont",
+      "element": "messageValidation",
+      "area": "decoration",
+      "group": "bodyFont",
+      "groupType": "group-item"
+    },
+    {
+      "path": "messageSuccess.decoration.background",
+      "element": "messageSuccess",
+      "area": "decoration",
+      "group": "background",
+      "groupType": "group-item"
+    },
+    {
+      "path": "messageSuccess.decoration.border",
+      "element": "messageSuccess",
+      "area": "decoration",
+      "group": "border",
+      "groupType": "group-item"
+    },
+    {
+      "path": "messageSuccess.decoration.bodyFont",
+      "element": "messageSuccess",
+      "area": "decoration",
+      "group": "bodyFont",
+      "groupType": "group-item"
+    },
+    {
+      "path": "messageInvalid.decoration.background",
+      "element": "messageInvalid",
+      "area": "decoration",
+      "group": "background",
+      "groupType": "group-item"
+    },
+    {
+      "path": "messageInvalid.decoration.border",
+      "element": "messageInvalid",
+      "area": "decoration",
+      "group": "border",
+      "groupType": "group-item"
+    },
+    {
+      "path": "messageInvalid.decoration.bodyFont",
+      "element": "messageInvalid",
+      "area": "decoration",
+      "group": "bodyFont",
+      "groupType": "group-item"
+    },
+    {
+      "path": "messageAcceptance.decoration.background",
+      "element": "messageAcceptance",
+      "area": "decoration",
+      "group": "background",
+      "groupType": "group-item"
+    },
+    {
+      "path": "messageAcceptance.decoration.border",
+      "element": "messageAcceptance",
+      "area": "decoration",
+      "group": "border",
+      "groupType": "group-item"
+    },
+    {
+      "path": "messageAcceptance.decoration.bodyFont",
+      "element": "messageAcceptance",
+      "area": "decoration",
+      "group": "bodyFont",
+      "groupType": "group-item"
+    },
+    {
+      "path": "messageSpam.decoration.background",
+      "element": "messageSpam",
+      "area": "decoration",
+      "group": "background",
+      "groupType": "group-item"
+    },
+    {
+      "path": "messageSpam.decoration.border",
+      "element": "messageSpam",
+      "area": "decoration",
+      "group": "border",
+      "groupType": "group-item"
+    },
+    {
+      "path": "messageSpam.decoration.bodyFont",
+      "element": "messageSpam",
+      "area": "decoration",
+      "group": "bodyFont",
+      "groupType": "group-item"
+    },
+    {
+      "path": "messageFailure.decoration.background",
+      "element": "messageFailure",
+      "area": "decoration",
+      "group": "background",
+      "groupType": "group-item"
+    },
+    {
+      "path": "messageFailure.decoration.border",
+      "element": "messageFailure",
+      "area": "decoration",
+      "group": "border",
+      "groupType": "group-item"
+    },
+    {
+      "path": "messageFailure.decoration.bodyFont",
+      "element": "messageFailure",
+      "area": "decoration",
+      "group": "bodyFont",
+      "groupType": "group-item"
+    }
+  ],
+  "fields": [
+    {
+      "path": "form.advanced.formId",
+      "attrName": "form.advanced.formId",
+      "traversalPath": "form.settings.advanced.formId.item",
+      "label": "Form",
+      "description": "Select a Contact Form 7 form.",
+      "groupSlug": "contentForm",
+      "component": "divi/select-contact-form-7",
+      "componentType": "field",
+      "options": [],
+      "features": {
+        "responsive": false,
+        "psuedo": false,
+        "sticky": false,
+        "preset": "content"
+      },
+      "render": true,
+      "priority": 5
+    }
+  ],
+  "attributeDefinitions": {
+    "module": {
+      "type": "object",
+      "selector": "{{selector}}",
+      "styleProps": {
+        "layout": {
+          "selector": "{{selector}}, {{selector}} form"
+        }
+      },
+      "settings": {
+        "meta": {
+          "meta": {}
+        },
+        "advanced": {
+          "elements": {
+            "groupType": "group-item",
+            "item": {
+              "groupSlug": "contentElements",
+              "priority": 5,
+              "render": true,
+              "component": {
+                "type": "group",
+                "name": "divi/elements",
+                "props": {
+                  "grouped": false
+                }
+              }
+            }
+          },
+          "html": {},
+          "loop": {}
+        },
+        "decoration": {
+          "animation": {},
+          "attributes": {},
+          "background": {},
+          "border": {},
+          "boxShadow": {},
+          "conditions": {},
+          "disabledOn": {},
+          "filters": {},
+          "interactions": {},
+          "layout": {},
+          "order": {},
+          "overflow": {},
+          "position": {},
+          "scroll": {},
+          "sizing": {},
+          "spacing": {},
+          "sticky": {},
+          "transform": {},
+          "transition": {},
+          "zIndex": {}
+        }
+      }
+    },
+    "form": {
+      "type": "object",
+      "selector": "{{selector}} form",
+      "settings": {
+        "advanced": {
+          "formId": {
+            "groupType": "group-item",
+            "item": {
+              "groupSlug": "contentForm",
+              "attrName": "form.advanced.formId",
+              "label": "Form",
+              "description": "Select a Contact Form 7 form.",
+              "priority": 5,
+              "render": true,
+              "component": {
+                "type": "field",
+                "name": "divi/select-contact-form-7",
+                "props": {
+                  "options": {}
+                }
+              },
+              "features": {
+                "responsive": false,
+                "psuedo": false,
+                "sticky": false,
+                "preset": "content"
+              }
+            }
+          }
+        }
+      }
+    },
+    "field": {
+      "type": "object",
+      "selector": "{{selector}} input:not([type=\"radio\"]):not([type=\"checkbox\"]):not([type=\"submit\"]), {{selector}} textarea, {{selector}} select",
+      "elementType": "field",
+      "settings": {
+        "decoration": {},
+        "advanced": {}
+      }
+    },
+    "radioButton": {
+      "type": "object",
+      "selector": "{{selector}} input[type=\"radio\"], {{selector}} .wpcf7-radio .wpcf7-list-item-label",
+      "elementType": "field",
+      "settings": {
+        "decoration": {},
+        "advanced": {}
+      }
+    },
+    "checkbox": {
+      "type": "object",
+      "selector": "{{selector}} input[type=\"checkbox\"], {{selector}} .wpcf7-checkbox .wpcf7-list-item-label",
+      "elementType": "field",
+      "settings": {
+        "decoration": {},
+        "advanced": {}
+      }
+    },
+    "button": {
+      "type": "object",
+      "selector": "{{selector}} .et_pb_button.wpcf7-submit",
+      "elementType": "button",
+      "styleProps": {
+        "selector": "{{selector}} .et_pb_button.wpcf7-submit",
+        "border": {
+          "important": true
+        }
+      },
+      "settings": {
+        "advanced": {},
+        "decoration": {
+          "background": {},
+          "border": {},
+          "boxShadow": {},
+          "button": {
+            "component": {
+              "props": {
+                "dynamicSubgroupHost": true,
+                "fields": {
+                  "alignment": {
+                    "render": false
+                  }
+                }
+              }
+            }
+          },
+          "font": {},
+          "sizing": {},
+          "spacing": {}
+        }
+      }
+    },
+    "messageValidation": {
+      "type": "object",
+      "selector": "{{selector}} .wpcf7-not-valid-tip",
+      "settings": {
+        "decoration": {
+          "background": {
+            "groupType": "group-item",
+            "item": {
+              "groupSlug": "designMessageValidation",
+              "priority": 20,
+              "render": true,
+              "component": {
+                "type": "group",
+                "name": "divi/background",
+                "props": {
+                  "grouped": true
+                }
+              }
+            }
+          },
+          "border": {
+            "groupType": "group-item",
+            "item": {
+              "groupSlug": "designMessageValidation",
+              "priority": 20,
+              "render": true,
+              "component": {
+                "type": "group",
+                "name": "divi/border",
+                "props": {
+                  "grouped": true
+                }
+              }
+            }
+          },
+          "bodyFont": {
+            "groupType": "group-item",
+            "item": {
+              "groupSlug": "designMessageValidation",
+              "priority": 10,
+              "render": true,
+              "component": {
+                "type": "group",
+                "name": "divi/font-body",
+                "props": {
+                  "grouped": false
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "messageSuccess": {
+      "type": "object",
+      "selector": "{{selector}} .wpcf7 form.sent .wpcf7-response-output",
+      "settings": {
+        "decoration": {
+          "background": {
+            "groupType": "group-item",
+            "item": {
+              "groupSlug": "designMessageSuccess",
+              "priority": 20,
+              "render": true,
+              "component": {
+                "type": "group",
+                "name": "divi/background",
+                "props": {
+                  "grouped": true
+                }
+              }
+            }
+          },
+          "border": {
+            "groupType": "group-item",
+            "item": {
+              "groupSlug": "designMessageSuccess",
+              "priority": 20,
+              "render": true,
+              "component": {
+                "type": "group",
+                "name": "divi/border",
+                "props": {
+                  "grouped": true
+                }
+              }
+            }
+          },
+          "bodyFont": {
+            "groupType": "group-item",
+            "item": {
+              "groupSlug": "designMessageSuccess",
+              "priority": 10,
+              "render": true,
+              "component": {
+                "type": "group",
+                "name": "divi/font-body",
+                "props": {
+                  "grouped": false
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "messageInvalid": {
+      "type": "object",
+      "selector": "{{selector}} .wpcf7 form.invalid .wpcf7-response-output",
+      "settings": {
+        "decoration": {
+          "background": {
+            "groupType": "group-item",
+            "item": {
+              "groupSlug": "designMessageInvalid",
+              "priority": 20,
+              "render": true,
+              "component": {
+                "type": "group",
+                "name": "divi/background",
+                "props": {
+                  "grouped": true
+                }
+              }
+            }
+          },
+          "border": {
+            "groupType": "group-item",
+            "item": {
+              "groupSlug": "designMessageInvalid",
+              "priority": 20,
+              "render": true,
+              "component": {
+                "type": "group",
+                "name": "divi/border",
+                "props": {
+                  "grouped": true
+                }
+              }
+            }
+          },
+          "bodyFont": {
+            "groupType": "group-item",
+            "item": {
+              "groupSlug": "designMessageInvalid",
+              "priority": 10,
+              "render": true,
+              "component": {
+                "type": "group",
+                "name": "divi/font-body",
+                "props": {
+                  "grouped": false
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "messageAcceptance": {
+      "type": "object",
+      "selector": "{{selector}} .wpcf7 form.unaccepted .wpcf7-response-output",
+      "settings": {
+        "decoration": {
+          "background": {
+            "groupType": "group-item",
+            "item": {
+              "groupSlug": "designMessageAcceptance",
+              "priority": 20,
+              "render": true,
+              "component": {
+                "type": "group",
+                "name": "divi/background",
+                "props": {
+                  "grouped": true
+                }
+              }
+            }
+          },
+          "border": {
+            "groupType": "group-item",
+            "item": {
+              "groupSlug": "designMessageAcceptance",
+              "priority": 20,
+              "render": true,
+              "component": {
+                "type": "group",
+                "name": "divi/border",
+                "props": {
+                  "grouped": true
+                }
+              }
+            }
+          },
+          "bodyFont": {
+            "groupType": "group-item",
+            "item": {
+              "groupSlug": "designMessageAcceptance",
+              "priority": 10,
+              "render": true,
+              "component": {
+                "type": "group",
+                "name": "divi/font-body",
+                "props": {
+                  "grouped": false
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "messageSpam": {
+      "type": "object",
+      "selector": "{{selector}} .wpcf7 form.spam .wpcf7-response-output",
+      "settings": {
+        "decoration": {
+          "background": {
+            "groupType": "group-item",
+            "item": {
+              "groupSlug": "designMessageSpam",
+              "priority": 20,
+              "render": true,
+              "component": {
+                "type": "group",
+                "name": "divi/background",
+                "props": {
+                  "grouped": true
+                }
+              }
+            }
+          },
+          "border": {
+            "groupType": "group-item",
+            "item": {
+              "groupSlug": "designMessageSpam",
+              "priority": 20,
+              "render": true,
+              "component": {
+                "type": "group",
+                "name": "divi/border",
+                "props": {
+                  "grouped": true
+                }
+              }
+            }
+          },
+          "bodyFont": {
+            "groupType": "group-item",
+            "item": {
+              "groupSlug": "designMessageSpam",
+              "priority": 10,
+              "render": true,
+              "component": {
+                "type": "group",
+                "name": "divi/font-body",
+                "props": {
+                  "grouped": false
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "messageFailure": {
+      "type": "object",
+      "selector": "{{selector}} .wpcf7 form.failed .wpcf7-response-output, {{selector}} .wpcf7 form.aborted .wpcf7-response-output",
+      "settings": {
+        "decoration": {
+          "background": {
+            "groupType": "group-item",
+            "item": {
+              "groupSlug": "designMessageFailure",
+              "priority": 20,
+              "render": true,
+              "component": {
+                "type": "group",
+                "name": "divi/background",
+                "props": {
+                  "grouped": true
+                }
+              }
+            }
+          },
+          "border": {
+            "groupType": "group-item",
+            "item": {
+              "groupSlug": "designMessageFailure",
+              "priority": 20,
+              "render": true,
+              "component": {
+                "type": "group",
+                "name": "divi/border",
+                "props": {
+                  "grouped": true
+                }
+              }
+            }
+          },
+          "bodyFont": {
+            "groupType": "group-item",
+            "item": {
+              "groupSlug": "designMessageFailure",
+              "priority": 10,
+              "render": true,
+              "component": {
+                "type": "group",
+                "name": "divi/font-body",
+                "props": {
+                  "grouped": false
+                }
+              }
+            }
+          }
+        }
+      }
+    }
+  },
+  "defaults": {
+    "render": {
+      "_comment": "!!! THIS IS AN AUTOMATICALLY GENERATED FILE - DO NOT EDIT !!!",
+      "module": {
+        "meta": {
+          "adminLabel": {
+            "desktop": {
+              "value": "Contact Form 7 Styler"
+            }
+          }
+        },
+        "decoration": {
+          "spacing": {
+            "desktop": {
+              "value": {
+                "margin": {
+                  "bottom": "0px"
+                }
+              }
+            }
+          }
+        }
+      },
+      "button": {
+        "decoration": {
+          "button": {
+            "desktop": {
+              "value": {
+                "icon": {
+                  "enable": "on"
+                }
+              }
+            }
+          }
+        }
+      },
+      "form": {}
+    },
+    "printedStyle": {
+      "_comment": "!!! THIS IS AN AUTOMATICALLY GENERATED FILE - DO NOT EDIT !!!",
+      "module": {
+        "decoration": {
+          "layout": {
+            "desktop": {
+              "value": {
+                "columnGap": "15px",
+                "flexDirection": "column",
+                "flexWrap": "wrap",
+                "rowGap": "15px"
+              }
+            }
+          }
+        }
+      }
+    }
+  }
+}

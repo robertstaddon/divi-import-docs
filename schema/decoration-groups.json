@@ -1,0 +1,745 @@
+{
+  "schemaVersion": 1,
+  "title": "Divi 5 shared design (decoration) attribute value shapes",
+  "purpose": "AI-consumable, authoritative reference for the exact value shapes of shared design option groups that appear under <element>.decoration.<group> on every Divi 5 module. Use this to construct or validate module attribute JSON for import.",
+  "derivedFrom": {
+    "presetAttrMaps": "../../Cursor Codebases/Divi/includes/builder-5/server/Packages/Module/Options/<Group>/<Group>PresetAttrsMap.php (canonical subName lists)",
+    "styleDeclarations": "../../Cursor Codebases/Divi/includes/builder-5/server/Packages/StyleLibrary/Declarations/<Group>/<Group>.php (CSS mapping + value semantics)",
+    "moduleDefaults": "installed module.json defaults (real example values)"
+  },
+  "conventions": {
+    "attrPathTemplate": "<element>.decoration.<group>[.<subAttr>]",
+    "elementNote": "<element> is a module element slug (e.g. `module`, `title`, `content`). `module` is the outer wrapper element present on every module. See per-module schema/modules/<slug>.json `elements` for valid element names.",
+    "wrapper": {
+      "shape": "<attrPath>.<breakpoint>.<state> = <valueObjectOrScalar>",
+      "example": "module.decoration.spacing.desktop.value = { margin, padding }",
+      "note": "The breakpoint/state wrapper is applied at the innermost attribute node. For most groups the group IS that node (module.decoration.spacing.<bp>.<state>). For composite groups (font) the wrapper sits on each subAttr (module.decoration.font.font.<bp>.<state>, module.decoration.font.textShadow.<bp>.<state>)."
+    },
+    "breakpoints": ["desktop", "tablet", "phone"],
+    "breakpointNote": "`desktop` is the base. `tablet` and `phone` are overrides that cascade desktop -> tablet -> phone. Some modules also expose additional custom breakpoints; desktop is always required as the base.",
+    "states": ["value", "hover", "sticky"],
+    "stateNote": "`value` is the normal/default state and is always the state key even when no interaction states are used. `hover` and `sticky` are sibling keys under the same breakpoint, e.g. { desktop: { value: {...}, hover: {...}, sticky: {...} } }. `sticky` only applies when the module has Sticky position enabled (module.decoration.sticky).",
+    "valueFormats": {
+      "cssLength": "String with unit, e.g. \"10px\", \"1.5rem\", \"50%\", \"100vh\". Units: %, ch, cm, em, ex, in, mm, pc, pt, px, rem, vh, vmax, vmin, vw.",
+      "cssColor": "String: hex (\"#ffffff\"), rgb/rgba, hsl/hsla, or a Divi global variable token.",
+      "onOff": "String enum \"on\" | \"off\" (Divi's boolean encoding).",
+      "globalVariable": "A serialized token string like \"$variable({\\\"type\\\":\\\"color\\\",\\\"value\\\":{\\\"name\\\":\\\"gcid-primary-color\\\",\\\"settings\\\":{}}})$\" (color) or \"var(--gvid-...)\" / \"gvid-...\" (gradient). Accepted anywhere a color/gradient value is accepted."
+    },
+    "uncertaintyMarkers": {
+      "uncertain": "true when the exact enum values, key set, or shape could not be fully confirmed from source and should be verified against a real module.json before relying on it.",
+      "conditional": "present only when a module opts into it (see `condition`); absent otherwise."
+    },
+    "presetTargets": {
+      "style": "Emits CSS (rendered into the module stylesheet).",
+      "html": "Affects rendered HTML markup/attributes rather than pure CSS.",
+      "script": "Consumed by front-end JS (no static CSS); e.g. animation, scroll effects, sticky, parallax.",
+      "note": "`presetTargets` per field mirrors the `preset` array in each PresetAttrsMap and indicates how a value is consumed."
+    }
+  },
+  "groups": {
+    "spacing": {
+      "canonicalPath": "module.decoration.spacing",
+      "valueWrapper": "module.decoration.spacing.<breakpoint>.<state>",
+      "supports": { "responsive": true, "hover": true, "sticky": true },
+      "valueType": "object",
+      "fields": {
+        "margin": {
+          "type": "object",
+          "shape": { "top": "cssLength", "right": "cssLength", "bottom": "cssLength", "left": "cssLength" },
+          "note": "Any subset of sides may be present. Values are css lengths (may be negative for margin). A `syncVertical`/`syncHorizontal` boolean may also appear from the UI; only side keys emit CSS.",
+          "presetTargets": ["style"]
+        },
+        "padding": {
+          "type": "object",
+          "shape": { "top": "cssLength", "right": "cssLength", "bottom": "cssLength", "left": "cssLength" },
+          "presetTargets": ["style"]
+        }
+      },
+      "cssMapping": ["margin.<side> -> margin-<side>", "padding.<side> -> padding-<side>"],
+      "example": {
+        "module": { "decoration": { "spacing": { "desktop": { "value": {
+          "margin": { "top": "10px", "bottom": "10px" },
+          "padding": { "top": "20px", "right": "20px", "bottom": "20px", "left": "20px" }
+        } } } } }
+      },
+      "source": [
+        "server/Packages/Module/Options/Spacing/SpacingPresetAttrsMap.php",
+        "server/Packages/StyleLibrary/Declarations/Spacing/Spacing.php"
+      ]
+    },
+
+    "background": {
+      "canonicalPath": "module.decoration.background",
+      "valueWrapper": "module.decoration.background.<breakpoint>.<state>",
+      "supports": { "responsive": true, "hover": true, "sticky": true },
+      "valueType": "object",
+      "note": "A single background value object may combine several layers: solid color, gradient, image, video, pattern, and mask.",
+      "fields": {
+        "color": {
+          "type": "cssColor",
+          "css": "background-color",
+          "presetTargets": ["style"]
+        },
+        "gradient": {
+          "type": "object",
+          "css": "background-image: <type>-gradient(...)",
+          "shape": {
+            "enabled": "onOff",
+            "type": { "enum": ["linear", "radial", "circular", "elliptical", "conic"], "default": "linear" },
+            "direction": { "type": "string", "note": "Angle like \"180deg\" (linear/conic) or keyword \"to right\", \"to bottom left\" (linear)." },
+            "directionRadial": { "enum": ["center", "top", "right", "bottom", "left", "top left", "top right", "bottom left", "bottom right"], "note": "Used for radial/circular/elliptical/conic." },
+            "stops": {
+              "type": "array<object> | globalVariable",
+              "itemShape": { "color": "cssColor", "position": "string number 0-100 (percentage, unit appended from `length`)" },
+              "minItems": 2,
+              "note": "May instead be a global gradient token string (var(--gvid-...) / gvid-... / $variable(...)$)."
+            },
+            "repeat": "onOff",
+            "length": { "type": "cssLength", "default": "100%" },
+            "overlaysImage": "onOff"
+          },
+          "presetTargets": ["style", "html"]
+        },
+        "image": {
+          "type": "object",
+          "css": "background-image / background-size / background-position / background-repeat / background-blend-mode",
+          "shape": {
+            "url": "string (image URL)",
+            "parallax": { "enabled": "onOff", "method": { "enum": ["on", "off"], "note": "\"on\" = true parallax (JS), \"off\" = CSS fixed." } },
+            "size": { "enum": ["cover", "contain", "initial", "custom"], "uncertain": true },
+            "width": "cssLength (when size=custom)",
+            "height": "cssLength (when size=custom)",
+            "position": { "type": "string", "note": "Keyword pair like \"center center\", \"top left\", or \"custom\" with offsets." },
+            "horizontalOffset": "cssLength",
+            "verticalOffset": "cssLength",
+            "repeat": { "enum": ["no-repeat", "repeat", "repeat-x", "repeat-y", "space", "round"], "uncertain": true },
+            "blend": { "type": "string", "note": "CSS mix/background blend mode keyword, e.g. \"normal\", \"multiply\"." }
+          },
+          "presetTargets": ["style", "html", "script"],
+          "presetTargetNote": "image.parallax.enabled also targets script."
+        },
+        "video": {
+          "type": "object",
+          "renderedAs": "HTML <video> background (not CSS)",
+          "shape": {
+            "mp4": "string (mp4 URL)",
+            "webm": "string (webm URL)",
+            "width": "string/number (intrinsic width)",
+            "height": "string/number (intrinsic height)",
+            "allowPlayerPause": "onOff",
+            "pauseOutsideViewport": "onOff"
+          },
+          "presetTargets": ["html"]
+        },
+        "pattern": {
+          "type": "object",
+          "renderedAs": "SVG pattern overlay",
+          "shape": {
+            "style": "string (pattern name/slug)",
+            "enabled": "onOff",
+            "color": "cssColor",
+            "transform": { "type": "array<string>|string", "note": "Flip/invert transforms, e.g. [\"flipHorizontal\",\"flipVertical\",\"invert\"].", "uncertain": true },
+            "size": { "enum": ["actual", "custom"], "uncertain": true },
+            "width": "cssLength",
+            "height": "cssLength",
+            "repeatOrigin": { "type": "string", "note": "Origin keyword.", "uncertain": true },
+            "horizontalOffset": "cssLength",
+            "verticalOffset": "cssLength",
+            "repeat": { "type": "string", "note": "Repeat keyword.", "uncertain": true },
+            "blend": "string (blend mode keyword)"
+          },
+          "presetTargets": ["style", "html"]
+        },
+        "mask": {
+          "type": "object",
+          "renderedAs": "SVG mask overlay",
+          "shape": {
+            "style": "string (mask name/slug)",
+            "enabled": "onOff",
+            "color": "cssColor",
+            "transform": { "type": "array<string>|string", "uncertain": true },
+            "aspectRatio": { "type": "string", "note": "Aspect ratio keyword, e.g. \"landscape\", \"portrait\", \"square\".", "uncertain": true },
+            "size": { "enum": ["stretch", "cover", "contain", "custom"], "uncertain": true },
+            "width": "cssLength",
+            "height": "cssLength",
+            "position": "string (position keyword)",
+            "horizontalOffset": "cssLength",
+            "verticalOffset": "cssLength",
+            "blend": "string (blend mode keyword)"
+          },
+          "presetTargets": ["style", "html"]
+        }
+      },
+      "example": {
+        "module": { "decoration": { "background": {
+          "desktop": { "value": {
+            "color": "#ffffff",
+            "gradient": {
+              "enabled": "on",
+              "type": "linear",
+              "direction": "180deg",
+              "stops": [ { "color": "#2b87da", "position": "0" }, { "color": "#29c4a9", "position": "100" } ],
+              "repeat": "off",
+              "length": "100%",
+              "overlaysImage": "off"
+            },
+            "image": { "url": "https://example.com/bg.jpg", "size": "cover", "position": "center center", "repeat": "no-repeat", "parallax": { "enabled": "off" } }
+          } }
+        } } }
+      },
+      "source": [
+        "server/Packages/Module/Options/Background/BackgroundPresetAttrsMap.php",
+        "server/Packages/StyleLibrary/Declarations/Background/Background.php",
+        "server/Packages/StyleLibrary/Declarations/Background/GradientBackgroundStyleDeclarationTrait.php",
+        "server/Packages/StyleLibrary/Utils/GradientUtils.php"
+      ]
+    },
+
+    "font": {
+      "canonicalPath": "<element>.decoration.font",
+      "aliasGroups": ["bodyFont", "headerFont"],
+      "aliasNote": "Some elements expose the same shape under `bodyFont` (body/paragraph text) and heading-specific variants; the value shape below is identical, only the group key differs.",
+      "valueType": "composite",
+      "composite": true,
+      "compositeNote": "This group contains multiple sub-attributes, EACH with its own breakpoint/state wrapper: font, textEffects, textShadow, list, border. Path pattern: <element>.decoration.font.<subAttr>.<breakpoint>.<state>.",
+      "subAttrs": {
+        "font": {
+          "valueWrapper": "<element>.decoration.font.font.<breakpoint>.<state>",
+          "fields": {
+            "family": { "type": "string", "css": "font-family" },
+            "weight": { "type": "string", "note": "Numeric weight or keyword, e.g. \"700\", \"normal\".", "css": "font-weight" },
+            "weightFineTune": { "type": "string", "uncertain": true },
+            "opticalSizing": { "type": "string", "css": "font-optical-sizing", "uncertain": true },
+            "style": { "type": "array<string>", "note": "Toggle set, e.g. [\"italic\",\"underline\",\"uppercase\"].", "css": "font-style/text-decoration/text-transform" },
+            "lineColor": { "type": "cssColor", "css": "text-decoration-color" },
+            "lineStyle": { "type": "string", "css": "text-decoration-style" },
+            "lineThickness": { "type": "cssLength", "css": "text-decoration-thickness" },
+            "underlineOffset": { "type": "cssLength", "css": "text-underline-offset" },
+            "textAlign": { "enum": ["left", "center", "right", "justify"], "css": "text-align" },
+            "textWrap": { "type": "string", "css": "text-wrap", "uncertain": true },
+            "writingMode": { "type": "string", "css": "writing-mode", "uncertain": true },
+            "hyphens": { "type": "string", "css": "hyphens", "uncertain": true },
+            "columnCount": { "type": "string", "css": "column-count" },
+            "columnGap": { "type": "cssLength", "css": "column-gap" },
+            "color": { "type": "cssColor", "css": "color" },
+            "capitalization": { "type": "string", "css": "text-transform", "uncertain": true },
+            "size": { "type": "cssLength", "css": "font-size" },
+            "letterSpacing": { "type": "cssLength", "css": "letter-spacing" },
+            "lineHeight": { "type": "cssLength", "css": "line-height" },
+            "headingLevel": { "enum": ["h1", "h2", "h3", "h4", "h5", "h6", "p"], "conditional": "only when the element opts in (has_heading_level)", "presetTargets": ["html"] }
+          }
+        },
+        "textEffects": {
+          "valueWrapper": "<element>.decoration.font.textEffects.<breakpoint>.<state>",
+          "fields": {
+            "fillType": { "type": "string", "note": "Text fill mode, e.g. \"color\", \"gradient\", \"image\".", "uncertain": true },
+            "gradient": { "type": "object", "shape": { "type": "string", "direction": "string", "directionRadial": "string", "repeat": "onOff", "length": "cssLength" } },
+            "imageFill": { "type": "object", "shape": { "url": "string", "blend": "string", "height": "cssLength", "width": "cssLength", "size": "string", "position": "string", "repeat": "string", "horizontalOffset": "cssLength", "verticalOffset": "cssLength" } },
+            "strokeColor": { "type": "cssColor", "css": "-webkit-text-stroke-color" },
+            "strokePosition": { "type": "string", "uncertain": true },
+            "strokeWidth": { "type": "cssLength", "css": "-webkit-text-stroke-width" }
+          }
+        },
+        "textShadow": {
+          "valueWrapper": "<element>.decoration.font.textShadow.<breakpoint>.<state>",
+          "sharedShapeWith": "textShadow (top-level group)",
+          "fields": {
+            "style": { "enum": ["none", "preset1", "preset2", "preset3", "preset4", "preset5"], "note": "Preset selector; presets seed horizontal/vertical/blur/color which can be overridden." },
+            "horizontal": "cssLength (em typical)",
+            "vertical": "cssLength (em typical)",
+            "blur": "cssLength (em typical)",
+            "color": "cssColor"
+          },
+          "css": "text-shadow: <h> <v> <blur> <color>"
+        },
+        "list": {
+          "valueWrapper": "<element>.decoration.font.list.<breakpoint>.<state>",
+          "conditional": "only when the element opts in (has_list / has_paragraph)",
+          "fields": {
+            "type": { "type": "string", "css": "list-style-type", "uncertain": true },
+            "position": { "type": "string", "css": "list-style-position", "uncertain": true },
+            "itemIndent": { "type": "cssLength" },
+            "listSpacing": { "type": "cssLength" },
+            "paragraphSpacing": { "type": "cssLength", "conditional": "has_paragraph" }
+          }
+        },
+        "border": {
+          "valueWrapper": "<element>.decoration.font.border.<breakpoint>.<state>",
+          "conditional": "only when the element opts in (has_border)",
+          "note": "Subset of the border group; typically used for a left accent border on quotes/blockquotes.",
+          "fields": {
+            "styles": { "type": "object", "shape": { "left": { "width": "cssLength", "color": "cssColor" } } }
+          }
+        }
+      },
+      "example": {
+        "title": { "decoration": { "font": {
+          "font": { "desktop": { "value": { "family": "Arial", "weight": "700", "size": "24px", "color": "#333333", "textAlign": "center", "headingLevel": "h2" } } },
+          "textShadow": { "desktop": { "value": { "style": "preset1", "color": "rgba(0,0,0,0.4)" } } }
+        } } }
+      },
+      "source": [
+        "server/Packages/Module/Options/Font/FontPresetAttrsMap.php",
+        "server/Packages/Module/Options/TextEffects/TextEffectsPresetAttrsMap.php",
+        "server/Packages/Module/Options/TextShadow/TextShadowPresetAttrsMap.php",
+        "server/Packages/StyleLibrary/Declarations/Font/Font.php"
+      ]
+    },
+
+    "textShadow": {
+      "canonicalPath": "<element>.decoration.font.textShadow",
+      "note": "Text shadow is delivered as a sub-attribute of the font group (see groups.font.subAttrs.textShadow). There is no standalone `decoration.textShadow` group; use the font composite path.",
+      "valueWrapper": "<element>.decoration.font.textShadow.<breakpoint>.<state>",
+      "valueType": "object",
+      "fields": {
+        "style": { "enum": ["none", "preset1", "preset2", "preset3", "preset4", "preset5"] },
+        "horizontal": "cssLength",
+        "vertical": "cssLength",
+        "blur": "cssLength",
+        "color": "cssColor"
+      },
+      "cssMapping": ["-> text-shadow: <horizontal> <vertical> <blur> <color>"],
+      "presetSeeds": {
+        "preset1": { "horizontal": "0em", "vertical": "0.1em", "blur": "0.1em", "color": "rgba(0,0,0,0.4)" },
+        "preset2": { "horizontal": "0.08em", "vertical": "0.08em", "blur": "0.08em", "color": "rgba(0,0,0,0.4)" },
+        "preset3": { "horizontal": "0em", "vertical": "0em", "blur": "0.3em", "color": "rgba(0,0,0,0.4)" },
+        "preset4": { "horizontal": "0em", "vertical": "0.08em", "blur": "0em", "color": "rgba(0,0,0,0.4)" },
+        "preset5": { "horizontal": "0.08em", "vertical": "0.08em", "blur": "0em", "color": "rgba(0,0,0,0.4)" }
+      },
+      "source": [
+        "server/Packages/Module/Options/TextShadow/TextShadowPresetAttrsMap.php",
+        "server/Packages/StyleLibrary/Declarations/TextShadow/TextShadow.php"
+      ]
+    },
+
+    "border": {
+      "canonicalPath": "module.decoration.border",
+      "valueWrapper": "module.decoration.border.<breakpoint>.<state>",
+      "supports": { "responsive": true, "hover": true, "sticky": true },
+      "valueType": "object",
+      "fields": {
+        "radius": {
+          "type": "object",
+          "shape": { "topLeft": "cssLength", "topRight": "cssLength", "bottomRight": "cssLength", "bottomLeft": "cssLength", "sync": "boolean (UI-only, optional)" },
+          "css": "border-<corner>-radius",
+          "note": "Only the four corner keys emit CSS. A `sync` flag may be present from the UI."
+        },
+        "styles": {
+          "type": "object",
+          "shape": {
+            "all": { "width": "cssLength", "color": "cssColor", "style": "css border-style (solid|dashed|dotted|double|groove|ridge|inset|outset|none)" },
+            "top": { "width": "cssLength", "color": "cssColor", "style": "css border-style" },
+            "right": { "width": "cssLength", "color": "cssColor", "style": "css border-style" },
+            "bottom": { "width": "cssLength", "color": "cssColor", "style": "css border-style" },
+            "left": { "width": "cssLength", "color": "cssColor", "style": "css border-style" }
+          },
+          "css": "border-width / border-color / border-style (and per-side border-<side>-*)",
+          "note": "`all` sets shorthand; individual sides override. If width is set without color/style, Divi falls back to color #333 and style solid."
+        }
+      },
+      "example": {
+        "module": { "decoration": { "border": { "desktop": { "value": {
+          "radius": { "topLeft": "8px", "topRight": "8px", "bottomRight": "8px", "bottomLeft": "8px" },
+          "styles": { "all": { "width": "2px", "color": "#2b87da", "style": "solid" } }
+        } } } } }
+      },
+      "source": [
+        "server/Packages/Module/Options/Border/BorderPresetAttrsMap.php",
+        "server/Packages/StyleLibrary/Declarations/Border/Border.php"
+      ]
+    },
+
+    "boxShadow": {
+      "canonicalPath": "module.decoration.boxShadow",
+      "valueWrapper": "module.decoration.boxShadow.<breakpoint>.<state>",
+      "supports": { "responsive": true, "hover": true, "sticky": true },
+      "valueType": "object",
+      "fields": {
+        "style": { "enum": ["none", "preset1", "preset2", "preset3", "preset4", "preset5", "preset6", "preset7"], "note": "Preset selector; seeds the other fields which can be overridden. \"none\" disables." },
+        "horizontal": "cssLength",
+        "vertical": "cssLength",
+        "blur": "cssLength",
+        "spread": "cssLength",
+        "color": "cssColor",
+        "position": { "enum": ["outer", "inner"], "note": "\"inner\" emits the `inset` keyword." }
+      },
+      "cssMapping": ["-> box-shadow: [inset] <horizontal> <vertical> <blur> <spread> <color>"],
+      "presetSeeds": {
+        "preset1": { "horizontal": "0px", "vertical": "2px", "blur": "18px", "spread": "0px", "position": "outer", "color": "rgba(0,0,0,0.3)" },
+        "preset6": { "horizontal": "0px", "vertical": "0px", "blur": "18px", "spread": "0px", "position": "inner", "color": "rgba(0,0,0,0.3)" }
+      },
+      "example": {
+        "module": { "decoration": { "boxShadow": { "desktop": { "value": {
+          "style": "preset1", "horizontal": "0px", "vertical": "8px", "blur": "24px", "spread": "0px", "color": "rgba(0,0,0,0.2)", "position": "outer"
+        } } } } }
+      },
+      "source": [
+        "server/Packages/Module/Options/BoxShadow/BoxShadowPresetAttrsMap.php",
+        "server/Packages/StyleLibrary/Declarations/BoxShadow/BoxShadow.php"
+      ]
+    },
+
+    "sizing": {
+      "canonicalPath": "module.decoration.sizing",
+      "valueWrapper": "module.decoration.sizing.<breakpoint>.<state>",
+      "supports": { "responsive": true, "hover": true, "sticky": true },
+      "valueType": "object",
+      "fields": {
+        "width": { "type": "cssLength", "css": "width" },
+        "maxWidth": { "type": "cssLength", "css": "max-width" },
+        "minWidth": { "type": "cssLength", "css": "min-width", "uncertain": true, "note": "Handled by the declaration; not present in the preset map." },
+        "alignment": { "enum": ["left", "center", "right"], "css": "margin-left/right auto shorthand for block alignment" },
+        "height": { "type": "cssLength", "css": "height" },
+        "minHeight": { "type": "cssLength", "css": "min-height" },
+        "maxHeight": { "type": "cssLength", "css": "max-height" },
+        "aspectRatio": { "type": "object", "shape": { "width": "string number", "height": "string number" }, "css": "aspect-ratio: <width> / <height>" },
+        "size": { "type": "array<string>", "note": "Flex sizing mode toggles: [\"custom\"] | [\"flexGrow\"] | [\"flexShrink\"]. Only when parent is flex.", "conditional": "parent flex layout", "presetTargets": ["style"] },
+        "flexGrow": { "type": "string number", "css": "flex-grow", "conditional": "parent flex + size=custom" },
+        "flexShrink": { "type": "string number", "css": "flex-shrink", "conditional": "parent flex + size=custom" },
+        "alignSelf": { "type": "string", "css": "align-self", "conditional": "parent flex" },
+        "gridColumnSpan": { "type": "string number", "css": "grid-column (span)", "conditional": "parent grid" },
+        "gridColumnStart": { "type": "string number", "css": "grid-column-start", "conditional": "parent grid" },
+        "gridColumnEnd": { "type": "string number", "css": "grid-column-end", "conditional": "parent grid" },
+        "gridRowSpan": { "type": "string number", "css": "grid-row (span)", "conditional": "parent grid" },
+        "gridRowStart": { "type": "string number", "css": "grid-row-start", "conditional": "parent grid" },
+        "gridRowEnd": { "type": "string number", "css": "grid-row-end", "conditional": "parent grid" },
+        "gridAlignSelf": { "type": "string", "css": "align-self", "conditional": "parent grid" },
+        "gridJustifySelf": { "type": "string", "css": "justify-self", "conditional": "parent grid" },
+        "flexType": { "type": "string", "presetTargets": ["html"], "uncertain": true }
+      },
+      "example": {
+        "contentContainer": { "decoration": { "sizing": { "desktop": { "value": { "maxWidth": "550px" } } } } }
+      },
+      "source": [
+        "server/Packages/Module/Options/Sizing/SizingPresetAttrsMap.php",
+        "server/Packages/StyleLibrary/Declarations/Sizing/Sizing.php"
+      ]
+    },
+
+    "layout": {
+      "canonicalPath": "module.decoration.layout",
+      "valueWrapper": "module.decoration.layout.<breakpoint>.<state>",
+      "supports": { "responsive": true, "hover": false, "sticky": false, "uncertain": true },
+      "valueType": "object",
+      "note": "Controls the module's inner flex/grid layout for container-type elements.",
+      "fields": {
+        "display": { "enum": ["flex", "grid", "block"], "css": "display", "presetTargets": ["style", "html"], "uncertain": true },
+        "flexDirection": { "enum": ["row", "row-reverse", "column", "column-reverse"], "css": "flex-direction" },
+        "flexWrap": { "enum": ["nowrap", "wrap", "wrap-reverse"], "css": "flex-wrap" },
+        "justifyContent": { "type": "string", "css": "justify-content" },
+        "alignItems": { "type": "string", "css": "align-items" },
+        "alignContent": { "type": "string", "css": "align-content" },
+        "columnGap": { "type": "cssLength", "css": "column-gap" },
+        "rowGap": { "type": "cssLength", "css": "row-gap" },
+        "collapseEmptyColumns": { "type": "onOff", "uncertain": true },
+        "gridAutoColumns": { "type": "string", "css": "grid-auto-columns" },
+        "gridAutoFlow": { "type": "string", "css": "grid-auto-flow" },
+        "gridAutoRows": { "type": "string", "css": "grid-auto-rows" },
+        "gridColumnCount": { "type": "string number" },
+        "gridColumnMinWidth": { "type": "cssLength" },
+        "gridColumnWidth": { "type": "cssLength" },
+        "gridColumnWidths": { "type": "string", "uncertain": true },
+        "gridDensity": { "type": "string", "uncertain": true },
+        "gridJustifyItems": { "type": "string", "css": "justify-items" },
+        "gridRowCount": { "type": "string number" },
+        "gridRowHeight": { "type": "cssLength" },
+        "gridRowHeights": { "type": "string", "uncertain": true },
+        "gridRowMinHeight": { "type": "cssLength" },
+        "gridTemplateColumns": { "type": "string", "css": "grid-template-columns" },
+        "gridTemplateRows": { "type": "string", "css": "grid-template-rows" },
+        "gridOffsetRules": { "type": "string", "uncertain": true }
+      },
+      "example": {
+        "module": { "decoration": { "layout": { "desktop": { "value": { "display": "flex", "flexDirection": "column", "justifyContent": "center" } } } } }
+      },
+      "source": [
+        "server/Packages/Module/Options/Layout/LayoutPresetAttrsMap.php",
+        "server/Packages/StyleLibrary/Declarations/Layout/Layout.php"
+      ]
+    },
+
+    "position": {
+      "canonicalPath": "module.decoration.position",
+      "valueWrapper": "module.decoration.position.<breakpoint>.<state>",
+      "supports": { "responsive": true, "hover": false, "sticky": false, "uncertain": true },
+      "valueType": "object",
+      "fields": {
+        "mode": { "enum": ["default", "relative", "absolute", "fixed"], "css": "position", "note": "\"default\" emits no position; sticky positioning is a separate group (decoration.sticky)." },
+        "origin": {
+          "type": "object",
+          "shape": { "relative": "anchor keyword", "absolute": "anchor keyword", "fixed": "anchor keyword" },
+          "note": "Anchor keyword is a vertical+horizontal pair like \"top left\", \"center center\", \"bottom right\". The key used matches `mode`. `center` on an axis means no offset for that axis (relative) or 50% (absolute/fixed)."
+        },
+        "offset": {
+          "type": "object",
+          "shape": { "vertical": "cssLength", "horizontal": "cssLength" },
+          "default": { "vertical": "0px", "horizontal": "0px" },
+          "css": "top/right/bottom/left (chosen from origin anchor; opposite sides set to auto)"
+        }
+      },
+      "example": {
+        "module": { "decoration": { "position": { "desktop": { "value": {
+          "mode": "absolute", "origin": { "absolute": "top right" }, "offset": { "vertical": "20px", "horizontal": "20px" }
+        } } } } }
+      },
+      "source": [
+        "server/Packages/Module/Options/Position/PositionPresetAttrsMap.php",
+        "server/Packages/StyleLibrary/Declarations/Position/Position.php"
+      ]
+    },
+
+    "zIndex": {
+      "canonicalPath": "module.decoration.zIndex",
+      "valueWrapper": "module.decoration.zIndex.<breakpoint>.<state>",
+      "supports": { "responsive": true, "hover": true, "sticky": true, "uncertain": true },
+      "valueType": "scalar",
+      "scalarType": "string number",
+      "note": "The value is a bare scalar (no subName), e.g. \"10\". Wrapped as module.decoration.zIndex.desktop.value = \"10\".",
+      "css": "z-index",
+      "example": { "module": { "decoration": { "zIndex": { "desktop": { "value": "10" } } } } },
+      "source": [
+        "server/Packages/Module/Options/ZIndex/ZIndexPresetAttrsMap.php",
+        "server/Packages/StyleLibrary/Declarations/ZIndex/ZIndex.php"
+      ]
+    },
+
+    "transform": {
+      "canonicalPath": "module.decoration.transform",
+      "valueWrapper": "module.decoration.transform.<breakpoint>.<state>",
+      "supports": { "responsive": true, "hover": true, "sticky": true },
+      "valueType": "object",
+      "fields": {
+        "scale": { "type": "object", "shape": { "x": "string percent (e.g. \"150%\") or decimal", "y": "string percent or decimal" }, "css": "scaleX()/scaleY() (percentages converted to decimal)" },
+        "translate": { "type": "object", "shape": { "x": "cssLength", "y": "cssLength" }, "css": "translateX()/translateY()" },
+        "rotate": { "type": "object", "shape": { "x": "deg string", "y": "deg string", "z": "deg string" }, "css": "rotateX()/rotateY()/rotateZ()" },
+        "skew": { "type": "object", "shape": { "x": "deg string", "y": "deg string" }, "css": "skewX()/skewY()" },
+        "origin": { "type": "string", "note": "transform-origin keyword/pair, e.g. \"center center\", \"top left\".", "css": "transform-origin", "uncertain": true }
+      },
+      "cssMapping": ["-> transform: scaleX() scaleY() translateX() translateY() rotateX() rotateY() rotateZ() skewX() skewY()", "origin -> transform-origin"],
+      "example": {
+        "module": { "decoration": { "transform": { "desktop": { "value": {
+          "scale": { "x": "110%", "y": "110%" }, "translate": { "x": "0px", "y": "-10px" }, "rotate": { "z": "5deg" }
+        } } } } }
+      },
+      "source": [
+        "server/Packages/Module/Options/Transform/TransformPresetAttrsMap.php",
+        "server/Packages/StyleLibrary/Declarations/Transform/Transform.php",
+        "server/Packages/StyleLibrary/Declarations/Transform/TransformTraits/ValueTrait.php"
+      ]
+    },
+
+    "filters": {
+      "canonicalPath": "module.decoration.filters",
+      "valueWrapper": "module.decoration.filters.<breakpoint>.<state>",
+      "supports": { "responsive": true, "hover": true, "sticky": true },
+      "valueType": "object",
+      "fields": {
+        "hueRotate": { "type": "string", "note": "Angle, e.g. \"90deg\".", "css": "filter: hue-rotate()" },
+        "saturate": { "type": "string", "note": "Percentage, e.g. \"120%\".", "css": "filter: saturate()" },
+        "brightness": { "type": "string", "note": "Percentage.", "css": "filter: brightness()" },
+        "contrast": { "type": "string", "note": "Percentage.", "css": "filter: contrast()" },
+        "invert": { "type": "string", "note": "Percentage.", "css": "filter: invert()" },
+        "sepia": { "type": "string", "note": "Percentage.", "css": "filter: sepia()" },
+        "opacity": { "type": "string", "note": "Percentage.", "css": "filter: opacity()" },
+        "blur": { "type": "cssLength", "note": "e.g. \"5px\".", "css": "filter: blur()" },
+        "blendMode": { "type": "string", "note": "CSS mix-blend-mode keyword.", "css": "mix-blend-mode" }
+      },
+      "cssMapping": ["filter fns joined into one `filter` declaration", "blendMode -> mix-blend-mode"],
+      "example": {
+        "module": { "decoration": { "filters": { "desktop": { "value": { "brightness": "110%", "contrast": "105%", "blendMode": "multiply" } } } } }
+      },
+      "source": [
+        "server/Packages/Module/Options/Filters/FiltersPresetAttrsMap.php",
+        "server/Packages/StyleLibrary/Declarations/Filters/Filters.php"
+      ]
+    },
+
+    "animation": {
+      "canonicalPath": "module.decoration.animation",
+      "valueWrapper": "module.decoration.animation.<breakpoint>.<state>",
+      "supports": { "responsive": true, "hover": false, "sticky": false },
+      "consumedBy": "script (front-end JS; no static CSS)",
+      "valueType": "object",
+      "fields": {
+        "style": { "type": "string", "note": "Animation preset name, e.g. \"fade\", \"slide\", \"bounce\", \"zoom\", \"flip\", \"fold\", \"roll\"." },
+        "direction": { "type": "string", "note": "e.g. \"center\", \"top\", \"bottom\", \"left\", \"right\"." },
+        "duration": { "type": "string", "note": "Milliseconds, e.g. \"1000ms\"." },
+        "delay": { "type": "string", "note": "Milliseconds." },
+        "intensity": { "type": "object", "shape": { "slide": "percent string", "zoom": "percent string", "flip": "percent string", "fold": "percent string", "roll": "percent string" }, "note": "Only the key matching `style` is used." },
+        "startingOpacity": { "type": "string", "note": "Percentage." },
+        "speedCurve": { "type": "string", "note": "Easing keyword, e.g. \"ease-in-out\"." },
+        "repeat": { "type": "string", "note": "e.g. \"once\", \"loop\"." }
+      },
+      "presetTargets": ["script"],
+      "example": {
+        "module": { "decoration": { "animation": { "desktop": { "value": {
+          "style": "fade", "direction": "center", "duration": "1000ms", "delay": "0ms", "speedCurve": "ease-in-out", "repeat": "once"
+        } } } } }
+      },
+      "source": [
+        "server/Packages/Module/Options/Animation/AnimationPresetAttrsMap.php",
+        "server/Packages/Module/Options/Animation/AnimationUtils.php"
+      ]
+    },
+
+    "overflow": {
+      "canonicalPath": "module.decoration.overflow",
+      "valueWrapper": "module.decoration.overflow.<breakpoint>.<state>",
+      "supports": { "responsive": true, "hover": true, "sticky": true, "uncertain": true },
+      "valueType": "object",
+      "fields": {
+        "x": { "enum": ["visible", "scroll", "hidden", "auto"], "css": "overflow-x" },
+        "y": { "enum": ["visible", "scroll", "hidden", "auto"], "css": "overflow-y" }
+      },
+      "example": { "module": { "decoration": { "overflow": { "desktop": { "value": { "x": "hidden", "y": "visible" } } } } } },
+      "source": [
+        "server/Packages/Module/Options/Overflow/OverflowPresetAttrsMap.php",
+        "server/Packages/StyleLibrary/Declarations/Overflow/Overflow.php"
+      ]
+    },
+
+    "order": {
+      "canonicalPath": "module.decoration.order",
+      "valueWrapper": "module.decoration.order.<breakpoint>.<state>",
+      "supports": { "responsive": true, "hover": false, "sticky": false, "uncertain": true },
+      "valueType": "object",
+      "note": "No dedicated PresetAttrsMap exists; shape derived from the Order style declaration.",
+      "fields": {
+        "order": { "type": "string number", "css": "order", "note": "Flex/grid child order integer." }
+      },
+      "example": { "module": { "decoration": { "order": { "desktop": { "value": { "order": "2" } } } } } },
+      "source": [
+        "server/Packages/Module/Options/Order/OrderStyle.php",
+        "server/Packages/StyleLibrary/Declarations/Order/Order.php"
+      ]
+    },
+
+    "scroll": {
+      "canonicalPath": "module.decoration.scroll",
+      "valueWrapper": "module.decoration.scroll.<breakpoint>.<state>",
+      "supports": { "responsive": true, "hover": false, "sticky": false },
+      "consumedBy": "script (scroll-effects JS; no static CSS)",
+      "valueType": "object",
+      "note": "Scroll effects (motion tied to viewport scroll position). Each effect object has an `enable` toggle plus start/mid/end range values whose exact inner keys are UI-dependent and should be verified against a real module.json.",
+      "fields": {
+        "verticalMotion": { "type": "object", "shape": { "enable": "onOff", "range": "start/mid/end + viewport values (uncertain)" }, "uncertain": true },
+        "horizontalMotion": { "type": "object", "shape": { "enable": "onOff" }, "uncertain": true },
+        "fade": { "type": "object", "shape": { "enable": "onOff" }, "uncertain": true },
+        "scaling": { "type": "object", "shape": { "enable": "onOff" }, "uncertain": true },
+        "rotating": { "type": "object", "shape": { "enable": "onOff" }, "uncertain": true },
+        "blur": { "type": "object", "shape": { "enable": "onOff" }, "uncertain": true },
+        "motionTriggerStart": { "type": "string", "note": "e.g. \"middle\", \"top\", \"bottom\".", "uncertain": true }
+      },
+      "presetTargets": ["script"],
+      "example": {
+        "module": { "decoration": { "scroll": { "desktop": { "value": { "verticalMotion": { "enable": "on" } } } } } }
+      },
+      "source": [
+        "server/Packages/Module/Options/Scroll/ScrollPresetAttrsMap.php",
+        "server/Packages/Module/Options/ScrollSettings/ScrollSettingsPresetAttrsMap.php"
+      ]
+    },
+
+    "sticky": {
+      "canonicalPath": "module.decoration.sticky",
+      "valueWrapper": "module.decoration.sticky.<breakpoint>.<state>",
+      "supports": { "responsive": true, "hover": false, "sticky": false },
+      "consumedBy": "script (sticky JS)",
+      "valueType": "object",
+      "note": "Enables the module's sticky positioning; also unlocks the `sticky` interaction state on other groups.",
+      "fields": {
+        "position": { "enum": ["none", "top", "bottom", "topBottom"], "note": "Sticky anchor position.", "uncertain": true },
+        "offset": { "type": "object", "shape": { "top": "cssLength", "bottom": "cssLength", "surrounding": "onOff" } },
+        "limit": { "type": "object", "shape": { "top": "string (element/section ref)", "bottom": "string" }, "uncertain": true },
+        "transition": { "type": "onOff", "note": "Animate styles between sticky/non-sticky." }
+      },
+      "presetTargets": ["script"],
+      "source": [
+        "server/Packages/Module/Options/Sticky/StickyPresetAttrsMap.php",
+        "server/Packages/Module/Options/Sticky/StickyUtils.php"
+      ]
+    },
+
+    "transition": {
+      "canonicalPath": "module.decoration.transition",
+      "valueWrapper": "module.decoration.transition.<breakpoint>.<state>",
+      "supports": { "responsive": true, "hover": false, "sticky": false },
+      "valueType": "object",
+      "note": "Controls CSS transitions applied when hover/sticky states change.",
+      "fields": {
+        "duration": { "type": "string", "note": "Milliseconds, e.g. \"300ms\".", "css": "transition-duration" },
+        "delay": { "type": "string", "note": "Milliseconds.", "css": "transition-delay" },
+        "speedCurve": { "type": "string", "note": "Easing keyword, e.g. \"ease\", \"ease-in-out\".", "css": "transition-timing-function" }
+      },
+      "example": {
+        "module": { "decoration": { "transition": { "desktop": { "value": { "duration": "300ms", "delay": "0ms", "speedCurve": "ease-in-out" } } } } }
+      },
+      "source": [
+        "server/Packages/Module/Options/Transition/TransitionPresetAttrsMap.php",
+        "server/Packages/StyleLibrary/Declarations/Transition/Transition.php"
+      ]
+    },
+
+    "disabledOn": {
+      "canonicalPath": "module.decoration.disabledOn",
+      "valueWrapper": "module.decoration.disabledOn.<breakpoint>.<state>",
+      "supports": { "responsive": true, "hover": false, "sticky": false },
+      "valueType": "scalar-per-breakpoint",
+      "scalarType": "onOff",
+      "note": "The value at each breakpoint is a bare \"on\"/\"off\" string (no subName). \"on\" hides the module on that breakpoint. Set per breakpoint to control per-device visibility.",
+      "cssMapping": ["\"on\" -> display:none !important (or opacity:0.5 when disabledModuleVisibility=transparent)"],
+      "presetTargets": ["style", "html"],
+      "example": {
+        "module": { "decoration": { "disabledOn": {
+          "desktop": { "value": "off" }, "tablet": { "value": "off" }, "phone": { "value": "on" }
+        } } }
+      },
+      "source": [
+        "server/Packages/Module/Options/DisabledOn/DisabledOnPresetAttrsMap.php",
+        "server/Packages/StyleLibrary/Declarations/DisabledOn/DisabledOn.php"
+      ]
+    },
+
+    "attributes": {
+      "canonicalPath": "module.decoration.attributes",
+      "valueWrapper": "module.decoration.attributes.<breakpoint>.<state>",
+      "supports": { "responsive": false, "hover": false, "sticky": false },
+      "valueType": "object",
+      "note": "Custom HTML attributes added to the rendered element(s). Not CSS.",
+      "fields": {
+        "attributes": {
+          "type": "array<object>",
+          "itemShape": {
+            "name": "string (attribute name, e.g. \"data-foo\", \"aria-label\", \"class\", \"style\")",
+            "value": "string (attribute value)",
+            "targetElement": "string (element to receive it; empty/absent = main module container)"
+          },
+          "note": "For `class` values are deduplicated; for `style` values are concatenated with `;`; other names override."
+        }
+      },
+      "presetTargets": ["html"],
+      "example": {
+        "module": { "decoration": { "attributes": { "desktop": { "value": {
+          "attributes": [ { "name": "data-track", "value": "hero", "targetElement": "main" }, { "name": "aria-label", "value": "Hero section" } ]
+        } } } } }
+      },
+      "source": [
+        "server/Packages/Module/Options/Attributes/AttributesPresetAttrsMap.php",
+        "server/Packages/Module/Options/Attributes/AttributeUtils.php"
+      ]
+    }
+  },
+  "relatedGroups": {
+    "note": "These decoration groups exist on modules but are not shared design value shapes in the same sense; documented here only for path completeness.",
+    "conditions": "module.decoration.conditions - display conditions (logic rules). Shape is a rule set, out of scope here.",
+    "interactions": "module.decoration.interactions - trigger/action interactions. Out of scope here.",
+    "sticky": "See groups.sticky.",
+    "transition": "See groups.transition."
+  },
+  "caveats": [
+    "Not every module exposes every group or every field; consult schema/modules/<slug>.json for the groups/fields a specific module actually renders.",
+    "Fields flagged `uncertain` had enum/shape details that could not be fully confirmed from server source alone; verify against a real exported module.json before relying on exact string values.",
+    "Enum value strings (e.g. background image size/repeat, layout display, font style toggles) come from the visual builder field components (TypeScript) which were not exhaustively read; treat listed enums as representative unless marked uncertain.",
+    "`hover`/`sticky` support per group is inferred; a group only accepts the `sticky` state when module.decoration.sticky is enabled."
+  ]
+}

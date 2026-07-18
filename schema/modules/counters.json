@@ -1,0 +1,637 @@
+{
+  "schemaVersion": 1,
+  "source": "counters/module.json",
+  "name": "divi/counters",
+  "slug": "counters",
+  "title": "Bar Counters",
+  "titles": "Bar Counters",
+  "category": "module",
+  "d4Shortcode": "et_pb_counters",
+  "childrenName": [
+    "divi/counter"
+  ],
+  "elements": [
+    "module",
+    "barCounter",
+    "title",
+    "barProgress",
+    "children"
+  ],
+  "groups": [
+    {
+      "path": "module.advanced.elements",
+      "element": "module",
+      "area": "advanced",
+      "group": "elements",
+      "groupType": "group-item"
+    },
+    {
+      "path": "module.advanced.html",
+      "element": "module",
+      "area": "advanced",
+      "group": "html"
+    },
+    {
+      "path": "module.advanced.link",
+      "element": "module",
+      "area": "advanced",
+      "group": "link"
+    },
+    {
+      "path": "module.advanced.loop",
+      "element": "module",
+      "area": "advanced",
+      "group": "loop"
+    },
+    {
+      "path": "module.advanced.text",
+      "element": "module",
+      "area": "advanced",
+      "group": "text"
+    },
+    {
+      "path": "module.decoration.animation",
+      "element": "module",
+      "area": "decoration",
+      "group": "animation"
+    },
+    {
+      "path": "module.decoration.attributes",
+      "element": "module",
+      "area": "decoration",
+      "group": "attributes"
+    },
+    {
+      "path": "module.decoration.conditions",
+      "element": "module",
+      "area": "decoration",
+      "group": "conditions"
+    },
+    {
+      "path": "module.decoration.disabledOn",
+      "element": "module",
+      "area": "decoration",
+      "group": "disabledOn"
+    },
+    {
+      "path": "module.decoration.filters",
+      "element": "module",
+      "area": "decoration",
+      "group": "filters"
+    },
+    {
+      "path": "module.decoration.interactions",
+      "element": "module",
+      "area": "decoration",
+      "group": "interactions"
+    },
+    {
+      "path": "module.decoration.layout",
+      "element": "module",
+      "area": "decoration",
+      "group": "layout",
+      "groupType": "group-item"
+    },
+    {
+      "path": "module.decoration.overflow",
+      "element": "module",
+      "area": "decoration",
+      "group": "overflow"
+    },
+    {
+      "path": "module.decoration.order",
+      "element": "module",
+      "area": "decoration",
+      "group": "order"
+    },
+    {
+      "path": "module.decoration.position",
+      "element": "module",
+      "area": "decoration",
+      "group": "position"
+    },
+    {
+      "path": "module.decoration.scroll",
+      "element": "module",
+      "area": "decoration",
+      "group": "scroll",
+      "groupType": "group-item"
+    },
+    {
+      "path": "module.decoration.sizing",
+      "element": "module",
+      "area": "decoration",
+      "group": "sizing"
+    },
+    {
+      "path": "module.decoration.spacing",
+      "element": "module",
+      "area": "decoration",
+      "group": "spacing"
+    },
+    {
+      "path": "module.decoration.sticky",
+      "element": "module",
+      "area": "decoration",
+      "group": "sticky"
+    },
+    {
+      "path": "module.decoration.transform",
+      "element": "module",
+      "area": "decoration",
+      "group": "transform"
+    },
+    {
+      "path": "module.decoration.transition",
+      "element": "module",
+      "area": "decoration",
+      "group": "transition"
+    },
+    {
+      "path": "module.decoration.zIndex",
+      "element": "module",
+      "area": "decoration",
+      "group": "zIndex"
+    },
+    {
+      "path": "module.meta.meta",
+      "element": "module",
+      "area": "meta",
+      "group": "meta"
+    },
+    {
+      "path": "barCounter.decoration.background",
+      "element": "barCounter",
+      "area": "decoration",
+      "group": "background"
+    },
+    {
+      "path": "barCounter.decoration.border",
+      "element": "barCounter",
+      "area": "decoration",
+      "group": "border"
+    },
+    {
+      "path": "barCounter.decoration.boxShadow",
+      "element": "barCounter",
+      "area": "decoration",
+      "group": "boxShadow"
+    },
+    {
+      "path": "title.decoration.font",
+      "element": "title",
+      "area": "decoration",
+      "group": "font"
+    },
+    {
+      "path": "barProgress.advanced.usePercentages",
+      "element": "barProgress",
+      "area": "advanced",
+      "group": "usePercentages",
+      "groupType": "group-item"
+    },
+    {
+      "path": "barProgress.decoration.font",
+      "element": "barProgress",
+      "area": "decoration",
+      "group": "font"
+    },
+    {
+      "path": "children.decoration.background",
+      "element": "children",
+      "area": "decoration",
+      "group": "background",
+      "groupType": "group",
+      "component": "divi/composite"
+    }
+  ],
+  "fields": [
+    {
+      "path": "barProgress.advanced.usePercentages",
+      "attrName": "barProgress.advanced.usePercentages",
+      "traversalPath": "barProgress.settings.advanced.usePercentages.item",
+      "label": "Show Percentage",
+      "description": "Turning off percentages will remove the percentage text from within the filled portion of the bar.",
+      "category": "configuration",
+      "groupSlug": "contentElements",
+      "component": "divi/toggle",
+      "componentType": "field",
+      "options": [
+        "off",
+        "on"
+      ],
+      "features": {
+        "sticky": false,
+        "preset": [
+          "html"
+        ]
+      },
+      "render": true,
+      "priority": 10
+    },
+    {
+      "path": "children.barProgress.decoration.background.color",
+      "attrName": "children.barProgress.decoration.background",
+      "subName": "color",
+      "traversalPath": "children.settings.decoration.background.component.props.fields.color",
+      "label": "Bar Background Color",
+      "description": "This will change the fill color for the bar.",
+      "component": "divi/color-picker",
+      "componentType": "field",
+      "render": true,
+      "priority": 10
+    }
+  ],
+  "attributeDefinitions": {
+    "module": {
+      "type": "object",
+      "selector": "{{selector}}",
+      "settings": {
+        "meta": {
+          "meta": {}
+        },
+        "advanced": {
+          "elements": {
+            "groupType": "group-item",
+            "item": {
+              "groupSlug": "contentElements",
+              "priority": 5,
+              "render": true,
+              "component": {
+                "type": "group",
+                "name": "divi/elements",
+                "props": {
+                  "grouped": false
+                }
+              }
+            }
+          },
+          "html": {},
+          "link": {},
+          "loop": {},
+          "text": {}
+        },
+        "decoration": {
+          "animation": {},
+          "attributes": {},
+          "conditions": {},
+          "disabledOn": {},
+          "filters": {},
+          "interactions": {},
+          "layout": {
+            "groupType": "group-item",
+            "item": {
+              "groupSlug": "designLayout",
+              "priority": 10,
+              "render": true,
+              "component": {
+                "type": "group",
+                "name": "divi/layout",
+                "props": {
+                  "grouped": false,
+                  "defaultGroupAttr": {
+                    "desktop": {
+                      "value": {
+                        "flexDirection": "column",
+                        "columnGap": "30px",
+                        "rowGap": "10px"
+                      }
+                    }
+                  }
+                }
+              }
+            }
+          },
+          "overflow": {},
+          "order": {},
+          "position": {},
+          "scroll": {
+            "groupType": "group-item",
+            "item": {
+              "priority": 20,
+              "render": true,
+              "groupSlug": "advancedScrollModule",
+              "component": {
+                "name": "divi/scroll",
+                "type": "group",
+                "props": {
+                  "grouped": false,
+                  "fields": {
+                    "gridMotion": {
+                      "render": true
+                    }
+                  }
+                }
+              }
+            }
+          },
+          "sizing": {},
+          "spacing": {},
+          "sticky": {},
+          "transform": {},
+          "transition": {},
+          "zIndex": {}
+        }
+      },
+      "styleProps": {
+        "spacing": {
+          "selector": "{{selector}}.et_pb_counters",
+          "propertySelectors": {
+            "desktop": {
+              "value": {
+                "padding": "{{selector}} .et_pb_counter_amount"
+              }
+            }
+          },
+          "important": {
+            "desktop": {
+              "value": {
+                "margin": true
+              }
+            }
+          }
+        },
+        "sizing": {
+          "propertySelectors": {
+            "desktop": {
+              "value": {
+                "margin-left": "{{selector}}.et_pb_module",
+                "margin-right": "{{selector}}.et_pb_module"
+              }
+            }
+          },
+          "important": {
+            "desktop": {
+              "value": {
+                "margin-left": true,
+                "margin-right": true
+              }
+            }
+          }
+        }
+      }
+    },
+    "barCounter": {
+      "type": "object",
+      "selector": "{{selector}} .et_pb_counter_container",
+      "settings": {
+        "decoration": {
+          "background": {},
+          "border": {},
+          "boxShadow": {}
+        }
+      },
+      "styleProps": {
+        "background": {
+          "selector": "{{selector}}.et_pb_counters .et_pb_counter_container"
+        },
+        "border": {
+          "selector": "{{selector}} .et_pb_counter_container",
+          "propertySelectors": {
+            "desktop": {
+              "value": {
+                "border-radius": "{{selector}} .et_pb_counter_container, {{selector}} .et_pb_counter_amount"
+              }
+            }
+          }
+        }
+      },
+      "styleComponentsProps": {
+        "background": false
+      }
+    },
+    "title": {
+      "type": "object",
+      "selector": "{{selector}}.et_pb_counters .et_pb_counter_title",
+      "settings": {
+        "decoration": {
+          "font": {
+            "component": {
+              "props": {
+                "fieldLabel": "Title",
+                "groupLabel": "Title Text",
+                "dynamicSubgroupHost": true,
+                "fields": {
+                  "headingLevel": {
+                    "render": false
+                  }
+                }
+              }
+            }
+          }
+        }
+      },
+      "attributes": {
+        "class": "et_pb_module_header"
+      },
+      "styleProps": {
+        "font": {
+          "important": {
+            "font": {
+              "desktop": {
+                "value": {
+                  "color": true
+                }
+              }
+            }
+          }
+        }
+      },
+      "inlineEditor": "plainText",
+      "tagName": "span",
+      "childrenSanitizer": "et_core_esc_previously"
+    },
+    "barProgress": {
+      "type": "object",
+      "selector": "{{selector}}.et_pb_counters .et_pb_counter_amount_number",
+      "settings": {
+        "decoration": {
+          "font": {
+            "component": {
+              "props": {
+                "fieldLabel": "Percentage",
+                "groupLabel": "Percentage Text",
+                "dynamicSubgroupHost": true
+              }
+            }
+          }
+        },
+        "advanced": {
+          "usePercentages": {
+            "groupType": "group-item",
+            "item": {
+              "groupSlug": "contentElements",
+              "attrName": "barProgress.advanced.usePercentages",
+              "category": "configuration",
+              "priority": 10,
+              "render": true,
+              "label": "Show Percentage",
+              "description": "Turning off percentages will remove the percentage text from within the filled portion of the bar.",
+              "features": {
+                "sticky": false,
+                "preset": [
+                  "html"
+                ]
+              },
+              "component": {
+                "type": "field",
+                "name": "divi/toggle",
+                "props": {
+                  "options": {
+                    "off": "Off",
+                    "on": "On"
+                  }
+                }
+              }
+            }
+          }
+        }
+      },
+      "styleProps": {
+        "font": {
+          "important": {
+            "font": {
+              "desktop": {
+                "value": {
+                  "color": true
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "children": {
+      "type": "object",
+      "settings": {
+        "decoration": {
+          "background": {
+            "panel": "design",
+            "priority": 5,
+            "groupName": "background",
+            "groupType": "group",
+            "component": {
+              "name": "divi/composite",
+              "props": {
+                "groupLabel": "Bar",
+                "clipboardCategory": "style",
+                "fields": {
+                  "color": {
+                    "attrName": "children.barProgress.decoration.background",
+                    "subName": "color",
+                    "label": "Bar Background Color",
+                    "description": "This will change the fill color for the bar.",
+                    "groupName": "divi/background",
+                    "priority": 10,
+                    "render": true,
+                    "component": {
+                      "type": "field",
+                      "name": "divi/color-picker",
+                      "props": {}
+                    }
+                  }
+                }
+              }
+            }
+          }
+        }
+      }
+    }
+  },
+  "defaults": {
+    "render": {
+      "_comment": "!!! THIS IS AN AUTOMATICALLY GENERATED FILE - DO NOT EDIT !!!",
+      "module": {
+        "meta": {
+          "adminLabel": {
+            "desktop": {
+              "value": "Bar Counters"
+            }
+          }
+        },
+        "advanced": {
+          "html": {
+            "desktop": {
+              "value": {
+                "elementType": "ul"
+              }
+            }
+          },
+          "text": {
+            "text": {
+              "desktop": {
+                "value": {
+                  "color": "light"
+                }
+              }
+            }
+          }
+        }
+      },
+      "barProgress": {
+        "advanced": {
+          "usePercentages": {
+            "desktop": {
+              "value": "on"
+            }
+          }
+        }
+      },
+      "children": {
+        "barProgress": {
+          "decoration": {
+            "background": {
+              "desktop": {
+                "value": {
+                  "color": "$variable({\"type\":\"color\",\"value\":{\"name\":\"gcid-primary-color\",\"settings\":{}}})$"
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "printedStyle": {
+      "_comment": "!!! THIS IS AN AUTOMATICALLY GENERATED FILE - DO NOT EDIT !!!",
+      "module": {
+        "decoration": {
+          "layout": {
+            "desktop": {
+              "value": {
+                "flexDirection": "column"
+              }
+            }
+          }
+        }
+      },
+      "title": {
+        "decoration": {
+          "font": {
+            "font": {
+              "desktop": {
+                "value": {
+                  "size": "12px",
+                  "lineHeight": "1.7em"
+                }
+              }
+            }
+          }
+        }
+      },
+      "barProgress": {
+        "decoration": {
+          "font": {
+            "font": {
+              "desktop": {
+                "value": {
+                  "size": "12px",
+                  "lineHeight": "1.7em"
+                }
+              }
+            }
+          }
+        }
+      }
+    }
+  }
+}

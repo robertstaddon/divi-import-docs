@@ -1,0 +1,570 @@
+{
+  "schemaVersion": 1,
+  "source": "number-counter/module.json",
+  "name": "divi/number-counter",
+  "slug": "number-counter",
+  "title": "Number Counter",
+  "titles": "Number Counters",
+  "category": "module",
+  "d4Shortcode": "et_pb_number_counter",
+  "childrenName": [],
+  "moduleClassName": "et_pb_number_counter",
+  "elements": [
+    "module",
+    "title",
+    "number"
+  ],
+  "groups": [
+    {
+      "path": "module.advanced.elements",
+      "element": "module",
+      "area": "advanced",
+      "group": "elements",
+      "groupType": "group-item"
+    },
+    {
+      "path": "module.advanced.html",
+      "element": "module",
+      "area": "advanced",
+      "group": "html"
+    },
+    {
+      "path": "module.advanced.link",
+      "element": "module",
+      "area": "advanced",
+      "group": "link"
+    },
+    {
+      "path": "module.advanced.loop",
+      "element": "module",
+      "area": "advanced",
+      "group": "loop"
+    },
+    {
+      "path": "module.advanced.text",
+      "element": "module",
+      "area": "advanced",
+      "group": "text"
+    },
+    {
+      "path": "module.decoration.layout",
+      "element": "module",
+      "area": "decoration",
+      "group": "layout"
+    },
+    {
+      "path": "module.decoration.animation",
+      "element": "module",
+      "area": "decoration",
+      "group": "animation"
+    },
+    {
+      "path": "module.decoration.attributes",
+      "element": "module",
+      "area": "decoration",
+      "group": "attributes"
+    },
+    {
+      "path": "module.decoration.background",
+      "element": "module",
+      "area": "decoration",
+      "group": "background"
+    },
+    {
+      "path": "module.decoration.border",
+      "element": "module",
+      "area": "decoration",
+      "group": "border"
+    },
+    {
+      "path": "module.decoration.boxShadow",
+      "element": "module",
+      "area": "decoration",
+      "group": "boxShadow"
+    },
+    {
+      "path": "module.decoration.conditions",
+      "element": "module",
+      "area": "decoration",
+      "group": "conditions"
+    },
+    {
+      "path": "module.decoration.disabledOn",
+      "element": "module",
+      "area": "decoration",
+      "group": "disabledOn"
+    },
+    {
+      "path": "module.decoration.filters",
+      "element": "module",
+      "area": "decoration",
+      "group": "filters"
+    },
+    {
+      "path": "module.decoration.interactions",
+      "element": "module",
+      "area": "decoration",
+      "group": "interactions"
+    },
+    {
+      "path": "module.decoration.overflow",
+      "element": "module",
+      "area": "decoration",
+      "group": "overflow"
+    },
+    {
+      "path": "module.decoration.order",
+      "element": "module",
+      "area": "decoration",
+      "group": "order"
+    },
+    {
+      "path": "module.decoration.position",
+      "element": "module",
+      "area": "decoration",
+      "group": "position"
+    },
+    {
+      "path": "module.decoration.scroll",
+      "element": "module",
+      "area": "decoration",
+      "group": "scroll"
+    },
+    {
+      "path": "module.decoration.sizing",
+      "element": "module",
+      "area": "decoration",
+      "group": "sizing"
+    },
+    {
+      "path": "module.decoration.spacing",
+      "element": "module",
+      "area": "decoration",
+      "group": "spacing"
+    },
+    {
+      "path": "module.decoration.sticky",
+      "element": "module",
+      "area": "decoration",
+      "group": "sticky"
+    },
+    {
+      "path": "module.decoration.transform",
+      "element": "module",
+      "area": "decoration",
+      "group": "transform"
+    },
+    {
+      "path": "module.decoration.transition",
+      "element": "module",
+      "area": "decoration",
+      "group": "transition"
+    },
+    {
+      "path": "module.decoration.zIndex",
+      "element": "module",
+      "area": "decoration",
+      "group": "zIndex"
+    },
+    {
+      "path": "module.meta.meta",
+      "element": "module",
+      "area": "meta",
+      "group": "meta"
+    },
+    {
+      "path": "title.innerContent.groupType",
+      "element": "title",
+      "area": "innerContent",
+      "group": "groupType"
+    },
+    {
+      "path": "title.innerContent.item",
+      "element": "title",
+      "area": "innerContent",
+      "group": "item",
+      "component": "divi/text"
+    },
+    {
+      "path": "title.decoration.font",
+      "element": "title",
+      "area": "decoration",
+      "group": "font"
+    },
+    {
+      "path": "number.innerContent.groupType",
+      "element": "number",
+      "area": "innerContent",
+      "group": "groupType"
+    },
+    {
+      "path": "number.innerContent.item",
+      "element": "number",
+      "area": "innerContent",
+      "group": "item",
+      "component": "divi/text"
+    },
+    {
+      "path": "number.advanced.enablePercentSign",
+      "element": "number",
+      "area": "advanced",
+      "group": "enablePercentSign",
+      "groupType": "group-item"
+    },
+    {
+      "path": "number.decoration.font",
+      "element": "number",
+      "area": "decoration",
+      "group": "font"
+    }
+  ],
+  "fields": [],
+  "attributeDefinitions": {
+    "module": {
+      "type": "object",
+      "selector": "{{selector}}",
+      "styleProps": {
+        "spacing": {
+          "important": {
+            "desktop": {
+              "value": {
+                "margin": true
+              }
+            }
+          }
+        }
+      },
+      "settings": {
+        "meta": {
+          "meta": {}
+        },
+        "advanced": {
+          "elements": {
+            "groupType": "group-item",
+            "item": {
+              "groupSlug": "contentElements",
+              "priority": 5,
+              "render": true,
+              "component": {
+                "type": "group",
+                "name": "divi/elements",
+                "props": {
+                  "grouped": false
+                }
+              }
+            }
+          },
+          "html": {},
+          "link": {},
+          "loop": {},
+          "text": {}
+        },
+        "decoration": {
+          "layout": {},
+          "animation": {},
+          "attributes": {},
+          "background": {},
+          "border": {},
+          "boxShadow": {},
+          "conditions": {},
+          "disabledOn": {},
+          "filters": {},
+          "interactions": {},
+          "overflow": {},
+          "order": {},
+          "position": {},
+          "scroll": {},
+          "sizing": {},
+          "spacing": {},
+          "sticky": {},
+          "transform": {},
+          "transition": {},
+          "zIndex": {}
+        }
+      }
+    },
+    "title": {
+      "type": "object",
+      "selector": "{{selector}}.et_pb_number_counter h3, {{selector}}.et_pb_number_counter h1.title, {{selector}}.et_pb_number_counter h2.title, {{selector}}.et_pb_number_counter h4.title, {{selector}}.et_pb_number_counter h5.title, {{selector}}.et_pb_number_counter h6.title",
+      "supportsCustomAttributes": true,
+      "attributes": {
+        "class": "title"
+      },
+      "tagName": "h3",
+      "inlineEditor": "plainText",
+      "allowHtml": true,
+      "elementType": "heading",
+      "childrenSanitizer": "et_core_esc_previously",
+      "styleProps": {
+        "font": {
+          "important": {
+            "font": {
+              "desktop": {
+                "value": {
+                  "color": true
+                }
+              }
+            }
+          }
+        }
+      },
+      "settings": {
+        "innerContent": {
+          "groupType": "group-item",
+          "item": {
+            "groupSlug": "contentText",
+            "priority": 5,
+            "render": true,
+            "label": "Title",
+            "description": "Input a title for the counter.",
+            "category": "basic_option",
+            "features": {
+              "dynamicContent": {
+                "type": "text"
+              },
+              "preset": "content"
+            },
+            "component": {
+              "name": "divi/text",
+              "type": "field"
+            }
+          }
+        },
+        "decoration": {
+          "font": {
+            "priority": 10,
+            "component": {
+              "props": {
+                "groupLabel": "Title Text",
+                "fieldLabel": "Title",
+                "dynamicSubgroupHost": true,
+                "dynamicSubgroupHostLayoutStyle": "moduleLayout",
+                "fields": {
+                  "headingLevel": {
+                    "render": true
+                  }
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "number": {
+      "type": "object",
+      "selector": "{{selector}}.et_pb_number_counter .percent p",
+      "supportsCustomAttributes": true,
+      "settings": {
+        "advanced": {
+          "enablePercentSign": {
+            "groupType": "group-item",
+            "item": {
+              "groupSlug": "contentElements",
+              "priority": 15,
+              "render": true,
+              "label": "Percent Sign",
+              "description": "Here you can choose whether the percent sign should be added after the number set above.",
+              "category": "configuration",
+              "defaultAttr": {
+                "desktop": {
+                  "value": "on"
+                }
+              },
+              "features": {
+                "sticky": false,
+                "preset": [
+                  "html"
+                ]
+              },
+              "component": {
+                "type": "field",
+                "name": "divi/toggle",
+                "props": {
+                  "options": {
+                    "off": "Off",
+                    "on": "On"
+                  }
+                }
+              }
+            }
+          }
+        },
+        "innerContent": {
+          "groupType": "group-item",
+          "item": {
+            "groupSlug": "contentText",
+            "priority": 10,
+            "render": true,
+            "label": "Number",
+            "description": "Define a number for the counter. (Don't include the percentage sign, use the option below.)",
+            "category": "basic_option",
+            "defaultAttr": {
+              "desktop": {
+                "value": "0"
+              }
+            },
+            "features": {
+              "preset": "content",
+              "sticky": false
+            },
+            "component": {
+              "name": "divi/text",
+              "type": "field"
+            }
+          }
+        },
+        "decoration": {
+          "font": {
+            "priority": 20,
+            "component": {
+              "props": {
+                "groupLabel": "Number Text",
+                "fieldLabel": "Number",
+                "dynamicSubgroupHost": true,
+                "dynamicSubgroupHostLayoutStyle": "moduleLayout",
+                "fields": {
+                  "headingLevel": {
+                    "render": false
+                  }
+                }
+              }
+            }
+          }
+        }
+      }
+    }
+  },
+  "defaults": {
+    "render": {
+      "_comment": "!!! THIS IS AN AUTOMATICALLY GENERATED FILE - DO NOT EDIT !!!",
+      "module": {
+        "meta": {
+          "adminLabel": {
+            "desktop": {
+              "value": "Number Counter"
+            }
+          }
+        },
+        "advanced": {
+          "text": {
+            "text": {
+              "desktop": {
+                "value": {
+                  "color": "light",
+                  "orientation": "center"
+                }
+              }
+            }
+          }
+        }
+      },
+      "title": {
+        "decoration": {
+          "font": {
+            "font": {
+              "desktop": {
+                "value": {
+                  "headingLevel": "h3"
+                }
+              }
+            }
+          }
+        }
+      },
+      "number": {
+        "innerContent": {
+          "desktop": {
+            "value": "0"
+          }
+        },
+        "advanced": {
+          "enablePercentSign": {
+            "desktop": {
+              "value": "on"
+            }
+          }
+        },
+        "decoration": {
+          "font": {
+            "font": {
+              "desktop": {
+                "value": {
+                  "color": "$variable({\"type\":\"color\",\"value\":{\"name\":\"gcid-primary-color\",\"settings\":{}}})$"
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "printedStyle": {
+      "_comment": "!!! THIS IS AN AUTOMATICALLY GENERATED FILE - DO NOT EDIT !!!",
+      "module": {
+        "advanced": {
+          "text": {
+            "text": {
+              "desktop": {
+                "value": {
+                  "orientation": "center",
+                  "color": "light"
+                }
+              }
+            }
+          }
+        },
+        "decoration": {
+          "layout": {
+            "desktop": {
+              "value": {
+                "flexDirection": "column",
+                "rowGap": "20px"
+              }
+            }
+          },
+          "position": {
+            "desktop": {
+              "value": {
+                "mode": "relative",
+                "origin": {
+                  "relative": "top left"
+                }
+              }
+            }
+          }
+        }
+      },
+      "title": {
+        "decoration": {
+          "font": {
+            "font": {
+              "desktop": {
+                "value": {
+                  "size": "16px",
+                  "lineHeight": "1em"
+                }
+              }
+            }
+          }
+        }
+      },
+      "number": {
+        "decoration": {
+          "font": {
+            "font": {
+              "desktop": {
+                "value": {
+                  "letterSpacing": "0px",
+                  "lineStyle": "solid",
+                  "weight": "400",
+                  "color": "$variable({\"type\":\"color\",\"value\":{\"name\":\"gcid-primary-color\",\"settings\":{}}})$",
+                  "size": "72px",
+                  "lineHeight": "72px"
+                }
+              }
+            }
+          }
+        }
+      }
+    }
+  }
+}

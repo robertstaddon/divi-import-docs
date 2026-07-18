@@ -1,0 +1,841 @@
+{
+  "schemaVersion": 1,
+  "source": "section/module.json",
+  "name": "divi/section",
+  "slug": "section",
+  "title": "Section",
+  "titles": "Sections",
+  "category": "structure",
+  "d4Shortcode": "et_pb_section",
+  "childrenName": [
+    "divi/row"
+  ],
+  "elements": [
+    "module",
+    "column1",
+    "column2",
+    "column3",
+    "innerSizing"
+  ],
+  "groups": [
+    {
+      "path": "module.advanced.elements",
+      "element": "module",
+      "area": "advanced",
+      "group": "elements",
+      "groupType": "group-item"
+    },
+    {
+      "path": "module.advanced.html",
+      "element": "module",
+      "area": "advanced",
+      "group": "html"
+    },
+    {
+      "path": "module.advanced.loop",
+      "element": "module",
+      "area": "advanced",
+      "group": "loop"
+    },
+    {
+      "path": "module.advanced.link",
+      "element": "module",
+      "area": "advanced",
+      "group": "link"
+    },
+    {
+      "path": "module.advanced.innerShadow",
+      "element": "module",
+      "area": "advanced",
+      "group": "innerShadow",
+      "groupType": "group-item"
+    },
+    {
+      "path": "module.advanced.dividers",
+      "element": "module",
+      "area": "advanced",
+      "group": "dividers",
+      "groupType": "group",
+      "component": "divi/dividers"
+    },
+    {
+      "path": "module.advanced.gutter",
+      "element": "module",
+      "area": "advanced",
+      "group": "gutter",
+      "groupType": "group-item"
+    },
+    {
+      "path": "module.decoration.animation",
+      "element": "module",
+      "area": "decoration",
+      "group": "animation"
+    },
+    {
+      "path": "module.decoration.attributes",
+      "element": "module",
+      "area": "decoration",
+      "group": "attributes"
+    },
+    {
+      "path": "module.decoration.background",
+      "element": "module",
+      "area": "decoration",
+      "group": "background",
+      "groupType": "group-item"
+    },
+    {
+      "path": "module.decoration.border",
+      "element": "module",
+      "area": "decoration",
+      "group": "border"
+    },
+    {
+      "path": "module.decoration.boxShadow",
+      "element": "module",
+      "area": "decoration",
+      "group": "boxShadow"
+    },
+    {
+      "path": "module.decoration.conditions",
+      "element": "module",
+      "area": "decoration",
+      "group": "conditions"
+    },
+    {
+      "path": "module.decoration.disabledOn",
+      "element": "module",
+      "area": "decoration",
+      "group": "disabledOn"
+    },
+    {
+      "path": "module.decoration.filters",
+      "element": "module",
+      "area": "decoration",
+      "group": "filters"
+    },
+    {
+      "path": "module.decoration.interactions",
+      "element": "module",
+      "area": "decoration",
+      "group": "interactions"
+    },
+    {
+      "path": "module.decoration.layout",
+      "element": "module",
+      "area": "decoration",
+      "group": "layout",
+      "groupType": "group-item"
+    },
+    {
+      "path": "module.decoration.overflow",
+      "element": "module",
+      "area": "decoration",
+      "group": "overflow"
+    },
+    {
+      "path": "module.decoration.order",
+      "element": "module",
+      "area": "decoration",
+      "group": "order"
+    },
+    {
+      "path": "module.decoration.position",
+      "element": "module",
+      "area": "decoration",
+      "group": "position"
+    },
+    {
+      "path": "module.decoration.scroll",
+      "element": "module",
+      "area": "decoration",
+      "group": "scroll"
+    },
+    {
+      "path": "module.decoration.sizing",
+      "element": "module",
+      "area": "decoration",
+      "group": "sizing",
+      "groupType": "group-item"
+    },
+    {
+      "path": "module.decoration.spacing",
+      "element": "module",
+      "area": "decoration",
+      "group": "spacing",
+      "groupType": "group-item"
+    },
+    {
+      "path": "module.decoration.sticky",
+      "element": "module",
+      "area": "decoration",
+      "group": "sticky"
+    },
+    {
+      "path": "module.decoration.transform",
+      "element": "module",
+      "area": "decoration",
+      "group": "transform"
+    },
+    {
+      "path": "module.decoration.transition",
+      "element": "module",
+      "area": "decoration",
+      "group": "transition"
+    },
+    {
+      "path": "module.decoration.zIndex",
+      "element": "module",
+      "area": "decoration",
+      "group": "zIndex"
+    },
+    {
+      "path": "module.meta.meta",
+      "element": "module",
+      "area": "meta",
+      "group": "meta"
+    },
+    {
+      "path": "column1.decoration.background",
+      "element": "column1",
+      "area": "decoration",
+      "group": "background",
+      "groupType": "group-item"
+    },
+    {
+      "path": "column1.decoration.spacing",
+      "element": "column1",
+      "area": "decoration",
+      "group": "spacing",
+      "groupType": "group-item"
+    },
+    {
+      "path": "column2.decoration.background",
+      "element": "column2",
+      "area": "decoration",
+      "group": "background",
+      "groupType": "group-item"
+    },
+    {
+      "path": "column2.decoration.spacing",
+      "element": "column2",
+      "area": "decoration",
+      "group": "spacing",
+      "groupType": "group-item"
+    },
+    {
+      "path": "column3.decoration.background",
+      "element": "column3",
+      "area": "decoration",
+      "group": "background",
+      "groupType": "group-item"
+    },
+    {
+      "path": "column3.decoration.spacing",
+      "element": "column3",
+      "area": "decoration",
+      "group": "spacing",
+      "groupType": "group-item"
+    },
+    {
+      "path": "innerSizing.decoration.sizing",
+      "element": "innerSizing",
+      "area": "decoration",
+      "group": "sizing",
+      "groupType": "group-items"
+    }
+  ],
+  "fields": [
+    {
+      "path": "column1.decoration.background",
+      "attrName": "column1.decoration.background",
+      "traversalPath": "column1.settings.decoration.background.item",
+      "groupSlug": "contentBackground",
+      "component": "divi/background",
+      "componentType": "group",
+      "render": true,
+      "priority": 60
+    },
+    {
+      "path": "column1.decoration.spacing",
+      "attrName": "column1.decoration.spacing",
+      "traversalPath": "column1.settings.decoration.spacing.item",
+      "groupSlug": "designSpacing",
+      "component": "divi/spacing",
+      "componentType": "group",
+      "render": true,
+      "priority": 60
+    },
+    {
+      "path": "column2.decoration.background",
+      "attrName": "column2.decoration.background",
+      "traversalPath": "column2.settings.decoration.background.item",
+      "groupSlug": "contentBackground",
+      "component": "divi/background",
+      "componentType": "group",
+      "render": true,
+      "priority": 60
+    },
+    {
+      "path": "column2.decoration.spacing",
+      "attrName": "column2.decoration.spacing",
+      "traversalPath": "column2.settings.decoration.spacing.item",
+      "groupSlug": "designSpacing",
+      "component": "divi/spacing",
+      "componentType": "group",
+      "render": true,
+      "priority": 60
+    },
+    {
+      "path": "column3.decoration.background",
+      "attrName": "column3.decoration.background",
+      "traversalPath": "column3.settings.decoration.background.item",
+      "groupSlug": "contentBackground",
+      "component": "divi/background",
+      "componentType": "group",
+      "render": true,
+      "priority": 60
+    },
+    {
+      "path": "column3.decoration.spacing",
+      "attrName": "column3.decoration.spacing",
+      "traversalPath": "column3.settings.decoration.spacing.item",
+      "groupSlug": "designSpacing",
+      "component": "divi/spacing",
+      "componentType": "group",
+      "render": true,
+      "priority": 60
+    },
+    {
+      "path": "module.advanced.innerShadow",
+      "attrName": "module.advanced.innerShadow",
+      "traversalPath": "module.settings.advanced.innerShadow.item",
+      "label": "Show Inner Shadow",
+      "description": "Here you can select whether or not your section has an inner shadow. This can look great when you have colored backgrounds or background images.",
+      "category": "configuration",
+      "groupSlug": "designLayout",
+      "component": "divi/toggle",
+      "componentType": "field",
+      "features": {
+        "responsive": false,
+        "hover": false,
+        "sticky": false
+      },
+      "render": true,
+      "priority": 30
+    },
+    {
+      "path": "module.decoration.layout",
+      "attrName": "module.decoration.layout",
+      "traversalPath": "module.settings.decoration.layout.item",
+      "groupSlug": "designLayout",
+      "component": "divi/layout",
+      "componentType": "group",
+      "render": true,
+      "priority": 10
+    }
+  ],
+  "attributeDefinitions": {
+    "module": {
+      "type": "object",
+      "selector": "{{selector}}",
+      "settings": {
+        "meta": {
+          "meta": {}
+        },
+        "advanced": {
+          "elements": {
+            "groupType": "group-item",
+            "item": {
+              "groupSlug": "contentElements",
+              "priority": 5,
+              "render": true,
+              "component": {
+                "type": "group",
+                "name": "divi/elements",
+                "props": {
+                  "grouped": false
+                }
+              }
+            }
+          },
+          "html": {},
+          "loop": {},
+          "link": {
+            "item": {
+              "groupSlug": "contentLink",
+              "component": {
+                "props": {
+                  "fieldLabel": "Section"
+                }
+              }
+            }
+          },
+          "innerShadow": {
+            "groupType": "group-item",
+            "item": {
+              "groupSlug": "designLayout",
+              "attrName": "module.advanced.innerShadow",
+              "label": "Show Inner Shadow",
+              "description": "Here you can select whether or not your section has an inner shadow. This can look great when you have colored backgrounds or background images.",
+              "category": "configuration",
+              "render": true,
+              "priority": 30,
+              "features": {
+                "responsive": false,
+                "hover": false,
+                "sticky": false
+              },
+              "component": {
+                "type": "field",
+                "name": "divi/toggle"
+              }
+            }
+          },
+          "dividers": {
+            "panel": "design",
+            "priority": 20,
+            "groupName": "dividers",
+            "groupType": "group",
+            "component": {
+              "name": "divi/dividers"
+            }
+          },
+          "gutter": {
+            "groupType": "group-item",
+            "item": {
+              "groupSlug": "designSizing",
+              "priority": 10,
+              "render": true,
+              "component": {
+                "name": "divi/gutter",
+                "type": "group",
+                "props": {
+                  "grouped": false,
+                  "visible": false
+                }
+              }
+            }
+          }
+        },
+        "decoration": {
+          "animation": {},
+          "attributes": {},
+          "background": {
+            "groupType": "group-item",
+            "item": {
+              "groupSlug": "contentBackground",
+              "priority": 10,
+              "render": true,
+              "component": {
+                "type": "group",
+                "name": "divi/background",
+                "props": {
+                  "grouped": false
+                }
+              }
+            }
+          },
+          "border": {},
+          "boxShadow": {},
+          "conditions": {},
+          "disabledOn": {},
+          "filters": {},
+          "interactions": {},
+          "layout": {
+            "groupType": "group-item",
+            "item": {
+              "groupSlug": "designLayout",
+              "attrName": "module.decoration.layout",
+              "priority": 10,
+              "render": true,
+              "component": {
+                "type": "group",
+                "name": "divi/layout",
+                "props": {
+                  "grouped": false
+                }
+              }
+            }
+          },
+          "overflow": {},
+          "order": {},
+          "position": {},
+          "scroll": {},
+          "sizing": {
+            "groupType": "group-item",
+            "item": {
+              "groupSlug": "designSizing",
+              "priority": 20,
+              "render": true,
+              "component": {
+                "name": "divi/sizing",
+                "type": "group",
+                "props": {
+                  "grouped": false
+                }
+              }
+            }
+          },
+          "spacing": {
+            "groupType": "group-item",
+            "item": {
+              "groupSlug": "designSpacing",
+              "priority": 10,
+              "render": true,
+              "component": {
+                "type": "group",
+                "name": "divi/spacing",
+                "props": {
+                  "grouped": false
+                }
+              }
+            }
+          },
+          "sticky": {},
+          "transform": {},
+          "transition": {},
+          "zIndex": {}
+        }
+      },
+      "styleProps": {
+        "background": {
+          "propertySelectors": {
+            "desktop": {
+              "value": {
+                "background-color": "{{selector}}.et_pb_section"
+              }
+            }
+          },
+          "important": true
+        },
+        "spacing": {
+          "selector": "{{selector}}.et_pb_section"
+        },
+        "sizing": {
+          "important": {
+            "desktop": {
+              "value": {
+                "margin-left": true,
+                "margin-right": true
+              }
+            }
+          }
+        },
+        "zIndex": {
+          "important": true
+        }
+      }
+    },
+    "column1": {
+      "type": "object",
+      "settings": {
+        "advanced": {},
+        "decoration": {
+          "background": {
+            "groupType": "group-item",
+            "item": {
+              "groupSlug": "contentBackground",
+              "priority": 60,
+              "render": true,
+              "attrName": "column1.decoration.background",
+              "component": {
+                "type": "group",
+                "name": "divi/background",
+                "props": {
+                  "grouped": false,
+                  "fieldLabel": "Column 1"
+                }
+              }
+            }
+          },
+          "spacing": {
+            "groupType": "group-item",
+            "item": {
+              "groupSlug": "designSpacing",
+              "priority": 60,
+              "render": true,
+              "attrName": "column1.decoration.spacing",
+              "component": {
+                "type": "group",
+                "name": "divi/spacing",
+                "props": {
+                  "grouped": false,
+                  "fieldLabel": "Column 1",
+                  "fields": {
+                    "margin": {
+                      "render": false
+                    }
+                  }
+                }
+              }
+            }
+          }
+        }
+      },
+      "styleProps": {
+        "selector": "{{selector}} .et_pb_column:not(.et_pb_column_inner):nth-child(1)"
+      }
+    },
+    "column2": {
+      "type": "object",
+      "settings": {
+        "advanced": {},
+        "decoration": {
+          "background": {
+            "groupType": "group-item",
+            "item": {
+              "groupSlug": "contentBackground",
+              "priority": 60,
+              "render": true,
+              "attrName": "column2.decoration.background",
+              "component": {
+                "type": "group",
+                "name": "divi/background",
+                "props": {
+                  "grouped": false,
+                  "fieldLabel": "Column 2"
+                }
+              }
+            }
+          },
+          "spacing": {
+            "groupType": "group-item",
+            "item": {
+              "groupSlug": "designSpacing",
+              "priority": 60,
+              "render": true,
+              "attrName": "column2.decoration.spacing",
+              "component": {
+                "type": "group",
+                "name": "divi/spacing",
+                "props": {
+                  "grouped": false,
+                  "fieldLabel": "Column 2",
+                  "fields": {
+                    "margin": {
+                      "render": false
+                    }
+                  }
+                }
+              }
+            }
+          }
+        }
+      },
+      "styleProps": {
+        "selector": "{{selector}} .et_pb_column:not(.et_pb_column_inner):nth-child(2)"
+      }
+    },
+    "column3": {
+      "type": "object",
+      "settings": {
+        "advanced": {},
+        "decoration": {
+          "background": {
+            "groupType": "group-item",
+            "item": {
+              "groupSlug": "contentBackground",
+              "priority": 60,
+              "render": true,
+              "attrName": "column3.decoration.background",
+              "component": {
+                "type": "group",
+                "name": "divi/background",
+                "props": {
+                  "grouped": false,
+                  "fieldLabel": "Column 3"
+                }
+              }
+            }
+          },
+          "spacing": {
+            "groupType": "group-item",
+            "item": {
+              "groupSlug": "designSpacing",
+              "priority": 60,
+              "render": true,
+              "attrName": "column3.decoration.spacing",
+              "component": {
+                "type": "group",
+                "name": "divi/spacing",
+                "props": {
+                  "grouped": false,
+                  "fieldLabel": "Column 3",
+                  "fields": {
+                    "margin": {
+                      "render": false
+                    }
+                  }
+                }
+              }
+            }
+          }
+        }
+      },
+      "styleProps": {
+        "selector": "{{selector}} .et_pb_column:not(.et_pb_column_inner):nth-child(3)"
+      }
+    },
+    "innerSizing": {
+      "type": "object",
+      "settings": {
+        "decoration": {
+          "sizing": {
+            "groupType": "group-items",
+            "items": {
+              "width": {
+                "groupSlug": "designSizing",
+                "priority": 14,
+                "render": true,
+                "subName": "width",
+                "label": "Inner Width",
+                "description": "By default, elements will extend the full width of their parent element. If you would like to set a custom static width, you can do so using this option.",
+                "features": {
+                  "sticky": false,
+                  "dynamicContent": {
+                    "type": "number"
+                  }
+                },
+                "component": {
+                  "type": "field",
+                  "name": "divi/range",
+                  "props": {
+                    "cssProperty": "width",
+                    "defaultUnit": "%",
+                    "max": 100
+                  }
+                }
+              },
+              "maxWidth": {
+                "groupSlug": "designSizing",
+                "priority": 15,
+                "render": true,
+                "subName": "maxWidth",
+                "label": "Inner Max Width",
+                "description": "Setting a maximum width will prevent your element from ever surpassing the defined width value. Maximum width can be used in combination with the standard width setting. Maximum width supersedes the normal width value.",
+                "features": {
+                  "sticky": false,
+                  "dynamicContent": {
+                    "type": "number"
+                  }
+                },
+                "component": {
+                  "type": "field",
+                  "name": "divi/range",
+                  "props": {
+                    "cssProperty": "max-width",
+                    "defaultUnit": "px",
+                    "max": 1080
+                  }
+                }
+              },
+              "alignment": {
+                "groupSlug": "designSizing",
+                "priority": 16,
+                "render": true,
+                "subName": "alignment",
+                "label": "Row Alignment",
+                "description": "Align the module to the left, right or center.",
+                "features": {
+                  "hover": false,
+                  "sticky": false
+                },
+                "multipleChoices": false,
+                "component": {
+                  "name": "divi/button-options",
+                  "type": "field",
+                  "props": {
+                    "allowClickToUnset": false,
+                    "options": {
+                      "left": {
+                        "icon": "divi/align-left"
+                      },
+                      "center": {
+                        "icon": "divi/align-center"
+                      },
+                      "right": {
+                        "icon": "divi/align-right"
+                      }
+                    },
+                    "showLabel": false
+                  }
+                }
+              }
+            }
+          }
+        }
+      },
+      "styleProps": {
+        "selector": "{{selector}} > .et_pb_row, {{selector}}.et_section_specialty > .et_pb_row"
+      }
+    }
+  },
+  "defaults": {
+    "render": {
+      "_comment": "!!! THIS IS AN AUTOMATICALLY GENERATED FILE - DO NOT EDIT !!!",
+      "module": {
+        "advanced": {
+          "innerShadow": {
+            "desktop": {
+              "value": "off"
+            }
+          }
+        },
+        "meta": {
+          "adminLabel": {
+            "desktop": {
+              "value": "Section"
+            }
+          }
+        }
+      }
+    },
+    "printedStyle": {
+      "_comment": "!!! THIS IS AN AUTOMATICALLY GENERATED FILE - DO NOT EDIT !!!",
+      "module": {
+        "decoration": {
+          "layout": {
+            "desktop": {
+              "value": {
+                "flexDirection": "column",
+                "alignItems": "center"
+              }
+            }
+          },
+          "position": {
+            "desktop": {
+              "value": {
+                "mode": "relative",
+                "offset": {
+                  "horizontal": "0px",
+                  "vertical": "0px"
+                },
+                "origin": {
+                  "relative": "top left"
+                }
+              }
+            }
+          },
+          "zIndex": {
+            "desktop": {
+              "value": "auto"
+            }
+          }
+        }
+      },
+      "innerSizing": {
+        "decoration": {
+          "sizing": {
+            "desktop": {
+              "value": {
+                "width": "auto",
+                "maxWidth": "1080px"
+              }
+            }
+          }
+        }
+      }
+    }
+  }
+}

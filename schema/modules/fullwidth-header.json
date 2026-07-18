@@ -1,0 +1,1917 @@
+{
+  "schemaVersion": 1,
+  "source": "fullwidth-header/module.json",
+  "name": "divi/fullwidth-header",
+  "slug": "fullwidth-header",
+  "title": "Hero",
+  "titles": "Heroes",
+  "category": "fullwidth-module",
+  "d4Shortcode": "et_pb_fullwidth_header",
+  "childrenName": [],
+  "elements": [
+    "module",
+    "image",
+    "logo",
+    "title",
+    "subhead",
+    "content",
+    "buttonOne",
+    "buttonTwo",
+    "scrollDown",
+    "overlay"
+  ],
+  "groups": [
+    {
+      "path": "module.advanced.elements",
+      "element": "module",
+      "area": "advanced",
+      "group": "elements"
+    },
+    {
+      "path": "module.advanced.html",
+      "element": "module",
+      "area": "advanced",
+      "group": "html"
+    },
+    {
+      "path": "module.advanced.link",
+      "element": "module",
+      "area": "advanced",
+      "group": "link"
+    },
+    {
+      "path": "module.advanced.loop",
+      "element": "module",
+      "area": "advanced",
+      "group": "loop"
+    },
+    {
+      "path": "module.advanced.text",
+      "element": "module",
+      "area": "advanced",
+      "group": "text",
+      "groupType": "group-items"
+    },
+    {
+      "path": "module.advanced.headerFullscreen",
+      "element": "module",
+      "area": "advanced",
+      "group": "headerFullscreen",
+      "groupType": "group-item"
+    },
+    {
+      "path": "module.decoration.layout",
+      "element": "module",
+      "area": "decoration",
+      "group": "layout",
+      "groupType": "group-item"
+    },
+    {
+      "path": "module.decoration.animation",
+      "element": "module",
+      "area": "decoration",
+      "group": "animation"
+    },
+    {
+      "path": "module.decoration.attributes",
+      "element": "module",
+      "area": "decoration",
+      "group": "attributes"
+    },
+    {
+      "path": "module.decoration.border",
+      "element": "module",
+      "area": "decoration",
+      "group": "border"
+    },
+    {
+      "path": "module.decoration.background",
+      "element": "module",
+      "area": "decoration",
+      "group": "background"
+    },
+    {
+      "path": "module.decoration.boxShadow",
+      "element": "module",
+      "area": "decoration",
+      "group": "boxShadow"
+    },
+    {
+      "path": "module.decoration.conditions",
+      "element": "module",
+      "area": "decoration",
+      "group": "conditions"
+    },
+    {
+      "path": "module.decoration.disabledOn",
+      "element": "module",
+      "area": "decoration",
+      "group": "disabledOn"
+    },
+    {
+      "path": "module.decoration.filters",
+      "element": "module",
+      "area": "decoration",
+      "group": "filters"
+    },
+    {
+      "path": "module.decoration.interactions",
+      "element": "module",
+      "area": "decoration",
+      "group": "interactions"
+    },
+    {
+      "path": "module.decoration.overflow",
+      "element": "module",
+      "area": "decoration",
+      "group": "overflow"
+    },
+    {
+      "path": "module.decoration.order",
+      "element": "module",
+      "area": "decoration",
+      "group": "order"
+    },
+    {
+      "path": "module.decoration.position",
+      "element": "module",
+      "area": "decoration",
+      "group": "position"
+    },
+    {
+      "path": "module.decoration.scroll",
+      "element": "module",
+      "area": "decoration",
+      "group": "scroll"
+    },
+    {
+      "path": "module.decoration.sizing",
+      "element": "module",
+      "area": "decoration",
+      "group": "sizing",
+      "groupType": "group-items"
+    },
+    {
+      "path": "module.decoration.spacing",
+      "element": "module",
+      "area": "decoration",
+      "group": "spacing"
+    },
+    {
+      "path": "module.decoration.sticky",
+      "element": "module",
+      "area": "decoration",
+      "group": "sticky"
+    },
+    {
+      "path": "module.decoration.transform",
+      "element": "module",
+      "area": "decoration",
+      "group": "transform"
+    },
+    {
+      "path": "module.decoration.transition",
+      "element": "module",
+      "area": "decoration",
+      "group": "transition"
+    },
+    {
+      "path": "module.decoration.zIndex",
+      "element": "module",
+      "area": "decoration",
+      "group": "zIndex"
+    },
+    {
+      "path": "module.meta.meta",
+      "element": "module",
+      "area": "meta",
+      "group": "meta"
+    },
+    {
+      "path": "image.innerContent.groupType",
+      "element": "image",
+      "area": "innerContent",
+      "group": "groupType"
+    },
+    {
+      "path": "image.innerContent.items",
+      "element": "image",
+      "area": "innerContent",
+      "group": "items"
+    },
+    {
+      "path": "image.advanced.orientation",
+      "element": "image",
+      "area": "advanced",
+      "group": "orientation",
+      "groupType": "group-item"
+    },
+    {
+      "path": "logo.innerContent.groupType",
+      "element": "logo",
+      "area": "innerContent",
+      "group": "groupType"
+    },
+    {
+      "path": "logo.innerContent.items",
+      "element": "logo",
+      "area": "innerContent",
+      "group": "items"
+    },
+    {
+      "path": "title.innerContent.groupType",
+      "element": "title",
+      "area": "innerContent",
+      "group": "groupType"
+    },
+    {
+      "path": "title.innerContent.item",
+      "element": "title",
+      "area": "innerContent",
+      "group": "item",
+      "component": "divi/text"
+    },
+    {
+      "path": "title.decoration.font",
+      "element": "title",
+      "area": "decoration",
+      "group": "font",
+      "component": "divi/font"
+    },
+    {
+      "path": "subhead.innerContent.groupType",
+      "element": "subhead",
+      "area": "innerContent",
+      "group": "groupType"
+    },
+    {
+      "path": "subhead.innerContent.item",
+      "element": "subhead",
+      "area": "innerContent",
+      "group": "item",
+      "component": "divi/text"
+    },
+    {
+      "path": "subhead.decoration.font",
+      "element": "subhead",
+      "area": "decoration",
+      "group": "font",
+      "groupType": "group-item"
+    },
+    {
+      "path": "content.innerContent.groupType",
+      "element": "content",
+      "area": "innerContent",
+      "group": "groupType"
+    },
+    {
+      "path": "content.innerContent.item",
+      "element": "content",
+      "area": "innerContent",
+      "group": "item"
+    },
+    {
+      "path": "content.advanced.orientation",
+      "element": "content",
+      "area": "advanced",
+      "group": "orientation",
+      "groupType": "group-item"
+    },
+    {
+      "path": "content.advanced.maxWidth",
+      "element": "content",
+      "area": "advanced",
+      "group": "maxWidth",
+      "groupType": "group-item"
+    },
+    {
+      "path": "content.decoration.bodyFont",
+      "element": "content",
+      "area": "decoration",
+      "group": "bodyFont",
+      "component": "divi/font-body"
+    },
+    {
+      "path": "buttonOne.innerContent.groupType",
+      "element": "buttonOne",
+      "area": "innerContent",
+      "group": "groupType"
+    },
+    {
+      "path": "buttonOne.innerContent.items",
+      "element": "buttonOne",
+      "area": "innerContent",
+      "group": "items"
+    },
+    {
+      "path": "buttonOne.decoration.background",
+      "element": "buttonOne",
+      "area": "decoration",
+      "group": "background"
+    },
+    {
+      "path": "buttonOne.decoration.border",
+      "element": "buttonOne",
+      "area": "decoration",
+      "group": "border"
+    },
+    {
+      "path": "buttonOne.decoration.boxShadow",
+      "element": "buttonOne",
+      "area": "decoration",
+      "group": "boxShadow"
+    },
+    {
+      "path": "buttonOne.decoration.button",
+      "element": "buttonOne",
+      "area": "decoration",
+      "group": "button"
+    },
+    {
+      "path": "buttonOne.decoration.font",
+      "element": "buttonOne",
+      "area": "decoration",
+      "group": "font"
+    },
+    {
+      "path": "buttonOne.decoration.sizing",
+      "element": "buttonOne",
+      "area": "decoration",
+      "group": "sizing"
+    },
+    {
+      "path": "buttonOne.decoration.spacing",
+      "element": "buttonOne",
+      "area": "decoration",
+      "group": "spacing"
+    },
+    {
+      "path": "buttonTwo.innerContent.groupType",
+      "element": "buttonTwo",
+      "area": "innerContent",
+      "group": "groupType"
+    },
+    {
+      "path": "buttonTwo.innerContent.items",
+      "element": "buttonTwo",
+      "area": "innerContent",
+      "group": "items"
+    },
+    {
+      "path": "buttonTwo.decoration.background",
+      "element": "buttonTwo",
+      "area": "decoration",
+      "group": "background"
+    },
+    {
+      "path": "buttonTwo.decoration.border",
+      "element": "buttonTwo",
+      "area": "decoration",
+      "group": "border"
+    },
+    {
+      "path": "buttonTwo.decoration.boxShadow",
+      "element": "buttonTwo",
+      "area": "decoration",
+      "group": "boxShadow"
+    },
+    {
+      "path": "buttonTwo.decoration.button",
+      "element": "buttonTwo",
+      "area": "decoration",
+      "group": "button",
+      "groupType": "group"
+    },
+    {
+      "path": "buttonTwo.decoration.font",
+      "element": "buttonTwo",
+      "area": "decoration",
+      "group": "font"
+    },
+    {
+      "path": "buttonTwo.decoration.sizing",
+      "element": "buttonTwo",
+      "area": "decoration",
+      "group": "sizing"
+    },
+    {
+      "path": "buttonTwo.decoration.spacing",
+      "element": "buttonTwo",
+      "area": "decoration",
+      "group": "spacing"
+    },
+    {
+      "path": "scrollDown.decoration.icon",
+      "element": "scrollDown",
+      "area": "decoration",
+      "group": "icon",
+      "groupType": "group-items"
+    },
+    {
+      "path": "overlay.decoration.background",
+      "element": "overlay",
+      "area": "decoration",
+      "group": "background",
+      "groupType": "group-item"
+    }
+  ],
+  "fields": [
+    {
+      "path": "buttonOne.innerContent.linkUrl",
+      "attrName": "buttonOne.innerContent",
+      "subName": "linkUrl",
+      "traversalPath": "buttonOne.settings.innerContent.items.buttonOneLinkUrl",
+      "label": "Button #1 Link URL",
+      "description": "Enter the URL for the Button.",
+      "category": "basic_option",
+      "groupSlug": "contentLink",
+      "component": "divi/text",
+      "componentType": "field",
+      "features": {
+        "responsive": false,
+        "hover": false,
+        "sticky": false,
+        "dynamicContent": {
+          "type": "url"
+        },
+        "preset": "content"
+      },
+      "render": true,
+      "priority": 5
+    },
+    {
+      "path": "buttonOne.innerContent.text",
+      "attrName": "buttonOne.innerContent",
+      "subName": "text",
+      "traversalPath": "buttonOne.settings.innerContent.items.buttonOneText",
+      "label": "Button #1",
+      "description": "Enter the text for the Button.",
+      "category": "basic_option",
+      "groupSlug": "contentText",
+      "component": "divi/text",
+      "componentType": "field",
+      "features": {
+        "sticky": false,
+        "dynamicContent": {
+          "type": "text"
+        },
+        "preset": "content"
+      },
+      "render": true,
+      "priority": 40
+    },
+    {
+      "path": "buttonTwo.innerContent.linkUrl",
+      "attrName": "buttonTwo.innerContent",
+      "subName": "linkUrl",
+      "traversalPath": "buttonTwo.settings.innerContent.items.buttonTwoLinkUrl",
+      "label": "Button #2 Link URL",
+      "description": "Enter the URL for the Button.",
+      "category": "basic_option",
+      "groupSlug": "contentLink",
+      "component": "divi/text",
+      "componentType": "field",
+      "features": {
+        "responsive": false,
+        "hover": false,
+        "sticky": false,
+        "dynamicContent": {
+          "type": "url"
+        },
+        "preset": "content"
+      },
+      "render": true,
+      "priority": 10
+    },
+    {
+      "path": "buttonTwo.innerContent.text",
+      "attrName": "buttonTwo.innerContent",
+      "subName": "text",
+      "traversalPath": "buttonTwo.settings.innerContent.items.buttonTwoText",
+      "label": "Button #2",
+      "description": "Enter the text for the Button.",
+      "category": "basic_option",
+      "groupSlug": "contentText",
+      "component": "divi/text",
+      "componentType": "field",
+      "features": {
+        "sticky": false,
+        "dynamicContent": {
+          "type": "text"
+        },
+        "preset": "content"
+      },
+      "render": true,
+      "priority": 40
+    },
+    {
+      "path": "content.advanced.maxWidth",
+      "attrName": "content.advanced.maxWidth",
+      "traversalPath": "content.settings.advanced.maxWidth.item",
+      "label": "Content Width",
+      "description": "By default, elements will extend the full width of their parent element. If you would like to set a custom static width, you can do so using this option.",
+      "category": "layout",
+      "groupSlug": "designSizing",
+      "component": "divi/range",
+      "componentType": "field",
+      "features": {
+        "hover": false,
+        "sticky": false,
+        "dynamicContent": {
+          "type": "number"
+        }
+      },
+      "render": true,
+      "priority": 10
+    },
+    {
+      "path": "content.advanced.orientation",
+      "attrName": "content.advanced.orientation",
+      "traversalPath": "content.settings.advanced.orientation.item",
+      "label": "Text Vertical Alignment",
+      "description": "This setting determines the vertical alignment of your content. Your content can either be vertically centered, or aligned to the bottom.",
+      "category": "layout",
+      "groupSlug": "designText",
+      "component": "divi/select",
+      "componentType": "field",
+      "features": {
+        "hover": false,
+        "sticky": false,
+        "responsive": false,
+        "preset": [
+          "html"
+        ]
+      },
+      "render": true,
+      "priority": 10
+    },
+    {
+      "path": "content.innerContent",
+      "attrName": "content.innerContent",
+      "traversalPath": "content.settings.innerContent.item",
+      "label": "Body",
+      "description": "Content entered here will appear below the subheading text.",
+      "category": "basic_option",
+      "groupSlug": "contentText",
+      "features": {
+        "sticky": false,
+        "preset": "content",
+        "dynamicContent": {
+          "type": "text"
+        }
+      },
+      "render": true,
+      "priority": 50
+    },
+    {
+      "path": "image.advanced.orientation",
+      "attrName": "image.advanced.orientation",
+      "traversalPath": "image.settings.advanced.orientation.item",
+      "label": "Image Alignment",
+      "description": "This controls the orientation of the image within the module.",
+      "category": "layout",
+      "groupSlug": "designImage",
+      "component": "divi/select",
+      "componentType": "field",
+      "features": {
+        "hover": false,
+        "sticky": false,
+        "responsive": false,
+        "preset": [
+          "html"
+        ]
+      },
+      "render": true,
+      "priority": 1
+    },
+    {
+      "path": "image.innerContent.src",
+      "attrName": "image.innerContent",
+      "subName": "src",
+      "traversalPath": "image.settings.innerContent.items.imageInnerContentSrc",
+      "label": "Header Image",
+      "description": "Upload your desired image, or type in the URL to the image you would like to display.",
+      "category": "basic_option",
+      "groupSlug": "contentImage",
+      "component": "divi/upload",
+      "componentType": "field",
+      "features": {
+        "dynamicContent": {
+          "type": "image"
+        },
+        "preset": "content"
+      },
+      "render": true,
+      "priority": 20
+    },
+    {
+      "path": "logo.innerContent.src",
+      "attrName": "logo.innerContent",
+      "subName": "src",
+      "traversalPath": "logo.settings.innerContent.items.logoInnerContentSrc",
+      "label": "Logo Image",
+      "description": "Upload your desired image, or type in the URL to the image you would like to display.",
+      "category": "basic_option",
+      "groupSlug": "contentImage",
+      "component": "divi/upload",
+      "componentType": "field",
+      "features": {
+        "dynamicContent": {
+          "type": "image"
+        },
+        "preset": "content"
+      },
+      "render": true,
+      "priority": 10
+    },
+    {
+      "path": "module.advanced.headerFullscreen",
+      "attrName": "module.advanced.headerFullscreen",
+      "traversalPath": "module.settings.advanced.headerFullscreen.item",
+      "label": "Make Fullscreen",
+      "description": "Here you can choose whether the header is expanded to fullscreen size.",
+      "category": "configuration",
+      "groupSlug": "designLayout",
+      "component": "divi/toggle",
+      "componentType": "field",
+      "features": {
+        "hover": false,
+        "sticky": false,
+        "responsive": false,
+        "preset": [
+          "html"
+        ]
+      },
+      "render": true,
+      "priority": 20
+    },
+    {
+      "path": "module.advanced.text.text.orientation",
+      "attrName": "module.advanced.text.text",
+      "subName": "orientation",
+      "traversalPath": "module.settings.advanced.text.items.text",
+      "label": "Text & Logo Alignment",
+      "description": "This controls how your text is aligned within the module.",
+      "category": "layout",
+      "groupSlug": "designLayout",
+      "component": "divi/button-options",
+      "componentType": "field",
+      "options": [
+        "left",
+        "center",
+        "right"
+      ],
+      "features": {
+        "hover": false,
+        "sticky": false,
+        "responsive": false,
+        "preset": [
+          "html"
+        ]
+      },
+      "render": true,
+      "priority": 10
+    },
+    {
+      "path": "overlay.decoration.background.color",
+      "attrName": "overlay.decoration.background",
+      "subName": "color",
+      "traversalPath": "overlay.settings.decoration.background.item",
+      "label": "Background Overlay Color",
+      "description": "Pick a color to use for the background overlay. Decreasing the opacity will allow background images and gradients to show through while still keeping the text readable.",
+      "groupSlug": "designOverlay",
+      "component": "divi/color-picker",
+      "componentType": "field",
+      "features": {
+        "hover": false,
+        "sticky": false,
+        "responsive": false,
+        "dynamicContent": {
+          "type": "color"
+        }
+      },
+      "render": true,
+      "priority": 10
+    },
+    {
+      "path": "scrollDown.decoration.icon",
+      "attrName": "scrollDown.decoration.icon",
+      "traversalPath": "scrollDown.settings.decoration.icon.items.scrollDownIcon",
+      "label": "Icon",
+      "description": "Choose an icon to display for the scroll down button.",
+      "category": "configuration",
+      "groupSlug": "designScrollDown",
+      "component": "divi/icon-picker",
+      "componentType": "field",
+      "features": {
+        "hover": false,
+        "sticky": false,
+        "responsive": true,
+        "preset": [
+          "html",
+          "style"
+        ]
+      },
+      "render": true,
+      "priority": 20
+    },
+    {
+      "path": "scrollDown.decoration.icon.color",
+      "attrName": "scrollDown.decoration.icon",
+      "subName": "color",
+      "traversalPath": "scrollDown.settings.decoration.icon.items.scrollDownIconColor",
+      "label": "Scroll Down Icon Color",
+      "description": "Here you can define a custom color for the scroll down icon.",
+      "groupSlug": "designScrollDown",
+      "component": "divi/color-picker",
+      "componentType": "field",
+      "features": {
+        "hover": true,
+        "sticky": false,
+        "responsive": true,
+        "preset": [
+          "html",
+          "style"
+        ],
+        "dynamicContent": {
+          "type": "color"
+        }
+      },
+      "render": true,
+      "priority": 30
+    },
+    {
+      "path": "scrollDown.decoration.icon.show",
+      "attrName": "scrollDown.decoration.icon",
+      "subName": "show",
+      "traversalPath": "scrollDown.settings.decoration.icon.items.scrollDownShow",
+      "label": "Show Scroll Down Button",
+      "description": "Here you can choose whether the scroll down button is shown.",
+      "category": "configuration",
+      "groupSlug": "designScrollDown",
+      "component": "divi/toggle",
+      "componentType": "field",
+      "features": {
+        "hover": false,
+        "sticky": false,
+        "responsive": false,
+        "preset": [
+          "html"
+        ]
+      },
+      "render": true,
+      "priority": 10
+    },
+    {
+      "path": "scrollDown.decoration.icon.size",
+      "attrName": "scrollDown.decoration.icon",
+      "subName": "size",
+      "traversalPath": "scrollDown.settings.decoration.icon.items.scrollDownIconSize",
+      "label": "Scroll Down Icon Size",
+      "description": "Increase or decrease the size of the scroll down arrow that appears towards the bottom of the module.",
+      "category": "layout",
+      "groupSlug": "designScrollDown",
+      "component": "divi/range",
+      "componentType": "field",
+      "features": {
+        "hover": true,
+        "sticky": false,
+        "responsive": true,
+        "preset": [
+          "html",
+          "style"
+        ]
+      },
+      "render": true,
+      "priority": 40
+    },
+    {
+      "path": "subhead.innerContent",
+      "attrName": "subhead.innerContent",
+      "traversalPath": "subhead.settings.innerContent.item",
+      "label": "Subtitle",
+      "description": "If you would like to use a subhead, add it here. Your subhead will appear below your title in a small font.",
+      "category": "basic_option",
+      "groupSlug": "contentText",
+      "component": "divi/text",
+      "componentType": "field",
+      "features": {
+        "sticky": false,
+        "dynamicContent": {
+          "type": "text"
+        },
+        "preset": "content"
+      },
+      "render": true,
+      "priority": 20
+    },
+    {
+      "path": "title.innerContent",
+      "attrName": "title.innerContent",
+      "traversalPath": "title.settings.innerContent.item",
+      "label": "Title",
+      "description": "Enter your page title here.",
+      "category": "basic_option",
+      "groupSlug": "contentText",
+      "component": "divi/text",
+      "componentType": "field",
+      "features": {
+        "sticky": false,
+        "dynamicContent": {
+          "type": "text"
+        },
+        "preset": "content"
+      },
+      "render": true,
+      "priority": 10
+    }
+  ],
+  "attributeDefinitions": {
+    "module": {
+      "type": "object",
+      "selector": "{{selector}}",
+      "settings": {
+        "meta": {
+          "meta": {}
+        },
+        "advanced": {
+          "elements": {},
+          "html": {},
+          "link": {},
+          "loop": {},
+          "text": {
+            "groupType": "group-items",
+            "items": {
+              "text": {
+                "groupSlug": "designLayout",
+                "attrName": "module.advanced.text.text",
+                "subName": "orientation",
+                "label": "Text & Logo Alignment",
+                "description": "This controls how your text is aligned within the module.",
+                "category": "layout",
+                "priority": 10,
+                "render": true,
+                "multipleChoices": false,
+                "features": {
+                  "hover": false,
+                  "sticky": false,
+                  "responsive": false,
+                  "preset": [
+                    "html"
+                  ]
+                },
+                "component": {
+                  "name": "divi/button-options",
+                  "type": "field",
+                  "props": {
+                    "allowClickToUnset": false,
+                    "defaultValue": "left",
+                    "options": {
+                      "left": {
+                        "icon": "divi/text-align-left",
+                        "label": "Left"
+                      },
+                      "center": {
+                        "icon": "divi/text-align-center",
+                        "label": "Center"
+                      },
+                      "right": {
+                        "icon": "divi/text-align-right",
+                        "label": "Right"
+                      }
+                    },
+                    "showLabel": false
+                  }
+                }
+              },
+              "textGroup": {
+                "groupSlug": "designText",
+                "priority": 20,
+                "render": true,
+                "component": {
+                  "type": "group",
+                  "name": "divi/text",
+                  "props": {
+                    "fields": {
+                      "orientation": {
+                        "render": false
+                      }
+                    },
+                    "grouped": false
+                  }
+                }
+              }
+            }
+          },
+          "headerFullscreen": {
+            "groupType": "group-item",
+            "item": {
+              "groupSlug": "designLayout",
+              "attrName": "module.advanced.headerFullscreen",
+              "label": "Make Fullscreen",
+              "description": "Here you can choose whether the header is expanded to fullscreen size.",
+              "category": "configuration",
+              "priority": 20,
+              "render": true,
+              "features": {
+                "hover": false,
+                "sticky": false,
+                "responsive": false,
+                "preset": [
+                  "html"
+                ]
+              },
+              "component": {
+                "name": "divi/toggle",
+                "type": "field"
+              }
+            }
+          }
+        },
+        "decoration": {
+          "layout": {
+            "groupType": "group-item",
+            "item": {
+              "groupSlug": "designLayout",
+              "priority": 30,
+              "render": true,
+              "component": {
+                "type": "group",
+                "name": "divi/layout",
+                "props": {
+                  "grouped": false
+                }
+              }
+            }
+          },
+          "animation": {},
+          "attributes": {},
+          "border": {},
+          "background": {},
+          "boxShadow": {},
+          "conditions": {},
+          "disabledOn": {},
+          "filters": {},
+          "interactions": {},
+          "overflow": {},
+          "order": {},
+          "position": {},
+          "scroll": {},
+          "sizing": {
+            "groupType": "group-items",
+            "items": {
+              "sizing": {
+                "groupSlug": "designSizing",
+                "priority": 20,
+                "render": true,
+                "component": {
+                  "type": "group",
+                  "name": "divi/sizing",
+                  "props": {
+                    "grouped": false
+                  }
+                }
+              }
+            }
+          },
+          "spacing": {},
+          "sticky": {},
+          "transform": {},
+          "transition": {},
+          "zIndex": {}
+        }
+      },
+      "styleProps": {
+        "layout": {
+          "selector": "{{selector}}, {{selector}} .header-content"
+        }
+      }
+    },
+    "image": {
+      "type": "object",
+      "elementType": "image",
+      "selector": "{{selector}} .header-logo, {{selector}} .header-image-container img",
+      "supportsCustomAttributes": true,
+      "styleProps": {
+        "selector": "{{selector}} .header-logo, {{selector}} .header-image-container img",
+        "fit": {
+          "selector": "{{selector}} .header-logo, {{selector}} .header-image-container img"
+        },
+        "sizing": {
+          "propertySelectors": {
+            "desktop": {
+              "value": {
+                "aspect-ratio": "{{selector}} .header-logo, {{selector}} .header-image-container img"
+              }
+            }
+          }
+        },
+        "border": {
+          "selector": "{{selector}}.et_pb_fullwidth_header .header-logo, {{selector}}.et_pb_fullwidth_header .header-image-container img"
+        },
+        "boxShadow": {
+          "overlay": true
+        },
+        "filter": {
+          "selector": "{{selector}} .header-logo, {{selector}} .header-image-container"
+        }
+      },
+      "settings": {
+        "innerContent": {
+          "groupType": "group-items",
+          "items": {
+            "imageInnerContentSrc": {
+              "priority": 20,
+              "groupSlug": "contentImage",
+              "render": true,
+              "attrName": "image.innerContent",
+              "subName": "src",
+              "label": "Header Image",
+              "description": "Upload your desired image, or type in the URL to the image you would like to display.",
+              "category": "basic_option",
+              "features": {
+                "dynamicContent": {
+                  "type": "image"
+                },
+                "preset": "content"
+              },
+              "component": {
+                "type": "field",
+                "name": "divi/upload",
+                "props": {
+                  "syncImageData": {
+                    "src": true,
+                    "id": true,
+                    "alt": true,
+                    "titleText": true
+                  }
+                }
+              }
+            }
+          }
+        },
+        "decoration": {},
+        "advanced": {
+          "orientation": {
+            "groupType": "group-item",
+            "item": {
+              "groupSlug": "designImage",
+              "attrName": "image.advanced.orientation",
+              "label": "Image Alignment",
+              "description": "This controls the orientation of the image within the module.",
+              "category": "layout",
+              "priority": 1,
+              "render": true,
+              "multipleChoices": false,
+              "features": {
+                "hover": false,
+                "sticky": false,
+                "responsive": false,
+                "preset": [
+                  "html"
+                ]
+              },
+              "component": {
+                "name": "divi/select",
+                "type": "field"
+              }
+            }
+          }
+        }
+      }
+    },
+    "logo": {
+      "type": "object",
+      "selector": "{{selector}} .header-logo",
+      "supportsCustomAttributes": true,
+      "elementType": "image",
+      "attributes": {
+        "class": "header-logo"
+      },
+      "settings": {
+        "innerContent": {
+          "groupType": "group-items",
+          "items": {
+            "logoInnerContentSrc": {
+              "priority": 10,
+              "groupSlug": "contentImage",
+              "render": true,
+              "attrName": "logo.innerContent",
+              "subName": "src",
+              "label": "Logo Image",
+              "description": "Upload your desired image, or type in the URL to the image you would like to display.",
+              "category": "basic_option",
+              "features": {
+                "dynamicContent": {
+                  "type": "image"
+                },
+                "preset": "content"
+              },
+              "component": {
+                "type": "field",
+                "name": "divi/upload",
+                "props": {
+                  "syncImageData": {
+                    "src": true,
+                    "id": true,
+                    "alt": true,
+                    "titleText": true,
+                    "width": true,
+                    "height": true
+                  }
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "title": {
+      "type": "object",
+      "selector": "{{selector}}.et_pb_fullwidth_header .header-content h1, {{selector}}.et_pb_fullwidth_header .header-content h2.et_pb_module_header, {{selector}}.et_pb_fullwidth_header .header-content h3.et_pb_module_header, {{selector}}.et_pb_fullwidth_header .header-content h4.et_pb_module_header, {{selector}}.et_pb_fullwidth_header .header-content h5.et_pb_module_header, {{selector}}.et_pb_fullwidth_header .header-content h6.et_pb_module_header",
+      "supportsCustomAttributes": true,
+      "attributes": {
+        "class": "et_pb_module_header"
+      },
+      "tagName": "h1",
+      "inlineEditor": "plainText",
+      "allowHtml": true,
+      "elementType": "heading",
+      "childrenSanitizer": "et_core_esc_previously",
+      "styleProps": {
+        "font": {
+          "important": {
+            "font": {
+              "desktop": {
+                "value": {
+                  "color": true
+                }
+              }
+            }
+          }
+        }
+      },
+      "settings": {
+        "innerContent": {
+          "groupType": "group-item",
+          "item": {
+            "priority": 10,
+            "groupSlug": "contentText",
+            "render": true,
+            "attrName": "title.innerContent",
+            "label": "Title",
+            "description": "Enter your page title here.",
+            "category": "basic_option",
+            "features": {
+              "sticky": false,
+              "dynamicContent": {
+                "type": "text"
+              },
+              "preset": "content"
+            },
+            "component": {
+              "name": "divi/text",
+              "type": "field"
+            }
+          }
+        },
+        "decoration": {
+          "font": {
+            "priority": 30,
+            "groupLabel": "Title Text",
+            "component": {
+              "type": "group",
+              "name": "divi/font",
+              "props": {
+                "dynamicSubgroupHost": true,
+                "fields": {
+                  "headingLevel": {
+                    "render": true
+                  }
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "subhead": {
+      "type": "object",
+      "selector": "{{selector}}.et_pb_fullwidth_header .et_pb_fullwidth_header_subhead",
+      "supportsCustomAttributes": true,
+      "tagName": "span",
+      "attributes": {
+        "class": "et_pb_fullwidth_header_subhead"
+      },
+      "inlineEditor": "plainText",
+      "allowHtml": true,
+      "childrenSanitizer": "et_core_esc_previously",
+      "settings": {
+        "innerContent": {
+          "groupType": "group-item",
+          "item": {
+            "priority": 20,
+            "groupSlug": "contentText",
+            "render": true,
+            "attrName": "subhead.innerContent",
+            "label": "Subtitle",
+            "description": "If you would like to use a subhead, add it here. Your subhead will appear below your title in a small font.",
+            "category": "basic_option",
+            "features": {
+              "sticky": false,
+              "dynamicContent": {
+                "type": "text"
+              },
+              "preset": "content"
+            },
+            "component": {
+              "name": "divi/text",
+              "type": "field"
+            }
+          }
+        },
+        "decoration": {
+          "font": {
+            "groupType": "group-item",
+            "item": {
+              "groupSlug": "designSubtitleText",
+              "priority": 10,
+              "render": true,
+              "component": {
+                "type": "group",
+                "name": "divi/font",
+                "props": {
+                  "fieldLabel": "Subtitle",
+                  "grouped": false,
+                  "dynamicSubgroupHost": true
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "content": {
+      "type": "object",
+      "selector": "{{selector}}.et_pb_fullwidth_header .et_pb_header_content_wrapper",
+      "supportsCustomAttributes": true,
+      "elementType": "content",
+      "attributes": {
+        "class": "et_pb_header_content_wrapper"
+      },
+      "styleProps": {
+        "bodyFont": {
+          "important": {
+            "body": {
+              "font": {
+                "desktop": {
+                  "value": {
+                    "color": true
+                  }
+                }
+              }
+            }
+          }
+        }
+      },
+      "settings": {
+        "innerContent": {
+          "groupType": "group-item",
+          "item": {
+            "priority": 50,
+            "groupSlug": "contentText",
+            "render": true,
+            "attrName": "content.innerContent",
+            "label": "Body",
+            "description": "Content entered here will appear below the subheading text.",
+            "category": "basic_option",
+            "features": {
+              "sticky": false,
+              "preset": "content",
+              "dynamicContent": {
+                "type": "text"
+              }
+            }
+          }
+        },
+        "advanced": {
+          "orientation": {
+            "groupType": "group-item",
+            "item": {
+              "priority": 10,
+              "groupSlug": "designText",
+              "render": true,
+              "attrName": "content.advanced.orientation",
+              "label": "Text Vertical Alignment",
+              "description": "This setting determines the vertical alignment of your content. Your content can either be vertically centered, or aligned to the bottom.",
+              "category": "layout",
+              "features": {
+                "hover": false,
+                "sticky": false,
+                "responsive": false,
+                "preset": [
+                  "html"
+                ]
+              },
+              "component": {
+                "type": "field",
+                "name": "divi/select"
+              }
+            }
+          },
+          "maxWidth": {
+            "groupType": "group-item",
+            "item": {
+              "priority": 10,
+              "groupSlug": "designSizing",
+              "render": true,
+              "attrName": "content.advanced.maxWidth",
+              "label": "Content Width",
+              "description": "By default, elements will extend the full width of their parent element. If you would like to set a custom static width, you can do so using this option.",
+              "category": "layout",
+              "features": {
+                "hover": false,
+                "sticky": false,
+                "dynamicContent": {
+                  "type": "number"
+                }
+              },
+              "component": {
+                "type": "field",
+                "name": "divi/range",
+                "props": {
+                  "cssProperty": "max-width",
+                  "defaultUnit": "%",
+                  "max": 100
+                }
+              }
+            }
+          }
+        },
+        "decoration": {
+          "bodyFont": {
+            "priority": 35,
+            "component": {
+              "type": "group",
+              "name": "divi/font-body",
+              "props": {
+                "dynamicSubgroupHost": true,
+                "groups": {
+                  "body": {
+                    "fieldLabel": "Body"
+                  }
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "buttonOne": {
+      "type": "object",
+      "selector": "{{selector}} .et_pb_button_one.et_pb_button",
+      "supportsCustomAttributes": true,
+      "attributes": {
+        "class": "et_pb_more_button et_pb_button_one"
+      },
+      "elementType": "button",
+      "elementProps": {
+        "hasWrapper": false,
+        "allowEmptyUrl": true
+      },
+      "tagName": "a",
+      "childrenSanitizer": "et_core_esc_previously",
+      "styleProps": {
+        "spacing": {
+          "important": true
+        },
+        "border": {
+          "important": true
+        }
+      },
+      "settings": {
+        "innerContent": {
+          "groupType": "group-items",
+          "items": {
+            "buttonOneText": {
+              "priority": 40,
+              "groupSlug": "contentText",
+              "render": true,
+              "attrName": "buttonOne.innerContent",
+              "subName": "text",
+              "label": "Button #1",
+              "description": "Enter the text for the Button.",
+              "category": "basic_option",
+              "features": {
+                "sticky": false,
+                "dynamicContent": {
+                  "type": "text"
+                },
+                "preset": "content"
+              },
+              "component": {
+                "name": "divi/text",
+                "type": "field"
+              }
+            },
+            "buttonOneLinkUrl": {
+              "groupSlug": "contentLink",
+              "priority": 5,
+              "render": true,
+              "attrName": "buttonOne.innerContent",
+              "subName": "linkUrl",
+              "label": "Button #1 Link URL",
+              "description": "Enter the URL for the Button.",
+              "category": "basic_option",
+              "features": {
+                "responsive": false,
+                "hover": false,
+                "sticky": false,
+                "dynamicContent": {
+                  "type": "url"
+                },
+                "preset": "content"
+              },
+              "component": {
+                "name": "divi/text",
+                "type": "field"
+              }
+            }
+          }
+        },
+        "decoration": {
+          "background": {},
+          "border": {},
+          "boxShadow": {},
+          "button": {
+            "priority": 40,
+            "component": {
+              "props": {
+                "dynamicSubgroupHost": true,
+                "fields": {
+                  "sizingGroup": {
+                    "component": {
+                      "props": {
+                        "fields": {
+                          "alignment": {
+                            "render": false
+                          },
+                          "alignSelf": {
+                            "render": false
+                          },
+                          "gridAlignSelf": {
+                            "render": false
+                          },
+                          "gridJustifySelf": {
+                            "render": false
+                          }
+                        }
+                      }
+                    }
+                  }
+                },
+                "groupLabel": "Button One"
+              }
+            }
+          },
+          "font": {},
+          "sizing": {},
+          "spacing": {}
+        }
+      }
+    },
+    "buttonTwo": {
+      "type": "object",
+      "selector": "{{selector}} .et_pb_button_two.et_pb_button",
+      "supportsCustomAttributes": true,
+      "attributes": {
+        "class": "et_pb_more_button et_pb_button_two"
+      },
+      "elementType": "button",
+      "elementProps": {
+        "hasWrapper": false,
+        "allowEmptyUrl": true
+      },
+      "tagName": "a",
+      "childrenSanitizer": "et_core_esc_previously",
+      "styleProps": {
+        "spacing": {
+          "important": true
+        },
+        "border": {
+          "important": true
+        }
+      },
+      "settings": {
+        "innerContent": {
+          "groupType": "group-items",
+          "items": {
+            "buttonTwoText": {
+              "groupSlug": "contentText",
+              "attrName": "buttonTwo.innerContent",
+              "subName": "text",
+              "label": "Button #2",
+              "description": "Enter the text for the Button.",
+              "category": "basic_option",
+              "priority": 40,
+              "render": true,
+              "features": {
+                "sticky": false,
+                "dynamicContent": {
+                  "type": "text"
+                },
+                "preset": "content"
+              },
+              "component": {
+                "name": "divi/text",
+                "type": "field"
+              }
+            },
+            "buttonTwoLinkUrl": {
+              "groupSlug": "contentLink",
+              "priority": 10,
+              "render": true,
+              "attrName": "buttonTwo.innerContent",
+              "subName": "linkUrl",
+              "label": "Button #2 Link URL",
+              "description": "Enter the URL for the Button.",
+              "category": "basic_option",
+              "features": {
+                "responsive": false,
+                "hover": false,
+                "sticky": false,
+                "dynamicContent": {
+                  "type": "url"
+                },
+                "preset": "content"
+              },
+              "component": {
+                "name": "divi/text",
+                "type": "field"
+              }
+            }
+          }
+        },
+        "decoration": {
+          "background": {},
+          "border": {},
+          "boxShadow": {},
+          "button": {
+            "groupType": "group",
+            "priority": 45,
+            "component": {
+              "props": {
+                "dynamicSubgroupHost": true,
+                "fields": {
+                  "sizingGroup": {
+                    "component": {
+                      "props": {
+                        "fields": {
+                          "alignment": {
+                            "render": false
+                          },
+                          "alignSelf": {
+                            "render": false
+                          },
+                          "gridAlignSelf": {
+                            "render": false
+                          },
+                          "gridJustifySelf": {
+                            "render": false
+                          }
+                        }
+                      }
+                    }
+                  }
+                },
+                "groupLabel": "Button Two"
+              }
+            }
+          },
+          "font": {},
+          "sizing": {},
+          "spacing": {}
+        }
+      }
+    },
+    "scrollDown": {
+      "type": "object",
+      "selector": "{{selector}}.et_pb_fullwidth_header .et_pb_fullwidth_header_scroll a .et-pb-icon",
+      "settings": {
+        "decoration": {
+          "icon": {
+            "groupType": "group-items",
+            "items": {
+              "scrollDownShow": {
+                "groupSlug": "designScrollDown",
+                "attrName": "scrollDown.decoration.icon",
+                "subName": "show",
+                "label": "Show Scroll Down Button",
+                "description": "Here you can choose whether the scroll down button is shown.",
+                "category": "configuration",
+                "render": true,
+                "priority": 10,
+                "features": {
+                  "hover": false,
+                  "sticky": false,
+                  "responsive": false,
+                  "preset": [
+                    "html"
+                  ]
+                },
+                "component": {
+                  "type": "field",
+                  "name": "divi/toggle"
+                }
+              },
+              "scrollDownIcon": {
+                "groupSlug": "designScrollDown",
+                "attrName": "scrollDown.decoration.icon",
+                "label": "Icon",
+                "description": "Choose an icon to display for the scroll down button.",
+                "category": "configuration",
+                "render": true,
+                "priority": 20,
+                "features": {
+                  "hover": false,
+                  "sticky": false,
+                  "responsive": true,
+                  "preset": [
+                    "html",
+                    "style"
+                  ]
+                },
+                "component": {
+                  "type": "field",
+                  "name": "divi/icon-picker",
+                  "props": {
+                    "rowCount": 1,
+                    "showSearch": false,
+                    "showModal": false,
+                    "showFilter": false
+                  }
+                }
+              },
+              "scrollDownIconColor": {
+                "groupSlug": "designScrollDown",
+                "attrName": "scrollDown.decoration.icon",
+                "subName": "color",
+                "label": "Scroll Down Icon Color",
+                "description": "Here you can define a custom color for the scroll down icon.",
+                "render": true,
+                "priority": 30,
+                "features": {
+                  "hover": true,
+                  "sticky": false,
+                  "responsive": true,
+                  "preset": [
+                    "html",
+                    "style"
+                  ],
+                  "dynamicContent": {
+                    "type": "color"
+                  }
+                },
+                "component": {
+                  "type": "field",
+                  "name": "divi/color-picker"
+                }
+              },
+              "scrollDownIconSize": {
+                "groupSlug": "designScrollDown",
+                "attrName": "scrollDown.decoration.icon",
+                "subName": "size",
+                "label": "Scroll Down Icon Size",
+                "description": "Increase or decrease the size of the scroll down arrow that appears towards the bottom of the module.",
+                "category": "layout",
+                "render": true,
+                "priority": 40,
+                "features": {
+                  "hover": true,
+                  "sticky": false,
+                  "responsive": true,
+                  "preset": [
+                    "html",
+                    "style"
+                  ]
+                },
+                "component": {
+                  "type": "field",
+                  "name": "divi/range",
+                  "props": {
+                    "cssProperty": "font-size"
+                  }
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "overlay": {
+      "type": "object",
+      "selector": "{{selector}}.et_pb_fullwidth_header .et_pb_fullwidth_header_overlay",
+      "settings": {
+        "decoration": {
+          "background": {
+            "groupType": "group-item",
+            "item": {
+              "groupSlug": "designOverlay",
+              "attrName": "overlay.decoration.background",
+              "subName": "color",
+              "label": "Background Overlay Color",
+              "description": "Pick a color to use for the background overlay. Decreasing the opacity will allow background images and gradients to show through while still keeping the text readable.",
+              "render": true,
+              "priority": 10,
+              "features": {
+                "hover": false,
+                "sticky": false,
+                "responsive": false,
+                "dynamicContent": {
+                  "type": "color"
+                }
+              },
+              "component": {
+                "type": "field",
+                "name": "divi/color-picker"
+              }
+            }
+          }
+        }
+      }
+    }
+  },
+  "defaults": {
+    "render": {
+      "_comment": "!!! THIS IS AN AUTOMATICALLY GENERATED FILE - DO NOT EDIT !!!",
+      "module": {
+        "meta": {
+          "adminLabel": {
+            "desktop": {
+              "value": "Hero"
+            }
+          }
+        },
+        "advanced": {
+          "html": {
+            "desktop": {
+              "value": {
+                "elementType": "section"
+              }
+            }
+          },
+          "text": {
+            "text": {
+              "desktop": {
+                "value": {
+                  "color": "dark",
+                  "orientation": "left"
+                }
+              }
+            }
+          },
+          "headerFullscreen": {
+            "desktop": {
+              "value": "off"
+            }
+          }
+        },
+        "decoration": {
+          "background": {
+            "desktop": {
+              "value": {
+                "color": "$variable({\"type\":\"color\",\"value\":{\"name\":\"gcid-primary-color\",\"settings\":{}}})$"
+              }
+            }
+          }
+        }
+      },
+      "image": {
+        "advanced": {
+          "orientation": {
+            "desktop": {
+              "value": "center"
+            }
+          }
+        }
+      },
+      "title": {
+        "decoration": {
+          "font": {
+            "font": {
+              "desktop": {
+                "value": {
+                  "headingLevel": "h1"
+                }
+              }
+            }
+          }
+        }
+      },
+      "content": {
+        "advanced": {
+          "orientation": {
+            "desktop": {
+              "value": "center"
+            }
+          },
+          "maxWidth": {
+            "desktop": {
+              "value": "100%"
+            }
+          }
+        }
+      },
+      "buttonOne": {
+        "decoration": {
+          "button": {
+            "desktop": {
+              "value": {
+                "icon": {
+                  "enable": "on"
+                }
+              }
+            }
+          }
+        }
+      },
+      "buttonTwo": {
+        "decoration": {
+          "button": {
+            "desktop": {
+              "value": {
+                "icon": {
+                  "enable": "on"
+                }
+              }
+            }
+          }
+        }
+      },
+      "scrollDown": {
+        "decoration": {
+          "icon": {
+            "desktop": {
+              "value": {
+                "show": "off",
+                "unicode": "&#x3b;",
+                "type": "divi",
+                "weight": "400",
+                "size": "50px"
+              }
+            }
+          }
+        }
+      }
+    },
+    "printedStyle": {
+      "_comment": "!!! THIS IS AN AUTOMATICALLY GENERATED FILE - DO NOT EDIT !!!",
+      "module": {
+        "decoration": {
+          "layout": {
+            "desktop": {
+              "value": {
+                "flexDirection": "column",
+                "rowGap": "20px"
+              }
+            }
+          },
+          "position": {
+            "desktop": {
+              "value": {
+                "mode": "relative"
+              }
+            }
+          }
+        }
+      },
+      "title": {
+        "decoration": {
+          "font": {
+            "font": {
+              "desktop": {
+                "value": {
+                  "lineHeight": "1em"
+                }
+              }
+            }
+          }
+        }
+      },
+      "subhead": {
+        "decoration": {
+          "font": {
+            "font": {
+              "desktop": {
+                "value": {
+                  "size": "18px",
+                  "lineHeight": "1em"
+                }
+              }
+            }
+          }
+        }
+      }
+    }
+  }
+}

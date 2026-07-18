@@ -1,0 +1,609 @@
+{
+  "schemaVersion": 1,
+  "source": "woocommerce/product-rating/module.json",
+  "name": "divi/woocommerce-product-rating",
+  "slug": "woocommerce-product-rating",
+  "title": "Woo Product Rating",
+  "titles": "Woo Product Rating",
+  "category": "module",
+  "d4Shortcode": "et_pb_wc_rating",
+  "childrenName": [],
+  "moduleClassName": "et_pb_wc_rating",
+  "elements": [
+    "module",
+    "content",
+    "body",
+    "elements",
+    "layout",
+    "rating"
+  ],
+  "groups": [
+    {
+      "path": "module.advanced.html",
+      "element": "module",
+      "area": "advanced",
+      "group": "html"
+    },
+    {
+      "path": "module.advanced.link",
+      "element": "module",
+      "area": "advanced",
+      "group": "link"
+    },
+    {
+      "path": "module.advanced.loop",
+      "element": "module",
+      "area": "advanced",
+      "group": "loop"
+    },
+    {
+      "path": "module.advanced.text",
+      "element": "module",
+      "area": "advanced",
+      "group": "text",
+      "groupType": "group-item"
+    },
+    {
+      "path": "module.decoration.animation",
+      "element": "module",
+      "area": "decoration",
+      "group": "animation"
+    },
+    {
+      "path": "module.decoration.attributes",
+      "element": "module",
+      "area": "decoration",
+      "group": "attributes"
+    },
+    {
+      "path": "module.decoration.background",
+      "element": "module",
+      "area": "decoration",
+      "group": "background"
+    },
+    {
+      "path": "module.decoration.border",
+      "element": "module",
+      "area": "decoration",
+      "group": "border"
+    },
+    {
+      "path": "module.decoration.boxShadow",
+      "element": "module",
+      "area": "decoration",
+      "group": "boxShadow"
+    },
+    {
+      "path": "module.decoration.conditions",
+      "element": "module",
+      "area": "decoration",
+      "group": "conditions"
+    },
+    {
+      "path": "module.decoration.disabledOn",
+      "element": "module",
+      "area": "decoration",
+      "group": "disabledOn"
+    },
+    {
+      "path": "module.decoration.filters",
+      "element": "module",
+      "area": "decoration",
+      "group": "filters"
+    },
+    {
+      "path": "module.decoration.interactions",
+      "element": "module",
+      "area": "decoration",
+      "group": "interactions"
+    },
+    {
+      "path": "module.decoration.overflow",
+      "element": "module",
+      "area": "decoration",
+      "group": "overflow"
+    },
+    {
+      "path": "module.decoration.order",
+      "element": "module",
+      "area": "decoration",
+      "group": "order"
+    },
+    {
+      "path": "module.decoration.position",
+      "element": "module",
+      "area": "decoration",
+      "group": "position"
+    },
+    {
+      "path": "module.decoration.scroll",
+      "element": "module",
+      "area": "decoration",
+      "group": "scroll"
+    },
+    {
+      "path": "module.decoration.sizing",
+      "element": "module",
+      "area": "decoration",
+      "group": "sizing"
+    },
+    {
+      "path": "module.decoration.spacing",
+      "element": "module",
+      "area": "decoration",
+      "group": "spacing"
+    },
+    {
+      "path": "module.decoration.sticky",
+      "element": "module",
+      "area": "decoration",
+      "group": "sticky"
+    },
+    {
+      "path": "module.decoration.transform",
+      "element": "module",
+      "area": "decoration",
+      "group": "transform"
+    },
+    {
+      "path": "module.decoration.transition",
+      "element": "module",
+      "area": "decoration",
+      "group": "transition"
+    },
+    {
+      "path": "module.decoration.zIndex",
+      "element": "module",
+      "area": "decoration",
+      "group": "zIndex"
+    },
+    {
+      "path": "module.meta.meta",
+      "element": "module",
+      "area": "meta",
+      "group": "meta"
+    },
+    {
+      "path": "content.advanced.product",
+      "element": "content",
+      "area": "advanced",
+      "group": "product",
+      "groupType": "group-item"
+    },
+    {
+      "path": "body.decoration.font",
+      "element": "body",
+      "area": "decoration",
+      "group": "font",
+      "groupType": "group-item"
+    },
+    {
+      "path": "elements.advanced.showRating",
+      "element": "elements",
+      "area": "advanced",
+      "group": "showRating",
+      "groupType": "group-item"
+    },
+    {
+      "path": "elements.advanced.showReviewsLink",
+      "element": "elements",
+      "area": "advanced",
+      "group": "showReviewsLink",
+      "groupType": "group-item"
+    },
+    {
+      "path": "layout.advanced.layout",
+      "element": "layout",
+      "area": "advanced",
+      "group": "layout",
+      "groupType": "group-item"
+    },
+    {
+      "path": "rating.decoration.font",
+      "element": "rating",
+      "area": "decoration",
+      "group": "font",
+      "groupType": "group-item"
+    }
+  ],
+  "fields": [
+    {
+      "path": "content.advanced.product",
+      "attrName": "content.advanced.product",
+      "traversalPath": "content.settings.advanced.product.item",
+      "label": "Product",
+      "description": "Here you can select the Product.",
+      "groupSlug": "contentMainContent",
+      "componentType": "field",
+      "features": {
+        "responsive": false,
+        "hover": false,
+        "sticky": false,
+        "preset": "content"
+      },
+      "render": true,
+      "priority": 10
+    },
+    {
+      "path": "elements.advanced.showRating",
+      "attrName": "elements.advanced.showRating",
+      "traversalPath": "elements.settings.advanced.showRating.item",
+      "label": "Show Star Rating",
+      "description": "Here you can choose whether the star rating should be added.",
+      "category": "configuration",
+      "groupSlug": "contentElements",
+      "component": "divi/toggle",
+      "componentType": "field",
+      "render": true,
+      "priority": 10
+    },
+    {
+      "path": "elements.advanced.showReviewsLink",
+      "attrName": "elements.advanced.showReviewsLink",
+      "traversalPath": "elements.settings.advanced.showReviewsLink.item",
+      "label": "Show Customer Reviews Count",
+      "description": "Here you can choose whether the custom reviews link should be added.",
+      "category": "configuration",
+      "groupSlug": "contentElements",
+      "component": "divi/toggle",
+      "componentType": "field",
+      "render": true,
+      "priority": 10
+    },
+    {
+      "path": "layout.advanced.layout",
+      "attrName": "layout.advanced.layout",
+      "traversalPath": "layout.settings.advanced.layout.item",
+      "label": "Rating Layout",
+      "description": "Here you can choose where to place the reviews link.",
+      "category": "layout",
+      "groupSlug": "designLayout",
+      "component": "divi/select",
+      "componentType": "field",
+      "options": [
+        "stacked",
+        "inline"
+      ],
+      "render": true,
+      "priority": 10
+    }
+  ],
+  "attributeDefinitions": {
+    "module": {
+      "type": "object",
+      "selector": "{{selector}}",
+      "settings": {
+        "advanced": {
+          "html": {},
+          "link": {},
+          "loop": {},
+          "text": {
+            "groupType": "group-item",
+            "item": {
+              "groupSlug": "designText",
+              "priority": 90,
+              "render": true,
+              "component": {
+                "type": "group",
+                "name": "divi/text",
+                "props": {
+                  "grouped": false,
+                  "fields": {
+                    "textShadowGroup": {
+                      "render": false
+                    },
+                    "color": {
+                      "render": false
+                    },
+                    "orientation": {
+                      "render": true
+                    }
+                  }
+                }
+              }
+            }
+          }
+        },
+        "decoration": {
+          "animation": {},
+          "attributes": {},
+          "background": {},
+          "border": {},
+          "boxShadow": {},
+          "conditions": {},
+          "disabledOn": {},
+          "filters": {},
+          "interactions": {},
+          "overflow": {},
+          "order": {},
+          "position": {},
+          "scroll": {},
+          "sizing": {},
+          "spacing": {},
+          "sticky": {},
+          "transform": {},
+          "transition": {},
+          "zIndex": {}
+        },
+        "meta": {
+          "meta": {}
+        }
+      },
+      "styleProps": {
+        "spacing": {
+          "important": true
+        }
+      }
+    },
+    "content": {
+      "type": "object",
+      "settings": {
+        "advanced": {
+          "product": {
+            "groupType": "group-item",
+            "item": {
+              "groupSlug": "contentMainContent",
+              "attrName": "content.advanced.product",
+              "label": "Product",
+              "description": "Here you can select the Product.",
+              "priority": 10,
+              "render": true,
+              "features": {
+                "responsive": false,
+                "hover": false,
+                "sticky": false,
+                "preset": "content"
+              },
+              "component": {
+                "type": "field"
+              }
+            }
+          }
+        }
+      }
+    },
+    "body": {
+      "type": "object",
+      "settings": {
+        "decoration": {
+          "font": {
+            "groupType": "group-item",
+            "item": {
+              "groupSlug": "designText",
+              "priority": 10,
+              "render": true,
+              "component": {
+                "type": "group",
+                "name": "divi/font",
+                "props": {
+                  "grouped": false,
+                  "groupLabel": "Text",
+                  "fieldLabel": "Text",
+                  "fields": {
+                    "textAlign": {
+                      "render": false
+                    }
+                  }
+                }
+              }
+            }
+          }
+        }
+      },
+      "styleProps": {
+        "font": {
+          "selector": "{{selector}} a.woocommerce-review-link"
+        }
+      }
+    },
+    "elements": {
+      "type": "object",
+      "settings": {
+        "advanced": {
+          "showRating": {
+            "groupType": "group-item",
+            "item": {
+              "groupSlug": "contentElements",
+              "attrName": "elements.advanced.showRating",
+              "label": "Show Star Rating",
+              "description": "Here you can choose whether the star rating should be added.",
+              "category": "configuration",
+              "priority": 10,
+              "render": true,
+              "component": {
+                "type": "field",
+                "name": "divi/toggle"
+              }
+            }
+          },
+          "showReviewsLink": {
+            "groupType": "group-item",
+            "item": {
+              "groupSlug": "contentElements",
+              "attrName": "elements.advanced.showReviewsLink",
+              "label": "Show Customer Reviews Count",
+              "description": "Here you can choose whether the custom reviews link should be added.",
+              "category": "configuration",
+              "priority": 10,
+              "render": true,
+              "component": {
+                "type": "field",
+                "name": "divi/toggle"
+              }
+            }
+          }
+        }
+      }
+    },
+    "layout": {
+      "type": "object",
+      "settings": {
+        "advanced": {
+          "layout": {
+            "groupType": "group-item",
+            "item": {
+              "groupSlug": "designLayout",
+              "attrName": "layout.advanced.layout",
+              "label": "Rating Layout",
+              "description": "Here you can choose where to place the reviews link.",
+              "category": "layout",
+              "priority": 10,
+              "render": true,
+              "component": {
+                "type": "field",
+                "name": "divi/select",
+                "props": {
+                  "options": {
+                    "stacked": {
+                      "label": "Stacked"
+                    },
+                    "inline": {
+                      "label": "Inline"
+                    }
+                  }
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "rating": {
+      "type": "object",
+      "settings": {
+        "decoration": {
+          "font": {
+            "groupType": "group-item",
+            "item": {
+              "groupSlug": "designStarRating",
+              "priority": 10,
+              "render": true,
+              "component": {
+                "type": "group",
+                "name": "divi/font",
+                "props": {
+                  "grouped": false,
+                  "fieldLabel": "Star Rating",
+                  "groupLabel": "Star Rating",
+                  "fields": {
+                    "family": {
+                      "render": false
+                    },
+                    "weight": {
+                      "render": false
+                    },
+                    "style": {
+                      "render": false
+                    },
+                    "lineHeight": {
+                      "render": false
+                    },
+                    "textShadowGroup": {
+                      "render": false
+                    }
+                  }
+                }
+              }
+            }
+          }
+        }
+      },
+      "styleProps": {
+        "font": {
+          "selector": "{{selector}} .woocommerce-product-rating .star-rating",
+          "propertySelectors": {
+            "font": {
+              "desktop": {
+                "value": {
+                  "color": "{{selector}} .woocommerce-product-rating .star-rating > span:before",
+                  "text-align": "{{selector}} .woocommerce-product-rating"
+                }
+              }
+            }
+          }
+        }
+      }
+    }
+  },
+  "defaults": {
+    "render": {
+      "_comment": "!!! THIS IS AN AUTOMATICALLY GENERATED FILE - DO NOT EDIT !!!",
+      "module": {
+        "meta": {
+          "adminLabel": {
+            "desktop": {
+              "value": "Woo Product Rating"
+            }
+          }
+        }
+      },
+      "content": {
+        "advanced": {
+          "product": {
+            "desktop": {
+              "value": "dynamic"
+            }
+          }
+        }
+      },
+      "elements": {
+        "advanced": {
+          "showRating": {
+            "desktop": {
+              "value": "on"
+            }
+          },
+          "showReviewsLink": {
+            "desktop": {
+              "value": "on"
+            }
+          }
+        }
+      },
+      "layout": {
+        "advanced": {
+          "layout": {
+            "desktop": {
+              "value": "inline"
+            }
+          }
+        }
+      }
+    },
+    "printedStyle": {
+      "_comment": "!!! THIS IS AN AUTOMATICALLY GENERATED FILE - DO NOT EDIT !!!",
+      "module": {
+        "decoration": {
+          "spacing": {
+            "desktop": {
+              "value": {
+                "margin": {
+                  "bottom": "1.618em",
+                  "left": "0em",
+                  "right": "0em",
+                  "syncHorizontal": "off",
+                  "syncVertical": "off",
+                  "top": "0em"
+                }
+              }
+            }
+          }
+        }
+      },
+      "body": {
+        "decoration": {
+          "font": {
+            "font": {
+              "desktop": {
+                "value": {
+                  "lineHeight": "1.7em",
+                  "size": "14px"
+                }
+              }
+            }
+          }
+        }
+      }
+    }
+  }
+}

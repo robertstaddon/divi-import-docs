@@ -1,0 +1,809 @@
+{
+  "schemaVersion": 1,
+  "source": "woocommerce/checkout-billing/module.json",
+  "name": "divi/woocommerce-checkout-billing",
+  "slug": "woocommerce-checkout-billing",
+  "title": "Woo Checkout Billing",
+  "titles": "Woo Checkout Billing",
+  "category": "module",
+  "d4Shortcode": "et_pb_wc_checkout_billing",
+  "childrenName": [],
+  "moduleClassName": "et_pb_wc_checkout_billing",
+  "elements": [
+    "module",
+    "title",
+    "field",
+    "formNotice",
+    "layout"
+  ],
+  "groups": [
+    {
+      "path": "module.advanced.html",
+      "element": "module",
+      "area": "advanced",
+      "group": "html"
+    },
+    {
+      "path": "module.advanced.text",
+      "element": "module",
+      "area": "advanced",
+      "group": "text",
+      "groupType": "group-item"
+    },
+    {
+      "path": "module.advanced.warning",
+      "element": "module",
+      "area": "advanced",
+      "group": "warning",
+      "groupType": "group-item"
+    },
+    {
+      "path": "module.advanced.loop",
+      "element": "module",
+      "area": "advanced",
+      "group": "loop"
+    },
+    {
+      "path": "module.decoration.animation",
+      "element": "module",
+      "area": "decoration",
+      "group": "animation"
+    },
+    {
+      "path": "module.decoration.attributes",
+      "element": "module",
+      "area": "decoration",
+      "group": "attributes"
+    },
+    {
+      "path": "module.decoration.background",
+      "element": "module",
+      "area": "decoration",
+      "group": "background"
+    },
+    {
+      "path": "module.decoration.border",
+      "element": "module",
+      "area": "decoration",
+      "group": "border"
+    },
+    {
+      "path": "module.decoration.boxShadow",
+      "element": "module",
+      "area": "decoration",
+      "group": "boxShadow"
+    },
+    {
+      "path": "module.decoration.conditions",
+      "element": "module",
+      "area": "decoration",
+      "group": "conditions"
+    },
+    {
+      "path": "module.decoration.disabledOn",
+      "element": "module",
+      "area": "decoration",
+      "group": "disabledOn"
+    },
+    {
+      "path": "module.decoration.filters",
+      "element": "module",
+      "area": "decoration",
+      "group": "filters"
+    },
+    {
+      "path": "module.decoration.interactions",
+      "element": "module",
+      "area": "decoration",
+      "group": "interactions"
+    },
+    {
+      "path": "module.decoration.order",
+      "element": "module",
+      "area": "decoration",
+      "group": "order"
+    },
+    {
+      "path": "module.decoration.overflow",
+      "element": "module",
+      "area": "decoration",
+      "group": "overflow"
+    },
+    {
+      "path": "module.decoration.position",
+      "element": "module",
+      "area": "decoration",
+      "group": "position"
+    },
+    {
+      "path": "module.decoration.scroll",
+      "element": "module",
+      "area": "decoration",
+      "group": "scroll"
+    },
+    {
+      "path": "module.decoration.sizing",
+      "element": "module",
+      "area": "decoration",
+      "group": "sizing"
+    },
+    {
+      "path": "module.decoration.spacing",
+      "element": "module",
+      "area": "decoration",
+      "group": "spacing"
+    },
+    {
+      "path": "module.decoration.sticky",
+      "element": "module",
+      "area": "decoration",
+      "group": "sticky"
+    },
+    {
+      "path": "module.decoration.transform",
+      "element": "module",
+      "area": "decoration",
+      "group": "transform"
+    },
+    {
+      "path": "module.decoration.transition",
+      "element": "module",
+      "area": "decoration",
+      "group": "transition"
+    },
+    {
+      "path": "module.decoration.zIndex",
+      "element": "module",
+      "area": "decoration",
+      "group": "zIndex"
+    },
+    {
+      "path": "module.meta.meta",
+      "element": "module",
+      "area": "meta",
+      "group": "meta"
+    },
+    {
+      "path": "title.decoration.font",
+      "element": "title",
+      "area": "decoration",
+      "group": "font",
+      "groupType": "group-item"
+    },
+    {
+      "path": "formNotice.decoration.background",
+      "element": "formNotice",
+      "area": "decoration",
+      "group": "background",
+      "groupType": "group-item"
+    },
+    {
+      "path": "formNotice.decoration.spacing",
+      "element": "formNotice",
+      "area": "decoration",
+      "group": "spacing",
+      "groupType": "group-item"
+    },
+    {
+      "path": "formNotice.decoration.font",
+      "element": "formNotice",
+      "area": "decoration",
+      "group": "font",
+      "groupType": "group-item"
+    },
+    {
+      "path": "formNotice.decoration.border",
+      "element": "formNotice",
+      "area": "decoration",
+      "group": "border",
+      "groupType": "group-item"
+    },
+    {
+      "path": "formNotice.decoration.boxShadow",
+      "element": "formNotice",
+      "area": "decoration",
+      "group": "boxShadow",
+      "groupType": "group-item"
+    },
+    {
+      "path": "layout.advanced.fieldsWidth",
+      "element": "layout",
+      "area": "advanced",
+      "group": "fieldsWidth",
+      "groupType": "group-item"
+    }
+  ],
+  "fields": [
+    {
+      "path": "formNotice.decoration.background.color",
+      "attrName": "formNotice.decoration.background",
+      "subName": "color",
+      "traversalPath": "formNotice.settings.decoration.background.item",
+      "label": "Form Notice Background Color",
+      "description": "Pick a color to fill the module's notice.",
+      "groupSlug": "designFormNotice",
+      "component": "divi/color-picker",
+      "componentType": "field",
+      "features": {
+        "responsive": true,
+        "dynamicContent": {
+          "type": "color"
+        }
+      },
+      "render": true,
+      "priority": 10
+    },
+    {
+      "path": "formNotice.decoration.border",
+      "attrName": "formNotice.decoration.border",
+      "traversalPath": "formNotice.settings.decoration.border.item",
+      "groupSlug": "designFormNotice",
+      "component": "divi/border",
+      "componentType": "group",
+      "render": true,
+      "priority": 40
+    },
+    {
+      "path": "formNotice.decoration.boxShadow",
+      "attrName": "formNotice.decoration.boxShadow",
+      "traversalPath": "formNotice.settings.decoration.boxShadow.item",
+      "groupSlug": "designFormNotice",
+      "component": "divi/box-shadow",
+      "componentType": "group",
+      "render": true,
+      "priority": 50
+    },
+    {
+      "path": "formNotice.decoration.spacing",
+      "attrName": "formNotice.decoration.spacing",
+      "traversalPath": "formNotice.settings.decoration.spacing.item",
+      "groupSlug": "designFormNotice",
+      "component": "divi/spacing",
+      "componentType": "group",
+      "render": true,
+      "priority": 20
+    },
+    {
+      "path": "layout.advanced.fieldsWidth",
+      "attrName": "layout.advanced.fieldsWidth",
+      "traversalPath": "layout.settings.advanced.fieldsWidth.item",
+      "label": "Fields Width",
+      "description": "Set the width of the fields.",
+      "groupSlug": "designLayout",
+      "component": "divi/select",
+      "componentType": "field",
+      "options": [
+        "default",
+        "fullwidth",
+        "2_column"
+      ],
+      "features": {
+        "preset": [
+          "html"
+        ],
+        "responsive": true
+      },
+      "render": true,
+      "priority": 10
+    }
+  ],
+  "attributeDefinitions": {
+    "module": {
+      "type": "object",
+      "selector": "{{selector}}",
+      "settings": {
+        "advanced": {
+          "html": {},
+          "text": {
+            "groupType": "group-item",
+            "item": {
+              "groupSlug": "designText",
+              "priority": 10,
+              "render": true,
+              "component": {
+                "type": "group",
+                "name": "divi/text",
+                "props": {
+                  "grouped": false,
+                  "fields": {
+                    "textShadowGroup": {
+                      "render": true
+                    },
+                    "color": {
+                      "render": false
+                    },
+                    "orientation": {
+                      "render": true
+                    }
+                  }
+                }
+              }
+            }
+          },
+          "warning": {
+            "groupType": "group-item",
+            "item": {
+              "priority": 1,
+              "groupSlug": "contentGeneral",
+              "attrName": "",
+              "label": "",
+              "render": true,
+              "features": {
+                "responsive": false,
+                "sticky": false,
+                "hover": false,
+                "preset": "content"
+              },
+              "component": {
+                "name": "divi/warning",
+                "type": "field"
+              }
+            }
+          },
+          "loop": {}
+        },
+        "decoration": {
+          "animation": {},
+          "attributes": {},
+          "background": {},
+          "border": {},
+          "boxShadow": {},
+          "conditions": {},
+          "disabledOn": {},
+          "filters": {},
+          "interactions": {},
+          "order": {},
+          "overflow": {},
+          "position": {},
+          "scroll": {},
+          "sizing": {},
+          "spacing": {},
+          "sticky": {},
+          "transform": {},
+          "transition": {},
+          "zIndex": {}
+        },
+        "meta": {
+          "meta": {}
+        }
+      },
+      "styleProps": {
+        "spacing": {
+          "selector": "{{selector}}",
+          "important": {
+            "desktop": {
+              "value": {
+                "margin": true
+              }
+            }
+          }
+        }
+      }
+    },
+    "title": {
+      "type": "object",
+      "settings": {
+        "decoration": {
+          "font": {
+            "groupType": "group-item",
+            "item": {
+              "groupSlug": "designTitleText",
+              "priority": 10,
+              "render": true,
+              "component": {
+                "name": "divi/font",
+                "type": "group",
+                "props": {
+                  "grouped": false,
+                  "fieldLabel": "Title"
+                }
+              }
+            }
+          }
+        }
+      },
+      "styleProps": {
+        "font": {
+          "selector": "{{selector}} h3"
+        }
+      }
+    },
+    "field": {
+      "type": "object",
+      "elementType": "field",
+      "settings": {
+        "advanced": {},
+        "decoration": {}
+      },
+      "styleProps": {
+        "selector": ".woocommerce {{selector}} .select2-container--default .select2-selection--single,.woocommerce {{selector}} .checkout .form-row .input-text, {{selector}} .select2-container--default .select2-selection--single, {{selector}} .checkout .form-row .input-text",
+        "background": {
+          "selector": ".woocommerce {{selector}} .select2-container--default .select2-selection--single,.woocommerce {{selector}} .checkout .form-row .input-text, {{selector}} .select2-container--default .select2-selection--single, {{selector}} .checkout .form-row .input-text"
+        },
+        "border": {
+          "propertySelectors": {
+            "desktop": {
+              "value": {
+                "border-radius": ".woocommerce {{selector}} .select2-container--default.select2-container--open .select2-selection--single,.woocommerce {{selector}} .checkout .form-row input.input-text:focus, {{selector}} .select2-container--default.select2-container--open .select2-selection--single:focus, {{selector}} .checkout .form-row .input-text:focus",
+                "border-style": ".woocommerce {{selector}} .select2-container--default.select2-container--open .select2-selection--single,.woocommerce {{selector}} .checkout .form-row .input-text:focus, {{selector}} .select2-container--default.select2-container--open .select2-selection--single:focus, {{selector}} .checkout .form-row .input-text:focus"
+              }
+            }
+          }
+        },
+        "boxShadow": {
+          "selector": "{{selector}} .select2-container--default .select2-selection--single,{{selector}} .checkout .form-row input.input-text"
+        },
+        "font": {
+          "selector": ".woocommerce {{selector}} .select2-container--default .select2-selection--single,.woocommerce {{selector}} .checkout .form-row .input-text, {{selector}} .select2-container--default .select2-selection--single, {{selector}} .checkout .form-row .input-text",
+          "important": {
+            "desktop": {
+              "value": {
+                "line-height": true,
+                "font-size": true,
+                "font-family": true,
+                "color": true,
+                "text-shadow": true
+              }
+            }
+          },
+          "propertySelectors": {
+            "desktop": {
+              "value": {
+                "color": ".woocommerce {{selector}} .select2-container--default .select2-selection--single,.woocommerce {{selector}} .checkout .form-row .input-text, {{selector}} .select2-container--default .select2-selection--single, {{selector}} .checkout .form-row .input-text"
+              }
+            }
+          }
+        },
+        "spacing": {
+          "selector": ".woocommerce {{selector}} .select2-container--default .select2-selection--single,.woocommerce {{selector}} .checkout .form-row .input-text, {{selector}} .select2-container--default .select2-selection--single, {{selector}} .checkout .form-row .input-text",
+          "important": {
+            "desktop": {
+              "value": {
+                "margin": true,
+                "padding": true
+              }
+            }
+          },
+          "propertySelectors": {
+            "desktop": {
+              "value": {
+                "margin": ".woocommerce {{selector}} .select2-container--default .select2-selection--single,.woocommerce {{selector}} .checkout .form-row .input-text, {{selector}} .select2-container--default .select2-selection--single, {{selector}} .checkout .form-row .input-text",
+                "padding": ".woocommerce {{selector}} .select2-container--default .select2-selection--single,.woocommerce {{selector}} .checkout .form-row .input-text, {{selector}} .select2-container--default .select2-selection--single, {{selector}} .checkout .form-row .input-text"
+              }
+            }
+          }
+        }
+      }
+    },
+    "formNotice": {
+      "type": "object",
+      "settings": {
+        "decoration": {
+          "background": {
+            "groupType": "group-item",
+            "item": {
+              "groupSlug": "designFormNotice",
+              "attrName": "formNotice.decoration.background",
+              "subName": "color",
+              "label": "Form Notice Background Color",
+              "description": "Pick a color to fill the module's notice.",
+              "priority": 10,
+              "render": true,
+              "features": {
+                "responsive": true,
+                "dynamicContent": {
+                  "type": "color"
+                }
+              },
+              "component": {
+                "type": "field",
+                "name": "divi/color-picker"
+              }
+            }
+          },
+          "spacing": {
+            "groupType": "group-item",
+            "item": {
+              "groupSlug": "designFormNotice",
+              "attrName": "formNotice.decoration.spacing",
+              "priority": 20,
+              "render": true,
+              "component": {
+                "type": "group",
+                "name": "divi/spacing",
+                "props": {
+                  "grouped": true,
+                  "fieldLabel": "Form Notice"
+                }
+              }
+            }
+          },
+          "font": {
+            "groupType": "group-item",
+            "item": {
+              "groupSlug": "designFormNotice",
+              "priority": 30,
+              "render": true,
+              "component": {
+                "type": "group",
+                "name": "divi/font",
+                "props": {
+                  "grouped": true,
+                  "fieldLabel": "Form Notice"
+                }
+              }
+            }
+          },
+          "border": {
+            "groupType": "group-item",
+            "item": {
+              "groupSlug": "designFormNotice",
+              "attrName": "formNotice.decoration.border",
+              "priority": 40,
+              "render": true,
+              "component": {
+                "type": "group",
+                "name": "divi/border",
+                "props": {
+                  "grouped": true,
+                  "fieldLabel": "Form Notice"
+                }
+              }
+            }
+          },
+          "boxShadow": {
+            "groupType": "group-item",
+            "item": {
+              "groupSlug": "designFormNotice",
+              "attrName": "formNotice.decoration.boxShadow",
+              "priority": 50,
+              "render": true,
+              "component": {
+                "type": "group",
+                "name": "divi/box-shadow",
+                "props": {
+                  "grouped": true,
+                  "fieldLabel": "Form Notice"
+                }
+              }
+            }
+          }
+        }
+      },
+      "styleProps": {
+        "background": {
+          "selector": "{{selector}} .woocommerce-error",
+          "important": {
+            "desktop": {
+              "value": {
+                "background-color": true
+              }
+            }
+          }
+        },
+        "spacing": {
+          "selector": "{{selector}} .woocommerce-error",
+          "important": {
+            "desktop": {
+              "value": {
+                "padding": true
+              }
+            }
+          }
+        },
+        "border": {
+          "selector": "{{selector}} .woocommerce-error",
+          "important": true,
+          "propertySelectors": {
+            "desktop": {
+              "value": {
+                "border-radius": "{{selector}} .woocommerce-error",
+                "border-style": "{{selector}} .woocommerce-error"
+              }
+            }
+          }
+        },
+        "boxShadow": {
+          "selector": "{{selector}} .woocommerce-error",
+          "important": true
+        },
+        "font": {
+          "selector": "{{selector}} .woocommerce-NoticeGroup .woocommerce-error, {{selector}} .woocommerce-error a",
+          "important": {
+            "font": {
+              "desktop": {
+                "value": {
+                  "color": true,
+                  "font-size": true
+                }
+              }
+            },
+            "textShadow": {
+              "desktop": {
+                "value": {
+                  "text-shadow": true
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "layout": {
+      "type": "object",
+      "settings": {
+        "advanced": {
+          "fieldsWidth": {
+            "groupType": "group-item",
+            "item": {
+              "groupSlug": "designLayout",
+              "attrName": "layout.advanced.fieldsWidth",
+              "label": "Fields Width",
+              "description": "Set the width of the fields.",
+              "priority": 10,
+              "render": true,
+              "features": {
+                "preset": [
+                  "html"
+                ],
+                "responsive": true
+              },
+              "component": {
+                "type": "field",
+                "name": "divi/select",
+                "props": {
+                  "options": {
+                    "default": {
+                      "label": "Default"
+                    },
+                    "fullwidth": {
+                      "label": "Fullwidth"
+                    },
+                    "2_column": {
+                      "label": "2 Column"
+                    }
+                  }
+                }
+              }
+            }
+          }
+        }
+      }
+    }
+  },
+  "defaults": {
+    "render": {
+      "_comment": "!!! THIS IS AN AUTOMATICALLY GENERATED FILE - DO NOT EDIT !!!",
+      "module": {
+        "meta": {
+          "adminLabel": {
+            "desktop": {
+              "value": "Woo Checkout Billing"
+            }
+          }
+        }
+      },
+      "layout": {
+        "advanced": {
+          "fieldsWidth": {
+            "desktop": {
+              "value": "default"
+            }
+          }
+        }
+      }
+    },
+    "printedStyle": {
+      "_comment": "!!! THIS IS AN AUTOMATICALLY GENERATED FILE - DO NOT EDIT !!!",
+      "title": {
+        "decoration": {
+          "font": {
+            "font": {
+              "desktop": {
+                "value": {
+                  "lineHeight": "1em",
+                  "size": "22px"
+                }
+              }
+            }
+          }
+        }
+      },
+      "field": {
+        "decoration": {
+          "border": {
+            "desktop": {
+              "value": {
+                "radius": {
+                  "bottomLeft": "0px",
+                  "bottomRight": "0px",
+                  "sync": "on",
+                  "topLeft": "0px",
+                  "topRight": "0px"
+                },
+                "styles": {
+                  "all": {
+                    "style": "solid",
+                    "width": "0px"
+                  }
+                }
+              }
+            }
+          },
+          "font": {
+            "font": {
+              "desktop": {
+                "value": {
+                  "lineHeight": "1.7em",
+                  "size": "14px"
+                }
+              }
+            }
+          }
+        }
+      },
+      "fieldLabels": {
+        "decoration": {
+          "font": {
+            "font": {
+              "desktop": {
+                "value": {
+                  "lineHeight": "2em",
+                  "size": "14px"
+                }
+              }
+            }
+          }
+        }
+      },
+      "formNotice": {
+        "decoration": {
+          "border": {
+            "desktop": {
+              "value": {
+                "radius": {
+                  "bottomLeft": "3px",
+                  "bottomRight": "3px",
+                  "sync": "on",
+                  "topLeft": "3px",
+                  "topRight": "3px"
+                },
+                "styles": {
+                  "all": {
+                    "color": "#333333",
+                    "style": "solid",
+                    "width": "0px"
+                  }
+                }
+              }
+            }
+          },
+          "font": {
+            "font": {
+              "desktop": {
+                "value": {
+                  "lineHeight": "1.7em",
+                  "size": "18px"
+                }
+              }
+            }
+          },
+          "spacing": {
+            "desktop": {
+              "value": {
+                "padding": {
+                  "bottom": "15px",
+                  "left": "15px",
+                  "right": "15px",
+                  "syncHorizontal": "off",
+                  "syncVertical": "off",
+                  "top": "15px"
+                }
+              }
+            }
+          }
+        }
+      }
+    }
+  }
+}

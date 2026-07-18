@@ -1,0 +1,1978 @@
+{
+  "schemaVersion": 1,
+  "source": "timeline/module.json",
+  "name": "divi/timeline",
+  "slug": "timeline",
+  "title": "Timeline",
+  "titles": "Timelines",
+  "category": "module",
+  "d4Shortcode": "et_pb_timeline",
+  "childrenName": [
+    "divi/timeline-item"
+  ],
+  "moduleClassName": "et_pb_timeline",
+  "elements": [
+    "module",
+    "track",
+    "item",
+    "itemEven",
+    "spacer",
+    "spacerEven",
+    "children",
+    "connector",
+    "marker",
+    "card",
+    "cardEven",
+    "date",
+    "dateEven",
+    "title",
+    "titleEven",
+    "content",
+    "contentEven"
+  ],
+  "groups": [
+    {
+      "path": "module.advanced.elements",
+      "element": "module",
+      "area": "advanced",
+      "group": "elements",
+      "groupType": "group-item"
+    },
+    {
+      "path": "module.advanced.timeline",
+      "element": "module",
+      "area": "advanced",
+      "group": "timeline",
+      "groupType": "group-items"
+    },
+    {
+      "path": "module.advanced.html",
+      "element": "module",
+      "area": "advanced",
+      "group": "html"
+    },
+    {
+      "path": "module.advanced.link",
+      "element": "module",
+      "area": "advanced",
+      "group": "link"
+    },
+    {
+      "path": "module.advanced.loop",
+      "element": "module",
+      "area": "advanced",
+      "group": "loop"
+    },
+    {
+      "path": "module.decoration.animation",
+      "element": "module",
+      "area": "decoration",
+      "group": "animation"
+    },
+    {
+      "path": "module.decoration.attributes",
+      "element": "module",
+      "area": "decoration",
+      "group": "attributes"
+    },
+    {
+      "path": "module.decoration.background",
+      "element": "module",
+      "area": "decoration",
+      "group": "background"
+    },
+    {
+      "path": "module.decoration.border",
+      "element": "module",
+      "area": "decoration",
+      "group": "border"
+    },
+    {
+      "path": "module.decoration.boxShadow",
+      "element": "module",
+      "area": "decoration",
+      "group": "boxShadow"
+    },
+    {
+      "path": "module.decoration.conditions",
+      "element": "module",
+      "area": "decoration",
+      "group": "conditions"
+    },
+    {
+      "path": "module.decoration.disabledOn",
+      "element": "module",
+      "area": "decoration",
+      "group": "disabledOn"
+    },
+    {
+      "path": "module.decoration.filters",
+      "element": "module",
+      "area": "decoration",
+      "group": "filters"
+    },
+    {
+      "path": "module.decoration.overflow",
+      "element": "module",
+      "area": "decoration",
+      "group": "overflow"
+    },
+    {
+      "path": "module.decoration.order",
+      "element": "module",
+      "area": "decoration",
+      "group": "order"
+    },
+    {
+      "path": "module.decoration.position",
+      "element": "module",
+      "area": "decoration",
+      "group": "position"
+    },
+    {
+      "path": "module.decoration.scroll",
+      "element": "module",
+      "area": "decoration",
+      "group": "scroll"
+    },
+    {
+      "path": "module.decoration.sizing",
+      "element": "module",
+      "area": "decoration",
+      "group": "sizing"
+    },
+    {
+      "path": "module.decoration.spacing",
+      "element": "module",
+      "area": "decoration",
+      "group": "spacing"
+    },
+    {
+      "path": "module.decoration.sticky",
+      "element": "module",
+      "area": "decoration",
+      "group": "sticky"
+    },
+    {
+      "path": "module.decoration.transform",
+      "element": "module",
+      "area": "decoration",
+      "group": "transform"
+    },
+    {
+      "path": "module.decoration.transition",
+      "element": "module",
+      "area": "decoration",
+      "group": "transition"
+    },
+    {
+      "path": "module.decoration.zIndex",
+      "element": "module",
+      "area": "decoration",
+      "group": "zIndex"
+    },
+    {
+      "path": "module.meta.meta",
+      "element": "module",
+      "area": "meta",
+      "group": "meta"
+    },
+    {
+      "path": "track.decoration.background",
+      "element": "track",
+      "area": "decoration",
+      "group": "background"
+    },
+    {
+      "path": "track.decoration.border",
+      "element": "track",
+      "area": "decoration",
+      "group": "border"
+    },
+    {
+      "path": "track.decoration.boxShadow",
+      "element": "track",
+      "area": "decoration",
+      "group": "boxShadow"
+    },
+    {
+      "path": "track.decoration.sizing",
+      "element": "track",
+      "area": "decoration",
+      "group": "sizing"
+    },
+    {
+      "path": "track.decoration.spacing",
+      "element": "track",
+      "area": "decoration",
+      "group": "spacing"
+    },
+    {
+      "path": "item.decoration.background",
+      "element": "item",
+      "area": "decoration",
+      "group": "background"
+    },
+    {
+      "path": "item.decoration.border",
+      "element": "item",
+      "area": "decoration",
+      "group": "border"
+    },
+    {
+      "path": "item.decoration.boxShadow",
+      "element": "item",
+      "area": "decoration",
+      "group": "boxShadow"
+    },
+    {
+      "path": "item.decoration.sizing",
+      "element": "item",
+      "area": "decoration",
+      "group": "sizing"
+    },
+    {
+      "path": "item.decoration.spacing",
+      "element": "item",
+      "area": "decoration",
+      "group": "spacing"
+    },
+    {
+      "path": "itemEven.decoration.background",
+      "element": "itemEven",
+      "area": "decoration",
+      "group": "background"
+    },
+    {
+      "path": "itemEven.decoration.border",
+      "element": "itemEven",
+      "area": "decoration",
+      "group": "border"
+    },
+    {
+      "path": "itemEven.decoration.boxShadow",
+      "element": "itemEven",
+      "area": "decoration",
+      "group": "boxShadow"
+    },
+    {
+      "path": "itemEven.decoration.sizing",
+      "element": "itemEven",
+      "area": "decoration",
+      "group": "sizing"
+    },
+    {
+      "path": "itemEven.decoration.spacing",
+      "element": "itemEven",
+      "area": "decoration",
+      "group": "spacing"
+    },
+    {
+      "path": "spacer.decoration.background",
+      "element": "spacer",
+      "area": "decoration",
+      "group": "background"
+    },
+    {
+      "path": "spacer.decoration.border",
+      "element": "spacer",
+      "area": "decoration",
+      "group": "border"
+    },
+    {
+      "path": "spacer.decoration.boxShadow",
+      "element": "spacer",
+      "area": "decoration",
+      "group": "boxShadow"
+    },
+    {
+      "path": "spacer.decoration.layout",
+      "element": "spacer",
+      "area": "decoration",
+      "group": "layout"
+    },
+    {
+      "path": "spacer.decoration.sizing",
+      "element": "spacer",
+      "area": "decoration",
+      "group": "sizing"
+    },
+    {
+      "path": "spacer.decoration.spacing",
+      "element": "spacer",
+      "area": "decoration",
+      "group": "spacing"
+    },
+    {
+      "path": "spacerEven.decoration.background",
+      "element": "spacerEven",
+      "area": "decoration",
+      "group": "background"
+    },
+    {
+      "path": "spacerEven.decoration.border",
+      "element": "spacerEven",
+      "area": "decoration",
+      "group": "border"
+    },
+    {
+      "path": "spacerEven.decoration.boxShadow",
+      "element": "spacerEven",
+      "area": "decoration",
+      "group": "boxShadow"
+    },
+    {
+      "path": "spacerEven.decoration.layout",
+      "element": "spacerEven",
+      "area": "decoration",
+      "group": "layout"
+    },
+    {
+      "path": "spacerEven.decoration.sizing",
+      "element": "spacerEven",
+      "area": "decoration",
+      "group": "sizing"
+    },
+    {
+      "path": "spacerEven.decoration.spacing",
+      "element": "spacerEven",
+      "area": "decoration",
+      "group": "spacing"
+    },
+    {
+      "path": "children.advanced.spacer",
+      "element": "children",
+      "area": "advanced",
+      "group": "spacer",
+      "groupType": "group-item"
+    },
+    {
+      "path": "connector.decoration.background",
+      "element": "connector",
+      "area": "decoration",
+      "group": "background"
+    },
+    {
+      "path": "connector.decoration.border",
+      "element": "connector",
+      "area": "decoration",
+      "group": "border"
+    },
+    {
+      "path": "connector.decoration.boxShadow",
+      "element": "connector",
+      "area": "decoration",
+      "group": "boxShadow"
+    },
+    {
+      "path": "connector.decoration.sizing",
+      "element": "connector",
+      "area": "decoration",
+      "group": "sizing"
+    },
+    {
+      "path": "connector.decoration.spacing",
+      "element": "connector",
+      "area": "decoration",
+      "group": "spacing"
+    },
+    {
+      "path": "marker.advanced.position",
+      "element": "marker",
+      "area": "advanced",
+      "group": "position",
+      "groupType": "group-item"
+    },
+    {
+      "path": "marker.decoration.icon",
+      "element": "marker",
+      "area": "decoration",
+      "group": "icon",
+      "groupType": "group-item"
+    },
+    {
+      "path": "marker.decoration.background",
+      "element": "marker",
+      "area": "decoration",
+      "group": "background"
+    },
+    {
+      "path": "marker.decoration.border",
+      "element": "marker",
+      "area": "decoration",
+      "group": "border"
+    },
+    {
+      "path": "marker.decoration.boxShadow",
+      "element": "marker",
+      "area": "decoration",
+      "group": "boxShadow"
+    },
+    {
+      "path": "marker.decoration.sizing",
+      "element": "marker",
+      "area": "decoration",
+      "group": "sizing"
+    },
+    {
+      "path": "marker.decoration.spacing",
+      "element": "marker",
+      "area": "decoration",
+      "group": "spacing"
+    },
+    {
+      "path": "card.decoration.background",
+      "element": "card",
+      "area": "decoration",
+      "group": "background"
+    },
+    {
+      "path": "card.decoration.border",
+      "element": "card",
+      "area": "decoration",
+      "group": "border"
+    },
+    {
+      "path": "card.decoration.boxShadow",
+      "element": "card",
+      "area": "decoration",
+      "group": "boxShadow"
+    },
+    {
+      "path": "card.decoration.layout",
+      "element": "card",
+      "area": "decoration",
+      "group": "layout"
+    },
+    {
+      "path": "card.decoration.sizing",
+      "element": "card",
+      "area": "decoration",
+      "group": "sizing"
+    },
+    {
+      "path": "card.decoration.spacing",
+      "element": "card",
+      "area": "decoration",
+      "group": "spacing"
+    },
+    {
+      "path": "cardEven.decoration.background",
+      "element": "cardEven",
+      "area": "decoration",
+      "group": "background"
+    },
+    {
+      "path": "cardEven.decoration.border",
+      "element": "cardEven",
+      "area": "decoration",
+      "group": "border"
+    },
+    {
+      "path": "cardEven.decoration.boxShadow",
+      "element": "cardEven",
+      "area": "decoration",
+      "group": "boxShadow"
+    },
+    {
+      "path": "cardEven.decoration.layout",
+      "element": "cardEven",
+      "area": "decoration",
+      "group": "layout"
+    },
+    {
+      "path": "cardEven.decoration.sizing",
+      "element": "cardEven",
+      "area": "decoration",
+      "group": "sizing"
+    },
+    {
+      "path": "cardEven.decoration.spacing",
+      "element": "cardEven",
+      "area": "decoration",
+      "group": "spacing"
+    },
+    {
+      "path": "date.decoration.font",
+      "element": "date",
+      "area": "decoration",
+      "group": "font",
+      "groupType": "group-item"
+    },
+    {
+      "path": "dateEven.decoration.font",
+      "element": "dateEven",
+      "area": "decoration",
+      "group": "font",
+      "groupType": "group-item"
+    },
+    {
+      "path": "title.decoration.font",
+      "element": "title",
+      "area": "decoration",
+      "group": "font",
+      "groupType": "group-item"
+    },
+    {
+      "path": "titleEven.decoration.font",
+      "element": "titleEven",
+      "area": "decoration",
+      "group": "font",
+      "groupType": "group-item"
+    },
+    {
+      "path": "content.decoration.bodyFont",
+      "element": "content",
+      "area": "decoration",
+      "group": "bodyFont",
+      "groupType": "group-item"
+    },
+    {
+      "path": "contentEven.decoration.bodyFont",
+      "element": "contentEven",
+      "area": "decoration",
+      "group": "bodyFont",
+      "groupType": "group-item"
+    }
+  ],
+  "fields": [
+    {
+      "path": "children.spacer.advanced.displayElementsOnSpacer",
+      "attrName": "children.spacer.advanced.displayElementsOnSpacer",
+      "traversalPath": "children.settings.advanced.spacer.item",
+      "label": "Display Elements On Spacer",
+      "description": "When enabled, nested Timeline Item elements are rendered inside the Spacer area.",
+      "category": "configuration",
+      "groupSlug": "designSpacer",
+      "component": "divi/toggle",
+      "componentType": "field",
+      "features": {
+        "responsive": false,
+        "hover": false,
+        "sticky": false,
+        "preset": [
+          "html"
+        ]
+      },
+      "render": true,
+      "priority": 3
+    },
+    {
+      "path": "marker.advanced.position",
+      "attrName": "marker.advanced",
+      "subName": "position",
+      "traversalPath": "marker.settings.advanced.position.item",
+      "label": "Marker Position",
+      "description": "Choose marker position.",
+      "category": "layout",
+      "groupSlug": "designMarker",
+      "component": "divi/select",
+      "componentType": "field",
+      "options": [
+        "start",
+        "center",
+        "end"
+      ],
+      "features": {
+        "responsive": false,
+        "hover": false,
+        "sticky": false,
+        "preset": "content"
+      },
+      "render": true,
+      "priority": 5
+    },
+    {
+      "path": "marker.decoration.icon",
+      "attrName": "marker.decoration.icon",
+      "traversalPath": "marker.settings.decoration.icon.item.component.props"
+    },
+    {
+      "path": "module.advanced.timeline.direction",
+      "attrName": "module.advanced.timeline",
+      "subName": "direction",
+      "traversalPath": "module.settings.advanced.timeline.items.direction",
+      "label": "Direction",
+      "description": "Choose timeline orientation.",
+      "category": "layout",
+      "groupSlug": "designTimeline",
+      "component": "divi/select",
+      "componentType": "field",
+      "options": [
+        "vertical",
+        "horizontal"
+      ],
+      "features": {
+        "responsive": true,
+        "hover": false,
+        "sticky": false,
+        "preset": "content"
+      },
+      "render": true,
+      "priority": 10
+    },
+    {
+      "path": "module.advanced.timeline.position",
+      "attrName": "module.advanced.timeline",
+      "subName": "position",
+      "traversalPath": "module.settings.advanced.timeline.items.verticalPosition",
+      "label": "Position",
+      "description": "Choose card position for vertical timeline.",
+      "category": "layout",
+      "groupSlug": "designTimeline",
+      "component": "divi/select",
+      "componentType": "field",
+      "options": [
+        "right",
+        "left",
+        "alternating"
+      ],
+      "features": {
+        "responsive": true,
+        "hover": false,
+        "sticky": false,
+        "preset": "content"
+      },
+      "render": true,
+      "priority": 20
+    },
+    {
+      "path": "module.advanced.timeline.startFrom",
+      "attrName": "module.advanced.timeline",
+      "subName": "startFrom",
+      "traversalPath": "module.settings.advanced.timeline.items.verticalAlternatingStartFrom",
+      "label": "Start From",
+      "description": "Choose which side the first timeline card starts from.",
+      "category": "layout",
+      "groupSlug": "designTimeline",
+      "component": "divi/select",
+      "componentType": "field",
+      "options": [
+        "right",
+        "left"
+      ],
+      "features": {
+        "responsive": true,
+        "hover": false,
+        "sticky": false,
+        "preset": "content"
+      },
+      "render": true,
+      "priority": 30
+    },
+    {
+      "path": "track.decoration.layout",
+      "attrName": "track.decoration.layout",
+      "traversalPath": "module.settings.advanced.timeline.items.layout.component.props"
+    }
+  ],
+  "attributeDefinitions": {
+    "module": {
+      "type": "object",
+      "selector": "{{selector}}",
+      "styleProps": {
+        "position": {
+          "selector": "{{selector}} .et_pb_timeline_track"
+        }
+      },
+      "settings": {
+        "meta": {
+          "meta": {}
+        },
+        "advanced": {
+          "elements": {
+            "groupType": "group-item",
+            "item": {
+              "groupSlug": "contentElements",
+              "priority": 5,
+              "render": true,
+              "component": {
+                "type": "group",
+                "name": "divi/elements",
+                "props": {
+                  "grouped": false
+                }
+              }
+            }
+          },
+          "timeline": {
+            "groupType": "group-items",
+            "items": {
+              "direction": {
+                "groupSlug": "designTimeline",
+                "attrName": "module.advanced.timeline",
+                "subName": "direction",
+                "label": "Direction",
+                "description": "Choose timeline orientation.",
+                "category": "layout",
+                "priority": 10,
+                "render": true,
+                "features": {
+                  "responsive": true,
+                  "hover": false,
+                  "sticky": false,
+                  "preset": "content"
+                },
+                "component": {
+                  "type": "field",
+                  "name": "divi/select",
+                  "props": {
+                    "defaultValue": "vertical",
+                    "options": {
+                      "vertical": {
+                        "label": "Vertical"
+                      },
+                      "horizontal": {
+                        "label": "Horizontal"
+                      }
+                    }
+                  }
+                }
+              },
+              "verticalPosition": {
+                "groupSlug": "designTimeline",
+                "attrName": "module.advanced.timeline",
+                "subName": "position",
+                "label": "Position",
+                "description": "Choose card position for vertical timeline.",
+                "category": "layout",
+                "priority": 20,
+                "render": true,
+                "features": {
+                  "responsive": true,
+                  "hover": false,
+                  "sticky": false,
+                  "preset": "content"
+                },
+                "component": {
+                  "type": "field",
+                  "name": "divi/select",
+                  "props": {
+                    "defaultValue": "right",
+                    "options": {
+                      "right": {
+                        "label": "Right"
+                      },
+                      "left": {
+                        "label": "Left"
+                      },
+                      "alternating": {
+                        "label": "Alternating"
+                      }
+                    }
+                  }
+                }
+              },
+              "horizontalPosition": {
+                "groupSlug": "designTimeline",
+                "attrName": "module.advanced.timeline",
+                "subName": "position",
+                "label": "Position",
+                "description": "Choose card position for horizontal timeline.",
+                "category": "layout",
+                "priority": 20,
+                "render": true,
+                "features": {
+                  "responsive": true,
+                  "hover": false,
+                  "sticky": false,
+                  "preset": "content"
+                },
+                "component": {
+                  "type": "field",
+                  "name": "divi/select",
+                  "props": {
+                    "defaultValue": "top",
+                    "options": {
+                      "top": {
+                        "label": "Top"
+                      },
+                      "bottom": {
+                        "label": "Bottom"
+                      },
+                      "alternating": {
+                        "label": "Alternating"
+                      }
+                    }
+                  }
+                }
+              },
+              "verticalAlternatingStartFrom": {
+                "groupSlug": "designTimeline",
+                "attrName": "module.advanced.timeline",
+                "subName": "startFrom",
+                "label": "Start From",
+                "description": "Choose which side the first timeline card starts from.",
+                "category": "layout",
+                "priority": 30,
+                "render": true,
+                "features": {
+                  "responsive": true,
+                  "hover": false,
+                  "sticky": false,
+                  "preset": "content"
+                },
+                "component": {
+                  "type": "field",
+                  "name": "divi/select",
+                  "props": {
+                    "defaultValue": "right",
+                    "options": {
+                      "right": {
+                        "label": "Right"
+                      },
+                      "left": {
+                        "label": "Left"
+                      }
+                    }
+                  }
+                }
+              },
+              "horizontalAlternatingStartFrom": {
+                "groupSlug": "designTimeline",
+                "attrName": "module.advanced.timeline",
+                "subName": "startFrom",
+                "label": "Start From",
+                "description": "Choose which side the first timeline card starts from.",
+                "category": "layout",
+                "priority": 30,
+                "render": true,
+                "features": {
+                  "responsive": true,
+                  "hover": false,
+                  "sticky": false,
+                  "preset": "content"
+                },
+                "component": {
+                  "type": "field",
+                  "name": "divi/select",
+                  "props": {
+                    "defaultValue": "bottom",
+                    "options": {
+                      "top": {
+                        "label": "Top"
+                      },
+                      "bottom": {
+                        "label": "Bottom"
+                      }
+                    }
+                  }
+                }
+              },
+              "layout": {
+                "groupSlug": "designTimeline",
+                "priority": 40,
+                "render": true,
+                "component": {
+                  "type": "group",
+                  "name": "divi/layout",
+                  "props": {
+                    "grouped": false,
+                    "attrName": "track.decoration.layout",
+                    "fields": {
+                      "display": {
+                        "render": false
+                      },
+                      "flexDirection": {
+                        "render": false
+                      },
+                      "justifyContent": {
+                        "render": false
+                      },
+                      "alignItems": {
+                        "render": false
+                      },
+                      "flexWrap": {
+                        "render": false
+                      },
+                      "alignContent": {
+                        "render": false
+                      },
+                      "gridColumnWidths": {
+                        "render": false
+                      },
+                      "gridColumnCount": {
+                        "render": false
+                      },
+                      "collapseEmptyColumns": {
+                        "render": false
+                      },
+                      "gridColumnMinWidth": {
+                        "render": false
+                      },
+                      "gridColumnWidth": {
+                        "render": false
+                      },
+                      "gridTemplateColumns": {
+                        "render": false
+                      },
+                      "gridAutoColumns": {
+                        "render": false
+                      },
+                      "gridRowHeights": {
+                        "render": false
+                      },
+                      "gridRowCount": {
+                        "render": false
+                      },
+                      "gridRowMinHeight": {
+                        "render": false
+                      },
+                      "gridRowHeight": {
+                        "render": false
+                      },
+                      "gridTemplateRows": {
+                        "render": false
+                      },
+                      "gridAutoRows": {
+                        "render": false
+                      },
+                      "gridAutoFlow": {
+                        "render": false
+                      },
+                      "gridDensity": {
+                        "render": false
+                      },
+                      "gridJustifyItems": {
+                        "render": false
+                      },
+                      "gridOffsetRules": {
+                        "render": false
+                      }
+                    }
+                  }
+                }
+              }
+            }
+          },
+          "html": {},
+          "link": {},
+          "loop": {}
+        },
+        "decoration": {
+          "animation": {},
+          "attributes": {},
+          "background": {},
+          "border": {},
+          "boxShadow": {},
+          "conditions": {},
+          "disabledOn": {},
+          "filters": {},
+          "overflow": {},
+          "order": {},
+          "position": {},
+          "scroll": {},
+          "sizing": {},
+          "spacing": {},
+          "sticky": {},
+          "transform": {},
+          "transition": {},
+          "zIndex": {}
+        }
+      }
+    },
+    "track": {
+      "type": "object",
+      "label": "Track",
+      "elementType": "element",
+      "elementProps": {
+        "groupedOptionGroup": true
+      },
+      "selector": "{{selector}} .et_pb_timeline_track",
+      "styleProps": {
+        "layout": {
+          "selector": "{{selector}} .et_pb_timeline_track"
+        },
+        "columnGap": {
+          "selector": "{{selector}} .et_pb_timeline_track"
+        },
+        "rowGap": {
+          "selector": "{{selector}} .et_pb_timeline_track"
+        }
+      },
+      "settings": {
+        "decoration": {
+          "background": {
+            "item": {
+              "groupSlug": "designTrack",
+              "component": {
+                "props": {
+                  "hidePanels": [
+                    "video",
+                    "pattern",
+                    "mask"
+                  ],
+                  "fields": {
+                    "image": {
+                      "parallaxEnabled": {
+                        "render": false
+                      },
+                      "parallaxMethod": {
+                        "render": false
+                      }
+                    }
+                  }
+                }
+              }
+            }
+          },
+          "border": {},
+          "boxShadow": {},
+          "sizing": {
+            "item": {
+              "groupSlug": "designTrack",
+              "component": {
+                "props": {
+                  "fields": {
+                    "alignSelf": {
+                      "render": false
+                    },
+                    "flexType": {
+                      "render": false
+                    },
+                    "size": {
+                      "render": false
+                    }
+                  }
+                }
+              }
+            }
+          },
+          "spacing": {}
+        }
+      }
+    },
+    "item": {
+      "type": "object",
+      "label": "Item",
+      "elementType": "element",
+      "elementProps": {
+        "groupedOptionGroup": true
+      },
+      "selector": "{{selector}} .et_pb_timeline_item",
+      "settings": {
+        "decoration": {
+          "background": {
+            "item": {
+              "groupSlug": "designItem",
+              "component": {
+                "props": {
+                  "hidePanels": [
+                    "video",
+                    "pattern",
+                    "mask"
+                  ],
+                  "fields": {
+                    "image": {
+                      "parallaxEnabled": {
+                        "render": false
+                      },
+                      "parallaxMethod": {
+                        "render": false
+                      }
+                    }
+                  }
+                }
+              }
+            }
+          },
+          "border": {},
+          "boxShadow": {},
+          "sizing": {
+            "item": {
+              "groupSlug": "designItem",
+              "component": {
+                "props": {
+                  "fields": {
+                    "flexType": {
+                      "render": false
+                    }
+                  }
+                }
+              }
+            }
+          },
+          "spacing": {}
+        }
+      }
+    },
+    "itemEven": {
+      "type": "object",
+      "label": "Item (Even)",
+      "elementType": "element",
+      "elementProps": {
+        "groupedOptionGroup": true
+      },
+      "selector": "{{selector}} :where(.et_pb_timeline_track) > :nth-child(even).et_pb_timeline_item",
+      "settings": {
+        "decoration": {
+          "background": {
+            "item": {
+              "groupSlug": "designItemeven",
+              "component": {
+                "props": {
+                  "hidePanels": [
+                    "video",
+                    "pattern",
+                    "mask"
+                  ],
+                  "fields": {
+                    "image": {
+                      "parallaxEnabled": {
+                        "render": false
+                      },
+                      "parallaxMethod": {
+                        "render": false
+                      }
+                    }
+                  }
+                }
+              }
+            }
+          },
+          "border": {},
+          "boxShadow": {},
+          "sizing": {
+            "item": {
+              "groupSlug": "designItemeven",
+              "component": {
+                "props": {
+                  "fields": {
+                    "flexType": {
+                      "render": false
+                    }
+                  }
+                }
+              }
+            }
+          },
+          "spacing": {}
+        }
+      }
+    },
+    "spacer": {
+      "type": "object",
+      "label": "Spacer",
+      "elementType": "element",
+      "elementProps": {
+        "groupedOptionGroup": true
+      },
+      "selector": "{{selector}} .et_pb_timeline_spacer",
+      "settings": {
+        "decoration": {
+          "background": {
+            "item": {
+              "groupSlug": "designSpacer",
+              "component": {
+                "props": {
+                  "hidePanels": [
+                    "video",
+                    "pattern",
+                    "mask"
+                  ],
+                  "fields": {
+                    "image": {
+                      "parallaxEnabled": {
+                        "render": false
+                      },
+                      "parallaxMethod": {
+                        "render": false
+                      }
+                    }
+                  }
+                }
+              }
+            }
+          },
+          "border": {},
+          "boxShadow": {},
+          "layout": {},
+          "sizing": {
+            "item": {
+              "groupSlug": "designSpacer",
+              "component": {
+                "props": {
+                  "fields": {
+                    "flexType": {
+                      "render": false
+                    }
+                  }
+                }
+              }
+            }
+          },
+          "spacing": {}
+        }
+      }
+    },
+    "spacerEven": {
+      "type": "object",
+      "label": "Spacer (Even)",
+      "elementType": "element",
+      "elementProps": {
+        "groupedOptionGroup": true
+      },
+      "selector": "{{selector}} :where(.et_pb_timeline_track) > :nth-child(even) .et_pb_timeline_spacer",
+      "settings": {
+        "decoration": {
+          "background": {
+            "item": {
+              "groupSlug": "designSpacereven",
+              "component": {
+                "props": {
+                  "hidePanels": [
+                    "video",
+                    "pattern",
+                    "mask"
+                  ],
+                  "fields": {
+                    "image": {
+                      "parallaxEnabled": {
+                        "render": false
+                      },
+                      "parallaxMethod": {
+                        "render": false
+                      }
+                    }
+                  }
+                }
+              }
+            }
+          },
+          "border": {},
+          "boxShadow": {},
+          "layout": {},
+          "sizing": {
+            "item": {
+              "groupSlug": "designSpacereven",
+              "component": {
+                "props": {
+                  "fields": {
+                    "flexType": {
+                      "render": false
+                    }
+                  }
+                }
+              }
+            }
+          },
+          "spacing": {}
+        }
+      }
+    },
+    "children": {
+      "type": "object",
+      "settings": {
+        "advanced": {
+          "spacer": {
+            "groupType": "group-item",
+            "item": {
+              "groupSlug": "designSpacer",
+              "attrName": "children.spacer.advanced.displayElementsOnSpacer",
+              "label": "Display Elements On Spacer",
+              "description": "When enabled, nested Timeline Item elements are rendered inside the Spacer area.",
+              "category": "configuration",
+              "priority": 3,
+              "render": true,
+              "features": {
+                "responsive": false,
+                "hover": false,
+                "sticky": false,
+                "preset": [
+                  "html"
+                ]
+              },
+              "component": {
+                "type": "field",
+                "name": "divi/toggle"
+              }
+            }
+          }
+        }
+      }
+    },
+    "connector": {
+      "type": "object",
+      "label": "Connector",
+      "elementType": "element",
+      "elementProps": {
+        "groupedOptionGroup": true
+      },
+      "selector": "{{selector}} .et_pb_timeline_connector",
+      "settings": {
+        "decoration": {
+          "background": {
+            "item": {
+              "groupSlug": "designConnector",
+              "component": {
+                "props": {
+                  "hidePanels": [
+                    "video",
+                    "pattern",
+                    "mask"
+                  ],
+                  "fields": {
+                    "image": {
+                      "parallaxEnabled": {
+                        "render": false
+                      },
+                      "parallaxMethod": {
+                        "render": false
+                      }
+                    }
+                  }
+                }
+              }
+            }
+          },
+          "border": {},
+          "boxShadow": {},
+          "sizing": {
+            "item": {
+              "groupSlug": "designConnector",
+              "component": {
+                "props": {
+                  "fields": {
+                    "alignSelf": {
+                      "render": false
+                    },
+                    "flexType": {
+                      "render": false
+                    },
+                    "size": {
+                      "render": false
+                    }
+                  }
+                }
+              }
+            }
+          },
+          "spacing": {}
+        }
+      }
+    },
+    "marker": {
+      "type": "object",
+      "label": "Marker",
+      "elementType": "element",
+      "elementProps": {
+        "groupedOptionGroup": true
+      },
+      "selector": "{{selector}} .et_pb_timeline_marker",
+      "settings": {
+        "advanced": {
+          "position": {
+            "groupType": "group-item",
+            "item": {
+              "groupSlug": "designMarker",
+              "attrName": "marker.advanced",
+              "subName": "position",
+              "label": "Marker Position",
+              "description": "Choose marker position.",
+              "category": "layout",
+              "priority": 5,
+              "render": true,
+              "features": {
+                "responsive": false,
+                "hover": false,
+                "sticky": false,
+                "preset": "content"
+              },
+              "component": {
+                "type": "field",
+                "name": "divi/select",
+                "props": {
+                  "defaultValue": "start",
+                  "options": {
+                    "start": {
+                      "label": "Start"
+                    },
+                    "center": {
+                      "label": "Center"
+                    },
+                    "end": {
+                      "label": "End"
+                    }
+                  }
+                }
+              }
+            }
+          }
+        },
+        "decoration": {
+          "icon": {
+            "groupType": "group-item",
+            "item": {
+              "priority": 10,
+              "render": true,
+              "groupSlug": "designMarker",
+              "component": {
+                "name": "divi/icon",
+                "type": "group",
+                "props": {
+                  "attrName": "marker.decoration.icon",
+                  "groupLabel": "Icon",
+                  "fields": {
+                    "icon": {
+                      "render": false
+                    }
+                  }
+                }
+              }
+            }
+          },
+          "background": {
+            "item": {
+              "groupSlug": "designMarker",
+              "component": {
+                "props": {
+                  "hidePanels": [
+                    "video",
+                    "pattern",
+                    "mask"
+                  ],
+                  "fields": {
+                    "image": {
+                      "parallaxEnabled": {
+                        "render": false
+                      },
+                      "parallaxMethod": {
+                        "render": false
+                      }
+                    }
+                  }
+                }
+              }
+            }
+          },
+          "border": {},
+          "boxShadow": {},
+          "sizing": {
+            "item": {
+              "groupSlug": "designMarker",
+              "component": {
+                "props": {
+                  "fields": {
+                    "alignSelf": {
+                      "render": false
+                    },
+                    "flexType": {
+                      "render": false
+                    }
+                  }
+                }
+              }
+            }
+          },
+          "spacing": {}
+        }
+      },
+      "styleProps": {
+        "icon": {
+          "selector": "{{selector}} .et_pb_timeline_marker .et-pb-icon"
+        }
+      }
+    },
+    "card": {
+      "type": "object",
+      "label": "Card",
+      "elementType": "element",
+      "elementProps": {
+        "groupedOptionGroup": true
+      },
+      "selector": "{{selector}} .et_pb_timeline_card",
+      "settings": {
+        "decoration": {
+          "background": {
+            "item": {
+              "groupSlug": "designCard",
+              "component": {
+                "props": {
+                  "hidePanels": [
+                    "video",
+                    "pattern",
+                    "mask"
+                  ],
+                  "fields": {
+                    "image": {
+                      "parallaxEnabled": {
+                        "render": false
+                      },
+                      "parallaxMethod": {
+                        "render": false
+                      }
+                    }
+                  }
+                }
+              }
+            }
+          },
+          "border": {},
+          "boxShadow": {},
+          "layout": {},
+          "sizing": {
+            "item": {
+              "groupSlug": "designCard",
+              "component": {
+                "props": {
+                  "fields": {
+                    "alignSelf": {
+                      "render": false
+                    },
+                    "flexType": {
+                      "render": false
+                    },
+                    "size": {
+                      "render": false
+                    }
+                  }
+                }
+              }
+            }
+          },
+          "spacing": {}
+        }
+      }
+    },
+    "cardEven": {
+      "type": "object",
+      "label": "Card (Even)",
+      "elementType": "element",
+      "elementProps": {
+        "groupedOptionGroup": true
+      },
+      "selector": "{{selector}} :where(.et_pb_timeline_track) > :nth-child(even) .et_pb_timeline_card",
+      "settings": {
+        "decoration": {
+          "background": {
+            "item": {
+              "groupSlug": "designCardeven",
+              "component": {
+                "props": {
+                  "hidePanels": [
+                    "video",
+                    "pattern",
+                    "mask"
+                  ],
+                  "fields": {
+                    "image": {
+                      "parallaxEnabled": {
+                        "render": false
+                      },
+                      "parallaxMethod": {
+                        "render": false
+                      }
+                    }
+                  }
+                }
+              }
+            }
+          },
+          "border": {},
+          "boxShadow": {},
+          "layout": {},
+          "sizing": {
+            "item": {
+              "groupSlug": "designCardeven",
+              "component": {
+                "props": {
+                  "fields": {
+                    "alignSelf": {
+                      "render": false
+                    },
+                    "flexType": {
+                      "render": false
+                    },
+                    "size": {
+                      "render": false
+                    }
+                  }
+                }
+              }
+            }
+          },
+          "spacing": {}
+        }
+      }
+    },
+    "date": {
+      "type": "object",
+      "label": "Date",
+      "elementType": "element",
+      "selector": "{{selector}} .et_pb_timeline_date",
+      "settings": {
+        "decoration": {
+          "font": {
+            "groupType": "group-item",
+            "item": {
+              "groupSlug": "designDate",
+              "priority": 10,
+              "render": true,
+              "component": {
+                "type": "group",
+                "name": "divi/font",
+                "props": {
+                  "grouped": false,
+                  "groupLabel": "Date Text",
+                  "fieldLabel": "Date",
+                  "dynamicSubgroupHost": true
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "dateEven": {
+      "type": "object",
+      "label": "Date (Even)",
+      "elementType": "element",
+      "selector": "{{selector}} :where(.et_pb_timeline_track) > :nth-child(even) .et_pb_timeline_date",
+      "settings": {
+        "decoration": {
+          "font": {
+            "groupType": "group-item",
+            "item": {
+              "groupSlug": "designDateeven",
+              "priority": 10,
+              "render": true,
+              "component": {
+                "type": "group",
+                "name": "divi/font",
+                "props": {
+                  "grouped": false,
+                  "groupLabel": "Date Text (Even)",
+                  "fieldLabel": "Date",
+                  "dynamicSubgroupHost": true,
+                  "fields": {
+                    "headingLevel": {
+                      "render": false
+                    }
+                  }
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "title": {
+      "type": "object",
+      "label": "Title",
+      "elementType": "element",
+      "selector": "{{selector}} h1.et_pb_timeline_title, {{selector}} h2.et_pb_timeline_title, {{selector}} h3.et_pb_timeline_title, {{selector}} h4.et_pb_timeline_title, {{selector}} h5.et_pb_timeline_title, {{selector}} h6.et_pb_timeline_title",
+      "settings": {
+        "decoration": {
+          "font": {
+            "groupType": "group-item",
+            "item": {
+              "groupSlug": "designTitle",
+              "priority": 10,
+              "render": true,
+              "component": {
+                "type": "group",
+                "name": "divi/font",
+                "props": {
+                  "grouped": false,
+                  "groupLabel": "Title Text",
+                  "fieldLabel": "Title",
+                  "dynamicSubgroupHost": true
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "titleEven": {
+      "type": "object",
+      "label": "Title (Even)",
+      "elementType": "element",
+      "selector": "{{selector}} :where(.et_pb_timeline_track) > :nth-child(even) h1.et_pb_timeline_title, {{selector}} :where(.et_pb_timeline_track) > :nth-child(even) h2.et_pb_timeline_title, {{selector}} :where(.et_pb_timeline_track) > :nth-child(even) h3.et_pb_timeline_title, {{selector}} :where(.et_pb_timeline_track) > :nth-child(even) h4.et_pb_timeline_title, {{selector}} :where(.et_pb_timeline_track) > :nth-child(even) h5.et_pb_timeline_title, {{selector}} :where(.et_pb_timeline_track) > :nth-child(even) h6.et_pb_timeline_title",
+      "settings": {
+        "decoration": {
+          "font": {
+            "groupType": "group-item",
+            "item": {
+              "groupSlug": "designTitleeven",
+              "priority": 10,
+              "render": true,
+              "component": {
+                "type": "group",
+                "name": "divi/font",
+                "props": {
+                  "grouped": false,
+                  "groupLabel": "Title Text (Even)",
+                  "fieldLabel": "Title",
+                  "dynamicSubgroupHost": true,
+                  "fields": {
+                    "headingLevel": {
+                      "render": false
+                    }
+                  }
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "content": {
+      "type": "object",
+      "label": "Body",
+      "elementType": "element",
+      "selector": "{{selector}} .et_pb_timeline_content",
+      "settings": {
+        "decoration": {
+          "bodyFont": {
+            "groupType": "group-item",
+            "item": {
+              "groupSlug": "designContent",
+              "priority": 10,
+              "render": true,
+              "component": {
+                "type": "group",
+                "name": "divi/font-body",
+                "props": {
+                  "grouped": false,
+                  "dynamicSubgroupHost": true
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "contentEven": {
+      "type": "object",
+      "label": "Body (Even)",
+      "elementType": "element",
+      "selector": "{{selector}} :where(.et_pb_timeline_track) > :nth-child(even) .et_pb_timeline_content",
+      "settings": {
+        "decoration": {
+          "bodyFont": {
+            "groupType": "group-item",
+            "item": {
+              "groupSlug": "designContenteven",
+              "priority": 10,
+              "render": true,
+              "component": {
+                "type": "group",
+                "name": "divi/font-body",
+                "props": {
+                  "grouped": false,
+                  "dynamicSubgroupHost": true
+                }
+              }
+            }
+          }
+        }
+      }
+    }
+  },
+  "defaults": {
+    "render": {
+      "_comment": "!!! THIS IS AN AUTOMATICALLY GENERATED FILE - DO NOT EDIT !!!",
+      "module": {
+        "meta": {
+          "adminLabel": {
+            "desktop": {
+              "value": "Timeline"
+            }
+          }
+        },
+        "advanced": {
+          "timeline": {
+            "desktop": {
+              "value": {
+                "direction": "vertical",
+                "position": "right"
+              }
+            }
+          }
+        }
+      }
+    },
+    "printedStyle": {
+      "_comment": "!!! THIS IS AN AUTOMATICALLY GENERATED FILE - DO NOT EDIT !!!",
+      "track": {
+        "decoration": {
+          "layout": {
+            "desktop": {
+              "value": {
+                "display": "flex",
+                "rowGap": "24px"
+              }
+            }
+          },
+          "position": {
+            "desktop": {
+              "value": {
+                "mode": "relative"
+              }
+            }
+          }
+        }
+      },
+      "item": {
+        "decoration": {
+          "position": {
+            "desktop": {
+              "value": {
+                "mode": "relative"
+              }
+            }
+          }
+        }
+      },
+      "spacer": {
+        "decoration": {
+          "layout": {
+            "desktop": {
+              "value": {
+                "display": "flex",
+                "flexDirection": "column",
+                "columnGap": "10px",
+                "rowGap": "10px"
+              }
+            }
+          }
+        }
+      },
+      "connector": {
+        "decoration": {
+          "background": {
+            "desktop": {
+              "value": {
+                "color": "#eee"
+              }
+            }
+          },
+          "position": {
+            "desktop": {
+              "value": {
+                "mode": "absolute"
+              }
+            }
+          }
+        }
+      },
+      "marker": {
+        "decoration": {
+          "background": {
+            "desktop": {
+              "value": {
+                "color": "#666"
+              }
+            }
+          },
+          "border": {
+            "desktop": {
+              "value": {
+                "radius": {
+                  "sync": "on",
+                  "topLeft": "50%",
+                  "topRight": "50%",
+                  "bottomRight": "50%",
+                  "bottomLeft": "50%"
+                }
+              }
+            }
+          },
+          "sizing": {
+            "desktop": {
+              "value": {
+                "width": "22px",
+                "height": "22px"
+              }
+            }
+          },
+          "icon": {
+            "desktop": {
+              "value": {
+                "color": "#ffffff",
+                "size": "16px"
+              }
+            }
+          },
+          "position": {
+            "desktop": {
+              "value": {
+                "mode": "relative"
+              }
+            }
+          },
+          "zIndex": {
+            "desktop": {
+              "value": "1"
+            }
+          }
+        }
+      },
+      "card": {
+        "decoration": {
+          "layout": {
+            "desktop": {
+              "value": {
+                "display": "flex",
+                "flexDirection": "column",
+                "columnGap": "10px",
+                "rowGap": "10px"
+              }
+            }
+          },
+          "background": {
+            "desktop": {
+              "value": {
+                "color": "#f5f5f5"
+              }
+            }
+          },
+          "spacing": {
+            "desktop": {
+              "value": {
+                "padding": {
+                  "top": "15px",
+                  "right": "20px",
+                  "bottom": "15px",
+                  "left": "20px"
+                }
+              }
+            }
+          }
+        }
+      },
+      "title": {
+        "decoration": {
+          "font": {
+            "font": {
+              "desktop": {
+                "value": {
+                  "lineHeight": "1.3em"
+                }
+              }
+            }
+          },
+          "spacing": {
+            "desktop": {
+              "value": {
+                "margin": {
+                  "top": "0",
+                  "right": "0",
+                  "bottom": "0",
+                  "left": "0"
+                },
+                "padding": {
+                  "top": "0",
+                  "right": "0",
+                  "bottom": "0",
+                  "left": "0"
+                }
+              }
+            }
+          }
+        }
+      }
+    }
+  }
+}

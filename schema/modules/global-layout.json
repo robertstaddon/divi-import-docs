@@ -1,0 +1,18 @@
+{
+  "schemaVersion": 1,
+  "source": "global-layout/module.json",
+  "name": "divi/global-layout",
+  "slug": "global-layout",
+  "title": "Global Layout",
+  "titles": "Global Layouts",
+  "category": "structure",
+  "childrenName": [],
+  "elements": [],
+  "groups": [],
+  "fields": [],
+  "attributeDefinitions": {},
+  "defaults": {
+    "render": {},
+    "printedStyle": {}
+  }
+}

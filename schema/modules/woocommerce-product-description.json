@@ -1,0 +1,653 @@
+{
+  "schemaVersion": 1,
+  "source": "woocommerce/product-description/module.json",
+  "name": "divi/woocommerce-product-description",
+  "slug": "woocommerce-product-description",
+  "title": "Woo Product Description",
+  "titles": "Woo Product Description",
+  "category": "module",
+  "d4Shortcode": "et_pb_wc_description",
+  "childrenName": [],
+  "moduleClassName": "et_pb_wc_description",
+  "elements": [
+    "module",
+    "content"
+  ],
+  "groups": [
+    {
+      "path": "module.advanced.html",
+      "element": "module",
+      "area": "advanced",
+      "group": "html"
+    },
+    {
+      "path": "module.advanced.link",
+      "element": "module",
+      "area": "advanced",
+      "group": "link"
+    },
+    {
+      "path": "module.advanced.loop",
+      "element": "module",
+      "area": "advanced",
+      "group": "loop"
+    },
+    {
+      "path": "module.decoration.animation",
+      "element": "module",
+      "area": "decoration",
+      "group": "animation"
+    },
+    {
+      "path": "module.decoration.attributes",
+      "element": "module",
+      "area": "decoration",
+      "group": "attributes"
+    },
+    {
+      "path": "module.decoration.background",
+      "element": "module",
+      "area": "decoration",
+      "group": "background"
+    },
+    {
+      "path": "module.decoration.border",
+      "element": "module",
+      "area": "decoration",
+      "group": "border"
+    },
+    {
+      "path": "module.decoration.boxShadow",
+      "element": "module",
+      "area": "decoration",
+      "group": "boxShadow"
+    },
+    {
+      "path": "module.decoration.conditions",
+      "element": "module",
+      "area": "decoration",
+      "group": "conditions"
+    },
+    {
+      "path": "module.decoration.disabledOn",
+      "element": "module",
+      "area": "decoration",
+      "group": "disabledOn"
+    },
+    {
+      "path": "module.decoration.filters",
+      "element": "module",
+      "area": "decoration",
+      "group": "filters"
+    },
+    {
+      "path": "module.decoration.interactions",
+      "element": "module",
+      "area": "decoration",
+      "group": "interactions"
+    },
+    {
+      "path": "module.decoration.overflow",
+      "element": "module",
+      "area": "decoration",
+      "group": "overflow"
+    },
+    {
+      "path": "module.decoration.order",
+      "element": "module",
+      "area": "decoration",
+      "group": "order"
+    },
+    {
+      "path": "module.decoration.position",
+      "element": "module",
+      "area": "decoration",
+      "group": "position"
+    },
+    {
+      "path": "module.decoration.scroll",
+      "element": "module",
+      "area": "decoration",
+      "group": "scroll"
+    },
+    {
+      "path": "module.decoration.sizing",
+      "element": "module",
+      "area": "decoration",
+      "group": "sizing"
+    },
+    {
+      "path": "module.decoration.spacing",
+      "element": "module",
+      "area": "decoration",
+      "group": "spacing"
+    },
+    {
+      "path": "module.decoration.sticky",
+      "element": "module",
+      "area": "decoration",
+      "group": "sticky"
+    },
+    {
+      "path": "module.decoration.transform",
+      "element": "module",
+      "area": "decoration",
+      "group": "transform"
+    },
+    {
+      "path": "module.decoration.transition",
+      "element": "module",
+      "area": "decoration",
+      "group": "transition"
+    },
+    {
+      "path": "module.decoration.zIndex",
+      "element": "module",
+      "area": "decoration",
+      "group": "zIndex"
+    },
+    {
+      "path": "module.meta.meta",
+      "element": "module",
+      "area": "meta",
+      "group": "meta"
+    },
+    {
+      "path": "content.advanced.product",
+      "element": "content",
+      "area": "advanced",
+      "group": "product",
+      "groupType": "group-item"
+    },
+    {
+      "path": "content.advanced.descriptionType",
+      "element": "content",
+      "area": "advanced",
+      "group": "descriptionType",
+      "groupType": "group-item"
+    },
+    {
+      "path": "content.decoration.bodyFont",
+      "element": "content",
+      "area": "decoration",
+      "group": "bodyFont",
+      "groupType": "group-item"
+    },
+    {
+      "path": "content.decoration.headingFont",
+      "element": "content",
+      "area": "decoration",
+      "group": "headingFont",
+      "groupType": "group-item"
+    }
+  ],
+  "fields": [
+    {
+      "path": "content.advanced.descriptionType",
+      "attrName": "content.advanced.descriptionType",
+      "traversalPath": "content.settings.advanced.descriptionType.item",
+      "label": "Description Type",
+      "description": "Here you can choose between Description and short description to display.",
+      "category": "configuration",
+      "groupSlug": "contentMainContent",
+      "component": "divi/select",
+      "componentType": "field",
+      "options": [
+        "description",
+        "short_description"
+      ],
+      "render": true,
+      "priority": 20
+    },
+    {
+      "path": "content.advanced.product",
+      "attrName": "content.advanced.product",
+      "traversalPath": "content.settings.advanced.product.item",
+      "label": "Product",
+      "description": "Here you can select the Product.",
+      "groupSlug": "contentMainContent",
+      "componentType": "field",
+      "features": {
+        "responsive": false,
+        "hover": false,
+        "sticky": false,
+        "preset": "content"
+      },
+      "render": true,
+      "priority": 10
+    }
+  ],
+  "attributeDefinitions": {
+    "module": {
+      "type": "object",
+      "selector": "{{selector}}",
+      "settings": {
+        "advanced": {
+          "html": {},
+          "link": {},
+          "loop": {}
+        },
+        "decoration": {
+          "animation": {},
+          "attributes": {},
+          "background": {},
+          "border": {},
+          "boxShadow": {},
+          "conditions": {},
+          "disabledOn": {},
+          "filters": {},
+          "interactions": {},
+          "overflow": {},
+          "order": {},
+          "position": {},
+          "scroll": {},
+          "sizing": {},
+          "spacing": {},
+          "sticky": {},
+          "transform": {},
+          "transition": {},
+          "zIndex": {}
+        },
+        "meta": {
+          "meta": {}
+        }
+      },
+      "styleProps": {
+        "spacing": {
+          "selector": "{{selector}}",
+          "important": true
+        }
+      }
+    },
+    "content": {
+      "type": "object",
+      "selector": "{{selector}}",
+      "settings": {
+        "advanced": {
+          "product": {
+            "groupType": "group-item",
+            "item": {
+              "groupSlug": "contentMainContent",
+              "attrName": "content.advanced.product",
+              "label": "Product",
+              "description": "Here you can select the Product.",
+              "priority": 10,
+              "render": true,
+              "features": {
+                "responsive": false,
+                "hover": false,
+                "sticky": false,
+                "preset": "content"
+              },
+              "component": {
+                "type": "field"
+              }
+            }
+          },
+          "descriptionType": {
+            "groupType": "group-item",
+            "item": {
+              "groupSlug": "contentMainContent",
+              "attrName": "content.advanced.descriptionType",
+              "label": "Description Type",
+              "description": "Here you can choose between Description and short description to display.",
+              "category": "configuration",
+              "priority": 20,
+              "render": true,
+              "component": {
+                "type": "field",
+                "name": "divi/select",
+                "props": {
+                  "options": {
+                    "description": {
+                      "label": "Description"
+                    },
+                    "short_description": {
+                      "label": "Short Description"
+                    }
+                  }
+                }
+              }
+            }
+          }
+        },
+        "decoration": {
+          "bodyFont": {
+            "groupType": "group-item",
+            "item": {
+              "groupSlug": "designText",
+              "priority": 10,
+              "render": true,
+              "component": {
+                "type": "group",
+                "name": "divi/font-body",
+                "props": {
+                  "grouped": false,
+                  "dynamicSubgroupHost": true,
+                  "groups": {
+                    "body": {
+                      "fieldLabel": "Text"
+                    }
+                  },
+                  "fields": {
+                    "body": {
+                      "textAlign": {
+                        "render": true
+                      }
+                    },
+                    "link": {
+                      "textAlign": {
+                        "render": false
+                      }
+                    },
+                    "ul": {
+                      "textAlign": {
+                        "render": true
+                      }
+                    },
+                    "ol": {
+                      "textAlign": {
+                        "render": true
+                      }
+                    },
+                    "quote": {
+                      "textAlign": {
+                        "render": true
+                      },
+                      "quoteStylesLeftWidth": {
+                        "render": false
+                      },
+                      "quoteStylesLeftColor": {
+                        "render": false
+                      }
+                    }
+                  }
+                }
+              }
+            }
+          },
+          "headingFont": {
+            "groupType": "group-item",
+            "item": {
+              "groupSlug": "designHeading",
+              "priority": 10,
+              "render": true,
+              "component": {
+                "type": "group",
+                "name": "divi/font-header",
+                "props": {
+                  "grouped": false,
+                  "groups": {
+                    "h1": {
+                      "fieldLabel": "Heading"
+                    },
+                    "h2": {
+                      "fieldLabel": "Heading 2"
+                    },
+                    "h3": {
+                      "fieldLabel": "Heading 3"
+                    },
+                    "h4": {
+                      "fieldLabel": "Heading 4"
+                    },
+                    "h5": {
+                      "fieldLabel": "Heading 5"
+                    },
+                    "h6": {
+                      "fieldLabel": "Heading 6"
+                    }
+                  }
+                }
+              }
+            }
+          }
+        }
+      },
+      "styleProps": {
+        "bodyFont": {
+          "propertySelectors": {
+            "body": {
+              "font": {
+                "desktop": {
+                  "value": {
+                    "line-height": "{{selector}} p",
+                    "color": "{{selector}}.et_pb_wc_description",
+                    "font-family": "{{selector}}.et_pb_wc_description",
+                    "font-weight": "{{selector}}.et_pb_wc_description",
+                    "font-size": "{{selector}}.et_pb_wc_description",
+                    "text-align": "{{selector}}.et_pb_wc_description"
+                  }
+                }
+              }
+            },
+            "link": {
+              "font": {
+                "desktop": {
+                  "value": {
+                    "font-family": "{{selector}}",
+                    "font-weight": "{{selector}}",
+                    "font-size": "{{selector}}",
+                    "line-height": "{{selector}}",
+                    "text-align": "{{selector}}",
+                    "color": "{{selector}}.et_pb_wc_description",
+                    "text-decoration-line": "{{selector}}.et_pb_wc_description",
+                    "text-decoration-style": "{{selector}}.et_pb_wc_description"
+                  }
+                }
+              }
+            },
+            "ul": {
+              "desktop": {
+                "value": {
+                  "font-family": "{{selector}} ul",
+                  "font-weight": "{{selector}} ul",
+                  "font-size": "{{selector}} ul",
+                  "text-align": "{{selector}} ul",
+                  "padding-left": "{{selector}} ul",
+                  "color": "{{selector}}.et_pb_wc_description ul",
+                  "line-height": "{{selector}} ul li",
+                  "list-style-type": "{{selector}} ul li",
+                  "list-style-position": "{{selector}} ul li"
+                }
+              }
+            },
+            "ol": {
+              "desktop": {
+                "value": {
+                  "font-family": "{{selector}} ol",
+                  "font-weight": "{{selector}} ol",
+                  "font-size": "{{selector}} ol",
+                  "text-align": "{{selector}} ol",
+                  "padding-left": "{{selector}} ol",
+                  "color": "{{selector}}.et_pb_wc_description ol",
+                  "line-height": "{{selector}} ol li",
+                  "list-style-type": "{{selector}} ol li",
+                  "list-style-position": "{{selector}} ol li"
+                }
+              }
+            },
+            "quote": {
+              "desktop": {
+                "value": {
+                  "font-family": "{{selector}} blockquote",
+                  "font-weight": "{{selector}} blockquote",
+                  "font-size": "{{selector}} blockquote",
+                  "font-style": "{{selector}} blockquote",
+                  "line-height": "{{selector}} blockquote",
+                  "text-align": "{{selector}} blockquote",
+                  "color": "{{selector}}.et_pb_wc_description blockquote"
+                }
+              }
+            }
+          }
+        },
+        "headingFont": {
+          "selector": "{{selector}}.et_pb_wc_description"
+        }
+      }
+    }
+  },
+  "defaults": {
+    "render": {
+      "_comment": "!!! THIS IS AN AUTOMATICALLY GENERATED FILE - DO NOT EDIT !!!",
+      "module": {
+        "meta": {
+          "adminLabel": {
+            "desktop": {
+              "value": "Woo Product Description"
+            }
+          }
+        }
+      },
+      "content": {
+        "advanced": {
+          "descriptionType": {
+            "desktop": {
+              "value": "short_description"
+            }
+          },
+          "product": {
+            "desktop": {
+              "value": "dynamic"
+            }
+          }
+        }
+      }
+    },
+    "printedStyle": {
+      "_comment": "!!! THIS IS AN AUTOMATICALLY GENERATED FILE - DO NOT EDIT !!!",
+      "module": {
+        "advanced": {
+          "text": {
+            "text": {
+              "desktop": {
+                "value": {
+                  "color": "light",
+                  "orientation": "left"
+                }
+              }
+            }
+          }
+        }
+      },
+      "content": {
+        "decoration": {
+          "bodyFont": {
+            "body": {
+              "font": {
+                "desktop": {
+                  "value": {
+                    "lineHeight": "1.7em",
+                    "size": "14px"
+                  }
+                }
+              }
+            },
+            "link": {
+              "font": {
+                "desktop": {
+                  "value": {
+                    "lineHeight": "1em",
+                    "size": "14px"
+                  }
+                }
+              }
+            },
+            "ol": {
+              "font": {
+                "desktop": {
+                  "value": {
+                    "lineHeight": "1em",
+                    "size": "14px"
+                  }
+                }
+              }
+            },
+            "quote": {
+              "font": {
+                "desktop": {
+                  "value": {
+                    "lineHeight": "1em",
+                    "size": "14px"
+                  }
+                }
+              }
+            },
+            "ul": {
+              "font": {
+                "desktop": {
+                  "value": {
+                    "lineHeight": "1em",
+                    "size": "14px"
+                  }
+                }
+              }
+            }
+          },
+          "headingFont": {
+            "h1": {
+              "font": {
+                "desktop": {
+                  "value": {
+                    "lineHeight": "1em",
+                    "size": "30px"
+                  }
+                }
+              }
+            },
+            "h2": {
+              "font": {
+                "desktop": {
+                  "value": {
+                    "lineHeight": "1em",
+                    "size": "26px"
+                  }
+                }
+              }
+            },
+            "h3": {
+              "font": {
+                "desktop": {
+                  "value": {
+                    "lineHeight": "1em",
+                    "size": "22px"
+                  }
+                }
+              }
+            },
+            "h4": {
+              "font": {
+                "desktop": {
+                  "value": {
+                    "lineHeight": "1em",
+                    "size": "18px"
+                  }
+                }
+              }
+            },
+            "h5": {
+              "font": {
+                "desktop": {
+                  "value": {
+                    "lineHeight": "1em",
+                    "size": "16px"
+                  }
+                }
+              }
+            },
+            "h6": {
+              "font": {
+                "desktop": {
+                  "value": {
+                    "lineHeight": "1em",
+                    "size": "14px"
+                  }
+                }
+              }
+            }
+          }
+        }
+      }
+    }
+  }
+}

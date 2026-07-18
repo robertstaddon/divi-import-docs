@@ -1,0 +1,1133 @@
+{
+  "schemaVersion": 1,
+  "source": "woocommerce/checkout-order-details/module.json",
+  "name": "divi/woocommerce-checkout-order-details",
+  "slug": "woocommerce-checkout-order-details",
+  "title": "Woo Checkout Details",
+  "titles": "Woo Checkout Details",
+  "category": "module",
+  "d4Shortcode": "et_pb_wc_checkout_order_details",
+  "childrenName": [],
+  "moduleClassName": "et_pb_wc_checkout_order_details",
+  "elements": [
+    "module",
+    "title",
+    "content",
+    "columnLabel",
+    "table",
+    "tableCell",
+    "tableRow"
+  ],
+  "groups": [
+    {
+      "path": "module.advanced.html",
+      "element": "module",
+      "area": "advanced",
+      "group": "html"
+    },
+    {
+      "path": "module.advanced.text",
+      "element": "module",
+      "area": "advanced",
+      "group": "text"
+    },
+    {
+      "path": "module.advanced.loop",
+      "element": "module",
+      "area": "advanced",
+      "group": "loop"
+    },
+    {
+      "path": "module.decoration.animation",
+      "element": "module",
+      "area": "decoration",
+      "group": "animation"
+    },
+    {
+      "path": "module.decoration.attributes",
+      "element": "module",
+      "area": "decoration",
+      "group": "attributes"
+    },
+    {
+      "path": "module.decoration.background",
+      "element": "module",
+      "area": "decoration",
+      "group": "background"
+    },
+    {
+      "path": "module.decoration.border",
+      "element": "module",
+      "area": "decoration",
+      "group": "border"
+    },
+    {
+      "path": "module.decoration.boxShadow",
+      "element": "module",
+      "area": "decoration",
+      "group": "boxShadow"
+    },
+    {
+      "path": "module.decoration.conditions",
+      "element": "module",
+      "area": "decoration",
+      "group": "conditions"
+    },
+    {
+      "path": "module.decoration.disabledOn",
+      "element": "module",
+      "area": "decoration",
+      "group": "disabledOn"
+    },
+    {
+      "path": "module.decoration.filters",
+      "element": "module",
+      "area": "decoration",
+      "group": "filters"
+    },
+    {
+      "path": "module.decoration.interactions",
+      "element": "module",
+      "area": "decoration",
+      "group": "interactions"
+    },
+    {
+      "path": "module.decoration.order",
+      "element": "module",
+      "area": "decoration",
+      "group": "order"
+    },
+    {
+      "path": "module.decoration.overflow",
+      "element": "module",
+      "area": "decoration",
+      "group": "overflow"
+    },
+    {
+      "path": "module.decoration.position",
+      "element": "module",
+      "area": "decoration",
+      "group": "position"
+    },
+    {
+      "path": "module.decoration.scroll",
+      "element": "module",
+      "area": "decoration",
+      "group": "scroll"
+    },
+    {
+      "path": "module.decoration.sizing",
+      "element": "module",
+      "area": "decoration",
+      "group": "sizing"
+    },
+    {
+      "path": "module.decoration.spacing",
+      "element": "module",
+      "area": "decoration",
+      "group": "spacing"
+    },
+    {
+      "path": "module.decoration.sticky",
+      "element": "module",
+      "area": "decoration",
+      "group": "sticky"
+    },
+    {
+      "path": "module.decoration.transform",
+      "element": "module",
+      "area": "decoration",
+      "group": "transform"
+    },
+    {
+      "path": "module.decoration.transition",
+      "element": "module",
+      "area": "decoration",
+      "group": "transition"
+    },
+    {
+      "path": "module.decoration.zIndex",
+      "element": "module",
+      "area": "decoration",
+      "group": "zIndex"
+    },
+    {
+      "path": "module.meta.meta",
+      "element": "module",
+      "area": "meta",
+      "group": "meta"
+    },
+    {
+      "path": "title.decoration.font",
+      "element": "title",
+      "area": "decoration",
+      "group": "font",
+      "groupType": "group-item"
+    },
+    {
+      "path": "content.decoration.bodyFont",
+      "element": "content",
+      "area": "decoration",
+      "group": "bodyFont",
+      "groupType": "group-item"
+    },
+    {
+      "path": "columnLabel.decoration.font",
+      "element": "columnLabel",
+      "area": "decoration",
+      "group": "font",
+      "groupType": "group-item"
+    },
+    {
+      "path": "table.advanced.collapseTableGuttersBorders",
+      "element": "table",
+      "area": "advanced",
+      "group": "collapseTableGuttersBorders",
+      "groupType": "group-item"
+    },
+    {
+      "path": "table.advanced.horizontalGutterWidth",
+      "element": "table",
+      "area": "advanced",
+      "group": "horizontalGutterWidth",
+      "groupType": "group-item"
+    },
+    {
+      "path": "table.advanced.verticalGutterWidth",
+      "element": "table",
+      "area": "advanced",
+      "group": "verticalGutterWidth",
+      "groupType": "group-item"
+    },
+    {
+      "path": "table.decoration.background",
+      "element": "table",
+      "area": "decoration",
+      "group": "background",
+      "groupType": "group-item"
+    },
+    {
+      "path": "table.decoration.spacing",
+      "element": "table",
+      "area": "decoration",
+      "group": "spacing",
+      "groupType": "group-item"
+    },
+    {
+      "path": "table.decoration.border",
+      "element": "table",
+      "area": "decoration",
+      "group": "border",
+      "groupType": "group-item"
+    },
+    {
+      "path": "table.decoration.boxShadow",
+      "element": "table",
+      "area": "decoration",
+      "group": "boxShadow",
+      "groupType": "group-item"
+    },
+    {
+      "path": "tableCell.decoration.background",
+      "element": "tableCell",
+      "area": "decoration",
+      "group": "background",
+      "groupType": "group-item"
+    },
+    {
+      "path": "tableCell.decoration.spacing",
+      "element": "tableCell",
+      "area": "decoration",
+      "group": "spacing",
+      "groupType": "group-item"
+    },
+    {
+      "path": "tableCell.decoration.border",
+      "element": "tableCell",
+      "area": "decoration",
+      "group": "border",
+      "groupType": "group-item"
+    },
+    {
+      "path": "tableCell.decoration.boxShadow",
+      "element": "tableCell",
+      "area": "decoration",
+      "group": "boxShadow",
+      "groupType": "group-item"
+    },
+    {
+      "path": "tableRow.decoration.background",
+      "element": "tableRow",
+      "area": "decoration",
+      "group": "background",
+      "groupType": "group-item"
+    },
+    {
+      "path": "tableRow.decoration.border",
+      "element": "tableRow",
+      "area": "decoration",
+      "group": "border",
+      "groupType": "group-item"
+    },
+    {
+      "path": "tableRow.decoration.boxShadow",
+      "element": "tableRow",
+      "area": "decoration",
+      "group": "boxShadow",
+      "groupType": "group-item"
+    }
+  ],
+  "fields": [
+    {
+      "path": "table.advanced.collapseTableGuttersBorders",
+      "attrName": "table.advanced.collapseTableGuttersBorders",
+      "traversalPath": "table.settings.advanced.collapseTableGuttersBorders.item",
+      "label": "Collapse Table Gutters and Borders",
+      "description": "Collapse Table Gutters and Borders.",
+      "groupSlug": "designTable",
+      "component": "divi/toggle",
+      "componentType": "field",
+      "render": true,
+      "priority": 10
+    },
+    {
+      "path": "table.advanced.horizontalGutterWidth",
+      "attrName": "table.advanced.horizontalGutterWidth",
+      "traversalPath": "table.settings.advanced.horizontalGutterWidth.item",
+      "label": "Horizontal Gutters",
+      "groupSlug": "designTable",
+      "component": "divi/range",
+      "componentType": "field",
+      "features": {
+        "responsive": true,
+        "sticky": false,
+        "preset": [
+          "html"
+        ]
+      },
+      "render": true,
+      "priority": 20
+    },
+    {
+      "path": "table.advanced.verticalGutterWidth",
+      "attrName": "table.advanced.verticalGutterWidth",
+      "traversalPath": "table.settings.advanced.verticalGutterWidth.item",
+      "label": "Vertical Gutters",
+      "groupSlug": "designTable",
+      "component": "divi/range",
+      "componentType": "field",
+      "features": {
+        "responsive": true,
+        "sticky": false,
+        "preset": [
+          "html"
+        ]
+      },
+      "render": true,
+      "priority": 10
+    },
+    {
+      "path": "table.decoration.background.color",
+      "attrName": "table.decoration.background",
+      "subName": "color",
+      "traversalPath": "table.settings.decoration.background.item",
+      "label": "Table Background Color",
+      "description": "Pick a color to fill the module's table.",
+      "groupSlug": "designTable",
+      "component": "divi/color-picker",
+      "componentType": "field",
+      "render": true,
+      "priority": 30
+    },
+    {
+      "path": "tableCell.decoration.background.color",
+      "attrName": "tableCell.decoration.background",
+      "subName": "color",
+      "traversalPath": "tableCell.settings.decoration.background.item",
+      "label": "Table Cell Background Color",
+      "description": "Pick a color to fill the module's table cell.",
+      "groupSlug": "designTableCell",
+      "component": "divi/color-picker",
+      "componentType": "field",
+      "render": true,
+      "priority": 30
+    },
+    {
+      "path": "tableRow.decoration.background.color",
+      "attrName": "tableRow.decoration.background",
+      "subName": "color",
+      "traversalPath": "tableRow.settings.decoration.background.item",
+      "label": "Table Row Background Color",
+      "description": "Pick a color to fill the module's table row.",
+      "groupSlug": "designTableRow",
+      "component": "divi/color-picker",
+      "componentType": "field",
+      "render": true,
+      "priority": 10
+    }
+  ],
+  "attributeDefinitions": {
+    "module": {
+      "type": "object",
+      "selector": "{{selector}}",
+      "settings": {
+        "advanced": {
+          "html": {},
+          "text": {
+            "priority": 10,
+            "component": {
+              "props": {
+                "fields": {
+                  "color": {
+                    "render": false
+                  },
+                  "textShadowGroup": {
+                    "render": true
+                  },
+                  "orientation": {
+                    "render": true
+                  }
+                }
+              }
+            }
+          },
+          "loop": {}
+        },
+        "decoration": {
+          "animation": {},
+          "attributes": {},
+          "background": {},
+          "border": {},
+          "boxShadow": {},
+          "conditions": {},
+          "disabledOn": {},
+          "filters": {},
+          "interactions": {},
+          "order": {},
+          "overflow": {},
+          "position": {},
+          "scroll": {},
+          "sizing": {},
+          "spacing": {},
+          "sticky": {},
+          "transform": {},
+          "transition": {},
+          "zIndex": {}
+        },
+        "meta": {
+          "meta": {}
+        }
+      },
+      "styleProps": {
+        "spacing": {
+          "selector": "{{selector}}",
+          "important": {
+            "desktop": {
+              "value": {
+                "margin": true
+              }
+            }
+          }
+        }
+      }
+    },
+    "title": {
+      "type": "object",
+      "settings": {
+        "decoration": {
+          "font": {
+            "groupType": "group-item",
+            "item": {
+              "groupSlug": "designTitleText",
+              "priority": 10,
+              "render": true,
+              "component": {
+                "type": "group",
+                "name": "divi/font",
+                "props": {
+                  "grouped": false,
+                  "groupLabel": "Title Text",
+                  "fieldLabel": "Title"
+                }
+              }
+            }
+          }
+        }
+      },
+      "styleProps": {
+        "font": {
+          "selector": "{{selector}} #order_review_heading"
+        }
+      }
+    },
+    "content": {
+      "type": "object",
+      "settings": {
+        "decoration": {
+          "bodyFont": {
+            "groupType": "group-item",
+            "item": {
+              "groupSlug": "designBodyText",
+              "priority": 10,
+              "render": true,
+              "component": {
+                "type": "group",
+                "name": "divi/font-body",
+                "props": {
+                  "grouped": false,
+                  "dynamicSubgroupHost": true,
+                  "groups": {
+                    "body": {
+                      "render": true,
+                      "fieldLabel": "Body",
+                      "groupLabel": "Body Text"
+                    },
+                    "link": {
+                      "render": true,
+                      "fieldLabel": "Link",
+                      "groupLabel": "Link"
+                    },
+                    "ul": {
+                      "render": false
+                    },
+                    "ol": {
+                      "render": false
+                    },
+                    "quote": {
+                      "render": false
+                    }
+                  }
+                }
+              }
+            }
+          }
+        }
+      },
+      "styleProps": {
+        "bodyFont": {
+          "selector": "{{selector}} td, {{selector}} tfoot th",
+          "propertySelectors": {
+            "body": {
+              "font": {
+                "desktop": {
+                  "value": {
+                    "line-height": "{{selector}} table.shop_table th, {{selector}} table.shop_table td"
+                  }
+                }
+              }
+            },
+            "link": {
+              "font": {
+                "desktop": {
+                  "value": {
+                    "line-height": "{{selector}} td a"
+                  }
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "columnLabel": {
+      "type": "object",
+      "settings": {
+        "decoration": {
+          "font": {
+            "groupType": "group-item",
+            "item": {
+              "groupSlug": "designColumnLabel",
+              "priority": 10,
+              "render": true,
+              "component": {
+                "type": "group",
+                "name": "divi/font",
+                "props": {
+                  "grouped": false,
+                  "groupLabel": "Column Label",
+                  "fieldLabel": "Column Label"
+                }
+              }
+            }
+          }
+        }
+      },
+      "styleProps": {
+        "font": {
+          "selector": "{{selector}} table.shop_table thead th"
+        }
+      }
+    },
+    "table": {
+      "type": "object",
+      "elementType": "field",
+      "selector": "{{selector}} table.shop_table",
+      "settings": {
+        "advanced": {
+          "collapseTableGuttersBorders": {
+            "groupType": "group-item",
+            "item": {
+              "groupSlug": "designTable",
+              "attrName": "table.advanced.collapseTableGuttersBorders",
+              "label": "Collapse Table Gutters and Borders",
+              "description": "Collapse Table Gutters and Borders.",
+              "priority": 10,
+              "render": true,
+              "component": {
+                "type": "field",
+                "name": "divi/toggle"
+              }
+            }
+          },
+          "horizontalGutterWidth": {
+            "groupType": "group-item",
+            "item": {
+              "groupSlug": "designTable",
+              "attrName": "table.advanced.horizontalGutterWidth",
+              "label": "Horizontal Gutters",
+              "priority": 20,
+              "render": true,
+              "features": {
+                "responsive": true,
+                "sticky": false,
+                "preset": [
+                  "html"
+                ]
+              },
+              "component": {
+                "type": "field",
+                "name": "divi/range",
+                "props": {
+                  "cssProperty": "border-spacing",
+                  "allowedUnits": [
+                    "em",
+                    "rem",
+                    "px",
+                    "cm",
+                    "mm",
+                    "in",
+                    "pt",
+                    "pc",
+                    "ex",
+                    "vh",
+                    "vw"
+                  ],
+                  "defaultUnit": "px",
+                  "min": 0,
+                  "max": 50,
+                  "step": 1,
+                  "minLimit": 0,
+                  "maxLimit": 50
+                }
+              }
+            }
+          },
+          "verticalGutterWidth": {
+            "groupType": "group-item",
+            "item": {
+              "groupSlug": "designTable",
+              "attrName": "table.advanced.verticalGutterWidth",
+              "label": "Vertical Gutters",
+              "priority": 10,
+              "render": true,
+              "features": {
+                "responsive": true,
+                "sticky": false,
+                "preset": [
+                  "html"
+                ]
+              },
+              "component": {
+                "type": "field",
+                "name": "divi/range",
+                "props": {
+                  "cssProperty": "border-spacing",
+                  "allowedUnits": [
+                    "em",
+                    "rem",
+                    "px",
+                    "cm",
+                    "mm",
+                    "in",
+                    "pt",
+                    "pc",
+                    "ex",
+                    "vh",
+                    "vw"
+                  ],
+                  "defaultUnit": "px",
+                  "min": 0,
+                  "max": 50,
+                  "step": 1,
+                  "minLimit": 0,
+                  "maxLimit": 50
+                }
+              }
+            }
+          }
+        },
+        "decoration": {
+          "background": {
+            "groupType": "group-item",
+            "item": {
+              "groupSlug": "designTable",
+              "attrName": "table.decoration.background",
+              "subName": "color",
+              "label": "Table Background Color",
+              "description": "Pick a color to fill the module's table.",
+              "priority": 30,
+              "render": true,
+              "component": {
+                "type": "field",
+                "name": "divi/color-picker"
+              }
+            }
+          },
+          "spacing": {
+            "groupType": "group-item",
+            "item": {
+              "groupSlug": "designTable",
+              "priority": 40,
+              "render": true,
+              "component": {
+                "type": "group",
+                "name": "divi/spacing",
+                "props": {
+                  "grouped": true,
+                  "fieldLabel": "Table"
+                }
+              }
+            }
+          },
+          "border": {
+            "groupType": "group-item",
+            "item": {
+              "groupSlug": "designTable",
+              "priority": 50,
+              "render": true,
+              "component": {
+                "type": "group",
+                "name": "divi/border",
+                "props": {
+                  "grouped": true,
+                  "fieldLabel": "Table"
+                }
+              }
+            }
+          },
+          "boxShadow": {
+            "groupType": "group-item",
+            "item": {
+              "groupSlug": "designTable",
+              "priority": 60,
+              "render": true,
+              "component": {
+                "type": "group",
+                "name": "divi/box-shadow",
+                "props": {
+                  "grouped": true,
+                  "fieldLabel": "Table"
+                }
+              }
+            }
+          }
+        }
+      },
+      "styleProps": {
+        "background": {
+          "selector": "{{selector}} table.shop_table"
+        },
+        "spacing": {
+          "selector": "{{selector}} table.shop_table",
+          "important": {
+            "desktop": {
+              "value": {
+                "margin": true
+              }
+            }
+          }
+        },
+        "border": {
+          "propertySelectors": {
+            "desktop": {
+              "value": {
+                "border-radius": "{{selector}} table.shop_table",
+                "border-style": "{{selector}} table.shop_table"
+              }
+            }
+          }
+        },
+        "boxShadow": {
+          "selector": "{{selector}} table.shop_table"
+        }
+      }
+    },
+    "tableCell": {
+      "type": "object",
+      "elementType": "field",
+      "settings": {
+        "decoration": {
+          "background": {
+            "groupType": "group-item",
+            "item": {
+              "groupSlug": "designTableCell",
+              "label": "Table Cell Background Color",
+              "attrName": "tableCell.decoration.background",
+              "subName": "color",
+              "description": "Pick a color to fill the module's table cell.",
+              "priority": 30,
+              "render": true,
+              "component": {
+                "type": "field",
+                "name": "divi/color-picker"
+              }
+            }
+          },
+          "spacing": {
+            "groupType": "group-item",
+            "item": {
+              "groupSlug": "designTableCell",
+              "priority": 40,
+              "render": true,
+              "component": {
+                "type": "group",
+                "name": "divi/spacing",
+                "props": {
+                  "grouped": true,
+                  "fieldLabel": "Table Cell",
+                  "fields": {
+                    "padding": {
+                      "render": true
+                    },
+                    "margin": {
+                      "render": false
+                    }
+                  }
+                }
+              }
+            }
+          },
+          "border": {
+            "groupType": "group-item",
+            "item": {
+              "groupSlug": "designTableCell",
+              "priority": 50,
+              "render": true,
+              "component": {
+                "type": "group",
+                "name": "divi/border",
+                "props": {
+                  "grouped": true,
+                  "fieldLabel": "Table Cell"
+                }
+              }
+            }
+          },
+          "boxShadow": {
+            "groupType": "group-item",
+            "item": {
+              "groupSlug": "designTableCell",
+              "priority": 60,
+              "render": true,
+              "component": {
+                "type": "group",
+                "name": "divi/box-shadow",
+                "props": {
+                  "grouped": true,
+                  "fieldLabel": "Table Cell"
+                }
+              }
+            }
+          }
+        }
+      },
+      "styleProps": {
+        "selector": "{{selector}} table.shop_table tr th, {{selector}} table.shop_table tr td",
+        "background": {
+          "selectors": {
+            "desktop": {
+              "value": "{{selector}} table.shop_table tr th, {{selector}} table.shop_table tr td",
+              "hover": "{{selector}} table.shop_table tr th{{:hover}}, {{selector}} table.shop_table tr td{{:hover}}"
+            }
+          }
+        },
+        "spacing": {
+          "selector": "{{selector}} table.shop_table th, {{selector}} table.shop_table td"
+        },
+        "border": {
+          "important": {
+            "desktop": {
+              "value": {
+                "border-color": true
+              }
+            }
+          },
+          "propertySelectors": {
+            "desktop": {
+              "value": {
+                "border-radius": "{{selector}} table.shop_table tr th, {{selector}} table.shop_table tr td",
+                "border-style": "{{selector}} table.shop_table tr th,{{selector}} table.shop_table tr td"
+              }
+            }
+          }
+        },
+        "boxShadow": {
+          "selector": "{{selector}} table.shop_table tr th, {{selector}} table.shop_table td"
+        }
+      }
+    },
+    "tableRow": {
+      "type": "object",
+      "elementType": "field",
+      "selector": "{{selector}} table.shop_table tr",
+      "settings": {
+        "decoration": {
+          "background": {
+            "groupType": "group-item",
+            "item": {
+              "groupSlug": "designTableRow",
+              "label": "Table Row Background Color",
+              "attrName": "tableRow.decoration.background",
+              "subName": "color",
+              "description": "Pick a color to fill the module's table row.",
+              "priority": 10,
+              "render": true,
+              "component": {
+                "type": "field",
+                "name": "divi/color-picker"
+              }
+            }
+          },
+          "border": {
+            "groupType": "group-item",
+            "item": {
+              "groupSlug": "designTableRow",
+              "priority": 20,
+              "render": true,
+              "component": {
+                "type": "group",
+                "name": "divi/border",
+                "props": {
+                  "grouped": true,
+                  "fieldLabel": "Table Row",
+                  "fields": {
+                    "radius": {
+                      "render": false
+                    },
+                    "styles": {
+                      "render": true
+                    }
+                  }
+                }
+              }
+            }
+          },
+          "boxShadow": {
+            "groupType": "group-item",
+            "item": {
+              "groupSlug": "designTableRow",
+              "priority": 30,
+              "render": true,
+              "component": {
+                "type": "group",
+                "name": "divi/box-shadow",
+                "props": {
+                  "grouped": true,
+                  "fieldLabel": "Table Row"
+                }
+              }
+            }
+          }
+        }
+      },
+      "styleProps": {
+        "spacing": {
+          "selector": "{{selector}} table.shop_table tr th, {{selector}} table.shop_table tr td",
+          "important": {
+            "desktop": {
+              "value": {
+                "padding": true
+              }
+            }
+          }
+        },
+        "border": {
+          "important": true,
+          "propertySelectors": {
+            "desktop": {
+              "value": {
+                "border-radius": "{{selector}} table.shop_table th, {{selector}} table.shop_table td",
+                "border-style": "{{selector}} table.shop_table th, {{selector}} table.shop_table td"
+              }
+            }
+          }
+        },
+        "boxShadow": {
+          "selector": "{{selector}} table.shop_table tr"
+        }
+      }
+    }
+  },
+  "defaults": {
+    "render": {
+      "_comment": "!!! THIS IS AN AUTOMATICALLY GENERATED FILE - DO NOT EDIT !!!",
+      "module": {
+        "meta": {
+          "adminLabel": {
+            "desktop": {
+              "value": "Woo Checkout Details"
+            }
+          }
+        }
+      },
+      "table": {
+        "advanced": {
+          "collapseTableGuttersBorders": {
+            "desktop": {
+              "value": "off"
+            }
+          },
+          "horizontalGutterWidth": {
+            "desktop": {
+              "value": "0px"
+            }
+          },
+          "verticalGutterWidth": {
+            "desktop": {
+              "value": "0px"
+            }
+          }
+        }
+      }
+    },
+    "printedStyle": {
+      "_comment": "!!! THIS IS AN AUTOMATICALLY GENERATED FILE - DO NOT EDIT !!!",
+      "title": {
+        "decoration": {
+          "font": {
+            "font": {
+              "desktop": {
+                "value": {
+                  "lineHeight": "1em",
+                  "size": "22px"
+                }
+              }
+            }
+          }
+        }
+      },
+      "content": {
+        "decoration": {
+          "bodyFont": {
+            "body": {
+              "font": {
+                "desktop": {
+                  "value": {
+                    "lineHeight": "1.5em",
+                    "size": "14px"
+                  }
+                }
+              }
+            },
+            "link": {
+              "font": {
+                "desktop": {
+                  "value": {
+                    "lineHeight": "1.5em",
+                    "size": "14px"
+                  }
+                }
+              }
+            }
+          }
+        }
+      },
+      "columnLabel": {
+        "decoration": {
+          "font": {
+            "font": {
+              "desktop": {
+                "value": {
+                  "lineHeight": "1.5em",
+                  "size": "14px"
+                }
+              }
+            }
+          }
+        }
+      },
+      "table": {
+        "decoration": {
+          "border": {
+            "desktop": {
+              "value": {
+                "radius": {
+                  "bottomLeft": "5px",
+                  "bottomRight": "5px",
+                  "sync": "on",
+                  "topLeft": "5px",
+                  "topRight": "5px"
+                },
+                "styles": {
+                  "all": {
+                    "color": "#333333",
+                    "style": "solid",
+                    "width": "1px"
+                  }
+                }
+              }
+            }
+          }
+        }
+      },
+      "tableCell": {
+        "decoration": {
+          "border": {
+            "desktop": {
+              "value": {
+                "radius": {
+                  "bottomLeft": "0px",
+                  "bottomRight": "0px",
+                  "sync": "on",
+                  "topLeft": "0px",
+                  "topRight": "0px"
+                },
+                "styles": {
+                  "all": {
+                    "color": "#333333",
+                    "style": "solid",
+                    "width": "0px"
+                  }
+                }
+              }
+            }
+          }
+        }
+      },
+      "tableRow": {
+        "decoration": {
+          "border": {
+            "desktop": {
+              "value": {
+                "radius": {
+                  "bottomLeft": "0px",
+                  "bottomRight": "0px",
+                  "sync": "on",
+                  "topLeft": "0px",
+                  "topRight": "0px"
+                },
+                "styles": {
+                  "all": {
+                    "color": "#333333",
+                    "style": "solid",
+                    "width": "1px"
+                  }
+                }
+              }
+            }
+          }
+        }
+      }
+    }
+  }
+}

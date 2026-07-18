@@ -1,0 +1,893 @@
+{
+  "schemaVersion": 1,
+  "source": "woocommerce/product-images/module.json",
+  "name": "divi/woocommerce-product-images",
+  "slug": "woocommerce-product-images",
+  "title": "Woo Product Images",
+  "titles": "Woo Product Images",
+  "category": "module",
+  "d4Shortcode": "et_pb_wc_images",
+  "childrenName": [],
+  "moduleClassName": "et_pb_wc_images",
+  "elements": [
+    "module",
+    "image",
+    "content",
+    "elements",
+    "saleBadge",
+    "galleryGrid"
+  ],
+  "groups": [
+    {
+      "path": "module.advanced.html",
+      "element": "module",
+      "area": "advanced",
+      "group": "html"
+    },
+    {
+      "path": "module.advanced.link",
+      "element": "module",
+      "area": "advanced",
+      "group": "link"
+    },
+    {
+      "path": "module.advanced.loop",
+      "element": "module",
+      "area": "advanced",
+      "group": "loop"
+    },
+    {
+      "path": "module.decoration.animation",
+      "element": "module",
+      "area": "decoration",
+      "group": "animation"
+    },
+    {
+      "path": "module.decoration.attributes",
+      "element": "module",
+      "area": "decoration",
+      "group": "attributes"
+    },
+    {
+      "path": "module.decoration.background",
+      "element": "module",
+      "area": "decoration",
+      "group": "background"
+    },
+    {
+      "path": "module.decoration.border",
+      "element": "module",
+      "area": "decoration",
+      "group": "border"
+    },
+    {
+      "path": "module.decoration.boxShadow",
+      "element": "module",
+      "area": "decoration",
+      "group": "boxShadow"
+    },
+    {
+      "path": "module.decoration.conditions",
+      "element": "module",
+      "area": "decoration",
+      "group": "conditions"
+    },
+    {
+      "path": "module.decoration.disabledOn",
+      "element": "module",
+      "area": "decoration",
+      "group": "disabledOn"
+    },
+    {
+      "path": "module.decoration.filters",
+      "element": "module",
+      "area": "decoration",
+      "group": "filters"
+    },
+    {
+      "path": "module.decoration.interactions",
+      "element": "module",
+      "area": "decoration",
+      "group": "interactions"
+    },
+    {
+      "path": "module.decoration.overflow",
+      "element": "module",
+      "area": "decoration",
+      "group": "overflow"
+    },
+    {
+      "path": "module.decoration.order",
+      "element": "module",
+      "area": "decoration",
+      "group": "order"
+    },
+    {
+      "path": "module.decoration.position",
+      "element": "module",
+      "area": "decoration",
+      "group": "position"
+    },
+    {
+      "path": "module.decoration.scroll",
+      "element": "module",
+      "area": "decoration",
+      "group": "scroll"
+    },
+    {
+      "path": "module.decoration.sizing",
+      "element": "module",
+      "area": "decoration",
+      "group": "sizing",
+      "groupType": "group-item"
+    },
+    {
+      "path": "module.decoration.spacing",
+      "element": "module",
+      "area": "decoration",
+      "group": "spacing"
+    },
+    {
+      "path": "module.decoration.sticky",
+      "element": "module",
+      "area": "decoration",
+      "group": "sticky"
+    },
+    {
+      "path": "module.decoration.transform",
+      "element": "module",
+      "area": "decoration",
+      "group": "transform"
+    },
+    {
+      "path": "module.decoration.transition",
+      "element": "module",
+      "area": "decoration",
+      "group": "transition"
+    },
+    {
+      "path": "module.decoration.zIndex",
+      "element": "module",
+      "area": "decoration",
+      "group": "zIndex"
+    },
+    {
+      "path": "module.meta.meta",
+      "element": "module",
+      "area": "meta",
+      "group": "meta"
+    },
+    {
+      "path": "image.decoration.image",
+      "element": "image",
+      "area": "decoration",
+      "group": "image",
+      "groupType": "group",
+      "component": "divi/image"
+    },
+    {
+      "path": "content.advanced.product",
+      "element": "content",
+      "area": "advanced",
+      "group": "product",
+      "groupType": "group-item"
+    },
+    {
+      "path": "elements.advanced.showProductImage",
+      "element": "elements",
+      "area": "advanced",
+      "group": "showProductImage",
+      "groupType": "group-item"
+    },
+    {
+      "path": "elements.advanced.showProductGallery",
+      "element": "elements",
+      "area": "advanced",
+      "group": "showProductGallery",
+      "groupType": "group-item"
+    },
+    {
+      "path": "elements.advanced.showSaleBadge",
+      "element": "elements",
+      "area": "advanced",
+      "group": "showSaleBadge",
+      "groupType": "group-item"
+    },
+    {
+      "path": "saleBadge.decoration.background",
+      "element": "saleBadge",
+      "area": "decoration",
+      "group": "background",
+      "groupType": "group-item"
+    },
+    {
+      "path": "saleBadge.decoration.font",
+      "element": "saleBadge",
+      "area": "decoration",
+      "group": "font",
+      "groupType": "group-item"
+    },
+    {
+      "path": "saleBadge.decoration.spacing",
+      "element": "saleBadge",
+      "area": "decoration",
+      "group": "spacing",
+      "groupType": "group-item"
+    },
+    {
+      "path": "saleBadge.decoration.border",
+      "element": "saleBadge",
+      "area": "decoration",
+      "group": "border",
+      "groupType": "group-item"
+    },
+    {
+      "path": "saleBadge.decoration.boxShadow",
+      "element": "saleBadge",
+      "area": "decoration",
+      "group": "boxShadow",
+      "groupType": "group-item"
+    },
+    {
+      "path": "galleryGrid.decoration.layout",
+      "element": "galleryGrid",
+      "area": "decoration",
+      "group": "layout",
+      "groupType": "group-item"
+    }
+  ],
+  "fields": [
+    {
+      "path": "content.advanced.product",
+      "attrName": "content.advanced.product",
+      "traversalPath": "content.settings.advanced.product.item",
+      "label": "Product",
+      "description": "Here you can select the Product.",
+      "groupSlug": "contentMainContent",
+      "componentType": "field",
+      "features": {
+        "responsive": false,
+        "hover": false,
+        "sticky": false,
+        "preset": "content"
+      },
+      "render": true,
+      "priority": 10
+    },
+    {
+      "path": "elements.advanced.showProductGallery",
+      "attrName": "elements.advanced.showProductGallery",
+      "traversalPath": "elements.settings.advanced.showProductGallery.item",
+      "label": "Show Gallery Images",
+      "description": "Here you can chose whether product gallery should be displayed or not.",
+      "category": "configuration",
+      "groupSlug": "contentElements",
+      "component": "divi/toggle",
+      "componentType": "field",
+      "features": {
+        "responsive": false,
+        "hover": false,
+        "sticky": false,
+        "preset": [
+          "html"
+        ]
+      },
+      "render": true,
+      "priority": 20
+    },
+    {
+      "path": "elements.advanced.showProductImage",
+      "attrName": "elements.advanced.showProductImage",
+      "traversalPath": "elements.settings.advanced.showProductImage.item",
+      "label": "Show Featured Image",
+      "description": "Here you can chose whether product  image should be displayed or not.",
+      "category": "configuration",
+      "groupSlug": "contentElements",
+      "component": "divi/toggle",
+      "componentType": "field",
+      "features": {
+        "responsive": false,
+        "hover": false,
+        "sticky": false,
+        "preset": [
+          "html"
+        ]
+      },
+      "render": true,
+      "priority": 10
+    },
+    {
+      "path": "elements.advanced.showSaleBadge",
+      "attrName": "elements.advanced.showSaleBadge",
+      "traversalPath": "elements.settings.advanced.showSaleBadge.item",
+      "label": "Show Sale Badge",
+      "description": "Here you can chose whether Sale Badge should be displayed or not.",
+      "category": "configuration",
+      "groupSlug": "contentElements",
+      "component": "divi/toggle",
+      "componentType": "field",
+      "features": {
+        "responsive": false,
+        "hover": false,
+        "sticky": false,
+        "preset": [
+          "html"
+        ]
+      },
+      "render": true,
+      "priority": 30
+    },
+    {
+      "path": "image",
+      "attrName": "image",
+      "traversalPath": "image.settings.decoration.image.component.props"
+    },
+    {
+      "path": "saleBadge.decoration.background.color",
+      "attrName": "saleBadge.decoration.background",
+      "subName": "color",
+      "traversalPath": "saleBadge.settings.decoration.background.item",
+      "label": "Sale Badge Color",
+      "description": "Pick a color to use for the sale badge that appears on products that are on sale.",
+      "groupSlug": "designSaleBadgeText",
+      "component": "divi/color-picker",
+      "componentType": "field",
+      "features": {
+        "sticky": true,
+        "dynamicContent": {
+          "type": "color"
+        }
+      },
+      "render": true,
+      "priority": 10
+    },
+    {
+      "path": "saleBadge.decoration.border",
+      "attrName": "saleBadge.decoration.border",
+      "traversalPath": "saleBadge.settings.decoration.border.item",
+      "groupSlug": "designSaleBadgeText",
+      "component": "divi/border",
+      "componentType": "group",
+      "render": true,
+      "priority": 40
+    },
+    {
+      "path": "saleBadge.decoration.boxShadow",
+      "attrName": "saleBadge.decoration.boxShadow",
+      "traversalPath": "saleBadge.settings.decoration.boxShadow.item",
+      "groupSlug": "designSaleBadgeText",
+      "component": "divi/box-shadow",
+      "componentType": "group",
+      "render": true,
+      "priority": 50
+    },
+    {
+      "path": "saleBadge.decoration.font",
+      "attrName": "saleBadge.decoration.font",
+      "traversalPath": "saleBadge.settings.decoration.font.item",
+      "groupSlug": "designSaleBadgeText",
+      "component": "divi/font",
+      "componentType": "group",
+      "render": true,
+      "priority": 20
+    },
+    {
+      "path": "saleBadge.decoration.spacing",
+      "attrName": "saleBadge.decoration.spacing",
+      "traversalPath": "saleBadge.settings.decoration.spacing.item",
+      "groupSlug": "designSaleBadgeText",
+      "component": "divi/spacing",
+      "componentType": "group",
+      "render": true,
+      "priority": 30
+    }
+  ],
+  "attributeDefinitions": {
+    "module": {
+      "type": "object",
+      "selector": "{{selector}}",
+      "settings": {
+        "advanced": {
+          "html": {},
+          "link": {},
+          "loop": {}
+        },
+        "decoration": {
+          "animation": {},
+          "attributes": {},
+          "background": {},
+          "border": {},
+          "boxShadow": {},
+          "conditions": {},
+          "disabledOn": {},
+          "filters": {},
+          "interactions": {},
+          "overflow": {},
+          "order": {},
+          "position": {},
+          "scroll": {},
+          "sizing": {
+            "groupType": "group-item",
+            "item": {
+              "groupSlug": "designSizing",
+              "priority": 10,
+              "render": true,
+              "component": {
+                "type": "group",
+                "name": "divi/sizing",
+                "props": {
+                  "grouped": false
+                }
+              }
+            }
+          },
+          "spacing": {},
+          "sticky": {},
+          "transform": {},
+          "transition": {},
+          "zIndex": {}
+        },
+        "meta": {
+          "meta": {}
+        }
+      }
+    },
+    "image": {
+      "type": "object",
+      "settings": {
+        "decoration": {
+          "image": {
+            "panel": "design",
+            "groupType": "group",
+            "groupName": "image",
+            "priority": 20,
+            "component": {
+              "type": "group",
+              "name": "divi/image",
+              "props": {
+                "attrName": "image",
+                "groupLabel": "Image",
+                "grouped": true,
+                "dynamicSubgroupHost": true,
+                "presetGroup": "divi/image"
+              }
+            }
+          }
+        }
+      },
+      "styleProps": {
+        "background": {
+          "selector": "{{selector}} div.images ol.flex-control-thumbs.flex-control-nav li, {{selector}} .flex-viewport, {{selector}} .woocommerce-product-gallery--without-images .woocommerce-product-gallery__wrapper"
+        },
+        "transform": {
+          "selector": "{{selector}} div.images ol.flex-control-thumbs.flex-control-nav li, {{selector}} .flex-viewport, {{selector}} .woocommerce-product-gallery--without-images .woocommerce-product-gallery__wrapper"
+        },
+        "fit": {
+          "selector": "{{selector}} .woocommerce-product-gallery__image img"
+        },
+        "border": {
+          "propertySelectors": {
+            "desktop": {
+              "value": {
+                "border-radius": "{{selector}} div.images ol.flex-control-thumbs.flex-control-nav li, {{selector}} .flex-viewport, {{selector}} .woocommerce-product-gallery--without-images .woocommerce-product-gallery__wrapper, {{selector}} .woocommerce-product-gallery > div:not(.flex-viewport) .woocommerce-product-gallery__image, {{selector}} .woocommerce-product-gallery > .woocommerce-product-gallery__wrapper .woocommerce-product-gallery__image, {{selector}} .woocommerce-product-gallery .woocommerce-product-gallery__wrapper .woocommerce-product-gallery__image",
+                "border-style": "{{selector}} div.images ol.flex-control-thumbs.flex-control-nav li, {{selector}} .flex-viewport, {{selector}} .woocommerce-product-gallery--without-images .woocommerce-product-gallery__wrapper, {{selector}} .woocommerce-product-gallery > div:not(.flex-viewport) .woocommerce-product-gallery__image, {{selector}} .woocommerce-product-gallery > .woocommerce-product-gallery__wrapper .woocommerce-product-gallery__image"
+              }
+            }
+          }
+        },
+        "boxShadow": {
+          "selector": "{{selector}} div.images ol.flex-control-thumbs.flex-control-nav li, {{selector}} .flex-viewport, {{selector}} .woocommerce-product-gallery--without-images .woocommerce-product-gallery__wrapper, {{selector}} .woocommerce-product-gallery > div:not(.flex-viewport) .woocommerce-product-gallery__image, {{selector}} .woocommerce-product-gallery > .woocommerce-product-gallery__wrapper .woocommerce-product-gallery__image"
+        },
+        "spacing": {
+          "selector": "{{selector}} div.images ol.flex-control-thumbs.flex-control-nav li, {{selector}} .flex-viewport, {{selector}} .woocommerce-product-gallery--without-images .woocommerce-product-gallery__wrapper, {{selector}} .woocommerce-product-gallery > div:not(.flex-viewport) .woocommerce-product-gallery__image, {{selector}} .woocommerce-product-gallery > .woocommerce-product-gallery__wrapper .woocommerce-product-gallery__image"
+        },
+        "sizing": {
+          "selector": "{{selector}} div.images ol.flex-control-thumbs.flex-control-nav li, {{selector}} .flex-viewport, {{selector}} .woocommerce-product-gallery--without-images .woocommerce-product-gallery__wrapper, {{selector}} .woocommerce-product-gallery > div:not(.flex-viewport) .woocommerce-product-gallery__image, {{selector}} .woocommerce-product-gallery > .woocommerce-product-gallery__wrapper .woocommerce-product-gallery__image",
+          "propertySelectors": {
+            "desktop": {
+              "value": {
+                "aspect-ratio": "{{selector}} .woocommerce-product-gallery__image img"
+              }
+            }
+          }
+        },
+        "filters": {
+          "selector": "{{selector}} div.images ol.flex-control-thumbs.flex-control-nav li, {{selector}} .flex-viewport, {{selector}} .woocommerce-product-gallery--without-images .woocommerce-product-gallery__wrapper, {{selector}} .woocommerce-product-gallery > div:not(.flex-viewport) .woocommerce-product-gallery__image, {{selector}} .woocommerce-product-gallery > .woocommerce-product-gallery__wrapper .woocommerce-product-gallery__image"
+        }
+      }
+    },
+    "content": {
+      "type": "object",
+      "settings": {
+        "advanced": {
+          "product": {
+            "groupType": "group-item",
+            "item": {
+              "groupSlug": "contentMainContent",
+              "attrName": "content.advanced.product",
+              "label": "Product",
+              "description": "Here you can select the Product.",
+              "priority": 10,
+              "render": true,
+              "features": {
+                "responsive": false,
+                "hover": false,
+                "sticky": false,
+                "preset": "content"
+              },
+              "component": {
+                "type": "field"
+              }
+            }
+          }
+        }
+      }
+    },
+    "elements": {
+      "type": "object",
+      "settings": {
+        "advanced": {
+          "showProductImage": {
+            "groupType": "group-item",
+            "item": {
+              "priority": 10,
+              "render": true,
+              "groupSlug": "contentElements",
+              "attrName": "elements.advanced.showProductImage",
+              "label": "Show Featured Image",
+              "description": "Here you can chose whether product  image should be displayed or not.",
+              "category": "configuration",
+              "features": {
+                "responsive": false,
+                "hover": false,
+                "sticky": false,
+                "preset": [
+                  "html"
+                ]
+              },
+              "component": {
+                "type": "field",
+                "name": "divi/toggle"
+              }
+            }
+          },
+          "showProductGallery": {
+            "groupType": "group-item",
+            "item": {
+              "priority": 20,
+              "render": true,
+              "groupSlug": "contentElements",
+              "attrName": "elements.advanced.showProductGallery",
+              "label": "Show Gallery Images",
+              "description": "Here you can chose whether product gallery should be displayed or not.",
+              "category": "configuration",
+              "features": {
+                "responsive": false,
+                "hover": false,
+                "sticky": false,
+                "preset": [
+                  "html"
+                ]
+              },
+              "component": {
+                "type": "field",
+                "name": "divi/toggle"
+              }
+            }
+          },
+          "showSaleBadge": {
+            "groupType": "group-item",
+            "item": {
+              "priority": 30,
+              "render": true,
+              "groupSlug": "contentElements",
+              "attrName": "elements.advanced.showSaleBadge",
+              "label": "Show Sale Badge",
+              "description": "Here you can chose whether Sale Badge should be displayed or not.",
+              "category": "configuration",
+              "features": {
+                "responsive": false,
+                "hover": false,
+                "sticky": false,
+                "preset": [
+                  "html"
+                ]
+              },
+              "component": {
+                "type": "field",
+                "name": "divi/toggle"
+              }
+            }
+          }
+        }
+      }
+    },
+    "saleBadge": {
+      "type": "object",
+      "settings": {
+        "decoration": {
+          "background": {
+            "groupType": "group-item",
+            "item": {
+              "groupSlug": "designSaleBadgeText",
+              "attrName": "saleBadge.decoration.background",
+              "subName": "color",
+              "label": "Sale Badge Color",
+              "description": "Pick a color to use for the sale badge that appears on products that are on sale.",
+              "priority": 10,
+              "render": true,
+              "features": {
+                "sticky": true,
+                "dynamicContent": {
+                  "type": "color"
+                }
+              },
+              "component": {
+                "type": "field",
+                "name": "divi/color-picker"
+              }
+            }
+          },
+          "font": {
+            "groupType": "group-item",
+            "item": {
+              "groupSlug": "designSaleBadgeText",
+              "attrName": "saleBadge.decoration.font",
+              "priority": 20,
+              "render": true,
+              "component": {
+                "type": "group",
+                "name": "divi/font",
+                "props": {
+                  "grouped": true,
+                  "fieldLabel": "Sale Badge",
+                  "dynamicSubgroupHost": true,
+                  "fields": {
+                    "textAlign": {
+                      "render": false
+                    }
+                  }
+                }
+              }
+            }
+          },
+          "spacing": {
+            "groupType": "group-item",
+            "item": {
+              "groupSlug": "designSaleBadgeText",
+              "attrName": "saleBadge.decoration.spacing",
+              "priority": 30,
+              "render": true,
+              "component": {
+                "type": "group",
+                "name": "divi/spacing",
+                "props": {
+                  "grouped": true,
+                  "fieldLabel": "Sale Badge"
+                }
+              }
+            }
+          },
+          "border": {
+            "groupType": "group-item",
+            "item": {
+              "groupSlug": "designSaleBadgeText",
+              "attrName": "saleBadge.decoration.border",
+              "priority": 40,
+              "render": true,
+              "component": {
+                "type": "group",
+                "name": "divi/border",
+                "props": {
+                  "grouped": true,
+                  "fieldLabel": "Sale Badge"
+                }
+              }
+            }
+          },
+          "boxShadow": {
+            "groupType": "group-item",
+            "item": {
+              "groupSlug": "designSaleBadgeText",
+              "attrName": "saleBadge.decoration.boxShadow",
+              "priority": 50,
+              "render": true,
+              "component": {
+                "type": "group",
+                "name": "divi/box-shadow",
+                "props": {
+                  "grouped": true,
+                  "fieldLabel": "Sale Badge"
+                }
+              }
+            }
+          }
+        }
+      },
+      "styleProps": {
+        "selector": "{{selector}} span.onsale",
+        "background": {
+          "important": true
+        },
+        "spacing": {
+          "important": true
+        },
+        "font": {
+          "selector": "{{selector}} .et_pb_module_inner span.onsale",
+          "important": true
+        },
+        "border": {
+          "important": true
+        },
+        "boxShadow": {
+          "important": true
+        }
+      }
+    },
+    "galleryGrid": {
+      "type": "object",
+      "selector": "{{selector}} ol.flex-control-thumbs.flex-control-nav",
+      "elementType": "element",
+      "settings": {
+        "decoration": {
+          "layout": {
+            "groupType": "group-item",
+            "item": {
+              "groupSlug": "designLayout",
+              "priority": 10,
+              "render": true,
+              "component": {
+                "type": "group",
+                "name": "divi/layout",
+                "props": {
+                  "grouped": false,
+                  "defaultGroupAttr": {
+                    "desktop": {
+                      "value": {
+                        "display": "grid",
+                        "gridColumnCount": "4"
+                      }
+                    }
+                  },
+                  "fields": {
+                    "gridColumnCount": {
+                      "baseFieldDefault": "4"
+                    }
+                  }
+                }
+              }
+            }
+          }
+        }
+      },
+      "styleProps": {
+        "layout": {
+          "important": true
+        }
+      }
+    }
+  },
+  "defaults": {
+    "render": {
+      "_comment": "!!! THIS IS AN AUTOMATICALLY GENERATED FILE - DO NOT EDIT !!!",
+      "module": {
+        "meta": {
+          "adminLabel": {
+            "desktop": {
+              "value": "Woo Product Images"
+            }
+          }
+        }
+      },
+      "content": {
+        "advanced": {
+          "product": {
+            "desktop": {
+              "value": "dynamic"
+            }
+          }
+        }
+      },
+      "elements": {
+        "advanced": {
+          "showProductGallery": {
+            "desktop": {
+              "value": "on"
+            }
+          },
+          "showProductImage": {
+            "desktop": {
+              "value": "on"
+            }
+          },
+          "showSaleBadge": {
+            "desktop": {
+              "value": "on"
+            }
+          }
+        }
+      },
+      "galleryGrid": {
+        "decoration": {
+          "layout": {
+            "desktop": {
+              "value": {
+                "columnGap": "30px",
+                "display": "grid",
+                "gridColumnCount": "4",
+                "rowGap": "30px"
+              }
+            }
+          }
+        }
+      }
+    },
+    "printedStyle": {
+      "_comment": "!!! THIS IS AN AUTOMATICALLY GENERATED FILE - DO NOT EDIT !!!",
+      "saleBadge": {
+        "decoration": {
+          "border": {
+            "desktop": {
+              "value": {
+                "radius": {
+                  "bottomLeft": "3px",
+                  "bottomRight": "3px",
+                  "sync": "on",
+                  "topLeft": "3px",
+                  "topRight": "3px"
+                }
+              }
+            }
+          },
+          "font": {
+            "font": {
+              "desktop": {
+                "value": {
+                  "letterSpacing": "0px",
+                  "lineHeight": "1.7em",
+                  "size": "20px"
+                }
+              }
+            }
+          },
+          "spacing": {
+            "desktop": {
+              "value": {
+                "margin": {
+                  "bottom": "0px",
+                  "left": "0px",
+                  "right": "0px",
+                  "syncHorizontal": "off",
+                  "syncVertical": "off",
+                  "top": "0px"
+                },
+                "padding": {
+                  "bottom": "6px",
+                  "left": "18px",
+                  "right": "18px",
+                  "syncHorizontal": "off",
+                  "syncVertical": "off",
+                  "top": "6px"
+                }
+              }
+            }
+          }
+        }
+      },
+      "galleryGrid": {
+        "decoration": {
+          "layout": {
+            "desktop": {
+              "value": {
+                "columnGap": "30px",
+                "display": "grid",
+                "gridColumnCount": "4",
+                "rowGap": "30px"
+              }
+            }
+          }
+        }
+      }
+    }
+  }
+}

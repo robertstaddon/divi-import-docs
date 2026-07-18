@@ -1,0 +1,559 @@
+{
+  "schemaVersion": 1,
+  "source": "button/module.json",
+  "name": "divi/button",
+  "slug": "button",
+  "title": "Button",
+  "titles": "Buttons",
+  "category": "module",
+  "d4Shortcode": "et_pb_button",
+  "childrenName": [],
+  "moduleClassName": "et_pb_button",
+  "elements": [
+    "module",
+    "button"
+  ],
+  "groups": [
+    {
+      "path": "module.advanced.elements",
+      "element": "module",
+      "area": "advanced",
+      "group": "elements"
+    },
+    {
+      "path": "module.advanced.html",
+      "element": "module",
+      "area": "advanced",
+      "group": "html"
+    },
+    {
+      "path": "module.advanced.loop",
+      "element": "module",
+      "area": "advanced",
+      "group": "loop"
+    },
+    {
+      "path": "module.advanced.text",
+      "element": "module",
+      "area": "advanced",
+      "group": "text"
+    },
+    {
+      "path": "module.advanced.alignment",
+      "element": "module",
+      "area": "advanced",
+      "group": "alignment",
+      "groupType": "group-item"
+    },
+    {
+      "path": "module.decoration.layout",
+      "element": "module",
+      "area": "decoration",
+      "group": "layout"
+    },
+    {
+      "path": "module.decoration.animation",
+      "element": "module",
+      "area": "decoration",
+      "group": "animation"
+    },
+    {
+      "path": "module.decoration.attributes",
+      "element": "module",
+      "area": "decoration",
+      "group": "attributes"
+    },
+    {
+      "path": "module.decoration.boxShadow",
+      "element": "module",
+      "area": "decoration",
+      "group": "boxShadow"
+    },
+    {
+      "path": "module.decoration.conditions",
+      "element": "module",
+      "area": "decoration",
+      "group": "conditions"
+    },
+    {
+      "path": "module.decoration.disabledOn",
+      "element": "module",
+      "area": "decoration",
+      "group": "disabledOn"
+    },
+    {
+      "path": "module.decoration.filters",
+      "element": "module",
+      "area": "decoration",
+      "group": "filters"
+    },
+    {
+      "path": "module.decoration.interactions",
+      "element": "module",
+      "area": "decoration",
+      "group": "interactions"
+    },
+    {
+      "path": "module.decoration.overflow",
+      "element": "module",
+      "area": "decoration",
+      "group": "overflow"
+    },
+    {
+      "path": "module.decoration.order",
+      "element": "module",
+      "area": "decoration",
+      "group": "order"
+    },
+    {
+      "path": "module.decoration.position",
+      "element": "module",
+      "area": "decoration",
+      "group": "position"
+    },
+    {
+      "path": "module.decoration.scroll",
+      "element": "module",
+      "area": "decoration",
+      "group": "scroll"
+    },
+    {
+      "path": "module.decoration.spacing",
+      "element": "module",
+      "area": "decoration",
+      "group": "spacing"
+    },
+    {
+      "path": "module.decoration.sticky",
+      "element": "module",
+      "area": "decoration",
+      "group": "sticky"
+    },
+    {
+      "path": "module.decoration.transform",
+      "element": "module",
+      "area": "decoration",
+      "group": "transform"
+    },
+    {
+      "path": "module.decoration.transition",
+      "element": "module",
+      "area": "decoration",
+      "group": "transition"
+    },
+    {
+      "path": "module.decoration.zIndex",
+      "element": "module",
+      "area": "decoration",
+      "group": "zIndex"
+    },
+    {
+      "path": "module.meta.meta",
+      "element": "module",
+      "area": "meta",
+      "group": "meta"
+    },
+    {
+      "path": "button.innerContent.groupType",
+      "element": "button",
+      "area": "innerContent",
+      "group": "groupType"
+    },
+    {
+      "path": "button.innerContent.groups",
+      "element": "button",
+      "area": "innerContent",
+      "group": "groups"
+    },
+    {
+      "path": "button.decoration.background",
+      "element": "button",
+      "area": "decoration",
+      "group": "background"
+    },
+    {
+      "path": "button.decoration.border",
+      "element": "button",
+      "area": "decoration",
+      "group": "border"
+    },
+    {
+      "path": "button.decoration.boxShadow",
+      "element": "button",
+      "area": "decoration",
+      "group": "boxShadow"
+    },
+    {
+      "path": "button.decoration.button",
+      "element": "button",
+      "area": "decoration",
+      "group": "button"
+    },
+    {
+      "path": "button.decoration.font",
+      "element": "button",
+      "area": "decoration",
+      "group": "font"
+    },
+    {
+      "path": "button.decoration.sizing",
+      "element": "button",
+      "area": "decoration",
+      "group": "sizing"
+    },
+    {
+      "path": "button.decoration.spacing",
+      "element": "button",
+      "area": "decoration",
+      "group": "spacing"
+    }
+  ],
+  "fields": [
+    {
+      "path": "button.innerContent",
+      "attrName": "button.innerContent",
+      "traversalPath": "button.settings.innerContent.groups.link.item",
+      "groupSlug": "contentLink",
+      "component": "divi/button-link",
+      "componentType": "group",
+      "render": true,
+      "priority": 20
+    },
+    {
+      "path": "button.innerContent",
+      "attrName": "button.innerContent",
+      "traversalPath": "button.settings.innerContent.groups.link.item.component.props"
+    },
+    {
+      "path": "module.advanced.alignment",
+      "attrName": "module.advanced.alignment",
+      "traversalPath": "module.settings.advanced.alignment.item",
+      "label": "Button Alignment",
+      "description": "Here you can define the alignment of Button.",
+      "category": "configuration",
+      "groupSlug": "designAlignment",
+      "component": "divi/button-options",
+      "componentType": "field",
+      "options": [
+        "left",
+        "center",
+        "right"
+      ],
+      "features": {
+        "hover": false,
+        "sticky": false,
+        "preset": [
+          "html"
+        ]
+      },
+      "render": true,
+      "priority": 5
+    }
+  ],
+  "attributeDefinitions": {
+    "module": {
+      "type": "object",
+      "selector": "{{selector}}",
+      "styleProps": {
+        "spacing": {
+          "selector": "{{wrapperSelector}}",
+          "propertySelectors": {
+            "desktop": {
+              "value": {
+                "padding": "{{wrapperSelector}} {{baseSelector}}"
+              }
+            }
+          },
+          "important": true
+        },
+        "transform": {
+          "selector": "{{wrapperSelector}} a"
+        },
+        "position": {
+          "selector": "{{wrapperSelector}}"
+        },
+        "order": {
+          "selector": "{{wrapperSelector}}"
+        }
+      },
+      "settings": {
+        "meta": {
+          "meta": {}
+        },
+        "advanced": {
+          "elements": {},
+          "html": {},
+          "loop": {},
+          "text": {
+            "component": {
+              "props": {
+                "fields": {
+                  "orientation": {
+                    "render": false
+                  },
+                  "textShadowGroup": {
+                    "render": false
+                  }
+                }
+              }
+            }
+          },
+          "alignment": {
+            "groupType": "group-item",
+            "item": {
+              "groupSlug": "designAlignment",
+              "priority": 5,
+              "render": true,
+              "attrName": "module.advanced.alignment",
+              "label": "Button Alignment",
+              "description": "Here you can define the alignment of Button.",
+              "category": "configuration",
+              "multipleChoices": false,
+              "features": {
+                "hover": false,
+                "sticky": false,
+                "preset": [
+                  "html"
+                ]
+              },
+              "component": {
+                "type": "field",
+                "name": "divi/button-options",
+                "props": {
+                  "options": {
+                    "left": {
+                      "icon": "divi/align-left"
+                    },
+                    "center": {
+                      "icon": "divi/align-center"
+                    },
+                    "right": {
+                      "icon": "divi/align-right"
+                    }
+                  },
+                  "showLabel": false
+                }
+              }
+            }
+          }
+        },
+        "decoration": {
+          "layout": {},
+          "animation": {},
+          "attributes": {},
+          "boxShadow": {},
+          "conditions": {},
+          "disabledOn": {},
+          "filters": {},
+          "interactions": {},
+          "overflow": {},
+          "order": {},
+          "position": {},
+          "scroll": {},
+          "spacing": {},
+          "sticky": {},
+          "transform": {},
+          "transition": {},
+          "zIndex": {}
+        }
+      }
+    },
+    "button": {
+      "type": "object",
+      "customPostTypeSelector": "body.et-db #page-container #et-boc .et-l {{baseSelector}}",
+      "selector": "body #page-container .et_pb_section {{baseSelector}}",
+      "elementType": "button",
+      "styleProps": {
+        "font": {
+          "important": {
+            "font": {
+              "desktop": {
+                "value": {
+                  "color": true,
+                  "font-size": true,
+                  "letter-spacing": true,
+                  "line-height": true
+                }
+              }
+            }
+          }
+        },
+        "spacing": {
+          "important": true
+        }
+      },
+      "settings": {
+        "innerContent": {
+          "groupType": "into-multiple-groups",
+          "groups": {
+            "text": {
+              "groupType": "group-item",
+              "item": {
+                "description": "Input your desired button text.",
+                "groupSlug": "contentText",
+                "label": "Button Text",
+                "priority": 10,
+                "render": true,
+                "subName": "text",
+                "category": "basic_option",
+                "features": {
+                  "dynamicContent": {
+                    "type": "text"
+                  },
+                  "sticky": false,
+                  "preset": "content"
+                },
+                "component": {
+                  "name": "divi/text",
+                  "type": "field"
+                }
+              }
+            },
+            "link": {
+              "groupType": "group-item",
+              "item": {
+                "groupSlug": "contentLink",
+                "attrName": "button.innerContent",
+                "priority": 20,
+                "render": true,
+                "component": {
+                  "type": "group",
+                  "name": "divi/button-link",
+                  "props": {
+                    "grouped": false,
+                    "attrName": "button.innerContent",
+                    "fieldLabel": "Button"
+                  }
+                }
+              }
+            }
+          }
+        },
+        "decoration": {
+          "background": {},
+          "border": {},
+          "boxShadow": {},
+          "button": {
+            "component": {
+              "props": {
+                "dynamicSubgroupHost": true,
+                "dynamicSubgroupLockedSubgroupIds": [
+                  "button.decoration.transform",
+                  "button.decoration.filters",
+                  "button.decoration.animation"
+                ],
+                "fields": {
+                  "alignment": {
+                    "render": false
+                  },
+                  "boxShadowGroup": {
+                    "render": false
+                  },
+                  "buttonIconGroup": {
+                    "component": {
+                      "props": {
+                        "fields": {
+                          "placement": {
+                            "features": {
+                              "hover": false
+                            }
+                          },
+                          "onHover": {
+                            "features": {
+                              "hover": false
+                            }
+                          }
+                        }
+                      }
+                    }
+                  },
+                  "fontGroup": {
+                    "component": {
+                      "props": {
+                        "fields": {
+                          "lineHeight": {
+                            "render": true
+                          },
+                          "textAlign": {
+                            "render": false
+                          }
+                        }
+                      }
+                    }
+                  },
+                  "spacingGroup": {
+                    "render": false
+                  }
+                }
+              }
+            }
+          },
+          "font": {},
+          "sizing": {},
+          "spacing": {
+            "component": {
+              "props": {
+                "fields": {
+                  "margin": {
+                    "render": false
+                  },
+                  "padding": {
+                    "render": false
+                  }
+                }
+              }
+            }
+          }
+        }
+      }
+    }
+  },
+  "defaults": {
+    "render": {
+      "_comment": "!!! THIS IS AN AUTOMATICALLY GENERATED FILE - DO NOT EDIT !!!",
+      "module": {
+        "meta": {
+          "adminLabel": {
+            "desktop": {
+              "value": "Button"
+            }
+          }
+        },
+        "advanced": {
+          "html": {
+            "desktop": {
+              "value": {
+                "elementType": "a"
+              }
+            }
+          },
+          "text": {
+            "text": {
+              "desktop": {
+                "value": {
+                  "color": "light"
+                }
+              }
+            }
+          }
+        }
+      },
+      "button": {
+        "decoration": {
+          "button": {
+            "desktop": {
+              "value": {
+                "icon": {
+                  "enable": "on"
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "printedStyle": {
+      "_comment": "!!! THIS IS AN AUTOMATICALLY GENERATED FILE - DO NOT EDIT !!!"
+    }
+  }
+}

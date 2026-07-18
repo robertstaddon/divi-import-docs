@@ -1,0 +1,824 @@
+{
+  "schemaVersion": 1,
+  "source": "accordion/module.json",
+  "name": "divi/accordion",
+  "slug": "accordion",
+  "title": "Accordion",
+  "titles": "Accordions",
+  "category": "module",
+  "d4Shortcode": "et_pb_accordion",
+  "childrenName": [
+    "divi/accordion-item"
+  ],
+  "elements": [
+    "module",
+    "title",
+    "closedToggleIcon",
+    "content",
+    "openToggle",
+    "closedToggle"
+  ],
+  "groups": [
+    {
+      "path": "module.advanced.elements",
+      "element": "module",
+      "area": "advanced",
+      "group": "elements",
+      "groupType": "group-item"
+    },
+    {
+      "path": "module.advanced.html",
+      "element": "module",
+      "area": "advanced",
+      "group": "html"
+    },
+    {
+      "path": "module.advanced.link",
+      "element": "module",
+      "area": "advanced",
+      "group": "link"
+    },
+    {
+      "path": "module.advanced.loop",
+      "element": "module",
+      "area": "advanced",
+      "group": "loop"
+    },
+    {
+      "path": "module.advanced.text",
+      "element": "module",
+      "area": "advanced",
+      "group": "text"
+    },
+    {
+      "path": "module.decoration.animation",
+      "element": "module",
+      "area": "decoration",
+      "group": "animation"
+    },
+    {
+      "path": "module.decoration.attributes",
+      "element": "module",
+      "area": "decoration",
+      "group": "attributes"
+    },
+    {
+      "path": "module.decoration.background",
+      "element": "module",
+      "area": "decoration",
+      "group": "background"
+    },
+    {
+      "path": "module.decoration.conditions",
+      "element": "module",
+      "area": "decoration",
+      "group": "conditions"
+    },
+    {
+      "path": "module.decoration.disabledOn",
+      "element": "module",
+      "area": "decoration",
+      "group": "disabledOn"
+    },
+    {
+      "path": "module.decoration.filters",
+      "element": "module",
+      "area": "decoration",
+      "group": "filters"
+    },
+    {
+      "path": "module.decoration.interactions",
+      "element": "module",
+      "area": "decoration",
+      "group": "interactions"
+    },
+    {
+      "path": "module.decoration.layout",
+      "element": "module",
+      "area": "decoration",
+      "group": "layout",
+      "groupType": "group-item"
+    },
+    {
+      "path": "module.decoration.border",
+      "element": "module",
+      "area": "decoration",
+      "group": "border"
+    },
+    {
+      "path": "module.decoration.boxShadow",
+      "element": "module",
+      "area": "decoration",
+      "group": "boxShadow"
+    },
+    {
+      "path": "module.decoration.overflow",
+      "element": "module",
+      "area": "decoration",
+      "group": "overflow"
+    },
+    {
+      "path": "module.decoration.order",
+      "element": "module",
+      "area": "decoration",
+      "group": "order"
+    },
+    {
+      "path": "module.decoration.position",
+      "element": "module",
+      "area": "decoration",
+      "group": "position"
+    },
+    {
+      "path": "module.decoration.scroll",
+      "element": "module",
+      "area": "decoration",
+      "group": "scroll",
+      "groupType": "group-item"
+    },
+    {
+      "path": "module.decoration.sizing",
+      "element": "module",
+      "area": "decoration",
+      "group": "sizing"
+    },
+    {
+      "path": "module.decoration.spacing",
+      "element": "module",
+      "area": "decoration",
+      "group": "spacing"
+    },
+    {
+      "path": "module.decoration.sticky",
+      "element": "module",
+      "area": "decoration",
+      "group": "sticky"
+    },
+    {
+      "path": "module.decoration.transform",
+      "element": "module",
+      "area": "decoration",
+      "group": "transform"
+    },
+    {
+      "path": "module.decoration.transition",
+      "element": "module",
+      "area": "decoration",
+      "group": "transition"
+    },
+    {
+      "path": "module.decoration.zIndex",
+      "element": "module",
+      "area": "decoration",
+      "group": "zIndex"
+    },
+    {
+      "path": "module.meta.meta",
+      "element": "module",
+      "area": "meta",
+      "group": "meta"
+    },
+    {
+      "path": "title.decoration.font",
+      "element": "title",
+      "area": "decoration",
+      "group": "font",
+      "groupType": "group-item"
+    },
+    {
+      "path": "closedToggleIcon.decoration.icon",
+      "element": "closedToggleIcon",
+      "area": "decoration",
+      "group": "icon",
+      "groupType": "group-items"
+    },
+    {
+      "path": "content.decoration.bodyFont",
+      "element": "content",
+      "area": "decoration",
+      "group": "bodyFont"
+    },
+    {
+      "path": "openToggle.decoration.background",
+      "element": "openToggle",
+      "area": "decoration",
+      "group": "background",
+      "groupType": "group-item"
+    },
+    {
+      "path": "openToggle.decoration.font",
+      "element": "openToggle",
+      "area": "decoration",
+      "group": "font",
+      "groupType": "group-item"
+    },
+    {
+      "path": "closedToggle.decoration.background",
+      "element": "closedToggle",
+      "area": "decoration",
+      "group": "background",
+      "groupType": "group-item"
+    },
+    {
+      "path": "closedToggle.decoration.font",
+      "element": "closedToggle",
+      "area": "decoration",
+      "group": "font",
+      "groupType": "group-item"
+    }
+  ],
+  "fields": [
+    {
+      "path": "closedToggle.decoration.background.color",
+      "attrName": "closedToggle.decoration.background",
+      "subName": "color",
+      "traversalPath": "closedToggle.settings.decoration.background.item",
+      "label": "Closed Toggle Background Color",
+      "description": "You can pick unique background colors for toggles when they are in their open and closed states. Choose the closed state background color here.",
+      "groupSlug": "designToggle",
+      "component": "divi/color-picker",
+      "componentType": "field",
+      "features": {
+        "dynamicContent": {
+          "type": "color"
+        }
+      },
+      "render": true,
+      "priority": 10
+    },
+    {
+      "path": "closedToggle.decoration.font",
+      "attrName": "closedToggle.decoration.font",
+      "traversalPath": "closedToggle.settings.decoration.font.item",
+      "groupSlug": "designClosedTitleText",
+      "component": "divi/font",
+      "componentType": "group",
+      "render": true,
+      "priority": 10
+    },
+    {
+      "path": "closedToggleIcon.decoration.icon",
+      "attrName": "closedToggleIcon.decoration.icon",
+      "traversalPath": "closedToggleIcon.settings.decoration.icon.items.contentIcon",
+      "category": "basic_option",
+      "groupSlug": "contentToggleIcon",
+      "component": "divi/icon",
+      "componentType": "group",
+      "render": true,
+      "priority": 10
+    },
+    {
+      "path": "openToggle.decoration.background.color",
+      "attrName": "openToggle.decoration.background",
+      "subName": "color",
+      "traversalPath": "openToggle.settings.decoration.background.item",
+      "label": "Open Toggle Background Color",
+      "description": "You can pick unique background colors for toggles when they are in their open and closed states. Choose the open state background color here.",
+      "groupSlug": "designToggle",
+      "component": "divi/color-picker",
+      "componentType": "field",
+      "features": {
+        "dynamicContent": {
+          "type": "color"
+        }
+      },
+      "render": true,
+      "priority": 10
+    },
+    {
+      "path": "openToggle.decoration.font.font.color",
+      "attrName": "openToggle.decoration.font.font",
+      "subName": "color",
+      "traversalPath": "openToggle.settings.decoration.font.item",
+      "label": "Open Title Text Color",
+      "description": "You can pick unique text colors for toggle titles when they are open and closed. Choose the open state title color here.",
+      "groupSlug": "designTitleText",
+      "component": "divi/color-picker",
+      "componentType": "field",
+      "features": {
+        "dynamicContent": {
+          "type": "color"
+        }
+      },
+      "render": true,
+      "priority": 5
+    }
+  ],
+  "attributeDefinitions": {
+    "module": {
+      "type": "object",
+      "selector": "{{selector}}",
+      "styleProps": {
+        "border": {
+          "selector": "{{selector}}.et_pb_accordion .et_pb_accordion_item"
+        },
+        "boxShadow": {
+          "selector": "{{selector}} .et_pb_toggle"
+        },
+        "spacing": {
+          "propertySelectors": {
+            "desktop": {
+              "value": {
+                "padding": "{{selector}}.et_pb_accordion .et_pb_toggle_content"
+              }
+            }
+          },
+          "important": {
+            "desktop": {
+              "value": {
+                "margin": true
+              }
+            }
+          }
+        }
+      },
+      "settings": {
+        "meta": {
+          "meta": {}
+        },
+        "advanced": {
+          "elements": {
+            "groupType": "group-item",
+            "item": {
+              "groupSlug": "contentElements",
+              "priority": 5,
+              "render": true,
+              "component": {
+                "type": "group",
+                "name": "divi/elements",
+                "props": {
+                  "grouped": false
+                }
+              }
+            }
+          },
+          "html": {},
+          "link": {},
+          "loop": {},
+          "text": {
+            "priority": 15,
+            "component": {
+              "props": {
+                "fields": {
+                  "color": {
+                    "render": false
+                  },
+                  "textShadowGroup": {
+                    "render": true
+                  },
+                  "orientation": {
+                    "render": true
+                  }
+                }
+              }
+            }
+          }
+        },
+        "decoration": {
+          "animation": {},
+          "attributes": {},
+          "background": {},
+          "conditions": {},
+          "disabledOn": {},
+          "filters": {},
+          "interactions": {},
+          "layout": {
+            "groupType": "group-item",
+            "item": {
+              "groupSlug": "designLayout",
+              "priority": 10,
+              "render": true,
+              "component": {
+                "type": "group",
+                "name": "divi/layout",
+                "props": {
+                  "grouped": false,
+                  "defaultGroupAttr": {
+                    "desktop": {
+                      "value": {
+                        "flexDirection": "column",
+                        "columnGap": "30px",
+                        "rowGap": "30px"
+                      }
+                    }
+                  }
+                }
+              }
+            }
+          },
+          "border": {},
+          "boxShadow": {},
+          "overflow": {},
+          "order": {},
+          "position": {},
+          "scroll": {
+            "groupType": "group-item",
+            "item": {
+              "priority": 20,
+              "render": true,
+              "groupSlug": "advancedScrollModule",
+              "component": {
+                "type": "group",
+                "name": "divi/scroll",
+                "props": {
+                  "grouped": false,
+                  "fields": {
+                    "gridMotion": {
+                      "render": true
+                    }
+                  }
+                }
+              }
+            }
+          },
+          "sizing": {},
+          "spacing": {},
+          "sticky": {},
+          "transform": {},
+          "transition": {},
+          "zIndex": {}
+        }
+      }
+    },
+    "title": {
+      "type": "object",
+      "selector": "{{selector}} h1.et_pb_toggle_title, {{selector}} h2.et_pb_toggle_title, {{selector}} h3.et_pb_toggle_title, {{selector}} h4.et_pb_toggle_title, {{selector}} h5.et_pb_toggle_title, {{selector}} h6.et_pb_toggle_title",
+      "settings": {
+        "decoration": {
+          "font": {
+            "groupType": "group-item",
+            "item": {
+              "groupSlug": "designTitleText",
+              "priority": 10,
+              "render": true,
+              "component": {
+                "type": "group",
+                "name": "divi/font",
+                "props": {
+                  "grouped": false,
+                  "groupLabel": "Title Text",
+                  "fieldLabel": "Title",
+                  "dynamicSubgroupHost": true,
+                  "fields": {
+                    "color": {
+                      "render": true,
+                      "priority": 5
+                    },
+                    "headingLevel": {
+                      "render": true
+                    }
+                  }
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "closedToggleIcon": {
+      "type": "object",
+      "selector": "{{selector}} .et_pb_toggle_close:not(.et_pb_toggle_empty) .et_pb_toggle_title:before",
+      "styleProps": {
+        "icon": {
+          "selector": "{{selector}} .et_pb_toggle_close:not(.et_pb_toggle_empty) .et_pb_toggle_title:before",
+          "important": {
+            "desktop": {
+              "value": {
+                "font-family": true,
+                "content": true,
+                "font-weight": true
+              }
+            }
+          }
+        }
+      },
+      "settings": {
+        "decoration": {
+          "icon": {
+            "groupType": "group-items",
+            "items": {
+              "contentIcon": {
+                "groupSlug": "contentToggleIcon",
+                "attrName": "closedToggleIcon.decoration.icon",
+                "priority": 10,
+                "render": true,
+                "category": "basic_option",
+                "component": {
+                  "type": "group",
+                  "name": "divi/icon",
+                  "props": {
+                    "grouped": false,
+                    "groupLabel": "Toggle Icon",
+                    "fields": {
+                      "icon": {
+                        "render": true
+                      },
+                      "color": {
+                        "render": false
+                      },
+                      "useSize": {
+                        "render": false
+                      },
+                      "size": {
+                        "render": false
+                      }
+                    }
+                  }
+                }
+              },
+              "designIcon": {
+                "groupSlug": "designToggleIcon",
+                "attrName": "closedToggleIcon.decoration.icon",
+                "priority": 10,
+                "render": true,
+                "component": {
+                  "type": "group",
+                  "name": "divi/icon",
+                  "props": {
+                    "grouped": false,
+                    "fieldLabel": "Icon",
+                    "fields": {
+                      "icon": {
+                        "render": false
+                      },
+                      "color": {
+                        "render": true
+                      },
+                      "useSize": {
+                        "render": true
+                      },
+                      "size": {
+                        "render": true,
+                        "component": {
+                          "type": "field",
+                          "name": "divi/range",
+                          "props": {
+                            "cssProperty": "icon-font-size",
+                            "defaultUnit": "px",
+                            "min": 1,
+                            "minLimit": 1,
+                            "max": 120
+                          }
+                        }
+                      }
+                    }
+                  }
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "content": {
+      "type": "object",
+      "selector": "{{selector}}.et_pb_accordion .et_pb_toggle_content",
+      "settings": {
+        "decoration": {
+          "bodyFont": {
+            "priority": 30,
+            "component": {
+              "props": {
+                "dynamicSubgroupHost": true,
+                "groups": {
+                  "body": {
+                    "groupLabel": "Body Text",
+                    "fieldLabel": "Body"
+                  }
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "openToggle": {
+      "type": "object",
+      "selector": "{{selector}} .et_pb_toggle_open",
+      "styleProps": {
+        "font": {
+          "selector": "{{selector}}.et_pb_accordion .et_pb_toggle_open .et_pb_toggle_title"
+        }
+      },
+      "settings": {
+        "decoration": {
+          "background": {
+            "groupType": "group-item",
+            "item": {
+              "groupSlug": "designToggle",
+              "attrName": "openToggle.decoration.background",
+              "subName": "color",
+              "label": "Open Toggle Background Color",
+              "description": "You can pick unique background colors for toggles when they are in their open and closed states. Choose the open state background color here.",
+              "priority": 10,
+              "render": true,
+              "features": {
+                "dynamicContent": {
+                  "type": "color"
+                }
+              },
+              "component": {
+                "type": "field",
+                "name": "divi/color-picker"
+              }
+            }
+          },
+          "font": {
+            "groupType": "group-item",
+            "item": {
+              "groupSlug": "designTitleText",
+              "attrName": "openToggle.decoration.font.font",
+              "subName": "color",
+              "label": "Open Title Text Color",
+              "description": "You can pick unique text colors for toggle titles when they are open and closed. Choose the open state title color here.",
+              "priority": 5,
+              "render": true,
+              "features": {
+                "dynamicContent": {
+                  "type": "color"
+                }
+              },
+              "component": {
+                "type": "field",
+                "name": "divi/color-picker"
+              }
+            }
+          }
+        }
+      }
+    },
+    "closedToggle": {
+      "type": "object",
+      "selector": "{{selector}} .et_pb_toggle_close",
+      "styleProps": {
+        "font": {
+          "selector": "{{selector}} .et_pb_toggle_close h1.et_pb_toggle_title,{{selector}} .et_pb_toggle_close h2.et_pb_toggle_title,{{selector}} .et_pb_toggle_close h3.et_pb_toggle_title,{{selector}} .et_pb_toggle_close h4.et_pb_toggle_title,{{selector}} .et_pb_toggle_close h5.et_pb_toggle_title,{{selector}} .et_pb_toggle_close h6.et_pb_toggle_title"
+        }
+      },
+      "settings": {
+        "decoration": {
+          "background": {
+            "groupType": "group-item",
+            "item": {
+              "groupSlug": "designToggle",
+              "attrName": "closedToggle.decoration.background",
+              "subName": "color",
+              "label": "Closed Toggle Background Color",
+              "description": "You can pick unique background colors for toggles when they are in their open and closed states. Choose the closed state background color here.",
+              "priority": 10,
+              "render": true,
+              "features": {
+                "dynamicContent": {
+                  "type": "color"
+                }
+              },
+              "component": {
+                "type": "field",
+                "name": "divi/color-picker"
+              }
+            }
+          },
+          "font": {
+            "groupType": "group-item",
+            "item": {
+              "groupSlug": "designClosedTitleText",
+              "attrName": "closedToggle.decoration.font",
+              "priority": 10,
+              "render": true,
+              "component": {
+                "type": "group",
+                "name": "divi/font",
+                "props": {
+                  "grouped": false,
+                  "groupLabel": "Closed Title Text",
+                  "fieldLabel": "Closed Title",
+                  "dynamicSubgroupHost": true,
+                  "fields": {
+                    "color": {
+                      "priority": 5,
+                      "render": true
+                    }
+                  }
+                }
+              }
+            }
+          }
+        }
+      }
+    }
+  },
+  "defaults": {
+    "render": {
+      "_comment": "!!! THIS IS AN AUTOMATICALLY GENERATED FILE - DO NOT EDIT !!!",
+      "module": {
+        "meta": {
+          "adminLabel": {
+            "desktop": {
+              "value": "Accordion"
+            }
+          }
+        }
+      },
+      "title": {
+        "decoration": {
+          "font": {
+            "font": {
+              "desktop": {
+                "value": {
+                  "headingLevel": "h5"
+                }
+              }
+            }
+          }
+        }
+      },
+      "closedToggleIcon": {
+        "decoration": {
+          "icon": {
+            "desktop": {
+              "value": {
+                "useSize": "off"
+              }
+            }
+          }
+        }
+      }
+    },
+    "printedStyle": {
+      "_comment": "!!! THIS IS AN AUTOMATICALLY GENERATED FILE - DO NOT EDIT !!!",
+      "module": {
+        "decoration": {
+          "layout": {
+            "desktop": {
+              "value": {
+                "flexDirection": "column",
+                "rowGap": "10px"
+              }
+            }
+          },
+          "border": {
+            "desktop": {
+              "value": {
+                "styles": {
+                  "all": {
+                    "width": "1px"
+                  }
+                }
+              }
+            }
+          }
+        }
+      },
+      "title": {
+        "decoration": {
+          "font": {
+            "font": {
+              "desktop": {
+                "value": {
+                  "size": "16px",
+                  "lineHeight": "1em"
+                }
+              }
+            }
+          }
+        }
+      },
+      "closedToggle": {
+        "decoration": {
+          "font": {
+            "font": {
+              "desktop": {
+                "value": {
+                  "size": "16px",
+                  "letterSpacing": "0px",
+                  "lineHeight": "1.7em"
+                }
+              }
+            }
+          }
+        }
+      },
+      "closedToggleIcon": {
+        "decoration": {
+          "font": {
+            "font": {
+              "desktop": {
+                "value": {
+                  "size": "16px",
+                  "lineHeight": "1em"
+                }
+              }
+            }
+          },
+          "icon": {
+            "desktop": {
+              "value": {
+                "size": "16px"
+              }
+            }
+          }
+        }
+      }
+    }
+  }
+}

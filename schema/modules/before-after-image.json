@@ -1,0 +1,1010 @@
+{
+  "schemaVersion": 1,
+  "source": "before-after-image/module.json",
+  "name": "divi/before-after-image",
+  "slug": "before-after-image",
+  "title": "Before/After Image",
+  "titles": "Before/After Images",
+  "category": "module",
+  "d4Shortcode": "et_pb_before_after_image",
+  "childrenName": [],
+  "moduleClassName": "et_pb_before_after_image",
+  "elements": [
+    "module",
+    "beforeImage",
+    "afterImage",
+    "slider",
+    "beforeLabel",
+    "afterLabel",
+    "labels"
+  ],
+  "groups": [
+    {
+      "path": "module.advanced.elements",
+      "element": "module",
+      "area": "advanced",
+      "group": "elements"
+    },
+    {
+      "path": "module.advanced.html",
+      "element": "module",
+      "area": "advanced",
+      "group": "html"
+    },
+    {
+      "path": "module.advanced.link",
+      "element": "module",
+      "area": "advanced",
+      "group": "link"
+    },
+    {
+      "path": "module.advanced.loop",
+      "element": "module",
+      "area": "advanced",
+      "group": "loop"
+    },
+    {
+      "path": "module.decoration.animation",
+      "element": "module",
+      "area": "decoration",
+      "group": "animation"
+    },
+    {
+      "path": "module.decoration.attributes",
+      "element": "module",
+      "area": "decoration",
+      "group": "attributes"
+    },
+    {
+      "path": "module.decoration.background",
+      "element": "module",
+      "area": "decoration",
+      "group": "background"
+    },
+    {
+      "path": "module.decoration.border",
+      "element": "module",
+      "area": "decoration",
+      "group": "border"
+    },
+    {
+      "path": "module.decoration.boxShadow",
+      "element": "module",
+      "area": "decoration",
+      "group": "boxShadow"
+    },
+    {
+      "path": "module.decoration.conditions",
+      "element": "module",
+      "area": "decoration",
+      "group": "conditions"
+    },
+    {
+      "path": "module.decoration.disabledOn",
+      "element": "module",
+      "area": "decoration",
+      "group": "disabledOn"
+    },
+    {
+      "path": "module.decoration.filters",
+      "element": "module",
+      "area": "decoration",
+      "group": "filters"
+    },
+    {
+      "path": "module.decoration.interactions",
+      "element": "module",
+      "area": "decoration",
+      "group": "interactions"
+    },
+    {
+      "path": "module.decoration.layout",
+      "element": "module",
+      "area": "decoration",
+      "group": "layout"
+    },
+    {
+      "path": "module.decoration.overflow",
+      "element": "module",
+      "area": "decoration",
+      "group": "overflow"
+    },
+    {
+      "path": "module.decoration.order",
+      "element": "module",
+      "area": "decoration",
+      "group": "order"
+    },
+    {
+      "path": "module.decoration.position",
+      "element": "module",
+      "area": "decoration",
+      "group": "position"
+    },
+    {
+      "path": "module.decoration.scroll",
+      "element": "module",
+      "area": "decoration",
+      "group": "scroll"
+    },
+    {
+      "path": "module.decoration.sizing",
+      "element": "module",
+      "area": "decoration",
+      "group": "sizing"
+    },
+    {
+      "path": "module.decoration.spacing",
+      "element": "module",
+      "area": "decoration",
+      "group": "spacing"
+    },
+    {
+      "path": "module.decoration.sticky",
+      "element": "module",
+      "area": "decoration",
+      "group": "sticky"
+    },
+    {
+      "path": "module.decoration.transform",
+      "element": "module",
+      "area": "decoration",
+      "group": "transform"
+    },
+    {
+      "path": "module.decoration.transition",
+      "element": "module",
+      "area": "decoration",
+      "group": "transition"
+    },
+    {
+      "path": "module.decoration.zIndex",
+      "element": "module",
+      "area": "decoration",
+      "group": "zIndex"
+    },
+    {
+      "path": "module.meta.meta",
+      "element": "module",
+      "area": "meta",
+      "group": "meta"
+    },
+    {
+      "path": "beforeImage.innerContent.groupType",
+      "element": "beforeImage",
+      "area": "innerContent",
+      "group": "groupType"
+    },
+    {
+      "path": "beforeImage.innerContent.items",
+      "element": "beforeImage",
+      "area": "innerContent",
+      "group": "items"
+    },
+    {
+      "path": "beforeImage.decoration.image",
+      "element": "beforeImage",
+      "area": "decoration",
+      "group": "image",
+      "groupType": "group",
+      "component": "divi/image"
+    },
+    {
+      "path": "afterImage.innerContent.groupType",
+      "element": "afterImage",
+      "area": "innerContent",
+      "group": "groupType"
+    },
+    {
+      "path": "afterImage.innerContent.items",
+      "element": "afterImage",
+      "area": "innerContent",
+      "group": "items"
+    },
+    {
+      "path": "afterImage.decoration.image",
+      "element": "afterImage",
+      "area": "decoration",
+      "group": "image",
+      "groupType": "group",
+      "component": "divi/image"
+    },
+    {
+      "path": "slider.advanced.orientation",
+      "element": "slider",
+      "area": "advanced",
+      "group": "orientation",
+      "groupType": "group-item"
+    },
+    {
+      "path": "slider.advanced.position",
+      "element": "slider",
+      "area": "advanced",
+      "group": "position",
+      "groupType": "group-item"
+    },
+    {
+      "path": "slider.advanced.color",
+      "element": "slider",
+      "area": "advanced",
+      "group": "color",
+      "groupType": "group-item"
+    },
+    {
+      "path": "slider.advanced.arrowColor",
+      "element": "slider",
+      "area": "advanced",
+      "group": "arrowColor",
+      "groupType": "group-item"
+    },
+    {
+      "path": "beforeLabel.innerContent.item",
+      "element": "beforeLabel",
+      "area": "innerContent",
+      "group": "item",
+      "component": "divi/text"
+    },
+    {
+      "path": "afterLabel.innerContent.item",
+      "element": "afterLabel",
+      "area": "innerContent",
+      "group": "item",
+      "component": "divi/text"
+    },
+    {
+      "path": "labels.decoration.font",
+      "element": "labels",
+      "area": "decoration",
+      "group": "font",
+      "groupType": "group-item"
+    },
+    {
+      "path": "labels.decoration.spacing",
+      "element": "labels",
+      "area": "decoration",
+      "group": "spacing",
+      "groupType": "group-item"
+    },
+    {
+      "path": "labels.decoration.border",
+      "element": "labels",
+      "area": "decoration",
+      "group": "border",
+      "groupType": "group-item"
+    },
+    {
+      "path": "labels.decoration.background",
+      "element": "labels",
+      "area": "decoration",
+      "group": "background",
+      "groupType": "group-item"
+    }
+  ],
+  "fields": [
+    {
+      "path": "afterImage",
+      "attrName": "afterImage",
+      "traversalPath": "afterImage.settings.decoration.image.component.props"
+    },
+    {
+      "path": "afterImage.innerContent.src",
+      "attrName": "afterImage.innerContent",
+      "subName": "src",
+      "traversalPath": "afterImage.settings.innerContent.items.afterImageSrc",
+      "label": "After Image",
+      "description": "Upload the \"after\" image.",
+      "category": "basic_option",
+      "groupSlug": "contentImages",
+      "component": "divi/upload",
+      "componentType": "field",
+      "features": {
+        "dynamicContent": {
+          "type": "image"
+        },
+        "sticky": false,
+        "responsive": true,
+        "hover": true,
+        "preset": "content"
+      },
+      "render": true,
+      "priority": 20
+    },
+    {
+      "path": "afterLabel.innerContent",
+      "attrName": "afterLabel.innerContent",
+      "traversalPath": "afterLabel.settings.innerContent.item",
+      "label": "After Label",
+      "description": "Label for the \"after\" image.",
+      "category": "basic_option",
+      "groupSlug": "contentLabels",
+      "component": "divi/text",
+      "componentType": "field",
+      "features": {
+        "dynamicContent": {
+          "type": "text"
+        },
+        "preset": "content"
+      },
+      "render": true,
+      "priority": 20
+    },
+    {
+      "path": "beforeImage",
+      "attrName": "beforeImage",
+      "traversalPath": "beforeImage.settings.decoration.image.component.props"
+    },
+    {
+      "path": "beforeImage.innerContent.src",
+      "attrName": "beforeImage.innerContent",
+      "subName": "src",
+      "traversalPath": "beforeImage.settings.innerContent.items.beforeImageSrc",
+      "label": "Before Image",
+      "description": "Upload the \"before\" image.",
+      "category": "basic_option",
+      "groupSlug": "contentImages",
+      "component": "divi/upload",
+      "componentType": "field",
+      "features": {
+        "dynamicContent": {
+          "type": "image"
+        },
+        "sticky": false,
+        "responsive": true,
+        "hover": true,
+        "preset": "content"
+      },
+      "render": true,
+      "priority": 10
+    },
+    {
+      "path": "beforeLabel.innerContent",
+      "attrName": "beforeLabel.innerContent",
+      "traversalPath": "beforeLabel.settings.innerContent.item",
+      "label": "Before Label",
+      "description": "Label for the \"before\" image.",
+      "category": "basic_option",
+      "groupSlug": "contentLabels",
+      "component": "divi/text",
+      "componentType": "field",
+      "features": {
+        "dynamicContent": {
+          "type": "text"
+        },
+        "preset": "content"
+      },
+      "render": true,
+      "priority": 10
+    },
+    {
+      "path": "slider.advanced.arrowColor",
+      "attrName": "slider.advanced.arrowColor",
+      "traversalPath": "slider.settings.advanced.arrowColor.item",
+      "label": "Arrow Color",
+      "description": "Choose a color for the slider arrows inside the circle.",
+      "category": "color_option",
+      "groupSlug": "designSlider",
+      "component": "divi/color-picker",
+      "componentType": "field",
+      "features": {
+        "dynamicContent": {
+          "type": "color"
+        },
+        "responsive": true,
+        "hover": true,
+        "sticky": false
+      },
+      "render": true,
+      "priority": 20
+    },
+    {
+      "path": "slider.advanced.color",
+      "attrName": "slider.advanced.color",
+      "traversalPath": "slider.settings.advanced.color.item",
+      "label": "Slider Color",
+      "description": "Choose a color for the slider circle and line.",
+      "category": "color_option",
+      "groupSlug": "designSlider",
+      "component": "divi/color-picker",
+      "componentType": "field",
+      "features": {
+        "dynamicContent": {
+          "type": "color"
+        },
+        "responsive": true,
+        "hover": true,
+        "sticky": false
+      },
+      "render": true,
+      "priority": 10
+    },
+    {
+      "path": "slider.advanced.orientation",
+      "attrName": "slider.advanced.orientation",
+      "traversalPath": "slider.settings.advanced.orientation.item",
+      "label": "Orientation",
+      "description": "Choose whether the slider moves horizontally or vertically.",
+      "category": "configuration",
+      "groupSlug": "designSlider",
+      "component": "divi/select",
+      "componentType": "field",
+      "options": [
+        "horizontal",
+        "vertical"
+      ],
+      "features": {
+        "responsive": false,
+        "hover": false,
+        "sticky": false,
+        "preset": [
+          "style"
+        ]
+      },
+      "render": true,
+      "priority": 5
+    },
+    {
+      "path": "slider.advanced.position",
+      "attrName": "slider.advanced.position",
+      "traversalPath": "slider.settings.advanced.position.item",
+      "label": "Position",
+      "description": "Set the position of the slider (0-100).",
+      "category": "configuration",
+      "groupSlug": "designSlider",
+      "component": "divi/range",
+      "componentType": "field",
+      "features": {
+        "dynamicContent": {
+          "type": "number"
+        },
+        "responsive": false,
+        "hover": false,
+        "sticky": false,
+        "preset": [
+          "style"
+        ]
+      },
+      "render": true,
+      "priority": 8
+    }
+  ],
+  "attributeDefinitions": {
+    "module": {
+      "type": "object",
+      "selector": "{{selector}}",
+      "styleProps": {},
+      "settings": {
+        "meta": {
+          "meta": {}
+        },
+        "advanced": {
+          "elements": {},
+          "html": {},
+          "link": {},
+          "loop": {}
+        },
+        "decoration": {
+          "animation": {},
+          "attributes": {},
+          "background": {},
+          "border": {},
+          "boxShadow": {},
+          "conditions": {},
+          "disabledOn": {},
+          "filters": {},
+          "interactions": {},
+          "layout": {},
+          "overflow": {},
+          "order": {},
+          "position": {},
+          "scroll": {},
+          "sizing": {},
+          "spacing": {},
+          "sticky": {},
+          "transform": {},
+          "transition": {},
+          "zIndex": {}
+        }
+      }
+    },
+    "beforeImage": {
+      "type": "object",
+      "selector": "{{selector}} .et_pb_before_image img",
+      "elementType": "image",
+      "supportsCustomAttributes": true,
+      "styleProps": {
+        "selector": "{{selector}} .et_pb_before_image",
+        "fit": {
+          "selector": "{{selector}} .et_pb_before_image img"
+        },
+        "sizing": {
+          "propertySelectors": {
+            "desktop": {
+              "value": {
+                "aspect-ratio": "{{selector}} .et_pb_before_image img",
+                "height": "{{selector}} .et_pb_before_image img",
+                "max-height": "{{selector}} .et_pb_before_image img"
+              }
+            }
+          }
+        }
+      },
+      "settings": {
+        "innerContent": {
+          "groupType": "group-items",
+          "items": {
+            "beforeImageSrc": {
+              "groupSlug": "contentImages",
+              "attrName": "beforeImage.innerContent",
+              "subName": "src",
+              "label": "Before Image",
+              "description": "Upload the \"before\" image.",
+              "category": "basic_option",
+              "features": {
+                "dynamicContent": {
+                  "type": "image"
+                },
+                "sticky": false,
+                "responsive": true,
+                "hover": true,
+                "preset": "content"
+              },
+              "render": true,
+              "priority": 10,
+              "component": {
+                "type": "field",
+                "name": "divi/upload",
+                "props": {
+                  "syncImageData": {
+                    "src": true,
+                    "id": true,
+                    "alt": true,
+                    "titleText": true
+                  }
+                }
+              }
+            }
+          }
+        },
+        "decoration": {
+          "image": {
+            "panel": "design",
+            "groupType": "group",
+            "groupName": "image",
+            "priority": 10,
+            "component": {
+              "type": "group",
+              "name": "divi/image",
+              "props": {
+                "attrName": "beforeImage",
+                "groupLabel": "Before Image",
+                "grouped": true,
+                "dynamicSubgroupHost": true,
+                "presetGroup": "divi/image"
+              }
+            }
+          }
+        }
+      }
+    },
+    "afterImage": {
+      "type": "object",
+      "selector": "{{selector}} .et_pb_after_image img",
+      "elementType": "image",
+      "supportsCustomAttributes": true,
+      "styleProps": {
+        "selector": "{{selector}} .et_pb_after_image",
+        "fit": {
+          "selector": "{{selector}} .et_pb_after_image img"
+        },
+        "sizing": {
+          "propertySelectors": {
+            "desktop": {
+              "value": {
+                "aspect-ratio": "{{selector}} .et_pb_after_image img",
+                "height": "{{selector}} .et_pb_after_image img",
+                "max-height": "{{selector}} .et_pb_after_image img"
+              }
+            }
+          }
+        }
+      },
+      "settings": {
+        "innerContent": {
+          "groupType": "group-items",
+          "items": {
+            "afterImageSrc": {
+              "groupSlug": "contentImages",
+              "attrName": "afterImage.innerContent",
+              "subName": "src",
+              "label": "After Image",
+              "description": "Upload the \"after\" image.",
+              "category": "basic_option",
+              "features": {
+                "dynamicContent": {
+                  "type": "image"
+                },
+                "sticky": false,
+                "responsive": true,
+                "hover": true,
+                "preset": "content"
+              },
+              "render": true,
+              "priority": 20,
+              "component": {
+                "type": "field",
+                "name": "divi/upload",
+                "props": {
+                  "syncImageData": {
+                    "src": true,
+                    "id": true,
+                    "alt": true,
+                    "titleText": true
+                  }
+                }
+              }
+            }
+          }
+        },
+        "decoration": {
+          "image": {
+            "panel": "design",
+            "groupType": "group",
+            "groupName": "image",
+            "priority": 10,
+            "component": {
+              "type": "group",
+              "name": "divi/image",
+              "props": {
+                "attrName": "afterImage",
+                "groupLabel": "After Image",
+                "grouped": true,
+                "dynamicSubgroupHost": true,
+                "presetGroup": "divi/image"
+              }
+            }
+          }
+        }
+      }
+    },
+    "slider": {
+      "type": "object",
+      "selector": "{{selector}}",
+      "settings": {
+        "advanced": {
+          "orientation": {
+            "groupType": "group-item",
+            "item": {
+              "groupSlug": "designSlider",
+              "attrName": "slider.advanced.orientation",
+              "label": "Orientation",
+              "description": "Choose whether the slider moves horizontally or vertically.",
+              "category": "configuration",
+              "render": true,
+              "priority": 5,
+              "features": {
+                "responsive": false,
+                "hover": false,
+                "sticky": false,
+                "preset": [
+                  "style"
+                ]
+              },
+              "component": {
+                "type": "field",
+                "name": "divi/select",
+                "props": {
+                  "defaultValue": "horizontal",
+                  "options": {
+                    "horizontal": {
+                      "label": "Horizontal"
+                    },
+                    "vertical": {
+                      "label": "Vertical"
+                    }
+                  }
+                }
+              }
+            }
+          },
+          "position": {
+            "groupType": "group-item",
+            "item": {
+              "groupSlug": "designSlider",
+              "attrName": "slider.advanced.position",
+              "label": "Position",
+              "description": "Set the position of the slider (0-100).",
+              "category": "configuration",
+              "render": true,
+              "priority": 8,
+              "defaultAttr": {
+                "desktop": {
+                  "value": "50%"
+                }
+              },
+              "features": {
+                "dynamicContent": {
+                  "type": "number"
+                },
+                "responsive": false,
+                "hover": false,
+                "sticky": false,
+                "preset": [
+                  "style"
+                ]
+              },
+              "component": {
+                "type": "field",
+                "name": "divi/range",
+                "props": {
+                  "cssProperty": "order",
+                  "minLimit": 0,
+                  "maxLimit": 100,
+                  "defaultValue": "50"
+                }
+              }
+            }
+          },
+          "color": {
+            "groupType": "group-item",
+            "item": {
+              "groupSlug": "designSlider",
+              "priority": 10,
+              "render": true,
+              "attrName": "slider.advanced.color",
+              "label": "Slider Color",
+              "description": "Choose a color for the slider circle and line.",
+              "category": "color_option",
+              "features": {
+                "dynamicContent": {
+                  "type": "color"
+                },
+                "responsive": true,
+                "hover": true,
+                "sticky": false
+              },
+              "component": {
+                "type": "field",
+                "name": "divi/color-picker"
+              }
+            }
+          },
+          "arrowColor": {
+            "groupType": "group-item",
+            "item": {
+              "groupSlug": "designSlider",
+              "priority": 20,
+              "render": true,
+              "attrName": "slider.advanced.arrowColor",
+              "label": "Arrow Color",
+              "description": "Choose a color for the slider arrows inside the circle.",
+              "category": "color_option",
+              "features": {
+                "dynamicContent": {
+                  "type": "color"
+                },
+                "responsive": true,
+                "hover": true,
+                "sticky": false
+              },
+              "component": {
+                "type": "field",
+                "name": "divi/color-picker"
+              }
+            }
+          }
+        }
+      }
+    },
+    "beforeLabel": {
+      "type": "object",
+      "selector": "{{selector}} .et_pb_before_label",
+      "supportsCustomAttributes": true,
+      "settings": {
+        "innerContent": {
+          "item": {
+            "groupSlug": "contentLabels",
+            "attrName": "beforeLabel.innerContent",
+            "label": "Before Label",
+            "description": "Label for the \"before\" image.",
+            "category": "basic_option",
+            "priority": 10,
+            "render": true,
+            "features": {
+              "dynamicContent": {
+                "type": "text"
+              },
+              "preset": "content"
+            },
+            "component": {
+              "name": "divi/text",
+              "type": "field"
+            }
+          }
+        }
+      },
+      "attributes": {
+        "class": "et_pb_before_after_image_label et_pb_before_label"
+      },
+      "tagName": "div",
+      "inlineEditor": "plainText",
+      "childrenSanitizer": "et_core_esc_previously"
+    },
+    "afterLabel": {
+      "type": "object",
+      "selector": "{{selector}} .et_pb_after_label",
+      "supportsCustomAttributes": true,
+      "settings": {
+        "innerContent": {
+          "item": {
+            "groupSlug": "contentLabels",
+            "attrName": "afterLabel.innerContent",
+            "label": "After Label",
+            "description": "Label for the \"after\" image.",
+            "category": "basic_option",
+            "priority": 20,
+            "render": true,
+            "features": {
+              "dynamicContent": {
+                "type": "text"
+              },
+              "preset": "content"
+            },
+            "component": {
+              "name": "divi/text",
+              "type": "field"
+            }
+          }
+        }
+      },
+      "attributes": {
+        "class": "et_pb_before_after_image_label et_pb_after_label"
+      },
+      "tagName": "div",
+      "inlineEditor": "plainText",
+      "childrenSanitizer": "et_core_esc_previously"
+    },
+    "labels": {
+      "type": "object",
+      "selector": "{{selector}} .et_pb_before_label, {{selector}} .et_pb_after_label",
+      "settings": {
+        "decoration": {
+          "font": {
+            "groupType": "group-item",
+            "item": {
+              "groupSlug": "designLabels",
+              "priority": 10,
+              "render": true,
+              "component": {
+                "type": "group",
+                "name": "divi/font",
+                "props": {
+                  "grouped": true,
+                  "fieldLabel": "Label"
+                }
+              }
+            }
+          },
+          "spacing": {
+            "groupType": "group-item",
+            "item": {
+              "groupSlug": "designLabels",
+              "priority": 20,
+              "render": true,
+              "component": {
+                "type": "group",
+                "name": "divi/spacing",
+                "props": {
+                  "grouped": true,
+                  "fieldLabel": "Labels"
+                }
+              }
+            }
+          },
+          "border": {
+            "groupType": "group-item",
+            "item": {
+              "groupSlug": "designLabels",
+              "priority": 30,
+              "render": true,
+              "component": {
+                "type": "group",
+                "name": "divi/border",
+                "props": {
+                  "grouped": true,
+                  "fieldLabel": "Labels"
+                }
+              }
+            }
+          },
+          "background": {
+            "groupType": "group-item",
+            "item": {
+              "groupSlug": "designLabels",
+              "priority": 40,
+              "render": true,
+              "component": {
+                "type": "group",
+                "name": "divi/background",
+                "props": {
+                  "grouped": true,
+                  "fieldLabel": "Labels"
+                }
+              }
+            }
+          }
+        }
+      },
+      "styleProps": {
+        "font": {
+          "selectors": {
+            "desktop": {
+              "value": "{{selector}} .et_pb_before_label, {{selector}} .et_pb_after_label",
+              "hover": "{{selector}}{{:hover}} .et_pb_before_label, {{selector}}{{:hover}} .et_pb_after_label"
+            }
+          }
+        },
+        "spacing": {
+          "selectors": {
+            "desktop": {
+              "value": "{{selector}} .et_pb_before_label, {{selector}} .et_pb_after_label",
+              "hover": "{{selector}}{{:hover}} .et_pb_before_label, {{selector}}{{:hover}} .et_pb_after_label"
+            }
+          }
+        },
+        "border": {
+          "selectors": {
+            "desktop": {
+              "value": "{{selector}} .et_pb_before_label, {{selector}} .et_pb_after_label",
+              "hover": "{{selector}}{{:hover}} .et_pb_before_label, {{selector}}{{:hover}} .et_pb_after_label"
+            }
+          }
+        },
+        "background": {
+          "selectors": {
+            "desktop": {
+              "value": "{{selector}} .et_pb_before_label, {{selector}} .et_pb_after_label",
+              "hover": "{{selector}}{{:hover}} .et_pb_before_label, {{selector}}{{:hover}} .et_pb_after_label"
+            }
+          }
+        }
+      }
+    }
+  },
+  "defaults": {
+    "render": {
+      "_comment": "!!! THIS IS AN AUTOMATICALLY GENERATED FILE - DO NOT EDIT !!!",
+      "module": {
+        "meta": {
+          "adminLabel": {
+            "desktop": {
+              "value": "Before/After Image"
+            }
+          }
+        },
+        "decoration": {
+          "spacing": {
+            "desktop": {
+              "value": {
+                "margin": {
+                  "bottom": "0px"
+                }
+              }
+            }
+          }
+        }
+      },
+      "slider": {
+        "advanced": {
+          "orientation": {
+            "desktop": {
+              "value": "horizontal"
+            }
+          }
+        }
+      }
+    },
+    "printedStyle": {
+      "_comment": "!!! THIS IS AN AUTOMATICALLY GENERATED FILE - DO NOT EDIT !!!"
+    }
+  }
+}

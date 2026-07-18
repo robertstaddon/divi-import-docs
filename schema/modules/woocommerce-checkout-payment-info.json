@@ -1,0 +1,1493 @@
+{
+  "schemaVersion": 1,
+  "source": "woocommerce/checkout-payment-info/module.json",
+  "name": "divi/woocommerce-checkout-payment-info",
+  "slug": "woocommerce-checkout-payment-info",
+  "title": "Woo Checkout Payment",
+  "titles": "Woo Checkout Payment",
+  "category": "module",
+  "d4Shortcode": "et_pb_wc_checkout_payment_info",
+  "childrenName": [],
+  "moduleClassName": "et_pb_wc_checkout_payment_info",
+  "elements": [
+    "module",
+    "content",
+    "button",
+    "formNotice",
+    "radioButton",
+    "selectedRadioButton",
+    "tooltip"
+  ],
+  "groups": [
+    {
+      "path": "module.advanced.html",
+      "element": "module",
+      "area": "advanced",
+      "group": "html"
+    },
+    {
+      "path": "module.advanced.text",
+      "element": "module",
+      "area": "advanced",
+      "group": "text",
+      "groupType": "group-item"
+    },
+    {
+      "path": "module.advanced.warning",
+      "element": "module",
+      "area": "advanced",
+      "group": "warning",
+      "groupType": "group-item"
+    },
+    {
+      "path": "module.advanced.loop",
+      "element": "module",
+      "area": "advanced",
+      "group": "loop"
+    },
+    {
+      "path": "module.decoration.animation",
+      "element": "module",
+      "area": "decoration",
+      "group": "animation"
+    },
+    {
+      "path": "module.decoration.attributes",
+      "element": "module",
+      "area": "decoration",
+      "group": "attributes"
+    },
+    {
+      "path": "module.decoration.background",
+      "element": "module",
+      "area": "decoration",
+      "group": "background"
+    },
+    {
+      "path": "module.decoration.border",
+      "element": "module",
+      "area": "decoration",
+      "group": "border"
+    },
+    {
+      "path": "module.decoration.boxShadow",
+      "element": "module",
+      "area": "decoration",
+      "group": "boxShadow"
+    },
+    {
+      "path": "module.decoration.conditions",
+      "element": "module",
+      "area": "decoration",
+      "group": "conditions"
+    },
+    {
+      "path": "module.decoration.disabledOn",
+      "element": "module",
+      "area": "decoration",
+      "group": "disabledOn"
+    },
+    {
+      "path": "module.decoration.filters",
+      "element": "module",
+      "area": "decoration",
+      "group": "filters"
+    },
+    {
+      "path": "module.decoration.interactions",
+      "element": "module",
+      "area": "decoration",
+      "group": "interactions"
+    },
+    {
+      "path": "module.decoration.order",
+      "element": "module",
+      "area": "decoration",
+      "group": "order"
+    },
+    {
+      "path": "module.decoration.overflow",
+      "element": "module",
+      "area": "decoration",
+      "group": "overflow"
+    },
+    {
+      "path": "module.decoration.position",
+      "element": "module",
+      "area": "decoration",
+      "group": "position"
+    },
+    {
+      "path": "module.decoration.scroll",
+      "element": "module",
+      "area": "decoration",
+      "group": "scroll"
+    },
+    {
+      "path": "module.decoration.sizing",
+      "element": "module",
+      "area": "decoration",
+      "group": "sizing"
+    },
+    {
+      "path": "module.decoration.spacing",
+      "element": "module",
+      "area": "decoration",
+      "group": "spacing"
+    },
+    {
+      "path": "module.decoration.sticky",
+      "element": "module",
+      "area": "decoration",
+      "group": "sticky"
+    },
+    {
+      "path": "module.decoration.transform",
+      "element": "module",
+      "area": "decoration",
+      "group": "transform"
+    },
+    {
+      "path": "module.decoration.transition",
+      "element": "module",
+      "area": "decoration",
+      "group": "transition"
+    },
+    {
+      "path": "module.decoration.zIndex",
+      "element": "module",
+      "area": "decoration",
+      "group": "zIndex"
+    },
+    {
+      "path": "module.meta.meta",
+      "element": "module",
+      "area": "meta",
+      "group": "meta"
+    },
+    {
+      "path": "content.decoration.bodyFont",
+      "element": "content",
+      "area": "decoration",
+      "group": "bodyFont",
+      "groupType": "group-item"
+    },
+    {
+      "path": "button.decoration.button",
+      "element": "button",
+      "area": "decoration",
+      "group": "button",
+      "groupType": "group-items"
+    },
+    {
+      "path": "formNotice.decoration.background",
+      "element": "formNotice",
+      "area": "decoration",
+      "group": "background",
+      "groupType": "group-item"
+    },
+    {
+      "path": "formNotice.decoration.spacing",
+      "element": "formNotice",
+      "area": "decoration",
+      "group": "spacing",
+      "groupType": "group-item"
+    },
+    {
+      "path": "formNotice.decoration.font",
+      "element": "formNotice",
+      "area": "decoration",
+      "group": "font",
+      "groupType": "group-item"
+    },
+    {
+      "path": "formNotice.decoration.border",
+      "element": "formNotice",
+      "area": "decoration",
+      "group": "border",
+      "groupType": "group-item"
+    },
+    {
+      "path": "formNotice.decoration.boxShadow",
+      "element": "formNotice",
+      "area": "decoration",
+      "group": "boxShadow",
+      "groupType": "group-item"
+    },
+    {
+      "path": "radioButton.decoration.background",
+      "element": "radioButton",
+      "area": "decoration",
+      "group": "background",
+      "groupType": "group-item"
+    },
+    {
+      "path": "radioButton.decoration.spacing",
+      "element": "radioButton",
+      "area": "decoration",
+      "group": "spacing",
+      "groupType": "group-item"
+    },
+    {
+      "path": "radioButton.decoration.font",
+      "element": "radioButton",
+      "area": "decoration",
+      "group": "font",
+      "groupType": "group-item"
+    },
+    {
+      "path": "radioButton.decoration.border",
+      "element": "radioButton",
+      "area": "decoration",
+      "group": "border",
+      "groupType": "group-item"
+    },
+    {
+      "path": "radioButton.decoration.boxShadow",
+      "element": "radioButton",
+      "area": "decoration",
+      "group": "boxShadow",
+      "groupType": "group-item"
+    },
+    {
+      "path": "selectedRadioButton.decoration.background",
+      "element": "selectedRadioButton",
+      "area": "decoration",
+      "group": "background",
+      "groupType": "group-item"
+    },
+    {
+      "path": "selectedRadioButton.decoration.spacing",
+      "element": "selectedRadioButton",
+      "area": "decoration",
+      "group": "spacing",
+      "groupType": "group-item"
+    },
+    {
+      "path": "selectedRadioButton.decoration.font",
+      "element": "selectedRadioButton",
+      "area": "decoration",
+      "group": "font",
+      "groupType": "group-item"
+    },
+    {
+      "path": "selectedRadioButton.decoration.border",
+      "element": "selectedRadioButton",
+      "area": "decoration",
+      "group": "border",
+      "groupType": "group-item"
+    },
+    {
+      "path": "selectedRadioButton.decoration.boxShadow",
+      "element": "selectedRadioButton",
+      "area": "decoration",
+      "group": "boxShadow",
+      "groupType": "group-item"
+    },
+    {
+      "path": "tooltip.decoration.background",
+      "element": "tooltip",
+      "area": "decoration",
+      "group": "background",
+      "groupType": "group-item"
+    },
+    {
+      "path": "tooltip.decoration.spacing",
+      "element": "tooltip",
+      "area": "decoration",
+      "group": "spacing",
+      "groupType": "group-item"
+    },
+    {
+      "path": "tooltip.decoration.font",
+      "element": "tooltip",
+      "area": "decoration",
+      "group": "font",
+      "groupType": "group-item"
+    },
+    {
+      "path": "tooltip.decoration.border",
+      "element": "tooltip",
+      "area": "decoration",
+      "group": "border",
+      "groupType": "group-item"
+    },
+    {
+      "path": "tooltip.decoration.boxShadow",
+      "element": "tooltip",
+      "area": "decoration",
+      "group": "boxShadow",
+      "groupType": "group-item"
+    }
+  ],
+  "fields": [
+    {
+      "path": "button",
+      "attrName": "button",
+      "traversalPath": "button.settings.decoration.button.items.button.component.props"
+    },
+    {
+      "path": "formNotice.decoration.background.color",
+      "attrName": "formNotice.decoration.background",
+      "subName": "color",
+      "traversalPath": "formNotice.settings.decoration.background.item",
+      "label": "Form Notice Background Color",
+      "description": "Pick a color to fill the module's notice.",
+      "groupSlug": "designFormNotice",
+      "component": "divi/color-picker",
+      "componentType": "field",
+      "features": {
+        "dynamicContent": {
+          "type": "color"
+        },
+        "responsive": true
+      },
+      "render": true,
+      "priority": 10
+    },
+    {
+      "path": "formNotice.decoration.border",
+      "attrName": "formNotice.decoration.border",
+      "traversalPath": "formNotice.settings.decoration.border.item",
+      "groupSlug": "designFormNotice",
+      "component": "divi/border",
+      "componentType": "group",
+      "render": true,
+      "priority": 40
+    },
+    {
+      "path": "formNotice.decoration.boxShadow",
+      "attrName": "formNotice.decoration.boxShadow",
+      "traversalPath": "formNotice.settings.decoration.boxShadow.item",
+      "groupSlug": "designFormNotice",
+      "component": "divi/box-shadow",
+      "componentType": "group",
+      "render": true,
+      "priority": 50
+    },
+    {
+      "path": "formNotice.decoration.spacing",
+      "attrName": "formNotice.decoration.spacing",
+      "traversalPath": "formNotice.settings.decoration.spacing.item",
+      "groupSlug": "designFormNotice",
+      "component": "divi/spacing",
+      "componentType": "group",
+      "render": true,
+      "priority": 20
+    },
+    {
+      "path": "radioButton.decoration.background.color",
+      "attrName": "radioButton.decoration.background",
+      "subName": "color",
+      "traversalPath": "radioButton.settings.decoration.background.item",
+      "label": "Radio Button Background Color",
+      "description": "Pick a color to fill the module's radio buttons.",
+      "groupSlug": "designRadioButton",
+      "component": "divi/color-picker",
+      "componentType": "field",
+      "features": {
+        "dynamicContent": {
+          "type": "color"
+        }
+      },
+      "render": true,
+      "priority": 10
+    },
+    {
+      "path": "selectedRadioButton.decoration.background.color",
+      "attrName": "selectedRadioButton.decoration.background",
+      "subName": "color",
+      "traversalPath": "selectedRadioButton.settings.decoration.background.item",
+      "label": "Selected Radio Button Background Color",
+      "description": "Pick a color to fill the module's selected radio button.",
+      "groupSlug": "designSelectedRadioButton",
+      "component": "divi/color-picker",
+      "componentType": "field",
+      "features": {
+        "dynamicContent": {
+          "type": "color"
+        }
+      },
+      "render": true,
+      "priority": 10
+    },
+    {
+      "path": "tooltip.decoration.background.color",
+      "attrName": "tooltip.decoration.background",
+      "subName": "color",
+      "traversalPath": "tooltip.settings.decoration.background.item",
+      "label": "Tooltip Background Color",
+      "description": "Pick a color to fill the module's tooltip.",
+      "groupSlug": "designTooltip",
+      "component": "divi/color-picker",
+      "componentType": "field",
+      "features": {
+        "dynamicContent": {
+          "type": "color"
+        }
+      },
+      "render": true,
+      "priority": 10
+    }
+  ],
+  "attributeDefinitions": {
+    "module": {
+      "type": "object",
+      "selector": "{{selector}}",
+      "settings": {
+        "advanced": {
+          "html": {},
+          "text": {
+            "groupType": "group-item",
+            "item": {
+              "groupSlug": "designText",
+              "priority": 10,
+              "render": true,
+              "component": {
+                "type": "group",
+                "name": "divi/text",
+                "props": {
+                  "grouped": false,
+                  "fields": {
+                    "textShadowGroup": {
+                      "render": true
+                    },
+                    "color": {
+                      "render": false
+                    },
+                    "orientation": {
+                      "render": true
+                    }
+                  }
+                }
+              }
+            }
+          },
+          "warning": {
+            "groupType": "group-item",
+            "item": {
+              "priority": 1,
+              "groupSlug": "contentGeneral",
+              "attrName": "",
+              "label": "",
+              "render": true,
+              "features": {
+                "responsive": false,
+                "sticky": false,
+                "hover": false,
+                "preset": "content"
+              },
+              "component": {
+                "name": "divi/warning",
+                "type": "field"
+              }
+            }
+          },
+          "loop": {}
+        },
+        "decoration": {
+          "animation": {},
+          "attributes": {},
+          "background": {},
+          "border": {},
+          "boxShadow": {},
+          "conditions": {},
+          "disabledOn": {},
+          "filters": {},
+          "interactions": {},
+          "order": {},
+          "overflow": {},
+          "position": {},
+          "scroll": {},
+          "sizing": {},
+          "spacing": {},
+          "sticky": {},
+          "transform": {},
+          "transition": {},
+          "zIndex": {}
+        },
+        "meta": {
+          "meta": {}
+        }
+      },
+      "styleProps": {
+        "border": {
+          "selector": "{{selector}}"
+        },
+        "background": {
+          "selector": "{{selector}}.et_pb_wc_checkout_payment_info"
+        },
+        "spacing": {
+          "selector": "{{selector}}",
+          "important": true
+        }
+      }
+    },
+    "content": {
+      "type": "object",
+      "settings": {
+        "decoration": {
+          "bodyFont": {
+            "groupType": "group-item",
+            "item": {
+              "groupSlug": "designBodyText",
+              "priority": 10,
+              "render": true,
+              "component": {
+                "name": "divi/font-body",
+                "type": "group",
+                "props": {
+                  "grouped": false,
+                  "dynamicSubgroupHost": true,
+                  "groups": {
+                    "body": {
+                      "render": true,
+                      "fieldLabel": "Body"
+                    },
+                    "link": {
+                      "render": true
+                    },
+                    "ul": {
+                      "render": false
+                    },
+                    "ol": {
+                      "render": false
+                    },
+                    "quote": {
+                      "render": false
+                    }
+                  }
+                }
+              }
+            }
+          }
+        }
+      },
+      "styleProps": {
+        "bodyFont": {
+          "selector": "{{selector}} .woocommerce-privacy-policy-text, {{selector}} .wc_payment_method a, {{selector}} .woocommerce-order p, {{selector}} .woocommerce-order .woocommerce-order-overview",
+          "important": {
+            "body": {
+              "font": {
+                "desktop": {
+                  "value": {
+                    "font-size": true,
+                    "line-height": true
+                  }
+                }
+              }
+            },
+            "link": true
+          }
+        }
+      }
+    },
+    "button": {
+      "type": "object",
+      "elementType": "button",
+      "settings": {
+        "decoration": {
+          "button": {
+            "groupType": "group-items",
+            "items": {
+              "button": {
+                "groupSlug": "designButton",
+                "priority": 10,
+                "render": true,
+                "component": {
+                  "type": "group",
+                  "name": "divi/button",
+                  "props": {
+                    "grouped": false,
+                    "fieldLabel": "Button",
+                    "attrName": "button",
+                    "dynamicSubgroupHost": true,
+                    "fields": {
+                      "backgroundGroup": {
+                        "component": {
+                          "props": {
+                            "hidePanels": [
+                              "mask",
+                              "pattern",
+                              "video"
+                            ]
+                          }
+                        }
+                      },
+                      "buttonIconGroup": {
+                        "component": {
+                          "props": {
+                            "fields": {
+                              "placement": {
+                                "features": {
+                                  "hover": false
+                                }
+                              },
+                              "onHover": {
+                                "features": {
+                                  "hover": false
+                                }
+                              }
+                            }
+                          }
+                        }
+                      },
+                      "fontGroup": {
+                        "component": {
+                          "props": {
+                            "fields": {
+                              "lineHeight": {
+                                "render": false
+                              },
+                              "textAlign": {
+                                "render": false
+                              }
+                            }
+                          }
+                        }
+                      }
+                    }
+                  }
+                }
+              }
+            }
+          }
+        }
+      },
+      "styleProps": {
+        "selector": "body #page-container {{selector}} #payment #place_order",
+        "border": {
+          "selector": "{{selector}} #payment #place_order",
+          "important": {
+            "desktop": {
+              "value": {
+                "border-width": true
+              }
+            }
+          }
+        },
+        "boxShadow": {
+          "selector": "{{selector}} #payment #place_order"
+        },
+        "font": {
+          "selector": "{{selector}} #payment #place_order",
+          "important": {
+            "font": {
+              "desktop": {
+                "value": {
+                  "color": true,
+                  "font-size": true,
+                  "font-family": true,
+                  "font-weight": true,
+                  "font-style": true
+                }
+              }
+            }
+          }
+        },
+        "spacing": {
+          "important": true,
+          "selector": "{{selector}} #payment #place_order"
+        }
+      }
+    },
+    "formNotice": {
+      "type": "object",
+      "settings": {
+        "decoration": {
+          "background": {
+            "groupType": "group-item",
+            "item": {
+              "groupSlug": "designFormNotice",
+              "attrName": "formNotice.decoration.background",
+              "subName": "color",
+              "label": "Form Notice Background Color",
+              "description": "Pick a color to fill the module's notice.",
+              "priority": 10,
+              "render": true,
+              "features": {
+                "dynamicContent": {
+                  "type": "color"
+                },
+                "responsive": true
+              },
+              "component": {
+                "type": "field",
+                "name": "divi/color-picker"
+              }
+            }
+          },
+          "spacing": {
+            "groupType": "group-item",
+            "item": {
+              "groupSlug": "designFormNotice",
+              "attrName": "formNotice.decoration.spacing",
+              "priority": 20,
+              "render": true,
+              "component": {
+                "type": "group",
+                "name": "divi/spacing",
+                "props": {
+                  "grouped": true,
+                  "fieldLabel": "Form Notice"
+                }
+              }
+            }
+          },
+          "font": {
+            "groupType": "group-item",
+            "item": {
+              "groupSlug": "designFormNotice",
+              "priority": 30,
+              "render": true,
+              "component": {
+                "type": "group",
+                "name": "divi/font",
+                "props": {
+                  "grouped": true,
+                  "fieldLabel": "Form Notice"
+                }
+              }
+            }
+          },
+          "border": {
+            "groupType": "group-item",
+            "item": {
+              "groupSlug": "designFormNotice",
+              "attrName": "formNotice.decoration.border",
+              "priority": 40,
+              "render": true,
+              "component": {
+                "type": "group",
+                "name": "divi/border",
+                "props": {
+                  "grouped": true,
+                  "fieldLabel": "Form Notice"
+                }
+              }
+            }
+          },
+          "boxShadow": {
+            "groupType": "group-item",
+            "item": {
+              "groupSlug": "designFormNotice",
+              "attrName": "formNotice.decoration.boxShadow",
+              "priority": 50,
+              "render": true,
+              "component": {
+                "type": "group",
+                "name": "divi/box-shadow",
+                "props": {
+                  "grouped": true,
+                  "fieldLabel": "Form Notice"
+                }
+              }
+            }
+          }
+        }
+      },
+      "styleProps": {
+        "background": {
+          "selector": "{{selector}} #payment ul.payment_methods li.woocommerce-info, {{selector}} #payment ul.payment_methods div.woocommerce-info"
+        },
+        "spacing": {
+          "selector": "{{selector}} #payment ul.payment_methods li.woocommerce-info, {{selector}} #payment ul.payment_methods div.woocommerce-info",
+          "important": {
+            "desktop": {
+              "value": {
+                "padding": true
+              }
+            }
+          }
+        },
+        "border": {
+          "selector": "{{selector}} #payment ul.payment_methods li.woocommerce-info, {{selector}} #payment ul.payment_methods div.woocommerce-info",
+          "important": true,
+          "propertySelectors": {
+            "desktop": {
+              "value": {
+                "border-radius": "{{selector}} #payment ul.payment_methods li.woocommerce-info, {{selector}} #payment ul.payment_methods div.woocommerce-info",
+                "border-style": "{{selector}} #payment ul.payment_methods li.woocommerce-info, {{selector}} #payment ul.payment_methods div.woocommerce-info"
+              }
+            }
+          }
+        },
+        "boxShadow": {
+          "important": true,
+          "selector": "{{selector}} #payment ul.payment_methods li.woocommerce-info, {{selector}} #payment ul.payment_methods div.woocommerce-info"
+        },
+        "font": {
+          "selector": "{{selector}} #payment ul.payment_methods li.woocommerce-info, {{selector}} #payment ul.payment_methods div.woocommerce-info",
+          "propertySelectors": {
+            "font": {
+              "desktop": {
+                "value": {
+                  "text-align": "{{selector}}.et_pb_wc_checkout_payment_info #payment ul.payment_methods li.woocommerce-info, {{selector}}.et_pb_wc_checkout_payment_info #payment ul.payment_methods div.woocommerce-info"
+                }
+              }
+            }
+          },
+          "important": {
+            "font": {
+              "desktop": {
+                "value": {
+                  "color": true,
+                  "font-size": true
+                }
+              }
+            },
+            "textShadow": {
+              "desktop": {
+                "value": {
+                  "text-shadow": true
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "radioButton": {
+      "type": "object",
+      "elementType": "field",
+      "settings": {
+        "decoration": {
+          "background": {
+            "groupType": "group-item",
+            "item": {
+              "groupSlug": "designRadioButton",
+              "attrName": "radioButton.decoration.background",
+              "subName": "color",
+              "label": "Radio Button Background Color",
+              "description": "Pick a color to fill the module's radio buttons.",
+              "priority": 10,
+              "render": true,
+              "features": {
+                "dynamicContent": {
+                  "type": "color"
+                }
+              },
+              "component": {
+                "type": "field",
+                "name": "divi/color-picker"
+              }
+            }
+          },
+          "spacing": {
+            "groupType": "group-item",
+            "item": {
+              "groupSlug": "designRadioButton",
+              "priority": 20,
+              "render": true,
+              "component": {
+                "type": "group",
+                "name": "divi/spacing",
+                "props": {
+                  "grouped": true,
+                  "fieldLabel": "Radio Button"
+                }
+              }
+            }
+          },
+          "font": {
+            "groupType": "group-item",
+            "item": {
+              "groupSlug": "designRadioButton",
+              "priority": 25,
+              "render": true,
+              "component": {
+                "type": "group",
+                "name": "divi/font",
+                "props": {
+                  "grouped": true,
+                  "fieldLabel": "Radio Button"
+                }
+              }
+            }
+          },
+          "border": {
+            "groupType": "group-item",
+            "item": {
+              "groupSlug": "designRadioButton",
+              "priority": 30,
+              "render": true,
+              "component": {
+                "type": "group",
+                "name": "divi/border",
+                "props": {
+                  "grouped": true,
+                  "fieldLabel": "Radio Button"
+                }
+              }
+            }
+          },
+          "boxShadow": {
+            "groupType": "group-item",
+            "item": {
+              "groupSlug": "designRadioButton",
+              "priority": 40,
+              "render": true,
+              "component": {
+                "type": "group",
+                "name": "divi/box-shadow",
+                "props": {
+                  "grouped": true,
+                  "fieldLabel": "Radio Button"
+                }
+              }
+            }
+          }
+        }
+      },
+      "styleProps": {
+        "background": {
+          "selector": "{{selector}} #payment .wc_payment_method"
+        },
+        "border": {
+          "selector": "{{selector}} #payment .wc_payment_method",
+          "propertySelectors": {
+            "desktop": {
+              "value": {
+                "border-radius": "{{selector}} #payment .wc_payment_method",
+                "border-style": "{{selector}} #payment .wc_payment_method"
+              }
+            }
+          }
+        },
+        "boxShadow": {
+          "selector": "{{selector}} #payment .wc_payment_method"
+        },
+        "font": {
+          "selector": "{{selector}} #payment .wc_payment_method label",
+          "propertySelectors": {
+            "font": {
+              "desktop": {
+                "value": {
+                  "text-align": "{{selector}} #payment ul.payment_methods li"
+                }
+              }
+            }
+          }
+        },
+        "spacing": {
+          "selector": "{{selector}} #payment ul.payment_methods li"
+        }
+      }
+    },
+    "selectedRadioButton": {
+      "type": "object",
+      "elementType": "field",
+      "settings": {
+        "decoration": {
+          "background": {
+            "groupType": "group-item",
+            "item": {
+              "groupSlug": "designSelectedRadioButton",
+              "attrName": "selectedRadioButton.decoration.background",
+              "subName": "color",
+              "label": "Selected Radio Button Background Color",
+              "description": "Pick a color to fill the module's selected radio button.",
+              "priority": 10,
+              "render": true,
+              "features": {
+                "dynamicContent": {
+                  "type": "color"
+                }
+              },
+              "component": {
+                "type": "field",
+                "name": "divi/color-picker"
+              }
+            }
+          },
+          "spacing": {
+            "groupType": "group-item",
+            "item": {
+              "groupSlug": "designSelectedRadioButton",
+              "priority": 20,
+              "render": true,
+              "component": {
+                "type": "group",
+                "name": "divi/spacing",
+                "props": {
+                  "grouped": true,
+                  "fieldLabel": "Selected Radio Button"
+                }
+              }
+            }
+          },
+          "font": {
+            "groupType": "group-item",
+            "item": {
+              "groupSlug": "designSelectedRadioButton",
+              "priority": 25,
+              "render": true,
+              "component": {
+                "type": "group",
+                "name": "divi/font",
+                "props": {
+                  "grouped": true,
+                  "fieldLabel": "Selected Radio Button"
+                }
+              }
+            }
+          },
+          "border": {
+            "groupType": "group-item",
+            "item": {
+              "groupSlug": "designSelectedRadioButton",
+              "priority": 30,
+              "render": true,
+              "component": {
+                "type": "group",
+                "name": "divi/border",
+                "props": {
+                  "grouped": true,
+                  "fieldLabel": "Selected Radio Button"
+                }
+              }
+            }
+          },
+          "boxShadow": {
+            "groupType": "group-item",
+            "item": {
+              "groupSlug": "designSelectedRadioButton",
+              "priority": 40,
+              "render": true,
+              "component": {
+                "type": "group",
+                "name": "divi/box-shadow",
+                "props": {
+                  "grouped": true,
+                  "fieldLabel": "Selected Radio Button"
+                }
+              }
+            }
+          }
+        }
+      },
+      "styleProps": {
+        "background": {
+          "selector": "{{selector}} #payment .wc_payment_method.et_pb_checked"
+        },
+        "border": {
+          "selector": "{{selector}} #payment .wc_payment_method.et_pb_checked",
+          "propertySelectors": {
+            "desktop": {
+              "value": {
+                "border-radius": "{{selector}} #payment .wc_payment_method.et_pb_checked",
+                "border-style": "{{selector}} #payment .wc_payment_method.et_pb_checked"
+              }
+            }
+          }
+        },
+        "boxShadow": {
+          "selector": "{{selector}} #payment .wc_payment_method.et_pb_checked"
+        },
+        "font": {
+          "selector": "{{selector}} #payment .wc_payment_method.et_pb_checked label",
+          "propertySelectors": {
+            "font": {
+              "desktop": {
+                "value": {
+                  "text-align": "{{selector}} #payment ul.payment_methods li.et_pb_checked"
+                }
+              }
+            }
+          }
+        },
+        "spacing": {
+          "selector": "{{selector}} #payment ul.payment_methods li.et_pb_checked"
+        }
+      }
+    },
+    "tooltip": {
+      "type": "object",
+      "elementType": "field",
+      "settings": {
+        "advanced": {},
+        "decoration": {
+          "background": {
+            "groupType": "group-item",
+            "item": {
+              "groupSlug": "designTooltip",
+              "attrName": "tooltip.decoration.background",
+              "subName": "color",
+              "label": "Tooltip Background Color",
+              "description": "Pick a color to fill the module's tooltip.",
+              "priority": 10,
+              "render": true,
+              "features": {
+                "dynamicContent": {
+                  "type": "color"
+                }
+              },
+              "component": {
+                "type": "field",
+                "name": "divi/color-picker"
+              }
+            }
+          },
+          "spacing": {
+            "groupType": "group-item",
+            "item": {
+              "groupSlug": "designTooltip",
+              "priority": 20,
+              "render": true,
+              "component": {
+                "type": "group",
+                "name": "divi/spacing",
+                "props": {
+                  "grouped": true,
+                  "fieldLabel": "Tooltip"
+                }
+              }
+            }
+          },
+          "font": {
+            "groupType": "group-item",
+            "item": {
+              "groupSlug": "designTooltip",
+              "priority": 25,
+              "render": true,
+              "component": {
+                "type": "group",
+                "name": "divi/font",
+                "props": {
+                  "grouped": true,
+                  "fieldLabel": "Tooltip"
+                }
+              }
+            }
+          },
+          "border": {
+            "groupType": "group-item",
+            "item": {
+              "groupSlug": "designTooltip",
+              "priority": 30,
+              "render": true,
+              "component": {
+                "type": "group",
+                "name": "divi/border",
+                "props": {
+                  "grouped": true,
+                  "fieldLabel": "Tooltip"
+                }
+              }
+            }
+          },
+          "boxShadow": {
+            "groupType": "group-item",
+            "item": {
+              "groupSlug": "designTooltip",
+              "priority": 40,
+              "render": true,
+              "component": {
+                "type": "group",
+                "name": "divi/box-shadow",
+                "props": {
+                  "grouped": true,
+                  "fieldLabel": "Tooltip"
+                }
+              }
+            }
+          }
+        }
+      },
+      "styleProps": {
+        "background": {
+          "selector": "{{selector}} #payment div.payment_box"
+        },
+        "border": {
+          "selector": "{{selector}} #payment div.payment_box",
+          "propertySelectors": {
+            "desktop": {
+              "value": {
+                "border-radius": "{{selector}} #payment div.payment_box",
+                "border-style": "{{selector}} #payment div.payment_box"
+              }
+            }
+          }
+        },
+        "boxShadow": {
+          "selector": "{{selector}} #payment div.payment_box"
+        },
+        "font": {
+          "selector": "{{selector}} .wc_payment_method p",
+          "propertySelectors": {
+            "font": {
+              "desktop": {
+                "value": {
+                  "text-align": "{{selector}}.et_pb_wc_checkout_payment_info #payment ul.payment_methods li p"
+                }
+              }
+            }
+          }
+        },
+        "spacing": {
+          "selector": "{{selector}} #payment div.payment_box"
+        }
+      }
+    }
+  },
+  "defaults": {
+    "render": {
+      "_comment": "!!! THIS IS AN AUTOMATICALLY GENERATED FILE - DO NOT EDIT !!!",
+      "module": {
+        "meta": {
+          "adminLabel": {
+            "desktop": {
+              "value": "Woo Checkout Payment"
+            }
+          }
+        },
+        "decoration": {
+          "background": {
+            "desktop": {
+              "value": {
+                "color": "#ebe9eb"
+              }
+            }
+          },
+          "spacing": {
+            "desktop": {
+              "value": {
+                "padding": {
+                  "bottom": "1em",
+                  "left": "1em",
+                  "right": "1em",
+                  "syncHorizontal": "off",
+                  "syncVertical": "off",
+                  "top": "1em"
+                }
+              }
+            }
+          }
+        }
+      },
+      "button": {
+        "decoration": {
+          "button": {
+            "desktop": {
+              "value": {
+                "icon": {
+                  "enable": "on"
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "printedStyle": {
+      "_comment": "!!! THIS IS AN AUTOMATICALLY GENERATED FILE - DO NOT EDIT !!!",
+      "module": {
+        "decoration": {
+          "border": {
+            "desktop": {
+              "value": {
+                "radius": {
+                  "bottomLeft": "5px",
+                  "bottomRight": "5px",
+                  "sync": "on",
+                  "topLeft": "5px",
+                  "topRight": "5px"
+                },
+                "styles": {
+                  "all": {
+                    "color": "#eee",
+                    "style": "solid",
+                    "width": "0px"
+                  }
+                }
+              }
+            }
+          }
+        }
+      },
+      "content": {
+        "decoration": {
+          "bodyFont": {
+            "body": {
+              "font": {
+                "desktop": {
+                  "value": {
+                    "lineHeight": "1.7em",
+                    "size": "14px"
+                  }
+                }
+              }
+            },
+            "link": {
+              "font": {
+                "desktop": {
+                  "value": {
+                    "lineHeight": "1.7em",
+                    "size": "14px"
+                  }
+                }
+              }
+            }
+          }
+        }
+      },
+      "button": {
+        "decoration": {
+          "border": {
+            "desktop": {
+              "value": {
+                "styles": {
+                  "all": {
+                    "width": "2px"
+                  }
+                }
+              }
+            }
+          }
+        }
+      },
+      "formNotice": {
+        "decoration": {
+          "border": {
+            "desktop": {
+              "value": {
+                "radius": {
+                  "bottomLeft": "3px",
+                  "bottomRight": "3px",
+                  "sync": "on",
+                  "topLeft": "3px",
+                  "topRight": "3px"
+                },
+                "styles": {
+                  "all": {
+                    "color": "#333333",
+                    "style": "solid",
+                    "width": "0px"
+                  }
+                }
+              }
+            }
+          },
+          "font": {
+            "font": {
+              "desktop": {
+                "value": {
+                  "lineHeight": "1.7em",
+                  "size": "18px"
+                }
+              }
+            }
+          },
+          "spacing": {
+            "desktop": {
+              "value": {
+                "padding": {
+                  "bottom": "15px",
+                  "left": "15px",
+                  "right": "15px",
+                  "syncHorizontal": "off",
+                  "syncVertical": "off",
+                  "top": "15px"
+                }
+              }
+            }
+          }
+        }
+      },
+      "radioButton": {
+        "decoration": {
+          "border": {
+            "desktop": {
+              "value": {
+                "radius": {
+                  "bottomLeft": "0px",
+                  "bottomRight": "0px",
+                  "sync": "off",
+                  "topLeft": "0px",
+                  "topRight": "0px"
+                }
+              }
+            }
+          },
+          "font": {
+            "font": {
+              "desktop": {
+                "value": {
+                  "lineHeight": "1.4em",
+                  "size": "14px"
+                }
+              }
+            }
+          }
+        }
+      },
+      "selectedRadioButton": {
+        "decoration": {
+          "border": {
+            "desktop": {
+              "value": {
+                "radius": {
+                  "bottomLeft": "0px",
+                  "bottomRight": "0px",
+                  "sync": "off",
+                  "topLeft": "0px",
+                  "topRight": "0px"
+                },
+                "styles": {
+                  "all": {
+                    "color": "#333333",
+                    "style": "solid",
+                    "width": "0px"
+                  }
+                }
+              }
+            }
+          },
+          "font": {
+            "font": {
+              "desktop": {
+                "value": {
+                  "lineHeight": "1.4em",
+                  "size": "14px"
+                }
+              }
+            }
+          }
+        }
+      },
+      "tooltip": {
+        "decoration": {
+          "border": {
+            "desktop": {
+              "value": {
+                "radius": {
+                  "bottomLeft": "2px",
+                  "bottomRight": "2px",
+                  "sync": "on",
+                  "topLeft": "2px",
+                  "topRight": "2px"
+                },
+                "styles": {
+                  "all": {
+                    "color": "#333333",
+                    "style": "solid",
+                    "width": "0px"
+                  }
+                }
+              }
+            }
+          },
+          "font": {
+            "font": {
+              "desktop": {
+                "value": {
+                  "lineHeight": "1.5em"
+                }
+              }
+            }
+          }
+        }
+      }
+    }
+  }
+}

@@ -1,0 +1,785 @@
+{
+  "schemaVersion": 1,
+  "source": "login/module.json",
+  "name": "divi/login",
+  "slug": "login",
+  "title": "Login",
+  "titles": "Logins",
+  "category": "module",
+  "d4Shortcode": "et_pb_login",
+  "childrenName": [],
+  "moduleClassName": "et_pb_login",
+  "elements": [
+    "module",
+    "title",
+    "content",
+    "field",
+    "button"
+  ],
+  "groups": [
+    {
+      "path": "module.advanced.elements",
+      "element": "module",
+      "area": "advanced",
+      "group": "elements"
+    },
+    {
+      "path": "module.advanced.html",
+      "element": "module",
+      "area": "advanced",
+      "group": "html"
+    },
+    {
+      "path": "module.advanced.link",
+      "element": "module",
+      "area": "advanced",
+      "group": "link"
+    },
+    {
+      "path": "module.advanced.loop",
+      "element": "module",
+      "area": "advanced",
+      "group": "loop"
+    },
+    {
+      "path": "module.advanced.text",
+      "element": "module",
+      "area": "advanced",
+      "group": "text"
+    },
+    {
+      "path": "module.advanced.currentPageRedirect",
+      "element": "module",
+      "area": "advanced",
+      "group": "currentPageRedirect",
+      "groupType": "group-item"
+    },
+    {
+      "path": "module.decoration.animation",
+      "element": "module",
+      "area": "decoration",
+      "group": "animation"
+    },
+    {
+      "path": "module.decoration.attributes",
+      "element": "module",
+      "area": "decoration",
+      "group": "attributes"
+    },
+    {
+      "path": "module.decoration.background",
+      "element": "module",
+      "area": "decoration",
+      "group": "background"
+    },
+    {
+      "path": "module.decoration.border",
+      "element": "module",
+      "area": "decoration",
+      "group": "border"
+    },
+    {
+      "path": "module.decoration.boxShadow",
+      "element": "module",
+      "area": "decoration",
+      "group": "boxShadow"
+    },
+    {
+      "path": "module.decoration.conditions",
+      "element": "module",
+      "area": "decoration",
+      "group": "conditions"
+    },
+    {
+      "path": "module.decoration.disabledOn",
+      "element": "module",
+      "area": "decoration",
+      "group": "disabledOn"
+    },
+    {
+      "path": "module.decoration.filters",
+      "element": "module",
+      "area": "decoration",
+      "group": "filters"
+    },
+    {
+      "path": "module.decoration.interactions",
+      "element": "module",
+      "area": "decoration",
+      "group": "interactions"
+    },
+    {
+      "path": "module.decoration.layout",
+      "element": "module",
+      "area": "decoration",
+      "group": "layout"
+    },
+    {
+      "path": "module.decoration.overflow",
+      "element": "module",
+      "area": "decoration",
+      "group": "overflow"
+    },
+    {
+      "path": "module.decoration.order",
+      "element": "module",
+      "area": "decoration",
+      "group": "order"
+    },
+    {
+      "path": "module.decoration.position",
+      "element": "module",
+      "area": "decoration",
+      "group": "position"
+    },
+    {
+      "path": "module.decoration.scroll",
+      "element": "module",
+      "area": "decoration",
+      "group": "scroll"
+    },
+    {
+      "path": "module.decoration.sizing",
+      "element": "module",
+      "area": "decoration",
+      "group": "sizing"
+    },
+    {
+      "path": "module.decoration.spacing",
+      "element": "module",
+      "area": "decoration",
+      "group": "spacing"
+    },
+    {
+      "path": "module.decoration.sticky",
+      "element": "module",
+      "area": "decoration",
+      "group": "sticky"
+    },
+    {
+      "path": "module.decoration.transform",
+      "element": "module",
+      "area": "decoration",
+      "group": "transform"
+    },
+    {
+      "path": "module.decoration.transition",
+      "element": "module",
+      "area": "decoration",
+      "group": "transition"
+    },
+    {
+      "path": "module.decoration.zIndex",
+      "element": "module",
+      "area": "decoration",
+      "group": "zIndex"
+    },
+    {
+      "path": "module.meta.meta",
+      "element": "module",
+      "area": "meta",
+      "group": "meta"
+    },
+    {
+      "path": "title.innerContent.groupType",
+      "element": "title",
+      "area": "innerContent",
+      "group": "groupType"
+    },
+    {
+      "path": "title.innerContent.item",
+      "element": "title",
+      "area": "innerContent",
+      "group": "item",
+      "component": "divi/text"
+    },
+    {
+      "path": "title.decoration.font",
+      "element": "title",
+      "area": "decoration",
+      "group": "font"
+    },
+    {
+      "path": "content.innerContent.groupType",
+      "element": "content",
+      "area": "innerContent",
+      "group": "groupType"
+    },
+    {
+      "path": "content.innerContent.item",
+      "element": "content",
+      "area": "innerContent",
+      "group": "item",
+      "component": "divi/richtext"
+    },
+    {
+      "path": "content.decoration.bodyFont",
+      "element": "content",
+      "area": "decoration",
+      "group": "bodyFont"
+    },
+    {
+      "path": "button.innerContent.groupType",
+      "element": "button",
+      "area": "innerContent",
+      "group": "groupType"
+    },
+    {
+      "path": "button.innerContent.groups",
+      "element": "button",
+      "area": "innerContent",
+      "group": "groups"
+    },
+    {
+      "path": "button.decoration.background",
+      "element": "button",
+      "area": "decoration",
+      "group": "background"
+    },
+    {
+      "path": "button.decoration.border",
+      "element": "button",
+      "area": "decoration",
+      "group": "border"
+    },
+    {
+      "path": "button.decoration.boxShadow",
+      "element": "button",
+      "area": "decoration",
+      "group": "boxShadow"
+    },
+    {
+      "path": "button.decoration.button",
+      "element": "button",
+      "area": "decoration",
+      "group": "button"
+    },
+    {
+      "path": "button.decoration.font",
+      "element": "button",
+      "area": "decoration",
+      "group": "font"
+    },
+    {
+      "path": "button.decoration.sizing",
+      "element": "button",
+      "area": "decoration",
+      "group": "sizing"
+    },
+    {
+      "path": "button.decoration.spacing",
+      "element": "button",
+      "area": "decoration",
+      "group": "spacing"
+    }
+  ],
+  "fields": [
+    {
+      "path": "button.innerContent.text",
+      "attrName": "button.innerContent",
+      "subName": "text",
+      "traversalPath": "button.settings.innerContent.groups.text.item",
+      "label": "Button",
+      "description": "Define the text which will be displayed on the login button.",
+      "groupSlug": "contentText",
+      "component": "divi/text",
+      "componentType": "field",
+      "features": {
+        "dynamicContent": {
+          "type": "text"
+        },
+        "sticky": false,
+        "preset": "content"
+      },
+      "render": true,
+      "priority": 9
+    }
+  ],
+  "attributeDefinitions": {
+    "module": {
+      "type": "object",
+      "selector": "{{selector}}",
+      "styleProps": {
+        "background": {
+          "selector": "{{selector}}.et_pb_login"
+        },
+        "spacing": {
+          "selector": "{{selector}}.et_pb_login",
+          "important": true
+        },
+        "sizing": {
+          "important": {
+            "desktop": {
+              "value": {
+                "margin-left": true,
+                "margin-right": true
+              }
+            }
+          }
+        },
+        "border": {
+          "selector": "{{selector}}.et_pb_login"
+        },
+        "filter": {
+          "selector": "{{selector}}.et_pb_login"
+        },
+        "position": {
+          "selector": "{{selector}}.et_pb_login",
+          "important": true
+        }
+      },
+      "settings": {
+        "meta": {
+          "meta": {}
+        },
+        "advanced": {
+          "elements": {},
+          "html": {},
+          "link": {},
+          "loop": {},
+          "text": {},
+          "currentPageRedirect": {
+            "groupType": "group-item",
+            "item": {
+              "groupSlug": "contentRedirect",
+              "priority": 5,
+              "render": true,
+              "label": "Redirect To The Current Page",
+              "description": "Here you can choose whether the user should be redirected back to the current page after logging in.",
+              "category": "configuration",
+              "defaultAttr": {
+                "desktop": {
+                  "value": "off"
+                }
+              },
+              "features": {
+                "responsive": false,
+                "hover": false,
+                "sticky": false,
+                "preset": "content"
+              },
+              "component": {
+                "type": "field",
+                "name": "divi/toggle",
+                "props": {
+                  "options": {
+                    "off": "No",
+                    "on": "Yes"
+                  }
+                }
+              }
+            }
+          }
+        },
+        "decoration": {
+          "animation": {},
+          "attributes": {},
+          "background": {},
+          "border": {},
+          "boxShadow": {},
+          "conditions": {},
+          "disabledOn": {},
+          "filters": {},
+          "interactions": {},
+          "layout": {},
+          "overflow": {},
+          "order": {},
+          "position": {},
+          "scroll": {},
+          "sizing": {},
+          "spacing": {},
+          "sticky": {},
+          "transform": {},
+          "transition": {},
+          "zIndex": {}
+        }
+      }
+    },
+    "title": {
+      "type": "object",
+      "selector": "{{selector}}.et_pb_login h1.et_pb_module_header, {{selector}}.et_pb_login h2, {{selector}}.et_pb_login h3.et_pb_module_header, {{selector}}.et_pb_login h4.et_pb_module_header, {{selector}}.et_pb_login h5.et_pb_module_header, {{selector}}.et_pb_login h6.et_pb_module_header",
+      "supportsCustomAttributes": true,
+      "attributes": {
+        "class": "et_pb_module_header"
+      },
+      "tagName": "h2",
+      "inlineEditor": "plainText",
+      "allowHtml": true,
+      "elementType": "heading",
+      "childrenSanitizer": "et_core_esc_previously",
+      "styleProps": {
+        "font": {
+          "important": true
+        }
+      },
+      "settings": {
+        "innerContent": {
+          "groupType": "group-item",
+          "item": {
+            "groupSlug": "contentText",
+            "category": "basic_option",
+            "priority": 5,
+            "render": true,
+            "label": "Title",
+            "description": "Choose a title of your login box.",
+            "features": {
+              "dynamicContent": {
+                "type": "text"
+              },
+              "sticky": false,
+              "preset": "content"
+            },
+            "component": {
+              "name": "divi/text",
+              "type": "field"
+            }
+          }
+        },
+        "decoration": {
+          "font": {
+            "priority": 10,
+            "component": {
+              "props": {
+                "groupLabel": "Title Text",
+                "fieldLabel": "Title",
+                "dynamicSubgroupHost": true,
+                "fields": {
+                  "headingLevel": {
+                    "render": true
+                  }
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "content": {
+      "type": "object",
+      "selector": "{{selector}}.et_pb_login .et_pb_newsletter_description_content, {{selector}}.et_pb_login p, {{selector}}.et_pb_login span",
+      "supportsCustomAttributes": true,
+      "elementType": "content",
+      "attributes": {
+        "class": "et_pb_newsletter_description_content"
+      },
+      "styleProps": {
+        "bodyFont": {
+          "propertySelectors": {
+            "body": {
+              "font": {
+                "desktop": {
+                  "value": {
+                    "line-height": "{{selector}}.et_pb_login p",
+                    "font-family": "{{selector}}.et_pb_login, {{selector}}.et_pb_login .et_pb_newsletter_description_content, {{selector}}.et_pb_login p, {{selector}}.et_pb_login span",
+                    "font-weight": "{{selector}}.et_pb_login, {{selector}}.et_pb_login .et_pb_newsletter_description_content, {{selector}}.et_pb_login p, {{selector}}.et_pb_login span",
+                    "text-transform": "{{selector}}.et_pb_login .et_pb_newsletter_description_content, {{selector}}.et_pb_login p, {{selector}}.et_pb_login span",
+                    "font-size": "{{selector}}.et_pb_login",
+                    "color": "{{selector}}.et_pb_login",
+                    "text-align": "{{selector}}.et_pb_login",
+                    "letter-spacing": "{{selector}}.et_pb_login"
+                  }
+                }
+              },
+              "textShadow": {
+                "desktop": {
+                  "value": {
+                    "text-shadow": "{{selector}}.et_pb_login, {{selector}}.et_pb_login .et_pb_newsletter_description_content, {{selector}}.et_pb_login p, {{selector}}.et_pb_login span"
+                  }
+                }
+              }
+            }
+          },
+          "important": {
+            "body": {
+              "font": {
+                "desktop": {
+                  "value": {
+                    "color": true
+                  }
+                }
+              }
+            }
+          }
+        }
+      },
+      "settings": {
+        "innerContent": {
+          "groupType": "group-item",
+          "item": {
+            "groupSlug": "contentText",
+            "category": "basic_option",
+            "priority": 10,
+            "render": true,
+            "label": "Body",
+            "description": "Input the main text content for your module here.",
+            "features": {
+              "dynamicContent": {
+                "type": "text"
+              },
+              "sticky": false,
+              "preset": "content"
+            },
+            "component": {
+              "name": "divi/richtext",
+              "type": "field"
+            }
+          }
+        },
+        "decoration": {
+          "bodyFont": {
+            "priority": 21,
+            "component": {
+              "props": {
+                "dynamicSubgroupHost": true,
+                "groups": {
+                  "body": {
+                    "groupLabel": "Body Text",
+                    "fieldLabel": "Body"
+                  }
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "field": {
+      "type": "object",
+      "elementType": "field",
+      "selector": "{{selector}} input[type=\"password\"], {{selector}} input[type=\"text\"], {{selector}} textarea, {{selector}} input",
+      "attributes": {
+        "class": "input"
+      },
+      "supportsCustomAttributes": true,
+      "settings": {
+        "decoration": {},
+        "advanced": {}
+      }
+    },
+    "button": {
+      "type": "object",
+      "selector": "{{selector}}.et_pb_login .et_pb_newsletter_button.et_pb_button",
+      "supportsCustomAttributes": true,
+      "elementType": "button",
+      "tagName": "a",
+      "attributes": {
+        "class": "et_pb_newsletter_button"
+      },
+      "elementProps": {
+        "allowEmptyUrl": true,
+        "type": "link",
+        "hasWrapper": false
+      },
+      "childrenSanitizer": "et_core_esc_previously",
+      "styleProps": {
+        "type": "button",
+        "font": {
+          "important": {
+            "font": {
+              "desktop": {
+                "value": {
+                  "font-size": true,
+                  "line-height": true,
+                  "text-decoration-color": true,
+                  "text-decoration-line": true,
+                  "text-decoration-style": true
+                }
+              }
+            }
+          }
+        },
+        "spacing": {
+          "important": {
+            "desktop": {
+              "value": {
+                "margin": true,
+                "padding": true
+              }
+            }
+          }
+        }
+      },
+      "settings": {
+        "innerContent": {
+          "groupType": "into-multiple-groups",
+          "groups": {
+            "text": {
+              "groupType": "group-item",
+              "item": {
+                "priority": 9,
+                "groupSlug": "contentText",
+                "render": true,
+                "attrName": "button.innerContent",
+                "subName": "text",
+                "label": "Button",
+                "description": "Define the text which will be displayed on the login button.",
+                "features": {
+                  "dynamicContent": {
+                    "type": "text"
+                  },
+                  "sticky": false,
+                  "preset": "content"
+                },
+                "component": {
+                  "name": "divi/text",
+                  "type": "field"
+                }
+              }
+            },
+            "link": {
+              "groupType": "group-item",
+              "item": {
+                "groupSlug": "contentText",
+                "render": false
+              }
+            }
+          }
+        },
+        "decoration": {
+          "background": {},
+          "border": {},
+          "boxShadow": {},
+          "button": {
+            "component": {
+              "props": {
+                "dynamicSubgroupHost": true,
+                "fields": {
+                  "alignment": {
+                    "render": false
+                  },
+                  "fontGroup": {
+                    "component": {
+                      "props": {
+                        "fields": {
+                          "lineHeight": {
+                            "render": true
+                          }
+                        }
+                      }
+                    }
+                  }
+                }
+              }
+            }
+          },
+          "font": {},
+          "sizing": {},
+          "spacing": {}
+        }
+      }
+    }
+  },
+  "defaults": {
+    "render": {
+      "_comment": "!!! THIS IS AN AUTOMATICALLY GENERATED FILE - DO NOT EDIT !!!",
+      "module": {
+        "meta": {
+          "adminLabel": {
+            "desktop": {
+              "value": "Login"
+            }
+          }
+        },
+        "advanced": {
+          "text": {
+            "text": {
+              "desktop": {
+                "value": {
+                  "color": "dark"
+                }
+              }
+            }
+          },
+          "currentPageRedirect": {
+            "desktop": {
+              "value": "off"
+            }
+          }
+        },
+        "decoration": {
+          "background": {
+            "desktop": {
+              "value": {
+                "color": "$variable({\"type\":\"color\",\"value\":{\"name\":\"gcid-primary-color\",\"settings\":{}}})$",
+                "enableColor": "on"
+              }
+            }
+          }
+        }
+      },
+      "title": {
+        "decoration": {
+          "font": {
+            "font": {
+              "desktop": {
+                "value": {
+                  "headingLevel": "h2"
+                }
+              }
+            }
+          }
+        }
+      },
+      "button": {
+        "innerContent": {
+          "desktop": {
+            "value": {
+              "text": "Login",
+              "linkUrl": "#"
+            }
+          }
+        },
+        "decoration": {
+          "button": {
+            "desktop": {
+              "value": {
+                "icon": {
+                  "enable": "on"
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "printedStyle": {
+      "_comment": "!!! THIS IS AN AUTOMATICALLY GENERATED FILE - DO NOT EDIT !!!",
+      "module": {
+        "decoration": {
+          "layout": {
+            "desktop": {
+              "value": {
+                "flexDirection": "column",
+                "rowGap": "20px"
+              }
+            }
+          }
+        }
+      },
+      "button": {
+        "decoration": {
+          "border": {
+            "desktop": {
+              "value": {
+                "styles": {
+                  "top": {
+                    "width": "2px"
+                  },
+                  "bottom": {
+                    "width": "2px"
+                  },
+                  "left": {
+                    "width": "2px"
+                  },
+                  "right": {
+                    "width": "2px"
+                  }
+                }
+              }
+            }
+          }
+        }
+      }
+    }
+  }
+}

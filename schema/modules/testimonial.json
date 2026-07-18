@@ -1,0 +1,1263 @@
+{
+  "schemaVersion": 1,
+  "source": "testimonial/module.json",
+  "name": "divi/testimonial",
+  "slug": "testimonial",
+  "title": "Testimonial",
+  "titles": "Testimonials",
+  "category": "module",
+  "d4Shortcode": "et_pb_testimonial",
+  "childrenName": [],
+  "elements": [
+    "module",
+    "company",
+    "quoteIcon",
+    "content",
+    "author",
+    "jobTitle",
+    "portrait",
+    "testimonialDescription"
+  ],
+  "groups": [
+    {
+      "path": "module.advanced.elements",
+      "element": "module",
+      "area": "advanced",
+      "group": "elements",
+      "groupType": "group-item"
+    },
+    {
+      "path": "module.advanced.html",
+      "element": "module",
+      "area": "advanced",
+      "group": "html"
+    },
+    {
+      "path": "module.advanced.link",
+      "element": "module",
+      "area": "advanced",
+      "group": "link"
+    },
+    {
+      "path": "module.advanced.loop",
+      "element": "module",
+      "area": "advanced",
+      "group": "loop"
+    },
+    {
+      "path": "module.advanced.text",
+      "element": "module",
+      "area": "advanced",
+      "group": "text",
+      "groupType": "group-item"
+    },
+    {
+      "path": "module.decoration.layout",
+      "element": "module",
+      "area": "decoration",
+      "group": "layout"
+    },
+    {
+      "path": "module.decoration.animation",
+      "element": "module",
+      "area": "decoration",
+      "group": "animation"
+    },
+    {
+      "path": "module.decoration.attributes",
+      "element": "module",
+      "area": "decoration",
+      "group": "attributes"
+    },
+    {
+      "path": "module.decoration.background",
+      "element": "module",
+      "area": "decoration",
+      "group": "background"
+    },
+    {
+      "path": "module.decoration.conditions",
+      "element": "module",
+      "area": "decoration",
+      "group": "conditions"
+    },
+    {
+      "path": "module.decoration.disabledOn",
+      "element": "module",
+      "area": "decoration",
+      "group": "disabledOn"
+    },
+    {
+      "path": "module.decoration.filters",
+      "element": "module",
+      "area": "decoration",
+      "group": "filters"
+    },
+    {
+      "path": "module.decoration.interactions",
+      "element": "module",
+      "area": "decoration",
+      "group": "interactions"
+    },
+    {
+      "path": "module.decoration.overflow",
+      "element": "module",
+      "area": "decoration",
+      "group": "overflow"
+    },
+    {
+      "path": "module.decoration.order",
+      "element": "module",
+      "area": "decoration",
+      "group": "order"
+    },
+    {
+      "path": "module.decoration.position",
+      "element": "module",
+      "area": "decoration",
+      "group": "position"
+    },
+    {
+      "path": "module.decoration.scroll",
+      "element": "module",
+      "area": "decoration",
+      "group": "scroll"
+    },
+    {
+      "path": "module.decoration.sizing",
+      "element": "module",
+      "area": "decoration",
+      "group": "sizing"
+    },
+    {
+      "path": "module.decoration.border",
+      "element": "module",
+      "area": "decoration",
+      "group": "border"
+    },
+    {
+      "path": "module.decoration.boxShadow",
+      "element": "module",
+      "area": "decoration",
+      "group": "boxShadow"
+    },
+    {
+      "path": "module.decoration.spacing",
+      "element": "module",
+      "area": "decoration",
+      "group": "spacing"
+    },
+    {
+      "path": "module.decoration.sticky",
+      "element": "module",
+      "area": "decoration",
+      "group": "sticky"
+    },
+    {
+      "path": "module.decoration.transform",
+      "element": "module",
+      "area": "decoration",
+      "group": "transform"
+    },
+    {
+      "path": "module.decoration.transition",
+      "element": "module",
+      "area": "decoration",
+      "group": "transition"
+    },
+    {
+      "path": "module.decoration.zIndex",
+      "element": "module",
+      "area": "decoration",
+      "group": "zIndex"
+    },
+    {
+      "path": "module.meta.meta",
+      "element": "module",
+      "area": "meta",
+      "group": "meta"
+    },
+    {
+      "path": "company.innerContent.groupType",
+      "element": "company",
+      "area": "innerContent",
+      "group": "groupType"
+    },
+    {
+      "path": "company.innerContent.items",
+      "element": "company",
+      "area": "innerContent",
+      "group": "items"
+    },
+    {
+      "path": "company.decoration.font",
+      "element": "company",
+      "area": "decoration",
+      "group": "font",
+      "groupType": "group-item"
+    },
+    {
+      "path": "quoteIcon.decoration.background",
+      "element": "quoteIcon",
+      "area": "decoration",
+      "group": "background",
+      "groupType": "group-item"
+    },
+    {
+      "path": "quoteIcon.decoration.icon",
+      "element": "quoteIcon",
+      "area": "decoration",
+      "group": "icon",
+      "groupType": "group-items"
+    },
+    {
+      "path": "content.innerContent.groupType",
+      "element": "content",
+      "area": "innerContent",
+      "group": "groupType"
+    },
+    {
+      "path": "content.innerContent.item",
+      "element": "content",
+      "area": "innerContent",
+      "group": "item",
+      "component": "divi/richtext"
+    },
+    {
+      "path": "content.decoration.bodyFont",
+      "element": "content",
+      "area": "decoration",
+      "group": "bodyFont",
+      "groupType": "group-item"
+    },
+    {
+      "path": "author.innerContent.groupType",
+      "element": "author",
+      "area": "innerContent",
+      "group": "groupType"
+    },
+    {
+      "path": "author.innerContent.item",
+      "element": "author",
+      "area": "innerContent",
+      "group": "item",
+      "component": "divi/text"
+    },
+    {
+      "path": "author.decoration.font",
+      "element": "author",
+      "area": "decoration",
+      "group": "font",
+      "groupType": "group-item"
+    },
+    {
+      "path": "jobTitle.innerContent.groupType",
+      "element": "jobTitle",
+      "area": "innerContent",
+      "group": "groupType"
+    },
+    {
+      "path": "jobTitle.innerContent.item",
+      "element": "jobTitle",
+      "area": "innerContent",
+      "group": "item",
+      "component": "divi/text"
+    },
+    {
+      "path": "jobTitle.decoration.font",
+      "element": "jobTitle",
+      "area": "decoration",
+      "group": "font",
+      "groupType": "group-item"
+    },
+    {
+      "path": "portrait.innerContent.groupType",
+      "element": "portrait",
+      "area": "innerContent",
+      "group": "groupType"
+    },
+    {
+      "path": "portrait.innerContent.item",
+      "element": "portrait",
+      "area": "innerContent",
+      "group": "item",
+      "component": "divi/upload"
+    },
+    {
+      "path": "portrait.decoration.image",
+      "element": "portrait",
+      "area": "decoration",
+      "group": "image",
+      "groupType": "group",
+      "component": "divi/image"
+    }
+  ],
+  "fields": [
+    {
+      "path": "author.decoration.font",
+      "attrName": "author.decoration.font",
+      "traversalPath": "author.settings.decoration.font.item",
+      "label": "Author Text",
+      "groupSlug": "designAuthorText",
+      "component": "divi/font",
+      "componentType": "group",
+      "render": true,
+      "priority": 10
+    },
+    {
+      "path": "author.innerContent",
+      "attrName": "author.innerContent",
+      "traversalPath": "author.settings.innerContent.item",
+      "label": "Author",
+      "description": "Input the name of the testimonial author.",
+      "category": "basic_option",
+      "groupSlug": "contentText",
+      "component": "divi/text",
+      "componentType": "field",
+      "features": {
+        "dynamicContent": {
+          "type": "text"
+        },
+        "preset": "content",
+        "sticky": false
+      },
+      "render": true,
+      "priority": 10
+    },
+    {
+      "path": "company.decoration.font",
+      "attrName": "company.decoration.font",
+      "traversalPath": "company.settings.decoration.font.item",
+      "label": "Company Text",
+      "groupSlug": "designCompanyText",
+      "component": "divi/font",
+      "componentType": "group",
+      "render": true,
+      "priority": 10
+    },
+    {
+      "path": "company.innerContent.linkTarget",
+      "attrName": "company.innerContent",
+      "subName": "linkTarget",
+      "traversalPath": "company.settings.innerContent.items.linkTarget",
+      "label": "Company Link Target",
+      "description": "Here you can choose whether or not your link opens in a new window.",
+      "category": "configuration",
+      "groupSlug": "contentLink",
+      "component": "divi/select",
+      "componentType": "field",
+      "options": [
+        "off",
+        "on"
+      ],
+      "features": {
+        "responsive": false,
+        "hover": false,
+        "sticky": false,
+        "preset": "content"
+      },
+      "render": true,
+      "priority": 10
+    },
+    {
+      "path": "company.innerContent.linkUrl",
+      "attrName": "company.innerContent",
+      "subName": "linkUrl",
+      "traversalPath": "company.settings.innerContent.items.linkUrl",
+      "label": "Company Link URL",
+      "description": "When clicked, this link will direct to the specified URL.",
+      "category": "basic_option",
+      "groupSlug": "contentLink",
+      "component": "divi/text",
+      "componentType": "field",
+      "features": {
+        "dynamicContent": {
+          "type": "url"
+        },
+        "preset": "content",
+        "responsive": false,
+        "hover": false,
+        "sticky": false
+      },
+      "render": true,
+      "priority": 10
+    },
+    {
+      "path": "company.innerContent.text",
+      "attrName": "company.innerContent",
+      "subName": "text",
+      "traversalPath": "company.settings.innerContent.items.text",
+      "label": "Company",
+      "description": "Input the name of the company.",
+      "category": "basic_option",
+      "groupSlug": "contentText",
+      "component": "divi/text",
+      "componentType": "field",
+      "features": {
+        "dynamicContent": {
+          "type": "text"
+        },
+        "preset": "content",
+        "sticky": false
+      },
+      "render": true,
+      "priority": 30
+    },
+    {
+      "path": "content.decoration.bodyFont",
+      "attrName": "content.decoration.bodyFont",
+      "traversalPath": "content.settings.decoration.bodyFont.item",
+      "groupSlug": "designBodyText",
+      "component": "divi/font-body",
+      "componentType": "group",
+      "render": true,
+      "priority": 10
+    },
+    {
+      "path": "content.innerContent",
+      "attrName": "content.innerContent",
+      "traversalPath": "content.settings.innerContent.item",
+      "label": "Body",
+      "description": "Input the main text content for your module here.",
+      "category": "basic_option",
+      "groupSlug": "contentText",
+      "component": "divi/richtext",
+      "componentType": "field",
+      "features": {
+        "dynamicContent": {
+          "type": "text"
+        },
+        "preset": "content",
+        "sticky": false
+      },
+      "render": true,
+      "priority": 40
+    },
+    {
+      "path": "jobTitle.decoration.font",
+      "attrName": "jobTitle.decoration.font",
+      "traversalPath": "jobTitle.settings.decoration.font.item",
+      "label": "Position Text",
+      "groupSlug": "designPositionText",
+      "component": "divi/font",
+      "componentType": "group",
+      "render": true,
+      "priority": 10
+    },
+    {
+      "path": "jobTitle.innerContent",
+      "attrName": "jobTitle.innerContent",
+      "traversalPath": "jobTitle.settings.innerContent.item",
+      "label": "Job Title",
+      "description": "Input the job title.",
+      "category": "basic_option",
+      "groupSlug": "contentText",
+      "component": "divi/text",
+      "componentType": "field",
+      "features": {
+        "dynamicContent": {
+          "type": "text"
+        },
+        "preset": "content",
+        "sticky": false
+      },
+      "render": true,
+      "priority": 20
+    },
+    {
+      "path": "portrait",
+      "attrName": "portrait",
+      "traversalPath": "portrait.settings.decoration.image.component.props"
+    },
+    {
+      "path": "portrait.innerContent.src",
+      "attrName": "portrait.innerContent",
+      "subName": "src",
+      "traversalPath": "portrait.settings.innerContent.item",
+      "label": "Image",
+      "description": "Upload your desired image, or type in the URL to the image you would like to display.",
+      "category": "basic_option",
+      "groupSlug": "contentImage",
+      "component": "divi/upload",
+      "componentType": "field",
+      "features": {
+        "dynamicContent": {
+          "type": "image"
+        },
+        "preset": "content",
+        "sticky": false
+      },
+      "render": true,
+      "priority": 10
+    },
+    {
+      "path": "quoteIcon.decoration.background.color",
+      "attrName": "quoteIcon.decoration.background",
+      "subName": "color",
+      "traversalPath": "quoteIcon.settings.decoration.background.item",
+      "label": "Quote Icon Background Color",
+      "description": "Pick a color to use for the circular background area behind the quote icon.",
+      "groupSlug": "designQuoteIcon",
+      "component": "divi/color-picker",
+      "componentType": "field",
+      "features": {
+        "dynamicContent": {
+          "type": "color"
+        }
+      },
+      "render": true,
+      "priority": 10
+    },
+    {
+      "path": "quoteIcon.decoration.icon",
+      "attrName": "quoteIcon.decoration.icon",
+      "traversalPath": "quoteIcon.settings.decoration.icon.items.icon",
+      "label": "Quote Icon",
+      "groupSlug": "designQuoteIcon",
+      "component": "divi/icon",
+      "componentType": "group",
+      "render": true,
+      "priority": 20
+    },
+    {
+      "path": "quoteIcon.decoration.icon.show",
+      "attrName": "quoteIcon.decoration.icon",
+      "subName": "show",
+      "traversalPath": "quoteIcon.settings.decoration.icon.items.show",
+      "label": "Show Quote Icon",
+      "description": "Choose whether or not the quote icon should be visible.",
+      "category": "configuration",
+      "groupSlug": "elements",
+      "component": "divi/toggle",
+      "componentType": "field",
+      "features": {
+        "preset": [
+          "html"
+        ],
+        "sticky": false
+      },
+      "render": true,
+      "priority": 20
+    }
+  ],
+  "attributeDefinitions": {
+    "module": {
+      "type": "object",
+      "selector": "{{selector}}",
+      "styleProps": {
+        "spacing": {
+          "important": true
+        },
+        "layout": {
+          "selector": "{{selector}}, {{selector}} .et_pb_testimonial_description"
+        }
+      },
+      "settings": {
+        "meta": {
+          "meta": {}
+        },
+        "advanced": {
+          "elements": {
+            "groupType": "group-item",
+            "item": {
+              "groupSlug": "elements",
+              "priority": 5,
+              "render": true,
+              "component": {
+                "type": "group",
+                "name": "divi/elements",
+                "props": {
+                  "grouped": false
+                }
+              }
+            }
+          },
+          "html": {},
+          "link": {},
+          "loop": {},
+          "text": {
+            "groupType": "group-item",
+            "item": {
+              "groupSlug": "designText",
+              "priority": 10,
+              "render": true,
+              "component": {
+                "type": "group",
+                "name": "divi/text",
+                "props": {
+                  "grouped": false
+                }
+              }
+            }
+          }
+        },
+        "decoration": {
+          "layout": {},
+          "animation": {},
+          "attributes": {},
+          "background": {},
+          "conditions": {},
+          "disabledOn": {},
+          "filters": {},
+          "interactions": {},
+          "overflow": {},
+          "order": {},
+          "position": {},
+          "scroll": {},
+          "sizing": {},
+          "border": {},
+          "boxShadow": {},
+          "spacing": {},
+          "sticky": {},
+          "transform": {},
+          "transition": {},
+          "zIndex": {}
+        }
+      }
+    },
+    "company": {
+      "type": "object",
+      "selector": "{{selector}}.et_pb_testimonial .et_pb_testimonial_company, {{selector}}.et_pb_testimonial .et_pb_testimonial_company a",
+      "supportsCustomAttributes": true,
+      "childrenSanitizer": "et_core_esc_previously",
+      "attributes": {
+        "class": "et_pb_testimonial_company"
+      },
+      "tagName": "span",
+      "inlineEditor": "plainText",
+      "allowHtml": true,
+      "settings": {
+        "innerContent": {
+          "groupType": "group-items",
+          "items": {
+            "text": {
+              "groupSlug": "contentText",
+              "attrName": "company.innerContent",
+              "subName": "text",
+              "label": "Company",
+              "description": "Input the name of the company.",
+              "category": "basic_option",
+              "priority": 30,
+              "render": true,
+              "features": {
+                "dynamicContent": {
+                  "type": "text"
+                },
+                "preset": "content",
+                "sticky": false
+              },
+              "component": {
+                "name": "divi/text",
+                "type": "field"
+              }
+            },
+            "linkUrl": {
+              "groupSlug": "contentLink",
+              "attrName": "company.innerContent",
+              "subName": "linkUrl",
+              "label": "Company Link URL",
+              "description": "When clicked, this link will direct to the specified URL.",
+              "category": "basic_option",
+              "priority": 10,
+              "render": true,
+              "features": {
+                "dynamicContent": {
+                  "type": "url"
+                },
+                "preset": "content",
+                "responsive": false,
+                "hover": false,
+                "sticky": false
+              },
+              "component": {
+                "type": "field",
+                "name": "divi/text"
+              }
+            },
+            "linkTarget": {
+              "groupSlug": "contentLink",
+              "attrName": "company.innerContent",
+              "subName": "linkTarget",
+              "label": "Company Link Target",
+              "description": "Here you can choose whether or not your link opens in a new window.",
+              "category": "configuration",
+              "priority": 10,
+              "render": true,
+              "features": {
+                "responsive": false,
+                "hover": false,
+                "sticky": false,
+                "preset": "content"
+              },
+              "component": {
+                "type": "field",
+                "name": "divi/select",
+                "props": {
+                  "options": {
+                    "off": {
+                      "label": "In The Current Tab"
+                    },
+                    "on": {
+                      "label": "In A New Tab"
+                    }
+                  }
+                }
+              }
+            }
+          }
+        },
+        "decoration": {
+          "font": {
+            "groupType": "group-item",
+            "item": {
+              "groupSlug": "designCompanyText",
+              "attrName": "company.decoration.font",
+              "label": "Company Text",
+              "priority": 10,
+              "render": true,
+              "component": {
+                "type": "group",
+                "name": "divi/font",
+                "props": {
+                  "grouped": false,
+                  "dynamicSubgroupHost": true,
+                  "dynamicSubgroupHostLayoutStyle": "moduleLayout",
+                  "fields": {
+                    "textAlign": {
+                      "render": false
+                    }
+                  }
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "quoteIcon": {
+      "type": "object",
+      "selector": "{{selector}}.et_pb_testimonial:before",
+      "styleProps": {
+        "icon": {
+          "selector": "{{selector}}:before",
+          "propertySelectors": {
+            "desktop": {
+              "value": {
+                "color": "{{selector}}.et_pb_testimonial:before"
+              }
+            }
+          },
+          "important": {
+            "desktop": {
+              "value": {
+                "font-family": true,
+                "content": true,
+                "font-weight": true
+              }
+            }
+          }
+        }
+      },
+      "settings": {
+        "decoration": {
+          "background": {
+            "groupType": "group-item",
+            "item": {
+              "groupSlug": "designQuoteIcon",
+              "attrName": "quoteIcon.decoration.background",
+              "subName": "color",
+              "label": "Quote Icon Background Color",
+              "description": "Pick a color to use for the circular background area behind the quote icon.",
+              "priority": 10,
+              "render": true,
+              "features": {
+                "dynamicContent": {
+                  "type": "color"
+                }
+              },
+              "component": {
+                "type": "field",
+                "name": "divi/color-picker"
+              }
+            }
+          },
+          "icon": {
+            "groupType": "group-items",
+            "items": {
+              "show": {
+                "groupSlug": "elements",
+                "attrName": "quoteIcon.decoration.icon",
+                "subName": "show",
+                "label": "Show Quote Icon",
+                "description": "Choose whether or not the quote icon should be visible.",
+                "category": "configuration",
+                "priority": 20,
+                "render": true,
+                "features": {
+                  "preset": [
+                    "html"
+                  ],
+                  "sticky": false
+                },
+                "component": {
+                  "type": "field",
+                  "name": "divi/toggle"
+                }
+              },
+              "icon": {
+                "groupSlug": "designQuoteIcon",
+                "attrName": "quoteIcon.decoration.icon",
+                "label": "Quote Icon",
+                "priority": 20,
+                "render": true,
+                "component": {
+                  "type": "group",
+                  "name": "divi/icon",
+                  "props": {
+                    "grouped": false,
+                    "groupLabel": "Quote Icon"
+                  }
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "content": {
+      "type": "object",
+      "selector": "{{selector}}.et_pb_testimonial .et_pb_testimonial_content",
+      "supportsCustomAttributes": true,
+      "elementType": "content",
+      "attributes": {
+        "class": "et_pb_testimonial_content"
+      },
+      "settings": {
+        "innerContent": {
+          "groupType": "group-item",
+          "item": {
+            "groupSlug": "contentText",
+            "attrName": "content.innerContent",
+            "label": "Body",
+            "description": "Input the main text content for your module here.",
+            "category": "basic_option",
+            "priority": 40,
+            "render": true,
+            "features": {
+              "dynamicContent": {
+                "type": "text"
+              },
+              "preset": "content",
+              "sticky": false
+            },
+            "component": {
+              "name": "divi/richtext",
+              "type": "field"
+            }
+          }
+        },
+        "decoration": {
+          "bodyFont": {
+            "groupType": "group-item",
+            "item": {
+              "groupSlug": "designBodyText",
+              "attrName": "content.decoration.bodyFont",
+              "priority": 10,
+              "render": true,
+              "component": {
+                "type": "group",
+                "name": "divi/font-body",
+                "props": {
+                  "grouped": false,
+                  "dynamicSubgroupHost": true,
+                  "fields": {
+                    "body": {
+                      "textShadowGroup": {
+                        "render": false
+                      }
+                    }
+                  }
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "author": {
+      "type": "object",
+      "selector": "{{selector}}.et_pb_testimonial .et_pb_testimonial_author",
+      "supportsCustomAttributes": true,
+      "attributes": {
+        "class": "et_pb_testimonial_author"
+      },
+      "tagName": "div",
+      "inlineEditor": "plainText",
+      "allowHtml": true,
+      "childrenSanitizer": "et_core_esc_previously",
+      "settings": {
+        "innerContent": {
+          "groupType": "group-item",
+          "item": {
+            "groupSlug": "contentText",
+            "attrName": "author.innerContent",
+            "label": "Author",
+            "description": "Input the name of the testimonial author.",
+            "category": "basic_option",
+            "priority": 10,
+            "render": true,
+            "features": {
+              "dynamicContent": {
+                "type": "text"
+              },
+              "preset": "content",
+              "sticky": false
+            },
+            "component": {
+              "name": "divi/text",
+              "type": "field"
+            }
+          }
+        },
+        "decoration": {
+          "font": {
+            "groupType": "group-item",
+            "item": {
+              "groupSlug": "designAuthorText",
+              "attrName": "author.decoration.font",
+              "label": "Author Text",
+              "priority": 10,
+              "render": true,
+              "component": {
+                "type": "group",
+                "name": "divi/font",
+                "props": {
+                  "grouped": false,
+                  "dynamicSubgroupHost": true,
+                  "dynamicSubgroupHostLayoutStyle": "moduleLayout"
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "jobTitle": {
+      "type": "object",
+      "selector": "{{selector}}.et_pb_testimonial .et_pb_testimonial_position, {{selector}}.et_pb_testimonial .et_pb_testimonial_separator",
+      "supportsCustomAttributes": true,
+      "attributes": {
+        "class": "et_pb_testimonial_position"
+      },
+      "childrenSanitizer": "et_core_esc_previously",
+      "tagName": "span",
+      "inlineEditor": "plainText",
+      "allowHtml": true,
+      "settings": {
+        "innerContent": {
+          "groupType": "group-item",
+          "item": {
+            "groupSlug": "contentText",
+            "attrName": "jobTitle.innerContent",
+            "label": "Job Title",
+            "description": "Input the job title.",
+            "category": "basic_option",
+            "priority": 20,
+            "render": true,
+            "features": {
+              "dynamicContent": {
+                "type": "text"
+              },
+              "preset": "content",
+              "sticky": false
+            },
+            "component": {
+              "name": "divi/text",
+              "type": "field"
+            }
+          }
+        },
+        "decoration": {
+          "font": {
+            "groupType": "group-item",
+            "item": {
+              "groupSlug": "designPositionText",
+              "attrName": "jobTitle.decoration.font",
+              "label": "Position Text",
+              "priority": 10,
+              "render": true,
+              "component": {
+                "type": "group",
+                "name": "divi/font",
+                "props": {
+                  "grouped": false,
+                  "dynamicSubgroupHost": true,
+                  "dynamicSubgroupHostLayoutStyle": "moduleLayout",
+                  "fields": {
+                    "textAlign": {
+                      "render": false
+                    }
+                  }
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "portrait": {
+      "type": "object",
+      "selector": "{{selector}} .et_pb_testimonial_portrait",
+      "elementType": "image",
+      "scriptDataProps": {
+        "animation": {
+          "selector": "{{selector}} .et_pb_testimonial_portrait"
+        }
+      },
+      "styleProps": {
+        "boxShadow": {
+          "selector": "{{selector}} .et_pb_testimonial_portrait",
+          "useOverlay": true
+        }
+      },
+      "styleComponentsProps": {
+        "boxShadow": {
+          "settings": {
+            "overlay": true
+          }
+        }
+      },
+      "settings": {
+        "innerContent": {
+          "groupType": "group-item",
+          "item": {
+            "groupSlug": "contentImage",
+            "attrName": "portrait.innerContent",
+            "subName": "src",
+            "label": "Image",
+            "description": "Upload your desired image, or type in the URL to the image you would like to display.",
+            "category": "basic_option",
+            "priority": 10,
+            "render": true,
+            "features": {
+              "dynamicContent": {
+                "type": "image"
+              },
+              "preset": "content",
+              "sticky": false
+            },
+            "component": {
+              "type": "field",
+              "name": "divi/upload"
+            }
+          }
+        },
+        "decoration": {
+          "image": {
+            "panel": "design",
+            "groupType": "group",
+            "groupName": "image",
+            "priority": 10,
+            "component": {
+              "type": "group",
+              "name": "divi/image",
+              "props": {
+                "attrName": "portrait",
+                "groupLabel": "Image",
+                "grouped": true,
+                "dynamicSubgroupHost": true,
+                "presetGroup": "divi/image"
+              }
+            }
+          }
+        }
+      }
+    },
+    "testimonialDescription": {
+      "type": "object",
+      "selector": "{{selector}} .et_pb_testimonial_description",
+      "elementType": "wrapper",
+      "attributes": {
+        "class": "et_pb_testimonial_description"
+      },
+      "settings": {}
+    }
+  },
+  "defaults": {
+    "render": {
+      "_comment": "!!! THIS IS AN AUTOMATICALLY GENERATED FILE - DO NOT EDIT !!!",
+      "module": {
+        "meta": {
+          "adminLabel": {
+            "desktop": {
+              "value": "Testimonial"
+            }
+          }
+        },
+        "decoration": {
+          "background": {
+            "desktop": {
+              "value": {
+                "color": "#f5f5f5"
+              }
+            }
+          }
+        },
+        "advanced": {
+          "text": {
+            "text": {
+              "desktop": {
+                "value": {
+                  "color": "light"
+                }
+              }
+            }
+          }
+        }
+      },
+      "company": {
+        "innerContent": {
+          "desktop": {
+            "value": {
+              "linkTarget": "off"
+            }
+          }
+        }
+      },
+      "quoteIcon": {
+        "decoration": {
+          "icon": {
+            "desktop": {
+              "value": {
+                "show": "on",
+                "useSize": "off"
+              }
+            }
+          }
+        }
+      }
+    },
+    "printedStyle": {
+      "_comment": "!!! THIS IS AN AUTOMATICALLY GENERATED FILE - DO NOT EDIT !!!",
+      "module": {
+        "decoration": {
+          "layout": {
+            "desktop": {
+              "value": {
+                "flexDirection": "column"
+              }
+            }
+          },
+          "position": {
+            "desktop": {
+              "value": {
+                "mode": "relative",
+                "offset": {
+                  "horizontal": "0px",
+                  "vertical": "0px"
+                },
+                "origin": {
+                  "relative": "top left"
+                }
+              }
+            }
+          }
+        }
+      },
+      "company": {
+        "decoration": {
+          "font": {
+            "font": {
+              "desktop": {
+                "value": {
+                  "weight": "400",
+                  "size": "14px",
+                  "letterSpacing": "0px",
+                  "lineHeight": "1.5em",
+                  "lineStyle": "solid"
+                }
+              }
+            }
+          }
+        }
+      },
+      "quoteIcon": {
+        "decoration": {
+          "icon": {
+            "desktop": {
+              "value": {
+                "size": "32px"
+              }
+            }
+          }
+        }
+      },
+      "author": {
+        "decoration": {
+          "font": {
+            "font": {
+              "desktop": {
+                "value": {
+                  "weight": "700",
+                  "size": "14px",
+                  "letterSpacing": "0px",
+                  "lineHeight": "1.5em",
+                  "lineStyle": "solid"
+                }
+              }
+            }
+          }
+        }
+      },
+      "jobTitle": {
+        "decoration": {
+          "font": {
+            "font": {
+              "desktop": {
+                "value": {
+                  "weight": "400",
+                  "size": "14px",
+                  "letterSpacing": "0px",
+                  "lineHeight": "1.5em",
+                  "lineStyle": "solid"
+                }
+              }
+            }
+          }
+        }
+      },
+      "portrait": {
+        "decoration": {
+          "fit": {
+            "desktop": {
+              "value": {
+                "objectFit": "cover"
+              }
+            }
+          },
+          "border": {
+            "desktop": {
+              "value": {
+                "radius": {
+                  "topLeft": "90px",
+                  "topRight": "90px",
+                  "bottomLeft": "90px",
+                  "bottomRight": "90px",
+                  "sync": "on"
+                }
+              }
+            }
+          },
+          "sizing": {
+            "desktop": {
+              "value": {
+                "width": "90px",
+                "height": "90px"
+              }
+            }
+          }
+        }
+      }
+    }
+  }
+}

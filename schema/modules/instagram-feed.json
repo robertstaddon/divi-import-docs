@@ -1,0 +1,830 @@
+{
+  "schemaVersion": 1,
+  "source": "instagram-feed/module.json",
+  "name": "divi/instagram-feed",
+  "slug": "instagram-feed",
+  "title": "Instagram Feed",
+  "titles": "Instagram Feeds",
+  "category": "module",
+  "d4Shortcode": "et_pb_instagram_feed",
+  "childrenName": [],
+  "moduleClassName": "et_pb_instagram_feed",
+  "elements": [
+    "module",
+    "feed",
+    "item",
+    "media",
+    "followButton"
+  ],
+  "groups": [
+    {
+      "path": "module.advanced.elements",
+      "element": "module",
+      "area": "advanced",
+      "group": "elements"
+    },
+    {
+      "path": "module.advanced.html",
+      "element": "module",
+      "area": "advanced",
+      "group": "html"
+    },
+    {
+      "path": "module.decoration.animation",
+      "element": "module",
+      "area": "decoration",
+      "group": "animation"
+    },
+    {
+      "path": "module.decoration.attributes",
+      "element": "module",
+      "area": "decoration",
+      "group": "attributes"
+    },
+    {
+      "path": "module.decoration.background",
+      "element": "module",
+      "area": "decoration",
+      "group": "background"
+    },
+    {
+      "path": "module.decoration.border",
+      "element": "module",
+      "area": "decoration",
+      "group": "border"
+    },
+    {
+      "path": "module.decoration.boxShadow",
+      "element": "module",
+      "area": "decoration",
+      "group": "boxShadow"
+    },
+    {
+      "path": "module.decoration.conditions",
+      "element": "module",
+      "area": "decoration",
+      "group": "conditions"
+    },
+    {
+      "path": "module.decoration.disabledOn",
+      "element": "module",
+      "area": "decoration",
+      "group": "disabledOn"
+    },
+    {
+      "path": "module.decoration.filters",
+      "element": "module",
+      "area": "decoration",
+      "group": "filters"
+    },
+    {
+      "path": "module.decoration.interactions",
+      "element": "module",
+      "area": "decoration",
+      "group": "interactions"
+    },
+    {
+      "path": "module.decoration.layout",
+      "element": "module",
+      "area": "decoration",
+      "group": "layout"
+    },
+    {
+      "path": "module.decoration.overflow",
+      "element": "module",
+      "area": "decoration",
+      "group": "overflow"
+    },
+    {
+      "path": "module.decoration.order",
+      "element": "module",
+      "area": "decoration",
+      "group": "order"
+    },
+    {
+      "path": "module.decoration.position",
+      "element": "module",
+      "area": "decoration",
+      "group": "position"
+    },
+    {
+      "path": "module.decoration.scroll",
+      "element": "module",
+      "area": "decoration",
+      "group": "scroll"
+    },
+    {
+      "path": "module.decoration.sizing",
+      "element": "module",
+      "area": "decoration",
+      "group": "sizing"
+    },
+    {
+      "path": "module.decoration.spacing",
+      "element": "module",
+      "area": "decoration",
+      "group": "spacing"
+    },
+    {
+      "path": "module.decoration.sticky",
+      "element": "module",
+      "area": "decoration",
+      "group": "sticky"
+    },
+    {
+      "path": "module.decoration.transform",
+      "element": "module",
+      "area": "decoration",
+      "group": "transform"
+    },
+    {
+      "path": "module.decoration.transition",
+      "element": "module",
+      "area": "decoration",
+      "group": "transition"
+    },
+    {
+      "path": "module.decoration.zIndex",
+      "element": "module",
+      "area": "decoration",
+      "group": "zIndex"
+    },
+    {
+      "path": "module.meta.meta",
+      "element": "module",
+      "area": "meta",
+      "group": "meta"
+    },
+    {
+      "path": "feed.innerContent.groupType",
+      "element": "feed",
+      "area": "innerContent",
+      "group": "groupType"
+    },
+    {
+      "path": "feed.innerContent.items",
+      "element": "feed",
+      "area": "innerContent",
+      "group": "items"
+    },
+    {
+      "path": "feed.advanced.link",
+      "element": "feed",
+      "area": "advanced",
+      "group": "link",
+      "groupType": "group-item"
+    },
+    {
+      "path": "feed.decoration.background",
+      "element": "feed",
+      "area": "decoration",
+      "group": "background"
+    },
+    {
+      "path": "feed.decoration.border",
+      "element": "feed",
+      "area": "decoration",
+      "group": "border"
+    },
+    {
+      "path": "feed.decoration.boxShadow",
+      "element": "feed",
+      "area": "decoration",
+      "group": "boxShadow"
+    },
+    {
+      "path": "feed.decoration.layout",
+      "element": "feed",
+      "area": "decoration",
+      "group": "layout"
+    },
+    {
+      "path": "feed.decoration.sizing",
+      "element": "feed",
+      "area": "decoration",
+      "group": "sizing"
+    },
+    {
+      "path": "feed.decoration.spacing",
+      "element": "feed",
+      "area": "decoration",
+      "group": "spacing"
+    },
+    {
+      "path": "item.decoration.background",
+      "element": "item",
+      "area": "decoration",
+      "group": "background"
+    },
+    {
+      "path": "item.decoration.border",
+      "element": "item",
+      "area": "decoration",
+      "group": "border"
+    },
+    {
+      "path": "item.decoration.boxShadow",
+      "element": "item",
+      "area": "decoration",
+      "group": "boxShadow"
+    },
+    {
+      "path": "item.decoration.sizing",
+      "element": "item",
+      "area": "decoration",
+      "group": "sizing"
+    },
+    {
+      "path": "item.decoration.spacing",
+      "element": "item",
+      "area": "decoration",
+      "group": "spacing"
+    },
+    {
+      "path": "media.decoration.image",
+      "element": "media",
+      "area": "decoration",
+      "group": "image",
+      "groupType": "group",
+      "component": "divi/image"
+    },
+    {
+      "path": "followButton.innerContent.groupType",
+      "element": "followButton",
+      "area": "innerContent",
+      "group": "groupType"
+    },
+    {
+      "path": "followButton.innerContent.items",
+      "element": "followButton",
+      "area": "innerContent",
+      "group": "items"
+    },
+    {
+      "path": "followButton.advanced.show",
+      "element": "followButton",
+      "area": "advanced",
+      "group": "show",
+      "groupType": "group-item"
+    },
+    {
+      "path": "followButton.decoration.background",
+      "element": "followButton",
+      "area": "decoration",
+      "group": "background"
+    },
+    {
+      "path": "followButton.decoration.border",
+      "element": "followButton",
+      "area": "decoration",
+      "group": "border"
+    },
+    {
+      "path": "followButton.decoration.boxShadow",
+      "element": "followButton",
+      "area": "decoration",
+      "group": "boxShadow"
+    },
+    {
+      "path": "followButton.decoration.button",
+      "element": "followButton",
+      "area": "decoration",
+      "group": "button"
+    },
+    {
+      "path": "followButton.decoration.font",
+      "element": "followButton",
+      "area": "decoration",
+      "group": "font"
+    },
+    {
+      "path": "followButton.decoration.sizing",
+      "element": "followButton",
+      "area": "decoration",
+      "group": "sizing"
+    },
+    {
+      "path": "followButton.decoration.spacing",
+      "element": "followButton",
+      "area": "decoration",
+      "group": "spacing"
+    }
+  ],
+  "fields": [
+    {
+      "path": "feed.advanced.config.lightbox",
+      "attrName": "feed.advanced.config",
+      "subName": "lightbox",
+      "traversalPath": "feed.settings.advanced.link.item",
+      "label": "Open in Lightbox",
+      "description": "Open Instagram posts in a lightbox instead of navigating to Instagram.",
+      "category": "configuration",
+      "groupSlug": "contentLink",
+      "component": "divi/toggle",
+      "componentType": "field",
+      "features": {
+        "responsive": false,
+        "hover": false,
+        "sticky": false,
+        "preset": "content"
+      },
+      "render": true,
+      "priority": 5
+    },
+    {
+      "path": "feed.innerContent.accountId",
+      "attrName": "feed.innerContent",
+      "subName": "accountId",
+      "traversalPath": "feed.settings.innerContent.items.account",
+      "label": "Account",
+      "category": "configuration",
+      "groupSlug": "contentInstagramAccount",
+      "component": "divi/instagram-service-account",
+      "componentType": "field",
+      "features": {
+        "responsive": false,
+        "hover": false,
+        "sticky": false,
+        "preset": "content"
+      },
+      "render": true,
+      "priority": 5
+    },
+    {
+      "path": "feed.innerContent.postCount",
+      "attrName": "feed.innerContent",
+      "subName": "postCount",
+      "traversalPath": "feed.settings.innerContent.items.postCount",
+      "label": "Posts",
+      "groupSlug": "contentFeed",
+      "component": "divi/range",
+      "componentType": "field",
+      "features": {
+        "responsive": false,
+        "hover": false,
+        "sticky": false,
+        "preset": "content"
+      },
+      "render": true,
+      "priority": 10
+    },
+    {
+      "path": "followButton.advanced.show",
+      "attrName": "followButton.advanced.show",
+      "traversalPath": "followButton.settings.advanced.show.item",
+      "label": "Show Follow Button",
+      "groupSlug": "contentFollowButton",
+      "component": "divi/toggle",
+      "componentType": "field",
+      "features": {
+        "responsive": false,
+        "hover": false,
+        "sticky": false,
+        "preset": "content"
+      },
+      "render": true,
+      "priority": 5
+    },
+    {
+      "path": "followButton.innerContent.text",
+      "attrName": "followButton.innerContent",
+      "subName": "text",
+      "traversalPath": "followButton.settings.innerContent.items.followButtonText",
+      "label": "Follow Button Text",
+      "groupSlug": "contentFollowButton",
+      "component": "divi/text",
+      "componentType": "field",
+      "features": {
+        "responsive": false,
+        "hover": false,
+        "sticky": false,
+        "dynamicContent": {
+          "type": "text"
+        },
+        "preset": "content"
+      },
+      "render": true,
+      "priority": 10
+    },
+    {
+      "path": "media",
+      "attrName": "media",
+      "traversalPath": "media.settings.decoration.image.component.props"
+    }
+  ],
+  "attributeDefinitions": {
+    "module": {
+      "type": "object",
+      "selector": "{{selector}}",
+      "settings": {
+        "meta": {
+          "meta": {}
+        },
+        "advanced": {
+          "elements": {},
+          "html": {}
+        },
+        "decoration": {
+          "animation": {},
+          "attributes": {},
+          "background": {},
+          "border": {},
+          "boxShadow": {},
+          "conditions": {},
+          "disabledOn": {},
+          "filters": {},
+          "interactions": {},
+          "layout": {},
+          "overflow": {},
+          "order": {},
+          "position": {},
+          "scroll": {},
+          "sizing": {},
+          "spacing": {},
+          "sticky": {},
+          "transform": {},
+          "transition": {},
+          "zIndex": {}
+        }
+      }
+    },
+    "feed": {
+      "type": "object",
+      "label": "Feed",
+      "selector": "{{selector}} .et_pb_instagram_feed__items",
+      "elementType": "element",
+      "elementProps": {
+        "groupedOptionGroup": true
+      },
+      "styleProps": {
+        "layout": {
+          "render": {
+            "display": true
+          }
+        }
+      },
+      "settings": {
+        "innerContent": {
+          "groupType": "group-items",
+          "items": {
+            "account": {
+              "groupSlug": "contentInstagramAccount",
+              "priority": 5,
+              "render": true,
+              "attrName": "feed.innerContent",
+              "subName": "accountId",
+              "label": "Account",
+              "category": "configuration",
+              "features": {
+                "responsive": false,
+                "hover": false,
+                "sticky": false,
+                "preset": "content"
+              },
+              "component": {
+                "name": "divi/instagram-service-account",
+                "type": "field"
+              }
+            },
+            "postCount": {
+              "groupSlug": "contentFeed",
+              "priority": 10,
+              "render": true,
+              "attrName": "feed.innerContent",
+              "subName": "postCount",
+              "label": "Posts",
+              "features": {
+                "responsive": false,
+                "hover": false,
+                "sticky": false,
+                "preset": "content"
+              },
+              "component": {
+                "name": "divi/range",
+                "type": "field",
+                "props": {
+                  "min": 1,
+                  "max": 24,
+                  "step": 1,
+                  "defaultUnit": ""
+                }
+              }
+            }
+          }
+        },
+        "advanced": {
+          "link": {
+            "groupType": "group-item",
+            "item": {
+              "groupSlug": "contentLink",
+              "priority": 5,
+              "render": true,
+              "attrName": "feed.advanced.config",
+              "subName": "lightbox",
+              "label": "Open in Lightbox",
+              "description": "Open Instagram posts in a lightbox instead of navigating to Instagram.",
+              "category": "configuration",
+              "features": {
+                "responsive": false,
+                "hover": false,
+                "sticky": false,
+                "preset": "content"
+              },
+              "component": {
+                "name": "divi/toggle",
+                "type": "field"
+              }
+            }
+          }
+        },
+        "decoration": {
+          "background": {},
+          "border": {},
+          "boxShadow": {},
+          "layout": {},
+          "sizing": {},
+          "spacing": {}
+        }
+      }
+    },
+    "item": {
+      "type": "object",
+      "label": "Item",
+      "selector": "{{selector}} .et_pb_instagram_feed__item",
+      "elementType": "element",
+      "elementProps": {
+        "groupedOptionGroup": true
+      },
+      "settings": {
+        "decoration": {
+          "background": {
+            "item": {
+              "groupSlug": "designItem",
+              "component": {
+                "props": {
+                  "hidePanels": [
+                    "mask",
+                    "pattern",
+                    "video"
+                  ],
+                  "fields": {
+                    "image": {
+                      "parallaxEnabled": {
+                        "render": false
+                      },
+                      "parallaxMethod": {
+                        "render": false
+                      }
+                    }
+                  }
+                }
+              }
+            }
+          },
+          "border": {},
+          "boxShadow": {},
+          "sizing": {},
+          "spacing": {}
+        }
+      }
+    },
+    "media": {
+      "type": "object",
+      "label": "Media",
+      "selector": "{{selector}} .et_pb_instagram_feed__media",
+      "elementType": "element",
+      "elementProps": {
+        "groupedOptionGroup": true
+      },
+      "settings": {
+        "decoration": {
+          "image": {
+            "panel": "design",
+            "groupType": "group",
+            "groupName": "image",
+            "priority": 10,
+            "component": {
+              "type": "group",
+              "name": "divi/image",
+              "props": {
+                "attrName": "media",
+                "groupLabel": "Image",
+                "grouped": true,
+                "dynamicSubgroupHost": true,
+                "presetGroup": "divi/image"
+              }
+            }
+          }
+        }
+      },
+      "styleProps": {
+        "fit": {
+          "selector": "{{selector}} .et_pb_instagram_feed__media img"
+        }
+      }
+    },
+    "followButton": {
+      "type": "object",
+      "label": "Follow Button",
+      "selector": "{{selector}} .et_pb_instagram_feed__follow_button.et_pb_button",
+      "elementType": "button",
+      "elementProps": {
+        "groupedOptionGroup": true
+      },
+      "settings": {
+        "innerContent": {
+          "groupType": "group-items",
+          "items": {
+            "followButtonText": {
+              "groupSlug": "contentFollowButton",
+              "priority": 10,
+              "render": true,
+              "attrName": "followButton.innerContent",
+              "subName": "text",
+              "label": "Follow Button Text",
+              "features": {
+                "responsive": false,
+                "hover": false,
+                "sticky": false,
+                "dynamicContent": {
+                  "type": "text"
+                },
+                "preset": "content"
+              },
+              "component": {
+                "name": "divi/text",
+                "type": "field"
+              }
+            }
+          }
+        },
+        "advanced": {
+          "show": {
+            "groupType": "group-item",
+            "item": {
+              "groupSlug": "contentFollowButton",
+              "priority": 5,
+              "render": true,
+              "attrName": "followButton.advanced.show",
+              "label": "Show Follow Button",
+              "features": {
+                "responsive": false,
+                "hover": false,
+                "sticky": false,
+                "preset": "content"
+              },
+              "component": {
+                "name": "divi/toggle",
+                "type": "field"
+              }
+            }
+          }
+        },
+        "decoration": {
+          "background": {},
+          "border": {},
+          "boxShadow": {},
+          "button": {
+            "priority": 10,
+            "component": {
+              "props": {
+                "dynamicSubgroupHost": true,
+                "fieldLabel": "Button",
+                "groupLabel": "Button"
+              }
+            }
+          },
+          "font": {},
+          "sizing": {},
+          "spacing": {}
+        }
+      }
+    }
+  },
+  "defaults": {
+    "render": {
+      "_comment": "!!! THIS IS AN AUTOMATICALLY GENERATED FILE - DO NOT EDIT !!!",
+      "module": {
+        "meta": {
+          "adminLabel": {
+            "desktop": {
+              "value": "Instagram Feed"
+            }
+          }
+        }
+      },
+      "feed": {
+        "decoration": {
+          "layout": {
+            "desktop": {
+              "value": {
+                "display": "grid",
+                "gridColumnWidths": "equal",
+                "gridColumnCount": "3",
+                "rowGap": "16px",
+                "columnGap": "16px"
+              }
+            }
+          }
+        },
+        "advanced": {
+          "config": {
+            "desktop": {
+              "value": {
+                "lightbox": "on"
+              }
+            }
+          }
+        },
+        "innerContent": {
+          "desktop": {
+            "value": {
+              "accountId": "",
+              "postCount": "6"
+            }
+          }
+        }
+      },
+      "followButton": {
+        "advanced": {
+          "show": {
+            "desktop": {
+              "value": "on"
+            }
+          }
+        },
+        "decoration": {
+          "button": {
+            "desktop": {
+              "value": {
+                "icon": {
+                  "enable": "on"
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "printedStyle": {
+      "_comment": "!!! THIS IS AN AUTOMATICALLY GENERATED FILE - DO NOT EDIT !!!",
+      "module": {
+        "decoration": {
+          "layout": {
+            "desktop": {
+              "value": {
+                "display": "flex",
+                "flexDirection": "column"
+              }
+            }
+          },
+          "spacing": {
+            "desktop": {
+              "value": {
+                "margin": {
+                  "bottom": "0px"
+                }
+              }
+            }
+          }
+        }
+      },
+      "feed": {
+        "decoration": {
+          "layout": {
+            "desktop": {
+              "value": {
+                "display": "grid",
+                "gridColumnWidths": "equal",
+                "gridColumnCount": "3",
+                "rowGap": "16px",
+                "columnGap": "16px"
+              }
+            }
+          }
+        }
+      },
+      "media": {
+        "decoration": {
+          "fit": {
+            "desktop": {
+              "value": {
+                "objectFit": "cover"
+              }
+            }
+          },
+          "sizing": {
+            "desktop": {
+              "value": {
+                "aspectRatio": {
+                  "width": "1",
+                  "height": "1"
+                }
+              }
+            }
+          }
+        }
+      }
+    }
+  }
+}

@@ -1,0 +1,870 @@
+{
+  "schemaVersion": 1,
+  "source": "woocommerce/product-add-to-cart/module.json",
+  "name": "divi/woocommerce-product-add-to-cart",
+  "slug": "woocommerce-product-add-to-cart",
+  "title": "Woo Product Add To Cart",
+  "titles": "Woo Product Add To Cart",
+  "category": "module",
+  "d4Shortcode": "et_pb_wc_add_to_cart",
+  "childrenName": [],
+  "moduleClassName": "et_pb_wc_add_to_cart",
+  "elements": [
+    "module",
+    "content",
+    "button",
+    "dropdownMenus",
+    "elements",
+    "field",
+    "fieldLabels"
+  ],
+  "groups": [
+    {
+      "path": "module.advanced.html",
+      "element": "module",
+      "area": "advanced",
+      "group": "html"
+    },
+    {
+      "path": "module.advanced.link",
+      "element": "module",
+      "area": "advanced",
+      "group": "link"
+    },
+    {
+      "path": "module.advanced.text",
+      "element": "module",
+      "area": "advanced",
+      "group": "text",
+      "groupType": "group-item"
+    },
+    {
+      "path": "module.decoration.animation",
+      "element": "module",
+      "area": "decoration",
+      "group": "animation"
+    },
+    {
+      "path": "module.decoration.attributes",
+      "element": "module",
+      "area": "decoration",
+      "group": "attributes"
+    },
+    {
+      "path": "module.decoration.background",
+      "element": "module",
+      "area": "decoration",
+      "group": "background"
+    },
+    {
+      "path": "module.decoration.border",
+      "element": "module",
+      "area": "decoration",
+      "group": "border"
+    },
+    {
+      "path": "module.decoration.boxShadow",
+      "element": "module",
+      "area": "decoration",
+      "group": "boxShadow"
+    },
+    {
+      "path": "module.decoration.conditions",
+      "element": "module",
+      "area": "decoration",
+      "group": "conditions"
+    },
+    {
+      "path": "module.decoration.disabledOn",
+      "element": "module",
+      "area": "decoration",
+      "group": "disabledOn"
+    },
+    {
+      "path": "module.decoration.filters",
+      "element": "module",
+      "area": "decoration",
+      "group": "filters"
+    },
+    {
+      "path": "module.decoration.interactions",
+      "element": "module",
+      "area": "decoration",
+      "group": "interactions"
+    },
+    {
+      "path": "module.decoration.overflow",
+      "element": "module",
+      "area": "decoration",
+      "group": "overflow"
+    },
+    {
+      "path": "module.decoration.order",
+      "element": "module",
+      "area": "decoration",
+      "group": "order"
+    },
+    {
+      "path": "module.decoration.position",
+      "element": "module",
+      "area": "decoration",
+      "group": "position"
+    },
+    {
+      "path": "module.decoration.scroll",
+      "element": "module",
+      "area": "decoration",
+      "group": "scroll"
+    },
+    {
+      "path": "module.decoration.sizing",
+      "element": "module",
+      "area": "decoration",
+      "group": "sizing"
+    },
+    {
+      "path": "module.decoration.spacing",
+      "element": "module",
+      "area": "decoration",
+      "group": "spacing"
+    },
+    {
+      "path": "module.decoration.sticky",
+      "element": "module",
+      "area": "decoration",
+      "group": "sticky"
+    },
+    {
+      "path": "module.decoration.transform",
+      "element": "module",
+      "area": "decoration",
+      "group": "transform"
+    },
+    {
+      "path": "module.decoration.transition",
+      "element": "module",
+      "area": "decoration",
+      "group": "transition"
+    },
+    {
+      "path": "module.decoration.zIndex",
+      "element": "module",
+      "area": "decoration",
+      "group": "zIndex"
+    },
+    {
+      "path": "module.meta.meta",
+      "element": "module",
+      "area": "meta",
+      "group": "meta"
+    },
+    {
+      "path": "content.advanced.product",
+      "element": "content",
+      "area": "advanced",
+      "group": "product",
+      "groupType": "group-item"
+    },
+    {
+      "path": "button.decoration.button",
+      "element": "button",
+      "area": "decoration",
+      "group": "button",
+      "groupType": "group-items"
+    },
+    {
+      "path": "elements.advanced.showQuantity",
+      "element": "elements",
+      "area": "advanced",
+      "group": "showQuantity",
+      "groupType": "group-item"
+    },
+    {
+      "path": "elements.advanced.showStock",
+      "element": "elements",
+      "area": "advanced",
+      "group": "showStock",
+      "groupType": "group-item"
+    },
+    {
+      "path": "fieldLabels.advanced.fieldLabelPosition",
+      "element": "fieldLabels",
+      "area": "advanced",
+      "group": "fieldLabelPosition",
+      "groupType": "group-item"
+    }
+  ],
+  "fields": [
+    {
+      "path": "button",
+      "attrName": "button",
+      "traversalPath": "button.settings.decoration.button.items.button.component.props"
+    },
+    {
+      "path": "content.advanced.product",
+      "attrName": "content.advanced.product",
+      "traversalPath": "content.settings.advanced.product.item",
+      "label": "Product",
+      "description": "Here you can select the Product.",
+      "groupSlug": "contentMainContent",
+      "componentType": "field",
+      "features": {
+        "responsive": false,
+        "hover": false,
+        "sticky": false,
+        "preset": "content"
+      },
+      "render": true,
+      "priority": 10
+    },
+    {
+      "path": "elements.advanced.showQuantity",
+      "attrName": "elements.advanced.showQuantity",
+      "traversalPath": "elements.settings.advanced.showQuantity.item",
+      "label": "Show Quantity Field",
+      "description": "Here you can choose whether the quantity field should be added before the Add to Cart button.",
+      "category": "configuration",
+      "groupSlug": "contentElements",
+      "component": "divi/toggle",
+      "componentType": "field",
+      "render": true,
+      "priority": 10
+    },
+    {
+      "path": "elements.advanced.showStock",
+      "attrName": "elements.advanced.showStock",
+      "traversalPath": "elements.settings.advanced.showStock.item",
+      "label": "Show Stock",
+      "description": "Here you can choose whether the stock (displayed when product inventory is managed) should be visible or not.",
+      "category": "configuration",
+      "groupSlug": "contentElements",
+      "component": "divi/toggle",
+      "componentType": "field",
+      "render": true,
+      "priority": 10
+    },
+    {
+      "path": "fieldLabels.advanced.fieldLabelPosition",
+      "attrName": "fieldLabels.advanced.fieldLabelPosition",
+      "traversalPath": "fieldLabels.settings.advanced.fieldLabelPosition.item",
+      "label": "Fields Label Position",
+      "description": "Set the position of the field labels.",
+      "category": "configuration",
+      "groupSlug": "designFieldLabel",
+      "component": "divi/select",
+      "componentType": "field",
+      "options": [
+        "inline",
+        "stacked"
+      ],
+      "render": true,
+      "priority": 10
+    }
+  ],
+  "attributeDefinitions": {
+    "module": {
+      "type": "object",
+      "selector": "{{selector}}",
+      "settings": {
+        "advanced": {
+          "html": {},
+          "link": {},
+          "text": {
+            "groupType": "group-item",
+            "item": {
+              "groupSlug": "designText",
+              "priority": 10,
+              "render": true,
+              "component": {
+                "type": "group",
+                "name": "divi/text",
+                "props": {
+                  "grouped": false,
+                  "fields": {
+                    "color": {
+                      "render": false
+                    }
+                  }
+                }
+              }
+            }
+          }
+        },
+        "decoration": {
+          "animation": {},
+          "attributes": {},
+          "background": {},
+          "border": {},
+          "boxShadow": {},
+          "conditions": {},
+          "disabledOn": {},
+          "filters": {},
+          "interactions": {},
+          "overflow": {},
+          "order": {},
+          "position": {},
+          "scroll": {},
+          "sizing": {},
+          "spacing": {},
+          "sticky": {},
+          "transform": {},
+          "transition": {},
+          "zIndex": {}
+        },
+        "meta": {
+          "meta": {}
+        }
+      },
+      "styleProps": {
+        "text": {
+          "selector": "{{selector}} td.label",
+          "selectors": {
+            "desktop": {
+              "value": "{{selector}} td.label"
+            }
+          },
+          "propertySelectors": {
+            "desktop": {
+              "value": {
+                "text-align": "{{selector}} td.label"
+              }
+            }
+          }
+        },
+        "textShadow": {
+          "selector": "{{selector}} td.label"
+        },
+        "background": {
+          "selector": "{{selector}}",
+          "important": true
+        },
+        "spacing": {
+          "selector": "{{selector}}",
+          "important": true
+        }
+      }
+    },
+    "content": {
+      "type": "object",
+      "settings": {
+        "advanced": {
+          "product": {
+            "groupType": "group-item",
+            "item": {
+              "groupSlug": "contentMainContent",
+              "attrName": "content.advanced.product",
+              "label": "Product",
+              "description": "Here you can select the Product.",
+              "priority": 10,
+              "render": true,
+              "features": {
+                "responsive": false,
+                "hover": false,
+                "sticky": false,
+                "preset": "content"
+              },
+              "component": {
+                "type": "field"
+              }
+            }
+          }
+        }
+      }
+    },
+    "button": {
+      "type": "object",
+      "elementType": "button",
+      "settings": {
+        "decoration": {
+          "button": {
+            "groupType": "group-items",
+            "items": {
+              "button": {
+                "groupSlug": "designButton",
+                "priority": 10,
+                "render": true,
+                "component": {
+                  "type": "group",
+                  "name": "divi/button",
+                  "props": {
+                    "grouped": false,
+                    "fieldLabel": "Button",
+                    "attrName": "button",
+                    "dynamicSubgroupHost": true,
+                    "fields": {
+                      "backgroundGroup": {
+                        "component": {
+                          "props": {
+                            "hidePanels": [
+                              "mask",
+                              "pattern",
+                              "video"
+                            ]
+                          }
+                        }
+                      },
+                      "fontGroup": {
+                        "component": {
+                          "props": {
+                            "fields": {
+                              "lineHeight": {
+                                "render": false
+                              },
+                              "textAlign": {
+                                "render": false
+                              }
+                            }
+                          }
+                        }
+                      },
+                      "borderGroup": {
+                        "component": {
+                          "props": {
+                            "fields": {
+                              "styles": {
+                                "render": false
+                              }
+                            }
+                          }
+                        }
+                      }
+                    }
+                  }
+                }
+              }
+            }
+          }
+        }
+      },
+      "styleProps": {
+        "selector": "body #page-container {{selector}} .button",
+        "background": {
+          "selector": "{{selector}} .button",
+          "important": true
+        },
+        "border": {
+          "selector": "{{selector}} .button",
+          "important": true
+        },
+        "boxShadow": {
+          "selector": "{{selector}} .button",
+          "important": true
+        },
+        "font": {
+          "selector": "{{selector}} .button",
+          "important": true
+        },
+        "spacing": {
+          "selector": "{{selector}} .button",
+          "important": true
+        },
+        "alignment": {
+          "selector": "{{selector}} .et_pb_module_inner > form"
+        }
+      }
+    },
+    "dropdownMenus": {
+      "type": "object",
+      "elementType": "field",
+      "selector": "{{selector}}.et_pb_module .et_pb_module_inner form.cart .variations td select",
+      "settings": {
+        "advanced": {},
+        "decoration": {}
+      },
+      "styleProps": {
+        "background": {
+          "selector": "{{selector}}.et_pb_module .et_pb_module_inner form.cart .variations td select",
+          "selectors": {
+            "desktop": {
+              "value": "{{selector}}.et_pb_module .et_pb_module_inner form.cart .variations td select",
+              "hover": "{{selector}}.et_pb_module .et_pb_module_inner form.cart .variations td select:hover"
+            }
+          }
+        },
+        "border": {
+          "propertySelectors": {
+            "desktop": {
+              "value": {
+                "border-radius": "{{selector}}.et_pb_module .et_pb_module_inner form.cart .variations td select",
+                "border-style": "{{selector}}.et_pb_module .et_pb_module_inner form.cart .variations td select"
+              }
+            }
+          },
+          "important": true
+        },
+        "boxShadow": {
+          "selector": "{{selector}}.et_pb_module .et_pb_module_inner form.cart .variations td select"
+        },
+        "font": {
+          "selector": "{{selector}}.et_pb_module .et_pb_module_inner form.cart .variations td select",
+          "selectors": {
+            "desktop": {
+              "value": "{{selector}}.et_pb_module .et_pb_module_inner form.cart .variations td select",
+              "hover": "{{selector}}.et_pb_module .et_pb_module_inner form.cart .variations td select:hover"
+            }
+          },
+          "important": true
+        },
+        "focus": {
+          "selector": "{{selector}}.et_pb_module .et_pb_module_inner form.cart .variations td select:focus",
+          "selectors": {
+            "desktop": {
+              "value": "{{selector}}.et_pb_module .et_pb_module_inner form.cart .variations td select:focus"
+            }
+          }
+        },
+        "focusBackground": {
+          "selector": "{{selector}}.et_pb_module .et_pb_module_inner form.cart .variations td select:focus",
+          "selectors": {
+            "desktop": {
+              "value": "{{selector}}.et_pb_module .et_pb_module_inner form.cart .variations td select:focus"
+            }
+          }
+        },
+        "focusFont": {
+          "selector": "{{selector}}.et_pb_module .et_pb_module_inner form.cart .variations td select option:focus, {{selector}}.et_pb_module .et_pb_module_inner form.cart .variations td select + label",
+          "selectors": {
+            "desktop": {
+              "value": "{{selector}}.et_pb_module .et_pb_module_inner form.cart .variations td select option:focus, {{selector}}.et_pb_module .et_pb_module_inner form.cart .variations td select + label",
+              "hover": "{{selector}}.et_pb_module .et_pb_module_inner form.cart .variations td select + label:hover, {{selector}}.et_pb_module .et_pb_module_inner form.cart .variations td select:hover"
+            }
+          }
+        },
+        "focusBorder": {
+          "propertySelectors": {
+            "desktop": {
+              "value": {
+                "border-radius": "{{selector}}.et_pb_module .et_pb_module_inner form.cart .variations td select:focus",
+                "border-style": "{{selector}}.et_pb_module .et_pb_module_inner form.cart .variations td select:focus"
+              }
+            }
+          },
+          "important": true
+        },
+        "spacing": {
+          "important": true,
+          "selector": "{{selector}} select"
+        }
+      }
+    },
+    "elements": {
+      "type": "object",
+      "settings": {
+        "advanced": {
+          "showQuantity": {
+            "groupType": "group-item",
+            "item": {
+              "priority": 10,
+              "render": true,
+              "groupSlug": "contentElements",
+              "attrName": "elements.advanced.showQuantity",
+              "label": "Show Quantity Field",
+              "description": "Here you can choose whether the quantity field should be added before the Add to Cart button.",
+              "category": "configuration",
+              "component": {
+                "type": "field",
+                "name": "divi/toggle"
+              }
+            }
+          },
+          "showStock": {
+            "groupType": "group-item",
+            "item": {
+              "priority": 10,
+              "render": true,
+              "groupSlug": "contentElements",
+              "attrName": "elements.advanced.showStock",
+              "label": "Show Stock",
+              "description": "Here you can choose whether the stock (displayed when product inventory is managed) should be visible or not.",
+              "category": "configuration",
+              "component": {
+                "type": "field",
+                "name": "divi/toggle"
+              }
+            }
+          }
+        }
+      }
+    },
+    "field": {
+      "type": "object",
+      "elementType": "field",
+      "selector": "{{selector}} input, {{selector}} .quantity input.qty",
+      "settings": {
+        "advanced": {},
+        "decoration": {}
+      },
+      "styleProps": {
+        "background": {
+          "selector": "{{selector}} input, {{selector}} .quantity input.qty",
+          "selectors": {
+            "desktop": {
+              "value": "{{selector}} input, {{selector}} .quantity input.qty",
+              "hover": "{{selector}} input:hover, {{selector}} .quantity input.qty:hover"
+            }
+          }
+        },
+        "border": {
+          "important": true
+        },
+        "boxShadow": {
+          "selector": "{{selector}} input"
+        },
+        "font": {
+          "important": true
+        },
+        "spacing": {
+          "important": true
+        },
+        "focus": {
+          "selector": "{{selector}} input:focus, {{selector}} select:focus, {{selector}} .quantity input.qty:focus",
+          "selectors": {
+            "desktop": {
+              "value": "{{selector}} input:focus, {{selector}} select:focus, {{selector}} .quantity input.qty:focus"
+            }
+          }
+        },
+        "focusBorder": {
+          "propertySelectors": {
+            "desktop": {
+              "value": {
+                "border-radius": "{{selector}} input:focus, {{selector}} .quantity input.qty:focus",
+                "border-style": "{{selector}} input:focus, {{selector}} .quantity input.qty:focus"
+              }
+            }
+          },
+          "important": true
+        },
+        "placeholder": {
+          "selector": "{{selector}} input:focus::-webkit-input-placeholder, {{selector}} input:focus::-moz-placeholder, {{selector}} input:focus:-ms-input-placeholder, {{selector}} textarea:focus::-webkit-input-placeholder, {{selector}} textarea:focus::-moz-placeholder, {{selector}} textarea:focus:-ms-input-placeholder"
+        }
+      }
+    },
+    "fieldLabels": {
+      "type": "object",
+      "settings": {
+        "advanced": {
+          "fieldLabelPosition": {
+            "groupType": "group-item",
+            "item": {
+              "groupSlug": "designFieldLabel",
+              "attrName": "fieldLabels.advanced.fieldLabelPosition",
+              "label": "Fields Label Position",
+              "description": "Set the position of the field labels.",
+              "category": "configuration",
+              "priority": 10,
+              "render": true,
+              "component": {
+                "type": "field",
+                "name": "divi/select",
+                "props": {
+                  "options": {
+                    "inline": {
+                      "label": "Inline"
+                    },
+                    "stacked": {
+                      "label": "Stacked"
+                    }
+                  }
+                }
+              }
+            }
+          }
+        }
+      }
+    }
+  },
+  "defaults": {
+    "render": {
+      "_comment": "!!! THIS IS AN AUTOMATICALLY GENERATED FILE - DO NOT EDIT !!!",
+      "module": {
+        "meta": {
+          "adminLabel": {
+            "desktop": {
+              "value": "Woo Product Add To Cart"
+            }
+          }
+        },
+        "advanced": {
+          "text": {
+            "text": {
+              "desktop": {
+                "value": {}
+              }
+            }
+          }
+        }
+      },
+      "content": {
+        "advanced": {
+          "product": {
+            "desktop": {
+              "value": "dynamic"
+            }
+          }
+        }
+      },
+      "elements": {
+        "advanced": {
+          "showQuantity": {
+            "desktop": {
+              "value": "on"
+            }
+          },
+          "showStock": {
+            "desktop": {
+              "value": "on"
+            }
+          }
+        }
+      },
+      "fieldLabels": {
+        "advanced": {
+          "fieldLabelPosition": {
+            "desktop": {
+              "value": "inline"
+            }
+          }
+        }
+      },
+      "button": {
+        "decoration": {
+          "button": {
+            "desktop": {
+              "value": {
+                "icon": {
+                  "enable": "on",
+                  "onHover": "on",
+                  "placement": "right",
+                  "settings": {
+                    "unicode": "&#x35;",
+                    "type": "divi",
+                    "weight": "400"
+                  }
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "printedStyle": {
+      "_comment": "!!! THIS IS AN AUTOMATICALLY GENERATED FILE - DO NOT EDIT !!!",
+      "module": {
+        "advanced": {
+          "text": {
+            "text": {
+              "desktop": {
+                "value": {
+                  "orientation": "left"
+                }
+              }
+            }
+          }
+        }
+      },
+      "dropdownMenus": {
+        "decoration": {
+          "border": {
+            "desktop": {
+              "value": {
+                "radius": {
+                  "bottomLeft": "3px",
+                  "bottomRight": "3px",
+                  "sync": "on",
+                  "topLeft": "3px",
+                  "topRight": "3px"
+                },
+                "styles": {
+                  "all": {
+                    "style": "solid",
+                    "width": "0px"
+                  }
+                }
+              }
+            }
+          },
+          "font": {
+            "font": {
+              "desktop": {
+                "value": {
+                  "size": "12px"
+                }
+              }
+            }
+          }
+        }
+      },
+      "field": {
+        "advanced": {
+          "focus": {
+            "border": {
+              "desktop": {
+                "value": {
+                  "radius": {
+                    "bottomLeft": "3px",
+                    "bottomRight": "3px",
+                    "sync": "on",
+                    "topLeft": "3px",
+                    "topRight": "3px"
+                  },
+                  "styles": {
+                    "all": {
+                      "style": "solid",
+                      "width": "0px"
+                    }
+                  }
+                }
+              }
+            }
+          }
+        },
+        "decoration": {
+          "border": {
+            "desktop": {
+              "value": {
+                "radius": {
+                  "bottomLeft": "3px",
+                  "bottomRight": "3px",
+                  "sync": "on",
+                  "topLeft": "3px",
+                  "topRight": "3px"
+                },
+                "styles": {
+                  "all": {
+                    "style": "solid",
+                    "width": "0px"
+                  }
+                }
+              }
+            }
+          },
+          "font": {
+            "font": {
+              "desktop": {
+                "value": {
+                  "lineHeight": "1em",
+                  "size": "20px"
+                }
+              }
+            }
+          }
+        }
+      },
+      "fieldLabels": {
+        "decoration": {
+          "font": {
+            "font": {
+              "desktop": {
+                "value": {
+                  "weight": "700",
+                  "size": "14px"
+                }
+              }
+            }
+          }
+        }
+      }
+    }
+  }
+}

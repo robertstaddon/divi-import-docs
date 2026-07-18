@@ -1,0 +1,687 @@
+{
+  "schemaVersion": 1,
+  "source": "dropdown/module.json",
+  "name": "divi/dropdown",
+  "slug": "dropdown",
+  "title": "Dropdown",
+  "titles": "Dropdowns",
+  "category": "module",
+  "d4Shortcode": "et_pb_dropdown",
+  "childrenName": [],
+  "moduleClassName": "et_pb_dropdown",
+  "elements": [
+    "module"
+  ],
+  "groups": [
+    {
+      "path": "module.advanced.elements",
+      "element": "module",
+      "area": "advanced",
+      "group": "elements",
+      "groupType": "group-item"
+    },
+    {
+      "path": "module.advanced.html",
+      "element": "module",
+      "area": "advanced",
+      "group": "html"
+    },
+    {
+      "path": "module.advanced.link",
+      "element": "module",
+      "area": "advanced",
+      "group": "link"
+    },
+    {
+      "path": "module.advanced.loop",
+      "element": "module",
+      "area": "advanced",
+      "group": "loop"
+    },
+    {
+      "path": "module.advanced.dropdown",
+      "element": "module",
+      "area": "advanced",
+      "group": "dropdown",
+      "groupType": "group-items"
+    },
+    {
+      "path": "module.decoration.animation",
+      "element": "module",
+      "area": "decoration",
+      "group": "animation"
+    },
+    {
+      "path": "module.decoration.attributes",
+      "element": "module",
+      "area": "decoration",
+      "group": "attributes"
+    },
+    {
+      "path": "module.decoration.background",
+      "element": "module",
+      "area": "decoration",
+      "group": "background"
+    },
+    {
+      "path": "module.decoration.border",
+      "element": "module",
+      "area": "decoration",
+      "group": "border"
+    },
+    {
+      "path": "module.decoration.boxShadow",
+      "element": "module",
+      "area": "decoration",
+      "group": "boxShadow"
+    },
+    {
+      "path": "module.decoration.conditions",
+      "element": "module",
+      "area": "decoration",
+      "group": "conditions"
+    },
+    {
+      "path": "module.decoration.disabledOn",
+      "element": "module",
+      "area": "decoration",
+      "group": "disabledOn"
+    },
+    {
+      "path": "module.decoration.filters",
+      "element": "module",
+      "area": "decoration",
+      "group": "filters"
+    },
+    {
+      "path": "module.decoration.interactions",
+      "element": "module",
+      "area": "decoration",
+      "group": "interactions"
+    },
+    {
+      "path": "module.decoration.layout",
+      "element": "module",
+      "area": "decoration",
+      "group": "layout"
+    },
+    {
+      "path": "module.decoration.overflow",
+      "element": "module",
+      "area": "decoration",
+      "group": "overflow"
+    },
+    {
+      "path": "module.decoration.order",
+      "element": "module",
+      "area": "decoration",
+      "group": "order"
+    },
+    {
+      "path": "module.decoration.scroll",
+      "element": "module",
+      "area": "decoration",
+      "group": "scroll"
+    },
+    {
+      "path": "module.decoration.sizing",
+      "element": "module",
+      "area": "decoration",
+      "group": "sizing"
+    },
+    {
+      "path": "module.decoration.spacing",
+      "element": "module",
+      "area": "decoration",
+      "group": "spacing"
+    },
+    {
+      "path": "module.decoration.sticky",
+      "element": "module",
+      "area": "decoration",
+      "group": "sticky"
+    },
+    {
+      "path": "module.decoration.transform",
+      "element": "module",
+      "area": "decoration",
+      "group": "transform"
+    },
+    {
+      "path": "module.decoration.transition",
+      "element": "module",
+      "area": "decoration",
+      "group": "transition"
+    },
+    {
+      "path": "module.decoration.zIndex",
+      "element": "module",
+      "area": "decoration",
+      "group": "zIndex"
+    },
+    {
+      "path": "module.meta.meta",
+      "element": "module",
+      "area": "meta",
+      "group": "meta"
+    }
+  ],
+  "fields": [
+    {
+      "path": "module.advanced.dropdown.alignment",
+      "attrName": "module.advanced.dropdown",
+      "subName": "alignment",
+      "traversalPath": "module.settings.advanced.dropdown.items.alignment",
+      "label": "Dropdown Alignment",
+      "description": "Choose how the dropdown menu should be aligned relative to the parent module.",
+      "category": "basic_option",
+      "groupSlug": "designDropdown",
+      "component": "divi/select",
+      "componentType": "field",
+      "options": [
+        "start",
+        "center",
+        "end"
+      ],
+      "features": {
+        "responsive": true,
+        "hover": false,
+        "sticky": false,
+        "preset": [
+          "script"
+        ]
+      },
+      "render": true,
+      "priority": 30
+    },
+    {
+      "path": "module.advanced.dropdown.direction",
+      "attrName": "module.advanced.dropdown",
+      "subName": "direction",
+      "traversalPath": "module.settings.advanced.dropdown.items.direction",
+      "label": "Dropdown Direction",
+      "description": "Choose where the dropdown menu should be positioned relative to the parent module.",
+      "category": "basic_option",
+      "groupSlug": "designDropdown",
+      "component": "divi/select",
+      "componentType": "field",
+      "options": [
+        "above",
+        "below",
+        "left",
+        "right"
+      ],
+      "features": {
+        "responsive": true,
+        "hover": false,
+        "sticky": false,
+        "preset": [
+          "script"
+        ]
+      },
+      "render": true,
+      "priority": 20
+    },
+    {
+      "path": "module.advanced.dropdown.horizontalMode",
+      "attrName": "module.advanced.dropdown",
+      "subName": "horizontalMode",
+      "traversalPath": "module.settings.advanced.dropdown.items.horizontalMode",
+      "label": "Horizontal Position Mode",
+      "description": "Choose whether floating dropdown alignment should follow the parent module, parent row, or the viewport.",
+      "category": "basic_option",
+      "groupSlug": "designDropdown",
+      "component": "divi/select",
+      "componentType": "field",
+      "options": [
+        "trigger",
+        "row",
+        "viewport"
+      ],
+      "features": {
+        "responsive": true,
+        "hover": false,
+        "sticky": false,
+        "preset": [
+          "script"
+        ]
+      },
+      "render": true,
+      "priority": 6
+    },
+    {
+      "path": "module.advanced.dropdown.offset",
+      "attrName": "module.advanced.dropdown",
+      "subName": "offset",
+      "traversalPath": "module.settings.advanced.dropdown.items.offset",
+      "label": "Dropdown Offset",
+      "description": "Set the offset distance for the dropdown menu.",
+      "category": "basic_option",
+      "groupSlug": "designDropdown",
+      "component": "divi/range",
+      "componentType": "field",
+      "features": {
+        "responsive": true,
+        "hover": false,
+        "sticky": false,
+        "preset": [
+          "script"
+        ]
+      },
+      "render": true,
+      "priority": 40
+    },
+    {
+      "path": "module.advanced.dropdown.position",
+      "attrName": "module.advanced.dropdown",
+      "subName": "position",
+      "traversalPath": "module.settings.advanced.dropdown.items.position",
+      "label": "Dropdown Position",
+      "description": "Choose how the dropdown should be positioned.",
+      "category": "basic_option",
+      "groupSlug": "designDropdown",
+      "component": "divi/select",
+      "componentType": "field",
+      "options": [
+        "floating",
+        "inline"
+      ],
+      "features": {
+        "responsive": true,
+        "hover": false,
+        "sticky": false,
+        "preset": [
+          "script"
+        ]
+      },
+      "render": true,
+      "priority": 5
+    },
+    {
+      "path": "module.advanced.dropdown.showOn",
+      "attrName": "module.advanced.dropdown",
+      "subName": "showOn",
+      "traversalPath": "module.settings.advanced.dropdown.items.showOn",
+      "label": "Show Dropdown On",
+      "description": "Choose when the dropdown should be displayed.",
+      "category": "basic_option",
+      "groupSlug": "designDropdown",
+      "component": "divi/select",
+      "componentType": "field",
+      "options": [
+        "hover",
+        "click"
+      ],
+      "features": {
+        "responsive": true,
+        "hover": false,
+        "sticky": false,
+        "preset": [
+          "script"
+        ]
+      },
+      "render": true,
+      "priority": 10
+    }
+  ],
+  "attributeDefinitions": {
+    "module": {
+      "type": "object",
+      "selector": "{{selector}}",
+      "settings": {
+        "meta": {
+          "meta": {}
+        },
+        "advanced": {
+          "elements": {
+            "groupType": "group-item",
+            "item": {
+              "groupSlug": "contentElements",
+              "priority": 1,
+              "render": true,
+              "component": {
+                "type": "group",
+                "name": "divi/elements",
+                "props": {
+                  "grouped": false
+                }
+              }
+            }
+          },
+          "html": {},
+          "link": {},
+          "loop": {},
+          "dropdown": {
+            "groupType": "group-items",
+            "items": {
+              "position": {
+                "groupSlug": "designDropdown",
+                "priority": 5,
+                "render": true,
+                "attrName": "module.advanced.dropdown",
+                "subName": "position",
+                "label": "Dropdown Position",
+                "description": "Choose how the dropdown should be positioned.",
+                "category": "basic_option",
+                "features": {
+                  "responsive": true,
+                  "hover": false,
+                  "sticky": false,
+                  "preset": [
+                    "script"
+                  ]
+                },
+                "component": {
+                  "type": "field",
+                  "name": "divi/select",
+                  "props": {
+                    "defaultValue": "floating",
+                    "options": {
+                      "floating": {
+                        "label": "Floating"
+                      },
+                      "inline": {
+                        "label": "Inline"
+                      }
+                    }
+                  }
+                }
+              },
+              "horizontalMode": {
+                "groupSlug": "designDropdown",
+                "priority": 6,
+                "render": true,
+                "visible": "isVisibleFields",
+                "attrName": "module.advanced.dropdown",
+                "subName": "horizontalMode",
+                "label": "Horizontal Position Mode",
+                "description": "Choose whether floating dropdown alignment should follow the parent module, parent row, or the viewport.",
+                "category": "basic_option",
+                "features": {
+                  "responsive": true,
+                  "hover": false,
+                  "sticky": false,
+                  "preset": [
+                    "script"
+                  ]
+                },
+                "component": {
+                  "type": "field",
+                  "name": "divi/select",
+                  "props": {
+                    "defaultValue": "trigger",
+                    "options": {
+                      "trigger": {
+                        "label": "Parent Module"
+                      },
+                      "row": {
+                        "label": "Parent Row"
+                      },
+                      "viewport": {
+                        "label": "Viewport"
+                      }
+                    }
+                  }
+                }
+              },
+              "showOn": {
+                "groupSlug": "designDropdown",
+                "priority": 10,
+                "render": true,
+                "attrName": "module.advanced.dropdown",
+                "subName": "showOn",
+                "label": "Show Dropdown On",
+                "description": "Choose when the dropdown should be displayed.",
+                "category": "basic_option",
+                "features": {
+                  "responsive": true,
+                  "hover": false,
+                  "sticky": false,
+                  "preset": [
+                    "script"
+                  ]
+                },
+                "component": {
+                  "type": "field",
+                  "name": "divi/select",
+                  "props": {
+                    "defaultValue": "hover",
+                    "options": {
+                      "hover": {
+                        "label": "Hover"
+                      },
+                      "click": {
+                        "label": "Click"
+                      }
+                    }
+                  }
+                }
+              },
+              "direction": {
+                "groupSlug": "designDropdown",
+                "priority": 20,
+                "render": true,
+                "visible": "isVisibleFields",
+                "attrName": "module.advanced.dropdown",
+                "subName": "direction",
+                "label": "Dropdown Direction",
+                "description": "Choose where the dropdown menu should be positioned relative to the parent module.",
+                "category": "basic_option",
+                "features": {
+                  "responsive": true,
+                  "hover": false,
+                  "sticky": false,
+                  "preset": [
+                    "script"
+                  ]
+                },
+                "component": {
+                  "type": "field",
+                  "name": "divi/select",
+                  "props": {
+                    "defaultValue": "below",
+                    "options": {
+                      "above": {
+                        "label": "Above"
+                      },
+                      "below": {
+                        "label": "Below"
+                      },
+                      "left": {
+                        "label": "Left"
+                      },
+                      "right": {
+                        "label": "Right"
+                      }
+                    }
+                  }
+                }
+              },
+              "alignment": {
+                "groupSlug": "designDropdown",
+                "priority": 30,
+                "render": true,
+                "visible": "isVisibleFields",
+                "attrName": "module.advanced.dropdown",
+                "subName": "alignment",
+                "label": "Dropdown Alignment",
+                "description": "Choose how the dropdown menu should be aligned relative to the parent module.",
+                "category": "basic_option",
+                "features": {
+                  "responsive": true,
+                  "hover": false,
+                  "sticky": false,
+                  "preset": [
+                    "script"
+                  ]
+                },
+                "component": {
+                  "type": "field",
+                  "name": "divi/select",
+                  "props": {
+                    "defaultValue": "start",
+                    "options": {
+                      "start": {
+                        "label": "Start"
+                      },
+                      "center": {
+                        "label": "Center"
+                      },
+                      "end": {
+                        "label": "End"
+                      }
+                    }
+                  }
+                }
+              },
+              "offset": {
+                "groupSlug": "designDropdown",
+                "priority": 40,
+                "render": true,
+                "visible": "isVisibleFields",
+                "attrName": "module.advanced.dropdown",
+                "subName": "offset",
+                "label": "Dropdown Offset",
+                "description": "Set the offset distance for the dropdown menu.",
+                "category": "basic_option",
+                "features": {
+                  "responsive": true,
+                  "hover": false,
+                  "sticky": false,
+                  "preset": [
+                    "script"
+                  ]
+                },
+                "component": {
+                  "type": "field",
+                  "name": "divi/range",
+                  "props": {
+                    "cssProperty": "margin",
+                    "defaultUnit": "px",
+                    "minLimit": 0
+                  }
+                }
+              }
+            }
+          }
+        },
+        "decoration": {
+          "animation": {},
+          "attributes": {},
+          "background": {},
+          "border": {},
+          "boxShadow": {},
+          "conditions": {},
+          "disabledOn": {},
+          "filters": {},
+          "interactions": {},
+          "layout": {},
+          "overflow": {},
+          "order": {},
+          "scroll": {},
+          "sizing": {},
+          "spacing": {},
+          "sticky": {},
+          "transform": {},
+          "transition": {},
+          "zIndex": {}
+        }
+      }
+    }
+  },
+  "defaults": {
+    "render": {
+      "_comment": "!!! THIS IS AN AUTOMATICALLY GENERATED FILE - DO NOT EDIT !!!",
+      "module": {
+        "meta": {
+          "adminLabel": {
+            "desktop": {
+              "value": "Dropdown"
+            }
+          }
+        },
+        "advanced": {
+          "dropdown": {
+            "desktop": {
+              "value": {
+                "showOn": "hover",
+                "direction": "below",
+                "alignment": "start",
+                "offset": "20px"
+              }
+            }
+          }
+        }
+      }
+    },
+    "printedStyle": {
+      "_comment": "!!! THIS IS AN AUTOMATICALLY GENERATED FILE - DO NOT EDIT !!!",
+      "module": {
+        "advanced": {
+          "dropdown": {
+            "desktop": {
+              "value": {
+                "offset": "20px",
+                "position": "floating"
+              }
+            }
+          }
+        },
+        "decoration": {
+          "layout": {
+            "desktop": {
+              "value": {
+                "flexDirection": "column"
+              }
+            }
+          },
+          "background": {
+            "desktop": {
+              "value": {
+                "color": "#000000"
+              }
+            }
+          },
+          "border": {
+            "desktop": {
+              "value": {
+                "radius": {
+                  "sync": "on",
+                  "topLeft": "3px",
+                  "topRight": "3px",
+                  "bottomRight": "3px",
+                  "bottomLeft": "3px"
+                }
+              }
+            }
+          },
+          "sizing": {
+            "desktop": {
+              "value": {
+                "width": "auto",
+                "maxWidth": "none"
+              }
+            }
+          },
+          "spacing": {
+            "desktop": {
+              "value": {
+                "padding": {
+                  "top": "20px",
+                  "bottom": "20px",
+                  "left": "20px",
+                  "right": "20px"
+                }
+              }
+            }
+          },
+          "zIndex": {
+            "desktop": {
+              "value": "999"
+            }
+          }
+        }
+      }
+    }
+  }
+}

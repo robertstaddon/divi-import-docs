@@ -1,0 +1,686 @@
+{
+  "schemaVersion": 1,
+  "source": "countdown-timer/module.json",
+  "name": "divi/countdown-timer",
+  "slug": "countdown-timer",
+  "title": "Countdown Timer",
+  "titles": "Countdown Timers",
+  "category": "module",
+  "d4Shortcode": "et_pb_countdown_timer",
+  "childrenName": [],
+  "moduleClassName": "et_pb_countdown_timer",
+  "elements": [
+    "module",
+    "title",
+    "content",
+    "number",
+    "separator",
+    "label"
+  ],
+  "groups": [
+    {
+      "path": "module.advanced.elements",
+      "element": "module",
+      "area": "advanced",
+      "group": "elements"
+    },
+    {
+      "path": "module.advanced.html",
+      "element": "module",
+      "area": "advanced",
+      "group": "html"
+    },
+    {
+      "path": "module.advanced.link",
+      "element": "module",
+      "area": "advanced",
+      "group": "link"
+    },
+    {
+      "path": "module.advanced.loop",
+      "element": "module",
+      "area": "advanced",
+      "group": "loop"
+    },
+    {
+      "path": "module.advanced.text",
+      "element": "module",
+      "area": "advanced",
+      "group": "text"
+    },
+    {
+      "path": "module.decoration.animation",
+      "element": "module",
+      "area": "decoration",
+      "group": "animation"
+    },
+    {
+      "path": "module.decoration.attributes",
+      "element": "module",
+      "area": "decoration",
+      "group": "attributes"
+    },
+    {
+      "path": "module.decoration.background",
+      "element": "module",
+      "area": "decoration",
+      "group": "background"
+    },
+    {
+      "path": "module.decoration.border",
+      "element": "module",
+      "area": "decoration",
+      "group": "border"
+    },
+    {
+      "path": "module.decoration.boxShadow",
+      "element": "module",
+      "area": "decoration",
+      "group": "boxShadow"
+    },
+    {
+      "path": "module.decoration.conditions",
+      "element": "module",
+      "area": "decoration",
+      "group": "conditions"
+    },
+    {
+      "path": "module.decoration.disabledOn",
+      "element": "module",
+      "area": "decoration",
+      "group": "disabledOn"
+    },
+    {
+      "path": "module.decoration.filters",
+      "element": "module",
+      "area": "decoration",
+      "group": "filters"
+    },
+    {
+      "path": "module.decoration.interactions",
+      "element": "module",
+      "area": "decoration",
+      "group": "interactions"
+    },
+    {
+      "path": "module.decoration.layout",
+      "element": "module",
+      "area": "decoration",
+      "group": "layout"
+    },
+    {
+      "path": "module.decoration.overflow",
+      "element": "module",
+      "area": "decoration",
+      "group": "overflow"
+    },
+    {
+      "path": "module.decoration.order",
+      "element": "module",
+      "area": "decoration",
+      "group": "order"
+    },
+    {
+      "path": "module.decoration.position",
+      "element": "module",
+      "area": "decoration",
+      "group": "position"
+    },
+    {
+      "path": "module.decoration.scroll",
+      "element": "module",
+      "area": "decoration",
+      "group": "scroll"
+    },
+    {
+      "path": "module.decoration.sizing",
+      "element": "module",
+      "area": "decoration",
+      "group": "sizing"
+    },
+    {
+      "path": "module.decoration.spacing",
+      "element": "module",
+      "area": "decoration",
+      "group": "spacing"
+    },
+    {
+      "path": "module.decoration.sticky",
+      "element": "module",
+      "area": "decoration",
+      "group": "sticky"
+    },
+    {
+      "path": "module.decoration.transform",
+      "element": "module",
+      "area": "decoration",
+      "group": "transform"
+    },
+    {
+      "path": "module.decoration.transition",
+      "element": "module",
+      "area": "decoration",
+      "group": "transition"
+    },
+    {
+      "path": "module.decoration.zIndex",
+      "element": "module",
+      "area": "decoration",
+      "group": "zIndex"
+    },
+    {
+      "path": "module.meta.meta",
+      "element": "module",
+      "area": "meta",
+      "group": "meta"
+    },
+    {
+      "path": "title.innerContent.groupType",
+      "element": "title",
+      "area": "innerContent",
+      "group": "groupType"
+    },
+    {
+      "path": "title.innerContent.item",
+      "element": "title",
+      "area": "innerContent",
+      "group": "item",
+      "component": "divi/text"
+    },
+    {
+      "path": "title.decoration.font",
+      "element": "title",
+      "area": "decoration",
+      "group": "font",
+      "groupType": "group-item"
+    },
+    {
+      "path": "content.advanced.dateTime",
+      "element": "content",
+      "area": "advanced",
+      "group": "dateTime",
+      "groupType": "group-item"
+    },
+    {
+      "path": "number.decoration.font",
+      "element": "number",
+      "area": "decoration",
+      "group": "font",
+      "groupType": "group-item"
+    },
+    {
+      "path": "separator.decoration.font",
+      "element": "separator",
+      "area": "decoration",
+      "group": "font",
+      "groupType": "group-item"
+    },
+    {
+      "path": "label.decoration.font",
+      "element": "label",
+      "area": "decoration",
+      "group": "font",
+      "groupType": "group-item"
+    }
+  ],
+  "fields": [
+    {
+      "path": "content.advanced.dateTime",
+      "attrName": "content.advanced.dateTime",
+      "traversalPath": "content.settings.advanced.dateTime.item",
+      "label": "Date",
+      "description": "This is the date the countdown timer is counting down to.",
+      "category": "basic_option",
+      "groupSlug": "contentText",
+      "component": "divi/timepicker",
+      "componentType": "field",
+      "features": {
+        "sticky": false,
+        "responsive": false,
+        "hover": false,
+        "preset": "content"
+      },
+      "render": true,
+      "priority": 15
+    },
+    {
+      "path": "title.innerContent",
+      "attrName": "title.innerContent",
+      "traversalPath": "title.settings.innerContent.item",
+      "label": "Title",
+      "description": "This is the title displayed for the countdown timer.",
+      "category": "basic_option",
+      "groupSlug": "contentText",
+      "component": "divi/text",
+      "componentType": "field",
+      "features": {
+        "dynamicContent": {
+          "type": "text"
+        },
+        "sticky": false,
+        "preset": "content"
+      },
+      "render": true,
+      "priority": 5
+    }
+  ],
+  "attributeDefinitions": {
+    "module": {
+      "type": "object",
+      "selector": "{{selector}}",
+      "styleProps": {
+        "background": {
+          "selector": "{{selector}}.et_pb_countdown_timer"
+        },
+        "border": {
+          "selector": "{{selector}}.et_pb_countdown_timer"
+        },
+        "spacing": {
+          "selector": "{{selector}}.et_pb_countdown_timer",
+          "important": true
+        },
+        "sizing": {
+          "propertySelectors": {
+            "desktop": {
+              "value": {
+                "margin-left": "{{selector}}.et_pb_module",
+                "margin-right": "{{selector}}.et_pb_module"
+              }
+            }
+          },
+          "important": {
+            "desktop": {
+              "value": {
+                "margin-left": true,
+                "margin-right": true
+              }
+            }
+          }
+        }
+      },
+      "settings": {
+        "meta": {
+          "meta": {}
+        },
+        "advanced": {
+          "elements": {},
+          "html": {},
+          "link": {},
+          "loop": {},
+          "text": {}
+        },
+        "decoration": {
+          "animation": {},
+          "attributes": {},
+          "background": {},
+          "border": {},
+          "boxShadow": {},
+          "conditions": {},
+          "disabledOn": {},
+          "filters": {},
+          "interactions": {},
+          "layout": {},
+          "overflow": {},
+          "order": {},
+          "position": {},
+          "scroll": {},
+          "sizing": {},
+          "spacing": {},
+          "sticky": {},
+          "transform": {},
+          "transition": {},
+          "zIndex": {}
+        }
+      }
+    },
+    "title": {
+      "type": "object",
+      "selector": "{{selector}} h4, {{selector}} h1.title, {{selector}} h2.title, {{selector}} h3.title, {{selector}} h5.title, {{selector}} h6.title",
+      "supportsCustomAttributes": true,
+      "attributes": {
+        "class": "title"
+      },
+      "tagName": "h4",
+      "inlineEditor": "plainText",
+      "allowHtml": true,
+      "elementType": "heading",
+      "childrenSanitizer": "et_core_esc_previously",
+      "styleProps": {
+        "selector": "{{selector}}.et_pb_countdown_timer h4, {{selector}}.et_pb_countdown_timer h1.title, {{selector}}.et_pb_countdown_timer h2.title, {{selector}}.et_pb_countdown_timer h3.title, {{selector}}.et_pb_countdown_timer h5.title, {{selector}}.et_pb_countdown_timer h6.title",
+        "font": {
+          "important": {
+            "font": {
+              "desktop": {
+                "value": {
+                  "color": true,
+                  "font-size": true
+                }
+              }
+            }
+          }
+        }
+      },
+      "settings": {
+        "innerContent": {
+          "groupType": "group-item",
+          "item": {
+            "groupSlug": "contentText",
+            "priority": 5,
+            "render": true,
+            "attrName": "title.innerContent",
+            "label": "Title",
+            "description": "This is the title displayed for the countdown timer.",
+            "category": "basic_option",
+            "features": {
+              "dynamicContent": {
+                "type": "text"
+              },
+              "sticky": false,
+              "preset": "content"
+            },
+            "component": {
+              "name": "divi/text",
+              "type": "field"
+            }
+          }
+        },
+        "decoration": {
+          "font": {
+            "groupType": "group-item",
+            "item": {
+              "groupSlug": "designTitleText",
+              "priority": 20,
+              "render": true,
+              "component": {
+                "name": "divi/font",
+                "type": "group",
+                "props": {
+                  "grouped": false,
+                  "fieldLabel": "Title",
+                  "dynamicSubgroupHost": true,
+                  "fields": {
+                    "headingLevel": {
+                      "render": true
+                    }
+                  }
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "content": {
+      "type": "object",
+      "selector": "{{selector}} .value",
+      "settings": {
+        "advanced": {
+          "dateTime": {
+            "groupType": "group-item",
+            "item": {
+              "groupSlug": "contentText",
+              "priority": 15,
+              "render": true,
+              "attrName": "content.advanced.dateTime",
+              "label": "Date",
+              "description": "This is the date the countdown timer is counting down to.",
+              "category": "basic_option",
+              "defaultAttr": {
+                "desktop": {
+                  "value": "2020-03-23 01:30"
+                }
+              },
+              "features": {
+                "sticky": false,
+                "responsive": false,
+                "hover": false,
+                "preset": "content"
+              },
+              "component": {
+                "name": "divi/timepicker",
+                "type": "field"
+              }
+            }
+          }
+        }
+      }
+    },
+    "number": {
+      "type": "object",
+      "selector": "{{selector}} .section p.value, {{selector}} .section.sep p",
+      "styleProps": {
+        "selector": "{{selector}}.et_pb_countdown_timer .section p.value, {{selector}}.et_pb_countdown_timer .section.sep p",
+        "font": {
+          "important": true
+        }
+      },
+      "settings": {
+        "decoration": {
+          "font": {
+            "groupType": "group-item",
+            "item": {
+              "groupSlug": "designNumbersText",
+              "priority": 20,
+              "render": true,
+              "component": {
+                "name": "divi/font",
+                "type": "group",
+                "props": {
+                  "grouped": false,
+                  "fieldLabel": "Numbers",
+                  "dynamicSubgroupHost": true
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "separator": {
+      "type": "object",
+      "selector": "{{selector}} .et_pb_countdown_timer_container .section.sep p",
+      "styleProps": {
+        "selector": "{{selector}}.et_pb_countdown_timer .et_pb_countdown_timer_container .section.sep p",
+        "font": {
+          "important": true
+        }
+      },
+      "settings": {
+        "decoration": {
+          "font": {
+            "groupType": "group-item",
+            "item": {
+              "groupSlug": "designSeparatorText",
+              "priority": 20,
+              "render": true,
+              "component": {
+                "name": "divi/font",
+                "type": "group",
+                "props": {
+                  "grouped": false,
+                  "fieldLabel": "Separator",
+                  "dynamicSubgroupHost": true,
+                  "fields": {
+                    "textAlign": {
+                      "render": false
+                    }
+                  }
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "label": {
+      "type": "object",
+      "selector": "{{selector}} .section p.label",
+      "styleProps": {
+        "selector": "{{selector}}.et_pb_countdown_timer .section p.label",
+        "font": {
+          "important": {
+            "font": {
+              "desktop": {
+                "value": {
+                  "font-size": true,
+                  "line-height": true
+                }
+              }
+            }
+          }
+        }
+      },
+      "settings": {
+        "decoration": {
+          "font": {
+            "groupType": "group-item",
+            "item": {
+              "groupSlug": "designLabelText",
+              "priority": 20,
+              "render": true,
+              "component": {
+                "name": "divi/font",
+                "type": "group",
+                "props": {
+                  "grouped": false,
+                  "fieldLabel": "Label",
+                  "dynamicSubgroupHost": true
+                }
+              }
+            }
+          }
+        }
+      }
+    }
+  },
+  "defaults": {
+    "render": {
+      "_comment": "!!! THIS IS AN AUTOMATICALLY GENERATED FILE - DO NOT EDIT !!!",
+      "module": {
+        "meta": {
+          "adminLabel": {
+            "desktop": {
+              "value": "Countdown Timer"
+            }
+          }
+        },
+        "decoration": {
+          "background": {
+            "desktop": {
+              "value": {
+                "color": "$variable({\"type\":\"color\",\"value\":{\"name\":\"gcid-primary-color\",\"settings\":{}}})$"
+              }
+            }
+          }
+        },
+        "advanced": {
+          "text": {
+            "text": {
+              "desktop": {
+                "value": {
+                  "orientation": "center",
+                  "color": "dark"
+                }
+              }
+            }
+          }
+        }
+      },
+      "title": {
+        "decoration": {
+          "font": {
+            "font": {
+              "desktop": {
+                "value": {
+                  "headingLevel": "h4"
+                }
+              }
+            }
+          }
+        }
+      },
+      "content": {
+        "advanced": {
+          "dateTime": {
+            "desktop": {
+              "value": "2020-03-23 01:30"
+            }
+          }
+        }
+      }
+    },
+    "printedStyle": {
+      "_comment": "!!! THIS IS AN AUTOMATICALLY GENERATED FILE - DO NOT EDIT !!!",
+      "module": {
+        "decoration": {
+          "layout": {
+            "desktop": {
+              "value": {
+                "flexDirection": "column"
+              }
+            }
+          }
+        }
+      },
+      "title": {
+        "decoration": {
+          "font": {
+            "font": {
+              "desktop": {
+                "value": {
+                  "size": "22px",
+                  "lineHeight": "1em"
+                }
+              }
+            }
+          }
+        }
+      },
+      "number": {
+        "decoration": {
+          "font": {
+            "font": {
+              "desktop": {
+                "value": {
+                  "size": "54px",
+                  "lineHeight": "54px",
+                  "weight": "400"
+                }
+              }
+            }
+          }
+        }
+      },
+      "separator": {
+        "decoration": {
+          "font": {
+            "font": {
+              "desktop": {
+                "value": {
+                  "size": "54px",
+                  "lineHeight": "54px",
+                  "weight": "400"
+                }
+              }
+            }
+          }
+        }
+      },
+      "label": {
+        "decoration": {
+          "font": {
+            "font": {
+              "desktop": {
+                "value": {
+                  "size": "14px",
+                  "lineHeight": "25px",
+                  "weight": "400"
+                }
+              }
+            }
+          }
+        }
+      }
+    }
+  }
+}

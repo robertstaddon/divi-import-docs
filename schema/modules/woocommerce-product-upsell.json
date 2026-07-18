@@ -1,0 +1,1637 @@
+{
+  "schemaVersion": 1,
+  "source": "woocommerce/product-upsell/module.json",
+  "name": "divi/woocommerce-product-upsell",
+  "slug": "woocommerce-product-upsell",
+  "title": "Woo Product Upsell",
+  "titles": "Woo Product Upsells",
+  "category": "module",
+  "d4Shortcode": "et_pb_wc_upsells",
+  "childrenName": [],
+  "moduleClassName": "et_pb_wc_upsells",
+  "elements": [
+    "module",
+    "title",
+    "image",
+    "content",
+    "elements",
+    "overlay",
+    "overlayIcon",
+    "price",
+    "productTitle",
+    "rating",
+    "saleBadge",
+    "salePrice"
+  ],
+  "groups": [
+    {
+      "path": "module.advanced.html",
+      "element": "module",
+      "area": "advanced",
+      "group": "html"
+    },
+    {
+      "path": "module.advanced.link",
+      "element": "module",
+      "area": "advanced",
+      "group": "link"
+    },
+    {
+      "path": "module.advanced.text",
+      "element": "module",
+      "area": "advanced",
+      "group": "text",
+      "groupType": "group-item"
+    },
+    {
+      "path": "module.decoration.animation",
+      "element": "module",
+      "area": "decoration",
+      "group": "animation"
+    },
+    {
+      "path": "module.decoration.attributes",
+      "element": "module",
+      "area": "decoration",
+      "group": "attributes"
+    },
+    {
+      "path": "module.decoration.background",
+      "element": "module",
+      "area": "decoration",
+      "group": "background"
+    },
+    {
+      "path": "module.decoration.border",
+      "element": "module",
+      "area": "decoration",
+      "group": "border"
+    },
+    {
+      "path": "module.decoration.boxShadow",
+      "element": "module",
+      "area": "decoration",
+      "group": "boxShadow"
+    },
+    {
+      "path": "module.decoration.conditions",
+      "element": "module",
+      "area": "decoration",
+      "group": "conditions"
+    },
+    {
+      "path": "module.decoration.disabledOn",
+      "element": "module",
+      "area": "decoration",
+      "group": "disabledOn"
+    },
+    {
+      "path": "module.decoration.filters",
+      "element": "module",
+      "area": "decoration",
+      "group": "filters"
+    },
+    {
+      "path": "module.decoration.interactions",
+      "element": "module",
+      "area": "decoration",
+      "group": "interactions"
+    },
+    {
+      "path": "module.decoration.overflow",
+      "element": "module",
+      "area": "decoration",
+      "group": "overflow"
+    },
+    {
+      "path": "module.decoration.order",
+      "element": "module",
+      "area": "decoration",
+      "group": "order"
+    },
+    {
+      "path": "module.decoration.position",
+      "element": "module",
+      "area": "decoration",
+      "group": "position"
+    },
+    {
+      "path": "module.decoration.scroll",
+      "element": "module",
+      "area": "decoration",
+      "group": "scroll"
+    },
+    {
+      "path": "module.decoration.sizing",
+      "element": "module",
+      "area": "decoration",
+      "group": "sizing"
+    },
+    {
+      "path": "module.decoration.spacing",
+      "element": "module",
+      "area": "decoration",
+      "group": "spacing"
+    },
+    {
+      "path": "module.decoration.sticky",
+      "element": "module",
+      "area": "decoration",
+      "group": "sticky"
+    },
+    {
+      "path": "module.decoration.transform",
+      "element": "module",
+      "area": "decoration",
+      "group": "transform"
+    },
+    {
+      "path": "module.decoration.transition",
+      "element": "module",
+      "area": "decoration",
+      "group": "transition"
+    },
+    {
+      "path": "module.decoration.zIndex",
+      "element": "module",
+      "area": "decoration",
+      "group": "zIndex"
+    },
+    {
+      "path": "module.meta.meta",
+      "element": "module",
+      "area": "meta",
+      "group": "meta"
+    },
+    {
+      "path": "title.decoration.font",
+      "element": "title",
+      "area": "decoration",
+      "group": "font",
+      "groupType": "group-item"
+    },
+    {
+      "path": "image.decoration.image",
+      "element": "image",
+      "area": "decoration",
+      "group": "image",
+      "groupType": "group",
+      "component": "divi/image"
+    },
+    {
+      "path": "content.advanced.product",
+      "element": "content",
+      "area": "advanced",
+      "group": "product",
+      "groupType": "group-item"
+    },
+    {
+      "path": "content.advanced.postsNumber",
+      "element": "content",
+      "area": "advanced",
+      "group": "postsNumber",
+      "groupType": "group-item"
+    },
+    {
+      "path": "content.advanced.columnsNumber",
+      "element": "content",
+      "area": "advanced",
+      "group": "columnsNumber",
+      "groupType": "group-item"
+    },
+    {
+      "path": "content.advanced.orderby",
+      "element": "content",
+      "area": "advanced",
+      "group": "orderby",
+      "groupType": "group-item"
+    },
+    {
+      "path": "content.advanced.offsetNumber",
+      "element": "content",
+      "area": "advanced",
+      "group": "offsetNumber",
+      "groupType": "group-item"
+    },
+    {
+      "path": "elements.advanced.showName",
+      "element": "elements",
+      "area": "advanced",
+      "group": "showName",
+      "groupType": "group-item"
+    },
+    {
+      "path": "elements.advanced.showImage",
+      "element": "elements",
+      "area": "advanced",
+      "group": "showImage",
+      "groupType": "group-item"
+    },
+    {
+      "path": "elements.advanced.showPrice",
+      "element": "elements",
+      "area": "advanced",
+      "group": "showPrice",
+      "groupType": "group-item"
+    },
+    {
+      "path": "elements.advanced.showRating",
+      "element": "elements",
+      "area": "advanced",
+      "group": "showRating",
+      "groupType": "group-item"
+    },
+    {
+      "path": "elements.advanced.showSaleBadge",
+      "element": "elements",
+      "area": "advanced",
+      "group": "showSaleBadge",
+      "groupType": "group-item"
+    },
+    {
+      "path": "overlay.decoration.background",
+      "element": "overlay",
+      "area": "decoration",
+      "group": "background",
+      "groupType": "group-item"
+    },
+    {
+      "path": "overlayIcon.decoration.icon",
+      "element": "overlayIcon",
+      "area": "decoration",
+      "group": "icon",
+      "groupType": "group-items"
+    },
+    {
+      "path": "price.decoration.font",
+      "element": "price",
+      "area": "decoration",
+      "group": "font",
+      "groupType": "group-item"
+    },
+    {
+      "path": "productTitle.decoration.font",
+      "element": "productTitle",
+      "area": "decoration",
+      "group": "font",
+      "groupType": "group-item"
+    },
+    {
+      "path": "rating.decoration.font",
+      "element": "rating",
+      "area": "decoration",
+      "group": "font",
+      "groupType": "group-item"
+    },
+    {
+      "path": "saleBadge.decoration.background",
+      "element": "saleBadge",
+      "area": "decoration",
+      "group": "background",
+      "groupType": "group-item"
+    },
+    {
+      "path": "saleBadge.decoration.spacing",
+      "element": "saleBadge",
+      "area": "decoration",
+      "group": "spacing",
+      "groupType": "group-item"
+    },
+    {
+      "path": "saleBadge.decoration.font",
+      "element": "saleBadge",
+      "area": "decoration",
+      "group": "font",
+      "groupType": "group-item"
+    },
+    {
+      "path": "saleBadge.decoration.border",
+      "element": "saleBadge",
+      "area": "decoration",
+      "group": "border",
+      "groupType": "group-item"
+    },
+    {
+      "path": "saleBadge.decoration.boxShadow",
+      "element": "saleBadge",
+      "area": "decoration",
+      "group": "boxShadow",
+      "groupType": "group-item"
+    },
+    {
+      "path": "salePrice.decoration.font",
+      "element": "salePrice",
+      "area": "decoration",
+      "group": "font",
+      "groupType": "group-item"
+    }
+  ],
+  "fields": [
+    {
+      "path": "content.advanced.columnsNumber",
+      "attrName": "content.advanced.columnsNumber",
+      "traversalPath": "content.settings.advanced.columnsNumber.item",
+      "label": "Column Layout",
+      "description": "Choose how many columns to display.",
+      "groupSlug": "contentMainContent",
+      "component": "divi/select",
+      "componentType": "field",
+      "options": [
+        "1",
+        "2",
+        "3",
+        "4",
+        "5",
+        "6"
+      ],
+      "features": {
+        "responsive": false,
+        "hover": false,
+        "sticky": false,
+        "preset": "content"
+      },
+      "render": true,
+      "priority": 30
+    },
+    {
+      "path": "content.advanced.offsetNumber",
+      "attrName": "content.advanced.offsetNumber",
+      "traversalPath": "content.settings.advanced.offsetNumber.item",
+      "label": "Product Offset Number",
+      "description": "Choose how many products you would like to skip. These products will not be shown in the feed.",
+      "groupSlug": "contentMainContent",
+      "component": "divi/text",
+      "componentType": "field",
+      "features": {
+        "responsive": false,
+        "hover": false,
+        "sticky": false,
+        "preset": "content"
+      },
+      "render": true,
+      "priority": 50
+    },
+    {
+      "path": "content.advanced.orderby",
+      "attrName": "content.advanced.orderby",
+      "traversalPath": "content.settings.advanced.orderby.item",
+      "label": "Order",
+      "description": "Choose how your products should be ordered.",
+      "groupSlug": "contentMainContent",
+      "component": "divi/select",
+      "componentType": "field",
+      "options": [
+        "default",
+        "menu_order",
+        "popularity",
+        "date",
+        "date-desc",
+        "price",
+        "price-desc"
+      ],
+      "features": {
+        "responsive": false,
+        "hover": false,
+        "sticky": false,
+        "preset": "content"
+      },
+      "render": true,
+      "priority": 40
+    },
+    {
+      "path": "content.advanced.postsNumber",
+      "attrName": "content.advanced.postsNumber",
+      "traversalPath": "content.settings.advanced.postsNumber.item",
+      "label": "Product Count",
+      "description": "Define the number of products that should be displayed per page.",
+      "groupSlug": "contentMainContent",
+      "component": "divi/text",
+      "componentType": "field",
+      "features": {
+        "responsive": false,
+        "hover": false,
+        "sticky": false,
+        "preset": "content"
+      },
+      "render": true,
+      "priority": 10
+    },
+    {
+      "path": "content.advanced.product",
+      "attrName": "content.advanced.product",
+      "traversalPath": "content.settings.advanced.product.item",
+      "label": "Product",
+      "description": "Here you can select the Product.",
+      "groupSlug": "contentMainContent",
+      "componentType": "field",
+      "features": {
+        "responsive": false,
+        "hover": false,
+        "sticky": false,
+        "preset": "content"
+      },
+      "render": true,
+      "priority": 10
+    },
+    {
+      "path": "elements.advanced.showImage",
+      "attrName": "elements.advanced.showImage",
+      "traversalPath": "elements.settings.advanced.showImage.item",
+      "label": "Show Image",
+      "description": "Turn image on or off",
+      "category": "configuration",
+      "groupSlug": "contentElements",
+      "component": "divi/toggle",
+      "componentType": "field",
+      "features": {
+        "sticky": false
+      },
+      "render": true,
+      "priority": 20
+    },
+    {
+      "path": "elements.advanced.showName",
+      "attrName": "elements.advanced.showName",
+      "traversalPath": "elements.settings.advanced.showName.item",
+      "label": "Show Name",
+      "description": "Turn name on or off",
+      "category": "configuration",
+      "groupSlug": "contentElements",
+      "component": "divi/toggle",
+      "componentType": "field",
+      "features": {
+        "sticky": false
+      },
+      "render": true,
+      "priority": 10
+    },
+    {
+      "path": "elements.advanced.showPrice",
+      "attrName": "elements.advanced.showPrice",
+      "traversalPath": "elements.settings.advanced.showPrice.item",
+      "label": "Show Price",
+      "description": "Turn price on or off",
+      "category": "configuration",
+      "groupSlug": "contentElements",
+      "component": "divi/toggle",
+      "componentType": "field",
+      "features": {
+        "sticky": false
+      },
+      "render": true,
+      "priority": 30
+    },
+    {
+      "path": "elements.advanced.showRating",
+      "attrName": "elements.advanced.showRating",
+      "traversalPath": "elements.settings.advanced.showRating.item",
+      "label": "Show Rating",
+      "description": "Turn rating on or off",
+      "category": "configuration",
+      "groupSlug": "contentElements",
+      "component": "divi/toggle",
+      "componentType": "field",
+      "features": {
+        "sticky": false
+      },
+      "render": true,
+      "priority": 40
+    },
+    {
+      "path": "elements.advanced.showSaleBadge",
+      "attrName": "elements.advanced.showSaleBadge",
+      "traversalPath": "elements.settings.advanced.showSaleBadge.item",
+      "label": "Show Sale Badge",
+      "description": "Turn sale badge on or off",
+      "category": "configuration",
+      "groupSlug": "contentElements",
+      "component": "divi/toggle",
+      "componentType": "field",
+      "features": {
+        "sticky": false
+      },
+      "render": true,
+      "priority": 50
+    },
+    {
+      "path": "image",
+      "attrName": "image",
+      "traversalPath": "image.settings.decoration.image.component.props"
+    },
+    {
+      "path": "overlay.decoration.background.color",
+      "attrName": "overlay.decoration.background",
+      "subName": "color",
+      "traversalPath": "overlay.settings.decoration.background.item",
+      "label": "Overlay Background Color",
+      "description": "Here you can define a custom color for the overlay",
+      "groupSlug": "designOverlay",
+      "component": "divi/color-picker",
+      "componentType": "field",
+      "features": {
+        "responsive": true,
+        "hover": false,
+        "sticky": true,
+        "dynamicContent": {
+          "type": "color"
+        }
+      },
+      "render": true,
+      "priority": 20
+    },
+    {
+      "path": "overlayIcon.decoration.icon",
+      "attrName": "overlayIcon.decoration.icon",
+      "traversalPath": "overlayIcon.settings.decoration.icon.items.icon",
+      "label": "Overlay Icon",
+      "description": "Here you can define a custom icon for the overlay",
+      "category": "configuration",
+      "groupSlug": "designOverlay",
+      "component": "divi/icon-picker",
+      "componentType": "field",
+      "features": {
+        "responsive": true,
+        "hover": false,
+        "sticky": true
+      },
+      "render": true,
+      "priority": 30
+    },
+    {
+      "path": "overlayIcon.decoration.icon.color",
+      "attrName": "overlayIcon.decoration.icon",
+      "subName": "color",
+      "traversalPath": "overlayIcon.settings.decoration.icon.items.color",
+      "label": "Overlay Icon Color",
+      "description": "Pick a color to use for the icon that appears when hovering over a product.",
+      "groupSlug": "designOverlay",
+      "component": "divi/color-picker",
+      "componentType": "field",
+      "features": {
+        "responsive": true,
+        "hover": false,
+        "sticky": true,
+        "dynamicContent": {
+          "type": "color"
+        }
+      },
+      "render": true,
+      "priority": 10
+    },
+    {
+      "path": "rating.decoration.font",
+      "attrName": "rating.decoration.font",
+      "traversalPath": "rating.settings.decoration.font.item",
+      "groupSlug": "designStarRating",
+      "component": "divi/font",
+      "componentType": "group",
+      "render": true,
+      "priority": 10
+    },
+    {
+      "path": "saleBadge.decoration.background.color",
+      "attrName": "saleBadge.decoration.background",
+      "subName": "color",
+      "traversalPath": "saleBadge.settings.decoration.background.item",
+      "label": "Sale Badge Color",
+      "description": "Pick a color to use for the sales bade that appears on products that are on sale.",
+      "groupSlug": "designSaleBadgeText",
+      "component": "divi/color-picker",
+      "componentType": "field",
+      "features": {
+        "responsive": true,
+        "hover": true,
+        "sticky": true,
+        "dynamicContent": {
+          "type": "color"
+        }
+      },
+      "render": true,
+      "priority": 10
+    },
+    {
+      "path": "saleBadge.decoration.border",
+      "attrName": "saleBadge.decoration.border",
+      "traversalPath": "saleBadge.settings.decoration.border.item",
+      "groupSlug": "designSaleBadgeText",
+      "component": "divi/border",
+      "componentType": "group",
+      "render": true,
+      "priority": 40
+    },
+    {
+      "path": "saleBadge.decoration.boxShadow",
+      "attrName": "saleBadge.decoration.boxShadow",
+      "traversalPath": "saleBadge.settings.decoration.boxShadow.item",
+      "groupSlug": "designSaleBadgeText",
+      "component": "divi/box-shadow",
+      "componentType": "group",
+      "render": true,
+      "priority": 50
+    },
+    {
+      "path": "saleBadge.decoration.font",
+      "attrName": "saleBadge.decoration.font",
+      "traversalPath": "saleBadge.settings.decoration.font.item",
+      "groupSlug": "designSaleBadgeText",
+      "component": "divi/font",
+      "componentType": "group",
+      "render": true,
+      "priority": 20
+    },
+    {
+      "path": "saleBadge.decoration.spacing",
+      "attrName": "saleBadge.decoration.spacing",
+      "traversalPath": "saleBadge.settings.decoration.spacing.item",
+      "groupSlug": "designSaleBadgeText",
+      "component": "divi/spacing",
+      "componentType": "group",
+      "render": true,
+      "priority": 30
+    }
+  ],
+  "attributeDefinitions": {
+    "module": {
+      "type": "object",
+      "selector": "{{selector}}",
+      "settings": {
+        "advanced": {
+          "html": {},
+          "link": {},
+          "text": {
+            "groupType": "group-item",
+            "item": {
+              "groupSlug": "designText",
+              "priority": 50,
+              "render": true,
+              "component": {
+                "type": "group",
+                "name": "divi/text",
+                "props": {
+                  "grouped": false,
+                  "fields": {
+                    "color": {
+                      "render": false
+                    }
+                  }
+                }
+              }
+            }
+          }
+        },
+        "decoration": {
+          "animation": {},
+          "attributes": {},
+          "background": {},
+          "border": {},
+          "boxShadow": {},
+          "conditions": {},
+          "disabledOn": {},
+          "filters": {},
+          "interactions": {},
+          "overflow": {},
+          "order": {},
+          "position": {},
+          "scroll": {},
+          "sizing": {},
+          "spacing": {},
+          "sticky": {},
+          "transform": {},
+          "transition": {},
+          "zIndex": {}
+        },
+        "meta": {
+          "meta": {}
+        }
+      },
+      "styleProps": {
+        "border": {
+          "selector": "{{selector}}.et_pb_wc_upsells .product"
+        },
+        "boxShadow": {
+          "selector": "{{selector}} .product"
+        }
+      }
+    },
+    "title": {
+      "type": "object",
+      "settings": {
+        "decoration": {
+          "font": {
+            "groupType": "group-item",
+            "item": {
+              "groupSlug": "designTitleText",
+              "priority": 110,
+              "render": true,
+              "component": {
+                "type": "group",
+                "name": "divi/font",
+                "props": {
+                  "grouped": false,
+                  "fieldLabel": "Title",
+                  "groupLabel": "Title",
+                  "dynamicSubgroupHost": true
+                }
+              }
+            }
+          }
+        }
+      },
+      "styleProps": {
+        "font": {
+          "selector": "{{selector}} section.products > h1, {{selector}} section.products > h2, {{selector}} section.products > h3, {{selector}} section.products > h4, {{selector}} section.products > h5, {{selector}} section.products > h6"
+        }
+      }
+    },
+    "image": {
+      "type": "object",
+      "settings": {
+        "decoration": {
+          "image": {
+            "panel": "design",
+            "groupType": "group",
+            "groupName": "image",
+            "priority": 20,
+            "component": {
+              "type": "group",
+              "name": "divi/image",
+              "props": {
+                "attrName": "image",
+                "groupLabel": "Image",
+                "grouped": true,
+                "dynamicSubgroupHost": true,
+                "presetGroup": "divi/image"
+              }
+            }
+          }
+        }
+      },
+      "styleProps": {
+        "background": {
+          "selector": "{{selector}}.et_pb_module .et_shop_image"
+        },
+        "fit": {
+          "selector": "{{selector}} .et_shop_image img"
+        },
+        "sizing": {
+          "selector": "{{selector}} .et_shop_image",
+          "propertySelectors": {
+            "desktop": {
+              "value": {
+                "aspect-ratio": "{{selector}} .et_shop_image img"
+              }
+            }
+          }
+        },
+        "border": {
+          "selector": "{{selector}}.et_pb_module .et_shop_image"
+        },
+        "boxShadow": {
+          "selector": "{{selector}} .et_shop_image"
+        },
+        "spacing": {
+          "selector": "{{selector}} .et_shop_image"
+        },
+        "filters": {
+          "selector": "{{selector}} .et_shop_image"
+        }
+      }
+    },
+    "content": {
+      "type": "object",
+      "settings": {
+        "advanced": {
+          "product": {
+            "groupType": "group-item",
+            "item": {
+              "groupSlug": "contentMainContent",
+              "attrName": "content.advanced.product",
+              "label": "Product",
+              "description": "Here you can select the Product.",
+              "priority": 10,
+              "render": true,
+              "features": {
+                "responsive": false,
+                "hover": false,
+                "sticky": false,
+                "preset": "content"
+              },
+              "component": {
+                "type": "field"
+              }
+            }
+          },
+          "postsNumber": {
+            "groupType": "group-item",
+            "item": {
+              "priority": 10,
+              "render": true,
+              "groupSlug": "contentMainContent",
+              "attrName": "content.advanced.postsNumber",
+              "label": "Product Count",
+              "description": "Define the number of products that should be displayed per page.",
+              "features": {
+                "responsive": false,
+                "hover": false,
+                "sticky": false,
+                "preset": "content"
+              },
+              "component": {
+                "type": "field",
+                "name": "divi/text",
+                "props": {
+                  "showPlaceholderOnEmpty": true
+                }
+              }
+            }
+          },
+          "columnsNumber": {
+            "groupType": "group-item",
+            "item": {
+              "priority": 30,
+              "render": true,
+              "groupSlug": "contentMainContent",
+              "attrName": "content.advanced.columnsNumber",
+              "label": "Column Layout",
+              "description": "Choose how many columns to display.",
+              "features": {
+                "responsive": false,
+                "hover": false,
+                "sticky": false,
+                "preset": "content"
+              },
+              "component": {
+                "type": "field",
+                "name": "divi/select",
+                "props": {
+                  "options": {
+                    "1": {
+                      "label": "1 Column"
+                    },
+                    "2": {
+                      "label": "2 Columns"
+                    },
+                    "3": {
+                      "label": "3 Columns"
+                    },
+                    "4": {
+                      "label": "4 Columns"
+                    },
+                    "5": {
+                      "label": "5 Columns"
+                    },
+                    "6": {
+                      "label": "6 Columns"
+                    }
+                  }
+                }
+              }
+            }
+          },
+          "orderby": {
+            "groupType": "group-item",
+            "item": {
+              "priority": 40,
+              "render": true,
+              "groupSlug": "contentMainContent",
+              "attrName": "content.advanced.orderby",
+              "label": "Order",
+              "description": "Choose how your products should be ordered.",
+              "features": {
+                "responsive": false,
+                "hover": false,
+                "sticky": false,
+                "preset": "content"
+              },
+              "component": {
+                "type": "field",
+                "name": "divi/select",
+                "props": {
+                  "options": {
+                    "default": {
+                      "label": "Random Order"
+                    },
+                    "menu_order": {
+                      "label": "Sort by Menu Order"
+                    },
+                    "popularity": {
+                      "label": "Sort By Popularity"
+                    },
+                    "date": {
+                      "label": "Sort By Date: Oldest To Newest"
+                    },
+                    "date-desc": {
+                      "label": "Sort By Date: Newest To Oldest"
+                    },
+                    "price": {
+                      "label": "Sort By Price: Low To High"
+                    },
+                    "price-desc": {
+                      "label": "Sort By Price: High To Low"
+                    }
+                  }
+                }
+              }
+            }
+          },
+          "offsetNumber": {
+            "groupType": "group-item",
+            "item": {
+              "priority": 50,
+              "render": true,
+              "groupSlug": "contentMainContent",
+              "attrName": "content.advanced.offsetNumber",
+              "label": "Product Offset Number",
+              "description": "Choose how many products you would like to skip. These products will not be shown in the feed.",
+              "features": {
+                "responsive": false,
+                "hover": false,
+                "sticky": false,
+                "preset": "content"
+              },
+              "component": {
+                "type": "field",
+                "name": "divi/text"
+              }
+            }
+          }
+        }
+      }
+    },
+    "elements": {
+      "type": "object",
+      "settings": {
+        "advanced": {
+          "showName": {
+            "groupType": "group-item",
+            "item": {
+              "priority": 10,
+              "render": true,
+              "groupSlug": "contentElements",
+              "attrName": "elements.advanced.showName",
+              "label": "Show Name",
+              "description": "Turn name on or off",
+              "category": "configuration",
+              "features": {
+                "sticky": false
+              },
+              "component": {
+                "type": "field",
+                "name": "divi/toggle"
+              }
+            }
+          },
+          "showImage": {
+            "groupType": "group-item",
+            "item": {
+              "priority": 20,
+              "render": true,
+              "groupSlug": "contentElements",
+              "attrName": "elements.advanced.showImage",
+              "label": "Show Image",
+              "description": "Turn image on or off",
+              "category": "configuration",
+              "features": {
+                "sticky": false
+              },
+              "component": {
+                "type": "field",
+                "name": "divi/toggle"
+              }
+            }
+          },
+          "showPrice": {
+            "groupType": "group-item",
+            "item": {
+              "priority": 30,
+              "render": true,
+              "groupSlug": "contentElements",
+              "attrName": "elements.advanced.showPrice",
+              "label": "Show Price",
+              "description": "Turn price on or off",
+              "category": "configuration",
+              "features": {
+                "sticky": false
+              },
+              "component": {
+                "type": "field",
+                "name": "divi/toggle"
+              }
+            }
+          },
+          "showRating": {
+            "groupType": "group-item",
+            "item": {
+              "priority": 40,
+              "render": true,
+              "groupSlug": "contentElements",
+              "attrName": "elements.advanced.showRating",
+              "label": "Show Rating",
+              "description": "Turn rating on or off",
+              "category": "configuration",
+              "features": {
+                "sticky": false
+              },
+              "component": {
+                "type": "field",
+                "name": "divi/toggle"
+              }
+            }
+          },
+          "showSaleBadge": {
+            "groupType": "group-item",
+            "item": {
+              "priority": 50,
+              "render": true,
+              "groupSlug": "contentElements",
+              "attrName": "elements.advanced.showSaleBadge",
+              "label": "Show Sale Badge",
+              "description": "Turn sale badge on or off",
+              "category": "configuration",
+              "features": {
+                "sticky": false
+              },
+              "component": {
+                "type": "field",
+                "name": "divi/toggle"
+              }
+            }
+          }
+        }
+      }
+    },
+    "overlay": {
+      "type": "object",
+      "selector": "{{selector}} .et_overlay",
+      "styleProps": {
+        "background": {
+          "important": true
+        }
+      },
+      "settings": {
+        "decoration": {
+          "background": {
+            "groupType": "group-item",
+            "item": {
+              "groupSlug": "designOverlay",
+              "attrName": "overlay.decoration.background",
+              "subName": "color",
+              "label": "Overlay Background Color",
+              "description": "Here you can define a custom color for the overlay",
+              "priority": 20,
+              "render": true,
+              "features": {
+                "responsive": true,
+                "hover": false,
+                "sticky": true,
+                "dynamicContent": {
+                  "type": "color"
+                }
+              },
+              "component": {
+                "type": "field",
+                "name": "divi/color-picker"
+              }
+            }
+          }
+        }
+      }
+    },
+    "overlayIcon": {
+      "type": "object",
+      "selector": "{{selector}} .et_overlay::before",
+      "styleProps": {
+        "icon": {
+          "important": true
+        }
+      },
+      "settings": {
+        "decoration": {
+          "icon": {
+            "groupType": "group-items",
+            "items": {
+              "color": {
+                "groupSlug": "designOverlay",
+                "attrName": "overlayIcon.decoration.icon",
+                "subName": "color",
+                "label": "Overlay Icon Color",
+                "description": "Pick a color to use for the icon that appears when hovering over a product.",
+                "priority": 10,
+                "render": true,
+                "features": {
+                  "responsive": true,
+                  "hover": false,
+                  "sticky": true,
+                  "dynamicContent": {
+                    "type": "color"
+                  }
+                },
+                "component": {
+                  "type": "field",
+                  "name": "divi/color-picker"
+                }
+              },
+              "icon": {
+                "groupSlug": "designOverlay",
+                "attrName": "overlayIcon.decoration.icon",
+                "label": "Overlay Icon",
+                "description": "Here you can define a custom icon for the overlay",
+                "category": "configuration",
+                "priority": 30,
+                "render": true,
+                "features": {
+                  "responsive": true,
+                  "hover": false,
+                  "sticky": true
+                },
+                "component": {
+                  "type": "field",
+                  "name": "divi/icon-picker"
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "price": {
+      "type": "object",
+      "settings": {
+        "decoration": {
+          "font": {
+            "groupType": "group-item",
+            "item": {
+              "groupSlug": "designPriceText",
+              "priority": 120,
+              "render": true,
+              "component": {
+                "type": "group",
+                "name": "divi/font",
+                "props": {
+                  "grouped": false,
+                  "fieldLabel": "Price",
+                  "groupLabel": "Price",
+                  "dynamicSubgroupHost": true
+                }
+              }
+            }
+          }
+        }
+      },
+      "styleProps": {
+        "font": {
+          "selector": "{{selector}} ul.products li.product .price, {{selector}} ul.products li.product .price .amount"
+        }
+      }
+    },
+    "productTitle": {
+      "type": "object",
+      "settings": {
+        "decoration": {
+          "font": {
+            "groupType": "group-item",
+            "item": {
+              "groupSlug": "designProductTitleText",
+              "priority": 100,
+              "render": true,
+              "component": {
+                "type": "group",
+                "name": "divi/font",
+                "props": {
+                  "grouped": false,
+                  "fieldLabel": "Product Title",
+                  "groupLabel": "Product Title",
+                  "dynamicSubgroupHost": true
+                }
+              }
+            }
+          }
+        }
+      },
+      "styleProps": {
+        "font": {
+          "selector": "{{selector}} ul.products li.product h3, {{selector}} ul.products li.product h1, {{selector}} ul.products li.product h2, {{selector}} ul.products li.product h4, {{selector}} ul.products li.product h5, {{selector}} ul.products li.product h6",
+          "important": true
+        }
+      }
+    },
+    "rating": {
+      "type": "object",
+      "settings": {
+        "decoration": {
+          "font": {
+            "groupType": "group-item",
+            "item": {
+              "groupSlug": "designStarRating",
+              "attrName": "rating.decoration.font",
+              "priority": 10,
+              "render": true,
+              "component": {
+                "type": "group",
+                "name": "divi/font",
+                "props": {
+                  "grouped": false,
+                  "fieldLabel": "Star Rating",
+                  "groupLabel": "Star Rating",
+                  "dynamicSubgroupHost": true,
+                  "fields": {
+                    "family": {
+                      "render": false
+                    },
+                    "weight": {
+                      "render": false
+                    },
+                    "style": {
+                      "render": false
+                    },
+                    "lineHeight": {
+                      "render": false
+                    },
+                    "textShadowGroup": {
+                      "render": false
+                    }
+                  }
+                }
+              }
+            }
+          }
+        }
+      },
+      "styleProps": {
+        "font": {
+          "selector": "{{selector}} ul.products li.product .star-rating",
+          "important": true,
+          "propertySelectors": {
+            "font": {
+              "desktop": {
+                "hover": {
+                  "letter-spacing": "{{selector}} ul.products li.product:hover .star-rating"
+                },
+                "value": {
+                  "color": "{{selector}} li.product .star-rating > span:before"
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "saleBadge": {
+      "type": "object",
+      "settings": {
+        "decoration": {
+          "background": {
+            "groupType": "group-item",
+            "item": {
+              "groupSlug": "designSaleBadgeText",
+              "attrName": "saleBadge.decoration.background",
+              "subName": "color",
+              "label": "Sale Badge Color",
+              "description": "Pick a color to use for the sales bade that appears on products that are on sale.",
+              "priority": 10,
+              "render": true,
+              "features": {
+                "responsive": true,
+                "hover": true,
+                "sticky": true,
+                "dynamicContent": {
+                  "type": "color"
+                }
+              },
+              "component": {
+                "type": "field",
+                "name": "divi/color-picker"
+              }
+            }
+          },
+          "spacing": {
+            "groupType": "group-item",
+            "item": {
+              "groupSlug": "designSaleBadgeText",
+              "attrName": "saleBadge.decoration.spacing",
+              "priority": 30,
+              "render": true,
+              "component": {
+                "type": "group",
+                "name": "divi/spacing",
+                "props": {
+                  "grouped": true,
+                  "fieldLabel": "Sale Badge"
+                }
+              }
+            }
+          },
+          "font": {
+            "groupType": "group-item",
+            "item": {
+              "groupSlug": "designSaleBadgeText",
+              "attrName": "saleBadge.decoration.font",
+              "priority": 20,
+              "render": true,
+              "component": {
+                "type": "group",
+                "name": "divi/font",
+                "props": {
+                  "grouped": true,
+                  "fieldLabel": "Sale Badge",
+                  "dynamicSubgroupHost": true,
+                  "fields": {
+                    "textAlign": {
+                      "render": false
+                    }
+                  }
+                }
+              }
+            }
+          },
+          "border": {
+            "groupType": "group-item",
+            "item": {
+              "groupSlug": "designSaleBadgeText",
+              "attrName": "saleBadge.decoration.border",
+              "priority": 40,
+              "render": true,
+              "component": {
+                "type": "group",
+                "name": "divi/border",
+                "props": {
+                  "grouped": true,
+                  "fieldLabel": "Sale Badge"
+                }
+              }
+            }
+          },
+          "boxShadow": {
+            "groupType": "group-item",
+            "item": {
+              "groupSlug": "designSaleBadgeText",
+              "attrName": "saleBadge.decoration.boxShadow",
+              "priority": 50,
+              "render": true,
+              "component": {
+                "type": "group",
+                "name": "divi/box-shadow",
+                "props": {
+                  "grouped": true,
+                  "fieldLabel": "Sale Badge"
+                }
+              }
+            }
+          }
+        }
+      },
+      "styleProps": {
+        "background": {
+          "selector": "{{selector}} span.onsale",
+          "important": true
+        },
+        "spacing": {
+          "selector": "{{selector}} ul.products li.product span.onsale",
+          "important": true
+        },
+        "font": {
+          "selector": "{{selector}} .et_pb_module_inner span.onsale",
+          "important": true
+        },
+        "border": {
+          "selector": "{{selector}} span.onsale",
+          "important": true
+        },
+        "boxShadow": {
+          "selector": "{{selector}} span.onsale",
+          "important": true
+        }
+      }
+    },
+    "salePrice": {
+      "type": "object",
+      "settings": {
+        "decoration": {
+          "font": {
+            "groupType": "group-item",
+            "item": {
+              "groupSlug": "designSalePriceText",
+              "priority": 100,
+              "render": true,
+              "component": {
+                "type": "group",
+                "name": "divi/font",
+                "props": {
+                  "grouped": false,
+                  "fieldLabel": "Sale Price",
+                  "groupLabel": "Sale Price",
+                  "dynamicSubgroupHost": true,
+                  "fields": {
+                    "textAlign": {
+                      "render": false
+                    }
+                  }
+                }
+              }
+            }
+          }
+        }
+      },
+      "styleProps": {
+        "font": {
+          "selector": "{{selector}} ul.products li.product .price ins .amount"
+        }
+      }
+    }
+  },
+  "defaults": {
+    "render": {
+      "_comment": "!!! THIS IS AN AUTOMATICALLY GENERATED FILE - DO NOT EDIT !!!",
+      "module": {
+        "meta": {
+          "adminLabel": {
+            "desktop": {
+              "value": "Woo Product Upsell"
+            }
+          }
+        }
+      },
+      "content": {
+        "advanced": {
+          "columnsNumber": {
+            "desktop": {
+              "value": "dynamic"
+            }
+          },
+          "offsetNumber": {
+            "desktop": {
+              "value": "0"
+            }
+          },
+          "orderby": {
+            "desktop": {
+              "value": "default"
+            }
+          },
+          "postsNumber": {
+            "desktop": {
+              "value": "dynamic"
+            }
+          },
+          "product": {
+            "desktop": {
+              "value": "dynamic"
+            }
+          }
+        }
+      },
+      "elements": {
+        "advanced": {
+          "showImage": {
+            "desktop": {
+              "value": "on"
+            }
+          },
+          "showName": {
+            "desktop": {
+              "value": "on"
+            }
+          },
+          "showPrice": {
+            "desktop": {
+              "value": "on"
+            }
+          },
+          "showRating": {
+            "desktop": {
+              "value": "on"
+            }
+          },
+          "showSaleBadge": {
+            "desktop": {
+              "value": "on"
+            }
+          }
+        }
+      }
+    },
+    "printedStyle": {
+      "_comment": "!!! THIS IS AN AUTOMATICALLY GENERATED FILE - DO NOT EDIT !!!",
+      "title": {
+        "decoration": {
+          "font": {
+            "font": {
+              "desktop": {
+                "value": {
+                  "lineHeight": "1",
+                  "size": "26px"
+                }
+              }
+            }
+          }
+        }
+      },
+      "price": {
+        "decoration": {
+          "font": {
+            "font": {
+              "desktop": {
+                "value": {
+                  "lineHeight": "1.7em",
+                  "size": "14px"
+                }
+              }
+            }
+          }
+        }
+      },
+      "productTitle": {
+        "decoration": {
+          "font": {
+            "font": {
+              "desktop": {
+                "value": {
+                  "lineHeight": "1",
+                  "size": "1em"
+                }
+              }
+            }
+          }
+        }
+      },
+      "rating": {
+        "decoration": {
+          "font": {
+            "font": {
+              "desktop": {
+                "value": {
+                  "size": "14px"
+                }
+              }
+            }
+          }
+        }
+      },
+      "saleBadge": {
+        "decoration": {
+          "font": {
+            "font": {
+              "desktop": {
+                "value": {
+                  "letterSpacing": "0px",
+                  "lineHeight": "1.7em",
+                  "size": "20px"
+                }
+              }
+            }
+          },
+          "spacing": {
+            "desktop": {
+              "value": {
+                "margin": {
+                  "bottom": "0px",
+                  "left": "0px",
+                  "right": "0px",
+                  "syncHorizontal": "off",
+                  "syncVertical": "off",
+                  "top": "0px"
+                },
+                "padding": {
+                  "bottom": "6px",
+                  "left": "18px",
+                  "right": "18px",
+                  "syncHorizontal": "off",
+                  "syncVertical": "off",
+                  "top": "6px"
+                }
+              }
+            }
+          },
+          "border": {
+            "desktop": {
+              "value": {
+                "radius": {
+                  "bottomLeft": "3px",
+                  "bottomRight": "3px",
+                  "sync": "on",
+                  "topLeft": "3px",
+                  "topRight": "3px"
+                }
+              }
+            }
+          }
+        }
+      },
+      "salePrice": {
+        "decoration": {
+          "font": {
+            "font": {
+              "desktop": {
+                "value": {
+                  "weight": "700",
+                  "lineHeight": "1.7em",
+                  "size": "14px"
+                }
+              }
+            }
+          }
+        }
+      }
+    }
+  }
+}

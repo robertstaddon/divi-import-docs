@@ -1,0 +1,720 @@
+{
+  "schemaVersion": 1,
+  "source": "map/module.json",
+  "name": "divi/map",
+  "slug": "map",
+  "title": "Map",
+  "titles": "Maps",
+  "category": "module",
+  "d4Shortcode": "et_pb_map",
+  "childrenName": [
+    "divi/map-pin"
+  ],
+  "moduleClassName": "et_pb_map_container",
+  "elements": [
+    "module",
+    "map"
+  ],
+  "groups": [
+    {
+      "path": "module.advanced.elements",
+      "element": "module",
+      "area": "advanced",
+      "group": "elements",
+      "groupType": "group-item"
+    },
+    {
+      "path": "module.advanced.html",
+      "element": "module",
+      "area": "advanced",
+      "group": "html"
+    },
+    {
+      "path": "module.advanced.link",
+      "element": "module",
+      "area": "advanced",
+      "group": "link"
+    },
+    {
+      "path": "module.advanced.loop",
+      "element": "module",
+      "area": "advanced",
+      "group": "loop"
+    },
+    {
+      "path": "module.decoration.animation",
+      "element": "module",
+      "area": "decoration",
+      "group": "animation"
+    },
+    {
+      "path": "module.decoration.attributes",
+      "element": "module",
+      "area": "decoration",
+      "group": "attributes"
+    },
+    {
+      "path": "module.decoration.background",
+      "element": "module",
+      "area": "decoration",
+      "group": "background"
+    },
+    {
+      "path": "module.decoration.border",
+      "element": "module",
+      "area": "decoration",
+      "group": "border"
+    },
+    {
+      "path": "module.decoration.boxShadow",
+      "element": "module",
+      "area": "decoration",
+      "group": "boxShadow"
+    },
+    {
+      "path": "module.decoration.conditions",
+      "element": "module",
+      "area": "decoration",
+      "group": "conditions"
+    },
+    {
+      "path": "module.decoration.disabledOn",
+      "element": "module",
+      "area": "decoration",
+      "group": "disabledOn"
+    },
+    {
+      "path": "module.decoration.filters",
+      "element": "module",
+      "area": "decoration",
+      "group": "filters"
+    },
+    {
+      "path": "module.decoration.interactions",
+      "element": "module",
+      "area": "decoration",
+      "group": "interactions"
+    },
+    {
+      "path": "module.decoration.layout",
+      "element": "module",
+      "area": "decoration",
+      "group": "layout"
+    },
+    {
+      "path": "module.decoration.overflow",
+      "element": "module",
+      "area": "decoration",
+      "group": "overflow"
+    },
+    {
+      "path": "module.decoration.order",
+      "element": "module",
+      "area": "decoration",
+      "group": "order"
+    },
+    {
+      "path": "module.decoration.position",
+      "element": "module",
+      "area": "decoration",
+      "group": "position"
+    },
+    {
+      "path": "module.decoration.scroll",
+      "element": "module",
+      "area": "decoration",
+      "group": "scroll"
+    },
+    {
+      "path": "module.decoration.sizing",
+      "element": "module",
+      "area": "decoration",
+      "group": "sizing"
+    },
+    {
+      "path": "module.decoration.spacing",
+      "element": "module",
+      "area": "decoration",
+      "group": "spacing"
+    },
+    {
+      "path": "module.decoration.sticky",
+      "element": "module",
+      "area": "decoration",
+      "group": "sticky"
+    },
+    {
+      "path": "module.decoration.transform",
+      "element": "module",
+      "area": "decoration",
+      "group": "transform"
+    },
+    {
+      "path": "module.decoration.transition",
+      "element": "module",
+      "area": "decoration",
+      "group": "transition"
+    },
+    {
+      "path": "module.decoration.zIndex",
+      "element": "module",
+      "area": "decoration",
+      "group": "zIndex"
+    },
+    {
+      "path": "module.meta.meta",
+      "element": "module",
+      "area": "meta",
+      "group": "meta"
+    },
+    {
+      "path": "map.innerContent.groupType",
+      "element": "map",
+      "area": "innerContent",
+      "group": "groupType"
+    },
+    {
+      "path": "map.innerContent.item",
+      "element": "map",
+      "area": "innerContent",
+      "group": "item",
+      "component": "divi/map"
+    },
+    {
+      "path": "map.advanced.warning",
+      "element": "map",
+      "area": "advanced",
+      "group": "warning",
+      "groupType": "group-item"
+    },
+    {
+      "path": "map.advanced.googleAPIKey",
+      "element": "map",
+      "area": "advanced",
+      "group": "googleAPIKey",
+      "groupType": "group-item"
+    },
+    {
+      "path": "map.advanced.mouseWheel",
+      "element": "map",
+      "area": "advanced",
+      "group": "mouseWheel",
+      "groupType": "group-item"
+    },
+    {
+      "path": "map.advanced.mobileDragging",
+      "element": "map",
+      "area": "advanced",
+      "group": "mobileDragging",
+      "groupType": "group-item"
+    },
+    {
+      "path": "map.advanced.grayscaleFilter",
+      "element": "map",
+      "area": "advanced",
+      "group": "grayscaleFilter",
+      "groupType": "group-item"
+    },
+    {
+      "path": "map.advanced.grayscaleFilterAmount",
+      "element": "map",
+      "area": "advanced",
+      "group": "grayscaleFilterAmount",
+      "groupType": "group-item"
+    },
+    {
+      "path": "map.decoration.filters",
+      "element": "map",
+      "area": "decoration",
+      "group": "filters",
+      "groupType": "group-item"
+    }
+  ],
+  "fields": [
+    {
+      "path": "map.advanced.googleAPIKey",
+      "attrName": "map.advanced.googleAPIKey",
+      "traversalPath": "map.settings.advanced.googleAPIKey.item",
+      "label": "Google API Key",
+      "description": "The Maps module uses the Google Maps API and requires a valid Google API Key to function. Before using the map module, please make sure you have added your API key inside the Divi Theme Options panel. Learn more about how to create your Google API Key <a href=\"https://www.elegantthemes.com/gallery/divi/documentation/map/#gmaps-api-key\" target=\"_blank\">here</a>.",
+      "category": "basic_option",
+      "groupSlug": "contentMap",
+      "component": "divi/google-api-key-field",
+      "componentType": "field",
+      "features": {
+        "preset": "content"
+      },
+      "render": true,
+      "priority": 10
+    },
+    {
+      "path": "map.advanced.grayscaleFilter.amount",
+      "attrName": "map.advanced.grayscaleFilter",
+      "subName": "amount",
+      "traversalPath": "map.settings.advanced.grayscaleFilterAmount.item",
+      "label": "Grayscale Filter Amount (%)",
+      "description": "Adjusting the grayscale filter will allow you to change the color saturation of the map.",
+      "category": "configuration",
+      "groupSlug": "designMap",
+      "component": "divi/range",
+      "componentType": "field",
+      "features": {
+        "sticky": false,
+        "preset": [
+          "html"
+        ]
+      },
+      "render": true,
+      "priority": 10
+    },
+    {
+      "path": "map.advanced.grayscaleFilter.enabled",
+      "attrName": "map.advanced.grayscaleFilter",
+      "subName": "enabled",
+      "traversalPath": "map.settings.advanced.grayscaleFilter.item",
+      "label": "Use Grayscale Filter",
+      "description": "Applying the grayscale filter will change the map colors to black and white.",
+      "category": "configuration",
+      "groupSlug": "designMap",
+      "component": "divi/toggle",
+      "componentType": "field",
+      "features": {
+        "responsive": false,
+        "hover": false,
+        "sticky": false,
+        "preset": [
+          "html"
+        ]
+      },
+      "render": true,
+      "priority": 10
+    },
+    {
+      "path": "map.advanced.mobileDragging",
+      "attrName": "map.advanced.mobileDragging",
+      "traversalPath": "map.settings.advanced.mobileDragging.item",
+      "label": "Draggable On Mobile",
+      "description": "Here you can choose whether or not the map will be draggable on mobile devices.",
+      "category": "configuration",
+      "groupSlug": "designControls",
+      "component": "divi/toggle",
+      "componentType": "field",
+      "features": {
+        "responsive": false,
+        "hover": false,
+        "sticky": false,
+        "preset": [
+          "html"
+        ]
+      },
+      "render": true,
+      "priority": 10
+    },
+    {
+      "path": "map.advanced.mouseWheel",
+      "attrName": "map.advanced.mouseWheel",
+      "traversalPath": "map.settings.advanced.mouseWheel.item",
+      "label": "Mouse Wheel Zoom",
+      "description": "Here you can choose whether the zoom level will be controlled by mouse wheel or not.",
+      "category": "configuration",
+      "groupSlug": "designControls",
+      "component": "divi/toggle",
+      "componentType": "field",
+      "features": {
+        "sticky": false,
+        "preset": [
+          "html"
+        ]
+      },
+      "render": true,
+      "priority": 10
+    },
+    {
+      "path": "map.decoration.filters",
+      "attrName": "map.decoration.filters",
+      "traversalPath": "map.settings.decoration.filters.item",
+      "groupSlug": "designMap",
+      "component": "divi/filters",
+      "componentType": "group",
+      "render": true,
+      "priority": 10
+    },
+    {
+      "path": "map.innerContent",
+      "attrName": "map.innerContent",
+      "traversalPath": "map.settings.innerContent.item",
+      "label": "Map Center Address",
+      "description": "Enter an address for the map center point, and the address will be geocoded and displayed on the map below.",
+      "category": "basic_option",
+      "groupSlug": "contentMap",
+      "component": "divi/map",
+      "componentType": "field",
+      "features": {
+        "preset": "content"
+      },
+      "render": true,
+      "priority": 20
+    }
+  ],
+  "attributeDefinitions": {
+    "module": {
+      "type": "object",
+      "selector": "{{selector}}",
+      "styleProps": {
+        "sizing": {
+          "propertySelectors": {
+            "desktop": {
+              "value": {
+                "height": "{{selector}} > .et_pb_map",
+                "margin-left": "{{selector}}.et_pb_module",
+                "margin-right": "{{selector}}.et_pb_module"
+              }
+            }
+          },
+          "important": {
+            "desktop": {
+              "value": {
+                "margin-left": true,
+                "margin-right": true,
+                "width": true
+              }
+            }
+          }
+        },
+        "spacing": {
+          "important": {
+            "desktop": {
+              "value": {
+                "margin": true
+              }
+            }
+          }
+        },
+        "boxShadow": {
+          "useOverlay": true
+        }
+      },
+      "styleComponentsProps": {
+        "boxShadow": {
+          "settings": {
+            "overlay": true
+          }
+        }
+      },
+      "settings": {
+        "meta": {
+          "meta": {}
+        },
+        "advanced": {
+          "elements": {
+            "groupType": "group-item",
+            "item": {
+              "groupSlug": "contentElements",
+              "priority": 5,
+              "render": true,
+              "component": {
+                "type": "group",
+                "name": "divi/elements",
+                "props": {
+                  "grouped": false,
+                  "supportsStructureTemplates": false
+                }
+              }
+            }
+          },
+          "html": {},
+          "link": {},
+          "loop": {}
+        },
+        "decoration": {
+          "animation": {},
+          "attributes": {},
+          "background": {},
+          "border": {},
+          "boxShadow": {},
+          "conditions": {},
+          "disabledOn": {},
+          "filters": {},
+          "interactions": {},
+          "layout": {},
+          "overflow": {},
+          "order": {},
+          "position": {},
+          "scroll": {},
+          "sizing": {},
+          "spacing": {},
+          "sticky": {},
+          "transform": {},
+          "transition": {},
+          "zIndex": {}
+        }
+      }
+    },
+    "map": {
+      "type": "object",
+      "selector": "{{selector}} .gm-style>div>div>div>div>div>img",
+      "settings": {
+        "innerContent": {
+          "groupType": "group-item",
+          "item": {
+            "groupSlug": "contentMap",
+            "attrName": "map.innerContent",
+            "label": "Map Center Address",
+            "description": "Enter an address for the map center point, and the address will be geocoded and displayed on the map below.",
+            "category": "basic_option",
+            "priority": 20,
+            "render": true,
+            "features": {
+              "preset": "content"
+            },
+            "component": {
+              "type": "field",
+              "name": "divi/map",
+              "props": {
+                "hideUpdateButton": false,
+                "readonly": false,
+                "extraMarkers": []
+              }
+            }
+          }
+        },
+        "advanced": {
+          "warning": {
+            "groupType": "group-item",
+            "item": {
+              "groupSlug": "contentMap",
+              "attrName": "",
+              "label": "",
+              "description": "",
+              "priority": 10,
+              "render": true,
+              "features": {
+                "responsive": false,
+                "hover": false,
+                "sticky": false,
+                "preset": "content"
+              },
+              "component": {
+                "type": "field",
+                "name": "divi/warning"
+              }
+            }
+          },
+          "googleAPIKey": {
+            "groupType": "group-item",
+            "item": {
+              "groupSlug": "contentMap",
+              "attrName": "map.advanced.googleAPIKey",
+              "label": "Google API Key",
+              "description": "The Maps module uses the Google Maps API and requires a valid Google API Key to function. Before using the map module, please make sure you have added your API key inside the Divi Theme Options panel. Learn more about how to create your Google API Key <a href=\"https://www.elegantthemes.com/gallery/divi/documentation/map/#gmaps-api-key\" target=\"_blank\">here</a>.",
+              "category": "basic_option",
+              "priority": 10,
+              "render": true,
+              "features": {
+                "preset": "content"
+              },
+              "component": {
+                "type": "field",
+                "name": "divi/google-api-key-field"
+              }
+            }
+          },
+          "mouseWheel": {
+            "groupType": "group-item",
+            "item": {
+              "groupSlug": "designControls",
+              "attrName": "map.advanced.mouseWheel",
+              "label": "Mouse Wheel Zoom",
+              "description": "Here you can choose whether the zoom level will be controlled by mouse wheel or not.",
+              "category": "configuration",
+              "priority": 10,
+              "render": true,
+              "features": {
+                "sticky": false,
+                "preset": [
+                  "html"
+                ]
+              },
+              "component": {
+                "type": "field",
+                "name": "divi/toggle"
+              }
+            }
+          },
+          "mobileDragging": {
+            "groupType": "group-item",
+            "item": {
+              "groupSlug": "designControls",
+              "attrName": "map.advanced.mobileDragging",
+              "label": "Draggable On Mobile",
+              "description": "Here you can choose whether or not the map will be draggable on mobile devices.",
+              "category": "configuration",
+              "priority": 10,
+              "render": true,
+              "features": {
+                "responsive": false,
+                "hover": false,
+                "sticky": false,
+                "preset": [
+                  "html"
+                ]
+              },
+              "component": {
+                "type": "field",
+                "name": "divi/toggle"
+              }
+            }
+          },
+          "grayscaleFilter": {
+            "groupType": "group-item",
+            "item": {
+              "groupSlug": "designMap",
+              "attrName": "map.advanced.grayscaleFilter",
+              "subName": "enabled",
+              "label": "Use Grayscale Filter",
+              "description": "Applying the grayscale filter will change the map colors to black and white.",
+              "category": "configuration",
+              "priority": 10,
+              "render": true,
+              "features": {
+                "responsive": false,
+                "hover": false,
+                "sticky": false,
+                "preset": [
+                  "html"
+                ]
+              },
+              "component": {
+                "type": "field",
+                "name": "divi/toggle"
+              }
+            }
+          },
+          "grayscaleFilterAmount": {
+            "groupType": "group-item",
+            "item": {
+              "groupSlug": "designMap",
+              "attrName": "map.advanced.grayscaleFilter",
+              "subName": "amount",
+              "label": "Grayscale Filter Amount (%)",
+              "description": "Adjusting the grayscale filter will allow you to change the color saturation of the map.",
+              "category": "configuration",
+              "priority": 10,
+              "render": true,
+              "features": {
+                "sticky": false,
+                "preset": [
+                  "html"
+                ]
+              },
+              "component": {
+                "type": "field",
+                "name": "divi/range",
+                "props": {
+                  "min": 0,
+                  "max": 100,
+                  "defaultUnit": ""
+                }
+              }
+            }
+          }
+        },
+        "decoration": {
+          "filters": {
+            "groupType": "group-item",
+            "item": {
+              "groupSlug": "designMap",
+              "attrName": "map.decoration.filters",
+              "priority": 10,
+              "render": true,
+              "component": {
+                "type": "group",
+                "name": "divi/filters",
+                "props": {
+                  "grouped": true,
+                  "fieldLabel": "Map"
+                }
+              }
+            }
+          }
+        }
+      }
+    }
+  },
+  "defaults": {
+    "render": {
+      "_comment": "!!! THIS IS AN AUTOMATICALLY GENERATED FILE - DO NOT EDIT !!!",
+      "map": {
+        "innerContent": {
+          "desktop": {
+            "value": {
+              "address": "",
+              "zoom": 18,
+              "lat": 0,
+              "lng": 0
+            }
+          }
+        },
+        "advanced": {
+          "grayscaleFilter": {
+            "desktop": {
+              "value": {
+                "enabled": "off",
+                "amount": "0"
+              }
+            }
+          },
+          "mouseWheel": {
+            "desktop": {
+              "value": "on"
+            }
+          },
+          "mobileDragging": {
+            "desktop": {
+              "value": "on"
+            }
+          }
+        }
+      },
+      "module": {
+        "meta": {
+          "adminLabel": {
+            "desktop": {
+              "value": "Map"
+            }
+          }
+        },
+        "decoration": {
+          "sizing": {
+            "desktop": {
+              "value": {
+                "height": "440px"
+              }
+            }
+          }
+        }
+      }
+    },
+    "printedStyle": {
+      "_comment": "!!! THIS IS AN AUTOMATICALLY GENERATED FILE - DO NOT EDIT !!!",
+      "module": {
+        "decoration": {
+          "position": {
+            "desktop": {
+              "value": {
+                "mode": "relative",
+                "offset": {
+                  "horizontal": "0px",
+                  "vertical": "0px"
+                },
+                "origin": {
+                  "relative": "top left"
+                }
+              }
+            }
+          }
+        }
+      }
+    }
+  }
+}

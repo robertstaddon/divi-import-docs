@@ -1,0 +1,535 @@
+{
+  "schemaVersion": 1,
+  "source": "counter/module.json",
+  "name": "divi/counter",
+  "slug": "counter",
+  "title": "Bar Counter",
+  "titles": "Bar Counter",
+  "category": "child-module",
+  "d4Shortcode": "et_pb_counter",
+  "childrenName": [],
+  "elements": [
+    "module",
+    "barCounter",
+    "title",
+    "barProgress"
+  ],
+  "groups": [
+    {
+      "path": "module.advanced.elements",
+      "element": "module",
+      "area": "advanced",
+      "group": "elements"
+    },
+    {
+      "path": "module.advanced.html",
+      "element": "module",
+      "area": "advanced",
+      "group": "html"
+    },
+    {
+      "path": "module.advanced.link",
+      "element": "module",
+      "area": "advanced",
+      "group": "link"
+    },
+    {
+      "path": "module.advanced.loop",
+      "element": "module",
+      "area": "advanced",
+      "group": "loop"
+    },
+    {
+      "path": "module.advanced.text",
+      "element": "module",
+      "area": "advanced",
+      "group": "text"
+    },
+    {
+      "path": "module.decoration.layout",
+      "element": "module",
+      "area": "decoration",
+      "group": "layout"
+    },
+    {
+      "path": "module.decoration.animation",
+      "element": "module",
+      "area": "decoration",
+      "group": "animation"
+    },
+    {
+      "path": "module.decoration.attributes",
+      "element": "module",
+      "area": "decoration",
+      "group": "attributes"
+    },
+    {
+      "path": "module.decoration.conditions",
+      "element": "module",
+      "area": "decoration",
+      "group": "conditions"
+    },
+    {
+      "path": "module.decoration.filters",
+      "element": "module",
+      "area": "decoration",
+      "group": "filters"
+    },
+    {
+      "path": "module.decoration.interactions",
+      "element": "module",
+      "area": "decoration",
+      "group": "interactions"
+    },
+    {
+      "path": "module.decoration.overflow",
+      "element": "module",
+      "area": "decoration",
+      "group": "overflow"
+    },
+    {
+      "path": "module.decoration.order",
+      "element": "module",
+      "area": "decoration",
+      "group": "order"
+    },
+    {
+      "path": "module.decoration.position",
+      "element": "module",
+      "area": "decoration",
+      "group": "position"
+    },
+    {
+      "path": "module.decoration.scroll",
+      "element": "module",
+      "area": "decoration",
+      "group": "scroll"
+    },
+    {
+      "path": "module.decoration.spacing",
+      "element": "module",
+      "area": "decoration",
+      "group": "spacing"
+    },
+    {
+      "path": "module.decoration.transform",
+      "element": "module",
+      "area": "decoration",
+      "group": "transform"
+    },
+    {
+      "path": "module.decoration.transition",
+      "element": "module",
+      "area": "decoration",
+      "group": "transition"
+    },
+    {
+      "path": "module.decoration.zIndex",
+      "element": "module",
+      "area": "decoration",
+      "group": "zIndex"
+    },
+    {
+      "path": "barCounter.decoration.background",
+      "element": "barCounter",
+      "area": "decoration",
+      "group": "background"
+    },
+    {
+      "path": "barCounter.decoration.border",
+      "element": "barCounter",
+      "area": "decoration",
+      "group": "border"
+    },
+    {
+      "path": "barCounter.decoration.boxShadow",
+      "element": "barCounter",
+      "area": "decoration",
+      "group": "boxShadow"
+    },
+    {
+      "path": "barCounter.decoration.sizing",
+      "element": "barCounter",
+      "area": "decoration",
+      "group": "sizing"
+    },
+    {
+      "path": "title.innerContent.groupType",
+      "element": "title",
+      "area": "innerContent",
+      "group": "groupType"
+    },
+    {
+      "path": "title.innerContent.item",
+      "element": "title",
+      "area": "innerContent",
+      "group": "item",
+      "component": "divi/text"
+    },
+    {
+      "path": "title.decoration.font",
+      "element": "title",
+      "area": "decoration",
+      "group": "font"
+    },
+    {
+      "path": "barProgress.innerContent.groupType",
+      "element": "barProgress",
+      "area": "innerContent",
+      "group": "groupType"
+    },
+    {
+      "path": "barProgress.innerContent.item",
+      "element": "barProgress",
+      "area": "innerContent",
+      "group": "item",
+      "component": "divi/text"
+    },
+    {
+      "path": "barProgress.decoration.background",
+      "element": "barProgress",
+      "area": "decoration",
+      "group": "background",
+      "groupType": "group",
+      "component": "divi/composite"
+    },
+    {
+      "path": "barProgress.decoration.font",
+      "element": "barProgress",
+      "area": "decoration",
+      "group": "font"
+    }
+  ],
+  "fields": [],
+  "attributeDefinitions": {
+    "module": {
+      "type": "object",
+      "selector": "{{selector}}",
+      "settings": {
+        "meta": {},
+        "advanced": {
+          "elements": {},
+          "html": {},
+          "link": {},
+          "loop": {},
+          "text": {}
+        },
+        "decoration": {
+          "layout": {},
+          "animation": {},
+          "attributes": {},
+          "conditions": {},
+          "filters": {},
+          "interactions": {},
+          "overflow": {},
+          "order": {},
+          "position": {},
+          "scroll": {},
+          "spacing": {},
+          "transform": {},
+          "transition": {},
+          "zIndex": {}
+        }
+      },
+      "styleProps": {
+        "spacing": {
+          "selector": "{{selectorPrefix}}.et_pb_counters {{baseSelector}}",
+          "propertySelectors": {
+            "desktop": {
+              "value": {
+                "padding": "{{selectorPrefix}}.et_pb_counters {{baseSelector}} .et_pb_counter_amount"
+              }
+            }
+          }
+        }
+      }
+    },
+    "barCounter": {
+      "type": "object",
+      "selector": "{{selectorPrefix}}.et_pb_counters li{{baseSelector}} .et_pb_counter_container",
+      "supportsCustomAttributes": true,
+      "settings": {
+        "decoration": {
+          "background": {},
+          "border": {},
+          "boxShadow": {},
+          "sizing": {}
+        }
+      },
+      "styleProps": {
+        "background": {
+          "important": true
+        },
+        "sizing": {
+          "selector": "{{selector}} .et_pb_counter_container, {{selector}} .et_pb_counter_container .et_pb_counter_amount",
+          "propertySelectors": {
+            "desktop": {
+              "value": {
+                "width": "{{selector}}"
+              }
+            }
+          }
+        },
+        "border": {
+          "selector": "{{selector}} span.et_pb_counter_container",
+          "propertySelectors": {
+            "desktop": {
+              "value": {
+                "border-radius": "{{selector}} span.et_pb_counter_container, {{selector}} span.et_pb_counter_amount"
+              }
+            }
+          }
+        },
+        "boxShadow": {
+          "selector": "{{selector}} span.et_pb_counter_container"
+        }
+      },
+      "styleComponentsProps": {
+        "background": {
+          "settings": {
+            "video": true,
+            "pattern": true,
+            "mask": true
+          }
+        },
+        "boxShadow": {
+          "settings": {
+            "overlay": true
+          }
+        }
+      }
+    },
+    "title": {
+      "type": "object",
+      "selector": "{{selectorPrefix}}.et_pb_counters {{baseSelector}} .et_pb_counter_title",
+      "supportsCustomAttributes": true,
+      "settings": {
+        "innerContent": {
+          "groupType": "group-item",
+          "item": {
+            "groupSlug": "contentText",
+            "category": "basic_option",
+            "priority": 10,
+            "render": true,
+            "label": "Title",
+            "description": "Input a title for the counter.",
+            "features": {
+              "dynamicContent": {
+                "type": "text"
+              },
+              "preset": "content"
+            },
+            "component": {
+              "name": "divi/text",
+              "type": "field"
+            }
+          }
+        },
+        "decoration": {
+          "font": {
+            "component": {
+              "props": {
+                "fieldLabel": "Title",
+                "groupLabel": "Title Text",
+                "dynamicSubgroupHost": true,
+                "fields": {
+                  "headingLevel": {
+                    "render": false
+                  }
+                }
+              }
+            }
+          }
+        }
+      },
+      "attributes": {
+        "class": "et_pb_counter_title"
+      },
+      "tagName": "span",
+      "inlineEditor": "plainText",
+      "allowHtml": true,
+      "childrenSanitizer": "et_core_esc_previously",
+      "styleProps": {
+        "font": {
+          "important": {
+            "font": {
+              "desktop": {
+                "value": {
+                  "color": true
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "barProgress": {
+      "type": "object",
+      "selector": "{{selectorPrefix}}.et_pb_counters {{baseSelector}} .et_pb_counter_amount_number",
+      "supportsCustomAttributes": true,
+      "settings": {
+        "innerContent": {
+          "groupType": "group-item",
+          "item": {
+            "groupSlug": "contentText",
+            "category": "basic_option",
+            "priority": 20,
+            "render": true,
+            "label": "Percent",
+            "description": "Define a percentage for this bar.",
+            "features": {
+              "sticky": false,
+              "preset": "content"
+            },
+            "component": {
+              "name": "divi/text",
+              "type": "field"
+            }
+          }
+        },
+        "decoration": {
+          "background": {
+            "panel": "design",
+            "priority": 5,
+            "groupName": "background",
+            "groupType": "group",
+            "component": {
+              "name": "divi/composite",
+              "props": {
+                "groupLabel": "Bar Counter",
+                "clipboardCategory": "style",
+                "fields": {
+                  "color": {
+                    "subName": "color",
+                    "label": "Bar Background Color",
+                    "description": "This will change the fill color for the bar.",
+                    "groupName": "divi/background",
+                    "priority": 10,
+                    "render": true,
+                    "component": {
+                      "type": "field",
+                      "name": "divi/color-picker",
+                      "props": {}
+                    }
+                  }
+                }
+              }
+            }
+          },
+          "font": {
+            "component": {
+              "props": {
+                "fieldLabel": "Percentage",
+                "groupLabel": "Percentage Text",
+                "dynamicSubgroupHost": true
+              }
+            }
+          }
+        }
+      },
+      "styleProps": {
+        "background": {
+          "selector": "{{selectorPrefix}}.et_pb_counters {{baseSelector}} .et_pb_counter_container .et_pb_counter_amount",
+          "selectors": {
+            "desktop": {
+              "value": "{{selectorPrefix}}.et_pb_counters {{baseSelector}} .et_pb_counter_container .et_pb_counter_amount",
+              "hover": "{{selectorPrefix}}.et_pb_counters {{baseSelector}} .et_pb_counter_container{{:hover}} .et_pb_counter_amount"
+            }
+          }
+        },
+        "font": {
+          "propertySelectors": {
+            "font": {
+              "desktop": {
+                "value": {
+                  "text-align": "{{selectorPrefix}}.et_pb_counters {{baseSelector}} .et_pb_counter_amount"
+                }
+              }
+            }
+          },
+          "important": {
+            "font": {
+              "desktop": {
+                "value": {
+                  "text-align": true,
+                  "color": true
+                }
+              }
+            }
+          }
+        }
+      }
+    }
+  },
+  "defaults": {
+    "render": {
+      "_comment": "!!! THIS IS AN AUTOMATICALLY GENERATED FILE - DO NOT EDIT !!!",
+      "module": {
+        "meta": {
+          "adminLabel": {
+            "desktop": {
+              "value": "Bar Counter"
+            }
+          }
+        },
+        "advanced": {
+          "html": {
+            "desktop": {
+              "value": {
+                "elementType": "li"
+              }
+            }
+          }
+        }
+      },
+      "barProgress": {
+        "innerContent": {
+          "desktop": {
+            "value": "50"
+          }
+        }
+      }
+    },
+    "printedStyle": {
+      "_comment": "!!! THIS IS AN AUTOMATICALLY GENERATED FILE - DO NOT EDIT !!!",
+      "module": {
+        "decoration": {
+          "layout": {
+            "desktop": {
+              "value": {
+                "flexDirection": "column",
+                "rowGap": "5px"
+              }
+            }
+          }
+        }
+      },
+      "title": {
+        "decoration": {
+          "font": {
+            "font": {
+              "desktop": {
+                "value": {
+                  "size": "12px"
+                }
+              }
+            }
+          }
+        }
+      },
+      "barProgress": {
+        "decoration": {
+          "font": {
+            "font": {
+              "desktop": {
+                "value": {
+                  "size": "12px"
+                }
+              }
+            }
+          }
+        }
+      }
+    }
+  }
+}

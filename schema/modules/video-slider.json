@@ -1,0 +1,738 @@
+{
+  "schemaVersion": 1,
+  "source": "video-slider/module.json",
+  "name": "divi/video-slider",
+  "slug": "video-slider",
+  "title": "Video Slider",
+  "titles": "Video Sliders",
+  "category": "module",
+  "d4Shortcode": "et_pb_video_slider",
+  "childrenName": [
+    "divi/video-slider-item"
+  ],
+  "elements": [
+    "module",
+    "video",
+    "overlay",
+    "playIcon",
+    "sliderControls"
+  ],
+  "groups": [
+    {
+      "path": "module.advanced.elements",
+      "element": "module",
+      "area": "advanced",
+      "group": "elements",
+      "groupType": "group-item"
+    },
+    {
+      "path": "module.advanced.html",
+      "element": "module",
+      "area": "advanced",
+      "group": "html"
+    },
+    {
+      "path": "module.decoration.animation",
+      "element": "module",
+      "area": "decoration",
+      "group": "animation"
+    },
+    {
+      "path": "module.decoration.attributes",
+      "element": "module",
+      "area": "decoration",
+      "group": "attributes"
+    },
+    {
+      "path": "module.decoration.background",
+      "element": "module",
+      "area": "decoration",
+      "group": "background"
+    },
+    {
+      "path": "module.decoration.conditions",
+      "element": "module",
+      "area": "decoration",
+      "group": "conditions"
+    },
+    {
+      "path": "module.decoration.disabledOn",
+      "element": "module",
+      "area": "decoration",
+      "group": "disabledOn"
+    },
+    {
+      "path": "module.decoration.filters",
+      "element": "module",
+      "area": "decoration",
+      "group": "filters"
+    },
+    {
+      "path": "module.decoration.interactions",
+      "element": "module",
+      "area": "decoration",
+      "group": "interactions"
+    },
+    {
+      "path": "module.decoration.overflow",
+      "element": "module",
+      "area": "decoration",
+      "group": "overflow"
+    },
+    {
+      "path": "module.decoration.order",
+      "element": "module",
+      "area": "decoration",
+      "group": "order"
+    },
+    {
+      "path": "module.decoration.position",
+      "element": "module",
+      "area": "decoration",
+      "group": "position"
+    },
+    {
+      "path": "module.decoration.scroll",
+      "element": "module",
+      "area": "decoration",
+      "group": "scroll"
+    },
+    {
+      "path": "module.decoration.sizing",
+      "element": "module",
+      "area": "decoration",
+      "group": "sizing"
+    },
+    {
+      "path": "module.decoration.spacing",
+      "element": "module",
+      "area": "decoration",
+      "group": "spacing"
+    },
+    {
+      "path": "module.decoration.sticky",
+      "element": "module",
+      "area": "decoration",
+      "group": "sticky"
+    },
+    {
+      "path": "module.decoration.transform",
+      "element": "module",
+      "area": "decoration",
+      "group": "transform"
+    },
+    {
+      "path": "module.decoration.transition",
+      "element": "module",
+      "area": "decoration",
+      "group": "transition"
+    },
+    {
+      "path": "module.decoration.zIndex",
+      "element": "module",
+      "area": "decoration",
+      "group": "zIndex"
+    },
+    {
+      "path": "module.meta.meta",
+      "element": "module",
+      "area": "meta",
+      "group": "meta"
+    },
+    {
+      "path": "video.decoration.border",
+      "element": "video",
+      "area": "decoration",
+      "group": "border"
+    },
+    {
+      "path": "video.decoration.boxShadow",
+      "element": "video",
+      "area": "decoration",
+      "group": "boxShadow"
+    },
+    {
+      "path": "overlay.advanced.showImageOverlay",
+      "element": "overlay",
+      "area": "advanced",
+      "group": "showImageOverlay",
+      "groupType": "group-item"
+    },
+    {
+      "path": "playIcon.decoration.icon",
+      "element": "playIcon",
+      "area": "decoration",
+      "group": "icon",
+      "groupType": "group-item"
+    },
+    {
+      "path": "playIcon.decoration.background",
+      "element": "playIcon",
+      "area": "decoration",
+      "group": "background",
+      "groupType": "group-item"
+    },
+    {
+      "path": "sliderControls.advanced.color",
+      "element": "sliderControls",
+      "area": "advanced",
+      "group": "color",
+      "groupType": "group-item"
+    },
+    {
+      "path": "sliderControls.advanced.useArrows",
+      "element": "sliderControls",
+      "area": "advanced",
+      "group": "useArrows",
+      "groupType": "group-item"
+    },
+    {
+      "path": "sliderControls.advanced.useThumbnails",
+      "element": "sliderControls",
+      "area": "advanced",
+      "group": "useThumbnails",
+      "groupType": "group-item"
+    }
+  ],
+  "fields": [
+    {
+      "path": "overlay.advanced.showImageOverlay",
+      "attrName": "overlay.advanced",
+      "subName": "showImageOverlay",
+      "traversalPath": "overlay.settings.advanced.showImageOverlay.item",
+      "label": "Show Image Overlays on Main Video",
+      "description": "This option will cover the player UI on the main video. This image can either be uploaded in each video setting or auto-generated by Divi.",
+      "category": "configuration",
+      "groupSlug": "contentOverlay",
+      "component": "divi/toggle",
+      "componentType": "field",
+      "features": {
+        "sticky": false,
+        "preset": [
+          "html"
+        ]
+      },
+      "render": true,
+      "priority": 20
+    },
+    {
+      "path": "overlay.decoration.background.color",
+      "attrName": "overlay.decoration.background",
+      "subName": "color",
+      "traversalPath": "playIcon.settings.decoration.background.item",
+      "label": "Thumbnail Overlay Color",
+      "description": "Pick a color to use for the overlay that appears behind the play icon when hovering over the video.",
+      "groupSlug": "designControls",
+      "component": "divi/color-picker",
+      "componentType": "field",
+      "features": {
+        "dynamicContent": {
+          "type": "color"
+        }
+      },
+      "render": true,
+      "priority": 10
+    },
+    {
+      "path": "playIcon.decoration.icon",
+      "attrName": "playIcon.decoration.icon",
+      "traversalPath": "playIcon.settings.decoration.icon.item",
+      "label": "Play Icon",
+      "groupSlug": "designControls",
+      "component": "divi/icon",
+      "componentType": "group",
+      "render": true,
+      "priority": 10
+    },
+    {
+      "path": "sliderControls.advanced.color",
+      "attrName": "sliderControls.advanced",
+      "subName": "color",
+      "traversalPath": "sliderControls.settings.advanced.color.item",
+      "label": "Slider Controls Color",
+      "description": "Here you can choose whether your color should be light or dark. If you are working with a dark background, then your controls color should be light. If your background is light, then your controls color should be set to dark.",
+      "category": "color_option",
+      "groupSlug": "designControls",
+      "component": "divi/select",
+      "componentType": "field",
+      "options": [
+        "light",
+        "dark"
+      ],
+      "features": {
+        "preset": [
+          "html"
+        ]
+      },
+      "render": true,
+      "priority": 10
+    },
+    {
+      "path": "sliderControls.advanced.useArrows",
+      "attrName": "sliderControls.advanced",
+      "subName": "useArrows",
+      "traversalPath": "sliderControls.settings.advanced.useArrows.item",
+      "label": "Show Arrows",
+      "description": "This setting will turn on and off the navigation arrows.",
+      "category": "configuration",
+      "groupSlug": "contentElements",
+      "component": "divi/toggle",
+      "componentType": "field",
+      "features": {
+        "sticky": false,
+        "preset": [
+          "html"
+        ]
+      },
+      "render": true,
+      "priority": 20
+    },
+    {
+      "path": "sliderControls.advanced.useThumbnails",
+      "attrName": "sliderControls.advanced",
+      "subName": "useThumbnails",
+      "traversalPath": "sliderControls.settings.advanced.useThumbnails.item",
+      "label": "Slider Controls",
+      "description": "This setting will let you choose to use the thumbnail track controls below the slider or dot navigation at the bottom of the slider.",
+      "category": "configuration",
+      "groupSlug": "contentElements",
+      "component": "divi/select",
+      "componentType": "field",
+      "options": [
+        "on",
+        "off"
+      ],
+      "features": {
+        "preset": [
+          "html"
+        ]
+      },
+      "render": true,
+      "priority": 30
+    }
+  ],
+  "attributeDefinitions": {
+    "module": {
+      "type": "object",
+      "selector": "{{selector}}",
+      "styleProps": {
+        "background": {
+          "selector": "{{selectorPrefix}}.et_pb_video_slider{{baseSelector}}"
+        },
+        "position": {
+          "selector": "{{selectorPrefix}}.et_pb_video_slider{{baseSelector}}"
+        },
+        "sizing": {
+          "propertySelectors": {
+            "desktop": {
+              "value": {
+                "margin-left": "{{selector}}.et_pb_video_slider.et_pb_module, {{selectorPrefix}}.et_pb_sticky {{baseSelector}}.et_pb_video_slider.et_pb_module",
+                "margin-right": "{{selector}}.et_pb_video_slider.et_pb_module, {{selectorPrefix}}.et_pb_sticky {{baseSelector}}.et_pb_video_slider.et_pb_module"
+              }
+            }
+          },
+          "important": {
+            "desktop": {
+              "value": {
+                "margin-left": true,
+                "margin-right": true,
+                "width": true
+              }
+            }
+          }
+        },
+        "spacing": {
+          "selector": "{{selectorPrefix}}.et_pb_video_slider{{baseSelector}}",
+          "important": {
+            "desktop": {
+              "value": {
+                "margin": true
+              }
+            }
+          }
+        }
+      },
+      "settings": {
+        "meta": {
+          "meta": {}
+        },
+        "advanced": {
+          "elements": {
+            "groupType": "group-item",
+            "item": {
+              "groupSlug": "contentElements",
+              "priority": 5,
+              "render": true,
+              "component": {
+                "type": "group",
+                "name": "divi/elements",
+                "props": {
+                  "grouped": false,
+                  "supportsStructureTemplates": false
+                }
+              }
+            }
+          },
+          "html": {}
+        },
+        "decoration": {
+          "animation": {},
+          "attributes": {},
+          "background": {},
+          "conditions": {},
+          "disabledOn": {},
+          "filters": {},
+          "interactions": {},
+          "overflow": {},
+          "order": {},
+          "position": {},
+          "scroll": {},
+          "sizing": {},
+          "spacing": {},
+          "sticky": {},
+          "transform": {},
+          "transition": {},
+          "zIndex": {}
+        }
+      }
+    },
+    "video": {
+      "type": "object",
+      "selector": "{{selector}}",
+      "attributes": {
+        "class": "et_pb_video_box"
+      },
+      "tagName": "div",
+      "childrenSanitizer": "et_core_esc_previously",
+      "styleProps": {
+        "border": {
+          "selector": "{{selectorPrefix}}.et_pb_video_slider{{baseSelector}} .et_pb_slider, {{selectorPrefix}}.et_pb_video_slider{{baseSelector}} .et_pb_carousel_item"
+        }
+      },
+      "styleComponentsProps": {
+        "boxShadow": {
+          "settings": {
+            "overlay": true
+          }
+        }
+      },
+      "settings": {
+        "decoration": {
+          "border": {},
+          "boxShadow": {}
+        }
+      }
+    },
+    "overlay": {
+      "type": "object",
+      "selector": "{{selector}} .et_pb_video_overlay_hover:hover",
+      "styleProps": {
+        "background": {
+          "selector": "{{selector}} .et_pb_carousel_item .et_pb_video_overlay_hover:hover,{{selector}}.et_pb_video_slider .et_pb_slider:hover .et_pb_video_overlay_hover,{{selector}} .et_pb_carousel_item.et-pb-active-control .et_pb_video_overlay_hover"
+        }
+      },
+      "settings": {
+        "advanced": {
+          "showImageOverlay": {
+            "groupType": "group-item",
+            "item": {
+              "groupSlug": "contentOverlay",
+              "attrName": "overlay.advanced",
+              "subName": "showImageOverlay",
+              "priority": 20,
+              "render": true,
+              "label": "Show Image Overlays on Main Video",
+              "description": "This option will cover the player UI on the main video. This image can either be uploaded in each video setting or auto-generated by Divi.",
+              "category": "configuration",
+              "features": {
+                "sticky": false,
+                "preset": [
+                  "html"
+                ]
+              },
+              "defaultAttr": {
+                "desktop": {
+                  "value": {
+                    "showImageOverlay": "off"
+                  }
+                }
+              },
+              "component": {
+                "type": "field",
+                "name": "divi/toggle"
+              }
+            }
+          }
+        }
+      }
+    },
+    "playIcon": {
+      "type": "object",
+      "selector": "{{selector}} .et_pb_video_overlay .et_pb_video_play",
+      "styleProps": {
+        "icon": {
+          "selector": "{{selector}} .et_pb_video_wrap .et_pb_video_play",
+          "propertySelectors": {
+            "desktop": {
+              "value": {
+                "font-family": "{{selector}} .et_pb_video_play:before, {{selector}} .et_pb_carousel .et_pb_video_play:before",
+                "content": "{{selector}} .et_pb_video_play:before, {{selector}} .et_pb_carousel .et_pb_video_play:before",
+                "font-weight": "{{selector}} .et_pb_video_play:before, {{selector}} .et_pb_carousel .et_pb_video_play:before",
+                "color": "{{selector}} .et_pb_video_play, {{selector}} .et_pb_carousel .et_pb_video_play"
+              }
+            }
+          },
+          "important": {
+            "desktop": {
+              "value": {
+                "font-family": true,
+                "content": true,
+                "font-weight": true,
+                "color": true
+              }
+            }
+          }
+        }
+      },
+      "settings": {
+        "decoration": {
+          "icon": {
+            "groupType": "group-item",
+            "item": {
+              "groupSlug": "designControls",
+              "attrName": "playIcon.decoration.icon",
+              "priority": 10,
+              "render": true,
+              "label": "Play Icon",
+              "component": {
+                "type": "group",
+                "name": "divi/icon",
+                "props": {
+                  "grouped": false,
+                  "fieldLabel": "Play Icon",
+                  "fields": {
+                    "icon": {
+                      "render": true
+                    }
+                  }
+                }
+              }
+            }
+          },
+          "background": {
+            "groupType": "group-item",
+            "item": {
+              "groupSlug": "designControls",
+              "attrName": "overlay.decoration.background",
+              "subName": "color",
+              "priority": 10,
+              "render": true,
+              "label": "Thumbnail Overlay Color",
+              "description": "Pick a color to use for the overlay that appears behind the play icon when hovering over the video.",
+              "features": {
+                "dynamicContent": {
+                  "type": "color"
+                }
+              },
+              "component": {
+                "type": "field",
+                "name": "divi/color-picker"
+              }
+            }
+          }
+        }
+      }
+    },
+    "sliderControls": {
+      "type": "object",
+      "settings": {
+        "advanced": {
+          "color": {
+            "groupType": "group-item",
+            "item": {
+              "groupSlug": "designControls",
+              "attrName": "sliderControls.advanced",
+              "subName": "color",
+              "priority": 10,
+              "render": true,
+              "label": "Slider Controls Color",
+              "description": "Here you can choose whether your color should be light or dark. If you are working with a dark background, then your controls color should be light. If your background is light, then your controls color should be set to dark.",
+              "category": "color_option",
+              "features": {
+                "preset": [
+                  "html"
+                ]
+              },
+              "defaultAttr": {
+                "desktop": {
+                  "value": {
+                    "color": "light"
+                  }
+                }
+              },
+              "component": {
+                "type": "field",
+                "name": "divi/select",
+                "props": {
+                  "options": {
+                    "light": {
+                      "label": "Light"
+                    },
+                    "dark": {
+                      "label": "Dark"
+                    }
+                  }
+                }
+              }
+            }
+          },
+          "useArrows": {
+            "groupType": "group-item",
+            "item": {
+              "groupSlug": "contentElements",
+              "attrName": "sliderControls.advanced",
+              "subName": "useArrows",
+              "priority": 20,
+              "render": true,
+              "label": "Show Arrows",
+              "description": "This setting will turn on and off the navigation arrows.",
+              "category": "configuration",
+              "features": {
+                "sticky": false,
+                "preset": [
+                  "html"
+                ]
+              },
+              "defaultAttr": {
+                "desktop": {
+                  "value": {
+                    "useArrows": "on"
+                  }
+                }
+              },
+              "component": {
+                "type": "field",
+                "name": "divi/toggle"
+              }
+            }
+          },
+          "useThumbnails": {
+            "groupType": "group-item",
+            "item": {
+              "groupSlug": "contentElements",
+              "attrName": "sliderControls.advanced",
+              "subName": "useThumbnails",
+              "priority": 30,
+              "render": true,
+              "label": "Slider Controls",
+              "description": "This setting will let you choose to use the thumbnail track controls below the slider or dot navigation at the bottom of the slider.",
+              "category": "configuration",
+              "features": {
+                "preset": [
+                  "html"
+                ]
+              },
+              "defaultAttr": {
+                "desktop": {
+                  "value": {
+                    "useThumbnails": "on"
+                  }
+                }
+              },
+              "component": {
+                "type": "field",
+                "name": "divi/select",
+                "props": {
+                  "options": {
+                    "on": {
+                      "label": "Use Thumbnail Track"
+                    },
+                    "off": {
+                      "label": "Use Dot Navigation"
+                    }
+                  }
+                }
+              }
+            }
+          }
+        }
+      }
+    }
+  },
+  "defaults": {
+    "render": {
+      "_comment": "!!! THIS IS AN AUTOMATICALLY GENERATED FILE - DO NOT EDIT !!!",
+      "module": {
+        "meta": {
+          "adminLabel": {
+            "desktop": {
+              "value": "Video Slider"
+            }
+          }
+        }
+      },
+      "overlay": {
+        "advanced": {
+          "desktop": {
+            "value": {
+              "showImageOverlay": "off"
+            }
+          }
+        },
+        "decoration": {
+          "background": {
+            "desktop": {
+              "value": {
+                "color": "rgba(0,0,0,.6)"
+              }
+            }
+          }
+        }
+      },
+      "playIcon": {
+        "decoration": {
+          "icon": {
+            "desktop": {
+              "value": {
+                "size": "96px",
+                "useSize": "off"
+              }
+            }
+          }
+        }
+      },
+      "sliderControls": {
+        "advanced": {
+          "desktop": {
+            "value": {
+              "color": "light",
+              "useArrows": "on",
+              "useThumbnails": "on"
+            }
+          }
+        }
+      }
+    },
+    "printedStyle": {
+      "_comment": "!!! THIS IS AN AUTOMATICALLY GENERATED FILE - DO NOT EDIT !!!",
+      "module": {
+        "decoration": {
+          "position": {
+            "desktop": {
+              "value": {
+                "mode": "relative",
+                "offset": {
+                  "horizontal": "0px",
+                  "vertical": "0px"
+                },
+                "origin": {
+                  "relative": "top left"
+                }
+              }
+            }
+          }
+        }
+      }
+    }
+  }
+}

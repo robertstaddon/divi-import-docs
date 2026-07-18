@@ -1,0 +1,839 @@
+{
+  "schemaVersion": 1,
+  "source": "audio/module.json",
+  "name": "divi/audio",
+  "slug": "audio",
+  "title": "Audio",
+  "titles": "Audios",
+  "category": "module",
+  "d4Shortcode": "et_pb_audio",
+  "childrenName": [],
+  "moduleClassName": "et_pb_audio",
+  "elements": [
+    "module",
+    "caption",
+    "artistName",
+    "albumName",
+    "audio",
+    "title",
+    "image"
+  ],
+  "groups": [
+    {
+      "path": "module.advanced.elements",
+      "element": "module",
+      "area": "advanced",
+      "group": "elements"
+    },
+    {
+      "path": "module.advanced.html",
+      "element": "module",
+      "area": "advanced",
+      "group": "html"
+    },
+    {
+      "path": "module.advanced.link",
+      "element": "module",
+      "area": "advanced",
+      "group": "link"
+    },
+    {
+      "path": "module.advanced.loop",
+      "element": "module",
+      "area": "advanced",
+      "group": "loop"
+    },
+    {
+      "path": "module.advanced.text",
+      "element": "module",
+      "area": "advanced",
+      "group": "text"
+    },
+    {
+      "path": "module.decoration.animation",
+      "element": "module",
+      "area": "decoration",
+      "group": "animation"
+    },
+    {
+      "path": "module.decoration.attributes",
+      "element": "module",
+      "area": "decoration",
+      "group": "attributes"
+    },
+    {
+      "path": "module.decoration.background",
+      "element": "module",
+      "area": "decoration",
+      "group": "background"
+    },
+    {
+      "path": "module.decoration.border",
+      "element": "module",
+      "area": "decoration",
+      "group": "border"
+    },
+    {
+      "path": "module.decoration.boxShadow",
+      "element": "module",
+      "area": "decoration",
+      "group": "boxShadow"
+    },
+    {
+      "path": "module.decoration.conditions",
+      "element": "module",
+      "area": "decoration",
+      "group": "conditions"
+    },
+    {
+      "path": "module.decoration.disabledOn",
+      "element": "module",
+      "area": "decoration",
+      "group": "disabledOn"
+    },
+    {
+      "path": "module.decoration.filters",
+      "element": "module",
+      "area": "decoration",
+      "group": "filters"
+    },
+    {
+      "path": "module.decoration.interactions",
+      "element": "module",
+      "area": "decoration",
+      "group": "interactions"
+    },
+    {
+      "path": "module.decoration.layout",
+      "element": "module",
+      "area": "decoration",
+      "group": "layout"
+    },
+    {
+      "path": "module.decoration.overflow",
+      "element": "module",
+      "area": "decoration",
+      "group": "overflow"
+    },
+    {
+      "path": "module.decoration.order",
+      "element": "module",
+      "area": "decoration",
+      "group": "order"
+    },
+    {
+      "path": "module.decoration.position",
+      "element": "module",
+      "area": "decoration",
+      "group": "position"
+    },
+    {
+      "path": "module.decoration.scroll",
+      "element": "module",
+      "area": "decoration",
+      "group": "scroll"
+    },
+    {
+      "path": "module.decoration.sizing",
+      "element": "module",
+      "area": "decoration",
+      "group": "sizing"
+    },
+    {
+      "path": "module.decoration.spacing",
+      "element": "module",
+      "area": "decoration",
+      "group": "spacing"
+    },
+    {
+      "path": "module.decoration.sticky",
+      "element": "module",
+      "area": "decoration",
+      "group": "sticky"
+    },
+    {
+      "path": "module.decoration.transform",
+      "element": "module",
+      "area": "decoration",
+      "group": "transform"
+    },
+    {
+      "path": "module.decoration.transition",
+      "element": "module",
+      "area": "decoration",
+      "group": "transition"
+    },
+    {
+      "path": "module.decoration.zIndex",
+      "element": "module",
+      "area": "decoration",
+      "group": "zIndex"
+    },
+    {
+      "path": "module.meta.meta",
+      "element": "module",
+      "area": "meta",
+      "group": "meta"
+    },
+    {
+      "path": "caption.decoration.font",
+      "element": "caption",
+      "area": "decoration",
+      "group": "font"
+    },
+    {
+      "path": "artistName.innerContent.groupType",
+      "element": "artistName",
+      "area": "innerContent",
+      "group": "groupType"
+    },
+    {
+      "path": "artistName.innerContent.item",
+      "element": "artistName",
+      "area": "innerContent",
+      "group": "item",
+      "component": "divi/text"
+    },
+    {
+      "path": "albumName.innerContent.groupType",
+      "element": "albumName",
+      "area": "innerContent",
+      "group": "groupType"
+    },
+    {
+      "path": "albumName.innerContent.item",
+      "element": "albumName",
+      "area": "innerContent",
+      "group": "item",
+      "component": "divi/text"
+    },
+    {
+      "path": "audio.innerContent.groupType",
+      "element": "audio",
+      "area": "innerContent",
+      "group": "groupType"
+    },
+    {
+      "path": "audio.innerContent.item",
+      "element": "audio",
+      "area": "innerContent",
+      "group": "item",
+      "component": "divi/upload"
+    },
+    {
+      "path": "title.innerContent.groupType",
+      "element": "title",
+      "area": "innerContent",
+      "group": "groupType"
+    },
+    {
+      "path": "title.innerContent.item",
+      "element": "title",
+      "area": "innerContent",
+      "group": "item",
+      "component": "divi/text"
+    },
+    {
+      "path": "title.decoration.font",
+      "element": "title",
+      "area": "decoration",
+      "group": "font"
+    },
+    {
+      "path": "image.innerContent.groupType",
+      "element": "image",
+      "area": "innerContent",
+      "group": "groupType"
+    },
+    {
+      "path": "image.innerContent.item",
+      "element": "image",
+      "area": "innerContent",
+      "group": "item",
+      "component": "divi/upload"
+    },
+    {
+      "path": "image.decoration.image",
+      "element": "image",
+      "area": "decoration",
+      "group": "image",
+      "groupType": "group",
+      "component": "divi/image"
+    }
+  ],
+  "fields": [
+    {
+      "path": "albumName.innerContent",
+      "attrName": "albumName.innerContent",
+      "traversalPath": "albumName.settings.innerContent.item",
+      "label": "Album",
+      "description": "Define an album name.",
+      "category": "basic_option",
+      "groupSlug": "contentText",
+      "component": "divi/text",
+      "componentType": "field",
+      "features": {
+        "sticky": false,
+        "dynamicContent": {
+          "type": "text"
+        },
+        "preset": "content"
+      },
+      "render": true,
+      "priority": 30
+    },
+    {
+      "path": "artistName.innerContent",
+      "attrName": "artistName.innerContent",
+      "traversalPath": "artistName.settings.innerContent.item",
+      "label": "Artist",
+      "description": "Define an artist name.",
+      "category": "basic_option",
+      "groupSlug": "contentText",
+      "component": "divi/text",
+      "componentType": "field",
+      "features": {
+        "sticky": false,
+        "dynamicContent": {
+          "type": "text"
+        },
+        "preset": "content"
+      },
+      "render": true,
+      "priority": 20
+    },
+    {
+      "path": "audio.innerContent",
+      "attrName": "audio.innerContent",
+      "traversalPath": "audio.settings.innerContent.item",
+      "label": "Audio File",
+      "description": "Define the audio file for use in the module. To remove an audio file from the module, simply delete the URL from the settings field.",
+      "category": "basic_option",
+      "groupSlug": "contentAudio",
+      "component": "divi/upload",
+      "componentType": "field",
+      "features": {
+        "hover": false,
+        "sticky": false,
+        "responsive": false,
+        "preset": "content"
+      },
+      "render": true,
+      "priority": 10
+    },
+    {
+      "path": "image",
+      "attrName": "image",
+      "traversalPath": "image.settings.decoration.image.component.props"
+    },
+    {
+      "path": "image.innerContent.src",
+      "attrName": "image.innerContent",
+      "subName": "src",
+      "traversalPath": "image.settings.innerContent.item",
+      "label": "Image",
+      "description": "Upload your desired image, or type in the URL to the image you would like to display.",
+      "category": "basic_option",
+      "groupSlug": "contentImage",
+      "component": "divi/upload",
+      "componentType": "field",
+      "features": {
+        "dynamicContent": {
+          "type": "image"
+        },
+        "preset": "content"
+      },
+      "render": true,
+      "priority": 10
+    },
+    {
+      "path": "title.innerContent",
+      "attrName": "title.innerContent",
+      "traversalPath": "title.settings.innerContent.item",
+      "label": "Title",
+      "description": "Define a title.",
+      "category": "basic_option",
+      "groupSlug": "contentText",
+      "component": "divi/text",
+      "componentType": "field",
+      "features": {
+        "sticky": false,
+        "dynamicContent": {
+          "type": "text"
+        },
+        "preset": "content"
+      },
+      "render": true,
+      "priority": 10
+    }
+  ],
+  "attributeDefinitions": {
+    "module": {
+      "type": "object",
+      "selector": "{{selector}}",
+      "settings": {
+        "meta": {
+          "meta": {}
+        },
+        "advanced": {
+          "elements": {},
+          "html": {},
+          "link": {},
+          "loop": {},
+          "text": {}
+        },
+        "decoration": {
+          "animation": {},
+          "attributes": {},
+          "background": {},
+          "border": {},
+          "boxShadow": {},
+          "conditions": {},
+          "disabledOn": {},
+          "filters": {},
+          "interactions": {},
+          "layout": {},
+          "overflow": {},
+          "order": {},
+          "position": {},
+          "scroll": {},
+          "sizing": {},
+          "spacing": {},
+          "sticky": {},
+          "transform": {},
+          "transition": {},
+          "zIndex": {}
+        }
+      },
+      "styleProps": {
+        "background": {
+          "selector": "{{selector}}.et_pb_audio_module",
+          "important": true
+        },
+        "spacing": {
+          "selector": "{{selector}}.et_pb_audio_module",
+          "propertySelectors": {
+            "desktop": {
+              "value": {
+                "padding": "{{selectorPrefix}}.et_pb_column {{baseSelector}} .et_pb_audio_module_content"
+              }
+            }
+          },
+          "important": true
+        },
+        "sizing": {
+          "propertySelectors": {
+            "desktop": {
+              "value": {
+                "margin-left": "{{selector}}.et_pb_audio_module.et_pb_module",
+                "margin-right": "{{selector}}.et_pb_audio_module.et_pb_module"
+              }
+            }
+          },
+          "important": {
+            "desktop": {
+              "value": {
+                "margin-left": true,
+                "margin-right": true
+              }
+            }
+          }
+        },
+        "border": {
+          "selector": "{{selector}}.et_pb_audio_module"
+        },
+        "boxShadow": {
+          "useOverlay": true
+        },
+        "overflow": {
+          "selector": "{{selector}}.et_pb_audio_module"
+        },
+        "layout": {
+          "selector": "{{selector}}, {{selector}} .et_pb_audio_module_content"
+        }
+      },
+      "styleComponentsProps": {
+        "boxShadow": {
+          "settings": {
+            "overlay": true
+          }
+        }
+      }
+    },
+    "caption": {
+      "type": "object",
+      "selector": "{{selector}}.et_pb_audio_module p",
+      "supportsCustomAttributes": true,
+      "settings": {
+        "decoration": {
+          "font": {
+            "component": {
+              "props": {
+                "groupLabel": "Caption Text",
+                "fieldLabel": "Caption",
+                "dynamicSubgroupHost": true,
+                "dynamicSubgroupHostLayoutStyle": "moduleLayout"
+              }
+            }
+          }
+        }
+      },
+      "styleProps": {
+        "font": {
+          "important": {
+            "font": {
+              "desktop": {
+                "value": {
+                  "color": true
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "artistName": {
+      "type": "object",
+      "selector": "{{selector}}.et_pb_audio_module p.et_audio_module_meta strong",
+      "tagName": "strong",
+      "inlineEditor": false,
+      "allowHtml": true,
+      "childrenSanitizer": "et_core_esc_previously",
+      "settings": {
+        "innerContent": {
+          "groupType": "group-item",
+          "item": {
+            "priority": 20,
+            "groupSlug": "contentText",
+            "render": true,
+            "attrName": "artistName.innerContent",
+            "label": "Artist",
+            "description": "Define an artist name.",
+            "category": "basic_option",
+            "features": {
+              "sticky": false,
+              "dynamicContent": {
+                "type": "text"
+              },
+              "preset": "content"
+            },
+            "component": {
+              "name": "divi/text",
+              "type": "field"
+            }
+          }
+        }
+      }
+    },
+    "albumName": {
+      "type": "object",
+      "selector": "{{selector}}.et_pb_audio_module p.et_audio_module_meta span",
+      "tagName": "span",
+      "inlineEditor": false,
+      "allowHtml": true,
+      "childrenSanitizer": "et_core_esc_previously",
+      "settings": {
+        "innerContent": {
+          "groupType": "group-item",
+          "item": {
+            "priority": 30,
+            "groupSlug": "contentText",
+            "render": true,
+            "attrName": "albumName.innerContent",
+            "label": "Album",
+            "description": "Define an album name.",
+            "category": "basic_option",
+            "features": {
+              "sticky": false,
+              "dynamicContent": {
+                "type": "text"
+              },
+              "preset": "content"
+            },
+            "component": {
+              "name": "divi/text",
+              "type": "field"
+            }
+          }
+        }
+      }
+    },
+    "audio": {
+      "type": "object",
+      "settings": {
+        "innerContent": {
+          "groupType": "group-item",
+          "item": {
+            "priority": 10,
+            "groupSlug": "contentAudio",
+            "render": true,
+            "attrName": "audio.innerContent",
+            "label": "Audio File",
+            "description": "Define the audio file for use in the module. To remove an audio file from the module, simply delete the URL from the settings field.",
+            "category": "basic_option",
+            "features": {
+              "hover": false,
+              "sticky": false,
+              "responsive": false,
+              "preset": "content"
+            },
+            "component": {
+              "name": "divi/upload",
+              "type": "field",
+              "props": {
+                "dataType": "audio",
+                "chooseText": "Choose an Audio file",
+                "uploadButtonText": "Upload an audio file"
+              }
+            }
+          }
+        }
+      }
+    },
+    "title": {
+      "type": "object",
+      "selector": "{{selector}} h2, {{selector}} h1.et_pb_module_header, {{selector}} h3.et_pb_module_header, {{selector}} h4.et_pb_module_header, {{selector}} h5.et_pb_module_header, {{selector}} h6.et_pb_module_header",
+      "attributes": {
+        "class": "et_pb_module_header"
+      },
+      "supportsCustomAttributes": true,
+      "settings": {
+        "innerContent": {
+          "groupType": "group-item",
+          "item": {
+            "priority": 10,
+            "groupSlug": "contentText",
+            "render": true,
+            "attrName": "title.innerContent",
+            "label": "Title",
+            "description": "Define a title.",
+            "category": "basic_option",
+            "features": {
+              "sticky": false,
+              "dynamicContent": {
+                "type": "text"
+              },
+              "preset": "content"
+            },
+            "component": {
+              "name": "divi/text",
+              "type": "field"
+            }
+          }
+        },
+        "decoration": {
+          "font": {
+            "priority": 10,
+            "component": {
+              "props": {
+                "groupLabel": "Title Text",
+                "fieldLabel": "Title",
+                "dynamicSubgroupHost": true,
+                "dynamicSubgroupHostLayoutStyle": "moduleLayout"
+              }
+            }
+          }
+        }
+      },
+      "tagName": "h2",
+      "inlineEditor": "plainText",
+      "allowHtml": true,
+      "elementType": "heading",
+      "childrenSanitizer": "et_core_esc_previously",
+      "styleProps": {
+        "selector": "{{selector}}.et_pb_audio_module h2, {{selector}}.et_pb_audio_module h1.et_pb_module_header, {{selector}}.et_pb_audio_module h3.et_pb_module_header, {{selector}}.et_pb_audio_module h4.et_pb_module_header, {{selector}}.et_pb_audio_module h5.et_pb_module_header, {{selector}}.et_pb_audio_module h6.et_pb_module_header",
+        "font": {
+          "important": {
+            "font": {
+              "desktop": {
+                "value": {
+                  "color": true
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "image": {
+      "type": "object",
+      "selector": "{{selector}} .et_pb_audio_cover_art",
+      "supportsCustomAttributes": true,
+      "elementType": "image",
+      "settings": {
+        "innerContent": {
+          "groupType": "group-item",
+          "item": {
+            "groupSlug": "contentImage",
+            "priority": 10,
+            "render": true,
+            "attrName": "image.innerContent",
+            "subName": "src",
+            "label": "Image",
+            "description": "Upload your desired image, or type in the URL to the image you would like to display.",
+            "category": "basic_option",
+            "features": {
+              "dynamicContent": {
+                "type": "image"
+              },
+              "preset": "content"
+            },
+            "component": {
+              "name": "divi/upload",
+              "type": "field",
+              "props": {
+                "chooseText": "Choose an Image",
+                "uploadButtonText": "Upload an image"
+              }
+            }
+          }
+        },
+        "decoration": {
+          "image": {
+            "panel": "design",
+            "groupType": "group",
+            "groupName": "image",
+            "priority": 10,
+            "component": {
+              "type": "group",
+              "name": "divi/image",
+              "props": {
+                "attrName": "image",
+                "groupLabel": "Image",
+                "grouped": true,
+                "dynamicSubgroupHost": true,
+                "presetGroup": "divi/image"
+              }
+            }
+          }
+        }
+      },
+      "styleProps": {
+        "fit": {
+          "selector": "{{selector}} .et_pb_audio_cover_art"
+        },
+        "sizing": {
+          "propertySelectors": {
+            "desktop": {
+              "value": {
+                "aspect-ratio": "{{selector}} .et_pb_audio_cover_art"
+              }
+            }
+          }
+        },
+        "border": {
+          "selector": "{{selector}} .et_pb_audio_cover_art"
+        },
+        "boxShadow": {
+          "useOverlay": true
+        }
+      },
+      "styleComponentsProps": {
+        "background": false,
+        "boxShadow": {
+          "settings": {
+            "overlay": true
+          }
+        }
+      }
+    }
+  },
+  "defaults": {
+    "render": {
+      "_comment": "!!! THIS IS AN AUTOMATICALLY GENERATED FILE - DO NOT EDIT !!!",
+      "module": {
+        "meta": {
+          "adminLabel": {
+            "desktop": {
+              "value": "Audio"
+            }
+          }
+        },
+        "decoration": {
+          "background": {
+            "desktop": {
+              "value": {
+                "color": "$variable({\"type\":\"color\",\"value\":{\"name\":\"gcid-primary-color\",\"settings\":{}}})$"
+              }
+            }
+          }
+        },
+        "advanced": {
+          "text": {
+            "text": {
+              "desktop": {
+                "value": {
+                  "color": "dark"
+                }
+              }
+            }
+          }
+        }
+      },
+      "title": {
+        "decoration": {
+          "font": {
+            "font": {
+              "desktop": {
+                "value": {
+                  "headingLevel": "h2"
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "printedStyle": {
+      "_comment": "!!! THIS IS AN AUTOMATICALLY GENERATED FILE - DO NOT EDIT !!!",
+      "module": {
+        "advanced": {
+          "text": {
+            "text": {
+              "desktop": {
+                "value": {
+                  "orientation": "center"
+                }
+              }
+            }
+          }
+        },
+        "decoration": {
+          "layout": {
+            "desktop": {
+              "value": {
+                "flexDirection": "column",
+                "rowGap": "15px"
+              }
+            }
+          },
+          "position": {
+            "desktop": {
+              "value": {
+                "mode": "relative",
+                "offset": {
+                  "horizontal": "0px",
+                  "vertical": "0px"
+                },
+                "origin": {
+                  "relative": "top left"
+                }
+              }
+            }
+          }
+        }
+      },
+      "image": {
+        "decoration": {
+          "fit": {
+            "desktop": {
+              "value": {
+                "objectFit": "cover"
+              }
+            }
+          }
+        }
+      }
+    }
+  }
+}

@@ -1,0 +1,1007 @@
+{
+  "schemaVersion": 1,
+  "source": "portfolio/module.json",
+  "name": "divi/portfolio",
+  "slug": "portfolio",
+  "title": "Portfolio",
+  "titles": "Portfolios",
+  "category": "module",
+  "d4Shortcode": "et_pb_portfolio",
+  "childrenName": [],
+  "elements": [
+    "module",
+    "portfolio",
+    "portfolioGrid",
+    "title",
+    "overlay",
+    "image",
+    "meta",
+    "pagination"
+  ],
+  "groups": [
+    {
+      "path": "module.advanced.elements",
+      "element": "module",
+      "area": "advanced",
+      "group": "elements",
+      "groupType": "group-item"
+    },
+    {
+      "path": "module.advanced.html",
+      "element": "module",
+      "area": "advanced",
+      "group": "html"
+    },
+    {
+      "path": "module.advanced.link",
+      "element": "module",
+      "area": "advanced",
+      "group": "link"
+    },
+    {
+      "path": "module.advanced.text",
+      "element": "module",
+      "area": "advanced",
+      "group": "text"
+    },
+    {
+      "path": "module.decoration.animation",
+      "element": "module",
+      "area": "decoration",
+      "group": "animation"
+    },
+    {
+      "path": "module.decoration.attributes",
+      "element": "module",
+      "area": "decoration",
+      "group": "attributes"
+    },
+    {
+      "path": "module.decoration.background",
+      "element": "module",
+      "area": "decoration",
+      "group": "background"
+    },
+    {
+      "path": "module.decoration.conditions",
+      "element": "module",
+      "area": "decoration",
+      "group": "conditions"
+    },
+    {
+      "path": "module.decoration.border",
+      "element": "module",
+      "area": "decoration",
+      "group": "border"
+    },
+    {
+      "path": "module.decoration.disabledOn",
+      "element": "module",
+      "area": "decoration",
+      "group": "disabledOn"
+    },
+    {
+      "path": "module.decoration.filters",
+      "element": "module",
+      "area": "decoration",
+      "group": "filters"
+    },
+    {
+      "path": "module.decoration.interactions",
+      "element": "module",
+      "area": "decoration",
+      "group": "interactions"
+    },
+    {
+      "path": "module.decoration.overflow",
+      "element": "module",
+      "area": "decoration",
+      "group": "overflow"
+    },
+    {
+      "path": "module.decoration.order",
+      "element": "module",
+      "area": "decoration",
+      "group": "order"
+    },
+    {
+      "path": "module.decoration.position",
+      "element": "module",
+      "area": "decoration",
+      "group": "position"
+    },
+    {
+      "path": "module.decoration.scroll",
+      "element": "module",
+      "area": "decoration",
+      "group": "scroll",
+      "groupType": "group-item"
+    },
+    {
+      "path": "module.decoration.sizing",
+      "element": "module",
+      "area": "decoration",
+      "group": "sizing"
+    },
+    {
+      "path": "module.decoration.spacing",
+      "element": "module",
+      "area": "decoration",
+      "group": "spacing"
+    },
+    {
+      "path": "module.decoration.sticky",
+      "element": "module",
+      "area": "decoration",
+      "group": "sticky"
+    },
+    {
+      "path": "module.decoration.boxShadow",
+      "element": "module",
+      "area": "decoration",
+      "group": "boxShadow"
+    },
+    {
+      "path": "module.decoration.transform",
+      "element": "module",
+      "area": "decoration",
+      "group": "transform"
+    },
+    {
+      "path": "module.decoration.transition",
+      "element": "module",
+      "area": "decoration",
+      "group": "transition"
+    },
+    {
+      "path": "module.decoration.zIndex",
+      "element": "module",
+      "area": "decoration",
+      "group": "zIndex"
+    },
+    {
+      "path": "module.meta.meta",
+      "element": "module",
+      "area": "meta",
+      "group": "meta"
+    },
+    {
+      "path": "portfolio.innerContent.groupType",
+      "element": "portfolio",
+      "area": "innerContent",
+      "group": "groupType"
+    },
+    {
+      "path": "portfolio.innerContent.items",
+      "element": "portfolio",
+      "area": "innerContent",
+      "group": "items"
+    },
+    {
+      "path": "portfolio.advanced.showTitle",
+      "element": "portfolio",
+      "area": "advanced",
+      "group": "showTitle",
+      "groupType": "group-item"
+    },
+    {
+      "path": "portfolio.advanced.showCategories",
+      "element": "portfolio",
+      "area": "advanced",
+      "group": "showCategories",
+      "groupType": "group-item"
+    },
+    {
+      "path": "portfolio.advanced.showPagination",
+      "element": "portfolio",
+      "area": "advanced",
+      "group": "showPagination",
+      "groupType": "group-item"
+    },
+    {
+      "path": "portfolioGrid.decoration.layout",
+      "element": "portfolioGrid",
+      "area": "decoration",
+      "group": "layout",
+      "groupType": "group-item"
+    },
+    {
+      "path": "title.decoration.font",
+      "element": "title",
+      "area": "decoration",
+      "group": "font"
+    },
+    {
+      "path": "overlay.advanced.iconColor",
+      "element": "overlay",
+      "area": "advanced",
+      "group": "iconColor",
+      "groupType": "group-item"
+    },
+    {
+      "path": "overlay.advanced.hoverIcon",
+      "element": "overlay",
+      "area": "advanced",
+      "group": "hoverIcon",
+      "groupType": "group-item"
+    },
+    {
+      "path": "overlay.decoration.background",
+      "element": "overlay",
+      "area": "decoration",
+      "group": "background",
+      "groupType": "group-item"
+    },
+    {
+      "path": "image.decoration.image",
+      "element": "image",
+      "area": "decoration",
+      "group": "image",
+      "groupType": "group",
+      "component": "divi/image"
+    },
+    {
+      "path": "meta.decoration.font",
+      "element": "meta",
+      "area": "decoration",
+      "group": "font"
+    },
+    {
+      "path": "pagination.decoration.font",
+      "element": "pagination",
+      "area": "decoration",
+      "group": "font"
+    }
+  ],
+  "fields": [
+    {
+      "path": "image",
+      "attrName": "image",
+      "traversalPath": "image.settings.decoration.image.component.props"
+    },
+    {
+      "path": "overlay.advanced.hoverIcon",
+      "attrName": "overlay.advanced.hoverIcon",
+      "traversalPath": "overlay.settings.advanced.hoverIcon.item",
+      "label": "Hover Icon Picker",
+      "description": "Here you can define a custom icon for the overlay.",
+      "category": "configuration",
+      "groupSlug": "designOverlay",
+      "component": "divi/icon-picker",
+      "componentType": "field",
+      "features": {
+        "preset": [
+          "html"
+        ]
+      },
+      "render": true,
+      "priority": 20
+    },
+    {
+      "path": "overlay.advanced.iconColor",
+      "attrName": "overlay.advanced.iconColor",
+      "traversalPath": "overlay.settings.advanced.iconColor.item",
+      "label": "Zoom Icon Color",
+      "description": "Here you can define a custom color for the zoom icon.",
+      "groupSlug": "designOverlay",
+      "component": "divi/color-picker",
+      "componentType": "field",
+      "features": {
+        "dynamicContent": {
+          "type": "color"
+        }
+      },
+      "render": true,
+      "priority": 5
+    },
+    {
+      "path": "overlay.decoration.background.color",
+      "attrName": "overlay.decoration.background",
+      "subName": "color",
+      "traversalPath": "overlay.settings.decoration.background.item",
+      "label": "Hover Overlay Color",
+      "description": "Here you can define a custom color for the overlay.",
+      "groupSlug": "designOverlay",
+      "component": "divi/color-picker",
+      "componentType": "field",
+      "features": {
+        "dynamicContent": {
+          "type": "color"
+        }
+      },
+      "render": true,
+      "priority": 10
+    },
+    {
+      "path": "portfolio.advanced.showCategories",
+      "attrName": "portfolio.advanced.showCategories",
+      "traversalPath": "portfolio.settings.advanced.showCategories.item",
+      "label": "Show Categories",
+      "description": "Turn the category links on or off.",
+      "category": "configuration",
+      "groupSlug": "contentElements",
+      "component": "divi/toggle",
+      "componentType": "field",
+      "features": {
+        "sticky": false,
+        "preset": [
+          "html"
+        ]
+      },
+      "render": true,
+      "priority": 10
+    },
+    {
+      "path": "portfolio.advanced.showPagination",
+      "attrName": "portfolio.advanced.showPagination",
+      "traversalPath": "portfolio.settings.advanced.showPagination.item",
+      "label": "Show Pagination",
+      "description": "Turn the pagination on or off.",
+      "category": "configuration",
+      "groupSlug": "contentElements",
+      "component": "divi/toggle",
+      "componentType": "field",
+      "features": {
+        "sticky": false,
+        "preset": [
+          "html"
+        ]
+      },
+      "render": true,
+      "priority": 10
+    },
+    {
+      "path": "portfolio.advanced.showTitle",
+      "attrName": "portfolio.advanced.showTitle",
+      "traversalPath": "portfolio.settings.advanced.showTitle.item",
+      "label": "Show Title",
+      "description": "Turn project titles on or off.",
+      "category": "configuration",
+      "groupSlug": "contentElements",
+      "component": "divi/toggle",
+      "componentType": "field",
+      "features": {
+        "sticky": false,
+        "preset": [
+          "html"
+        ]
+      },
+      "render": true,
+      "priority": 10
+    },
+    {
+      "path": "portfolio.innerContent.includedCategories",
+      "attrName": "portfolio.innerContent",
+      "subName": "includedCategories",
+      "traversalPath": "portfolio.settings.innerContent.items.includedCategories",
+      "label": "Included Categories",
+      "description": "Select the categories that you would like to include in the feed.",
+      "category": "basic_option",
+      "groupSlug": "content",
+      "component": "divi/checkboxes",
+      "componentType": "field",
+      "options": [],
+      "features": {
+        "responsive": false,
+        "hover": false,
+        "sticky": false,
+        "preset": "content"
+      },
+      "render": true,
+      "priority": 10
+    },
+    {
+      "path": "portfolio.innerContent.postsNumber",
+      "attrName": "portfolio.innerContent",
+      "subName": "postsNumber",
+      "traversalPath": "portfolio.settings.innerContent.items.postsNumber",
+      "label": "Post Count",
+      "description": "Define the number of projects that should be displayed per page.",
+      "category": "configuration",
+      "groupSlug": "content",
+      "component": "divi/text",
+      "componentType": "field",
+      "features": {
+        "responsive": false,
+        "hover": false,
+        "sticky": false,
+        "preset": "content"
+      },
+      "render": true,
+      "priority": 10
+    }
+  ],
+  "attributeDefinitions": {
+    "module": {
+      "type": "object",
+      "selector": "{{selector}}",
+      "styleProps": {
+        "background": {
+          "selector": "{{selector}} .et_pb_portfolio_item"
+        },
+        "spacing": {
+          "important": {
+            "desktop": {
+              "value": {
+                "margin": true
+              }
+            }
+          }
+        },
+        "border": {
+          "selector": "{{selector}} .et_pb_portfolio_item"
+        }
+      },
+      "settings": {
+        "meta": {
+          "meta": {}
+        },
+        "advanced": {
+          "elements": {
+            "groupType": "group-item",
+            "item": {
+              "groupSlug": "contentElements",
+              "priority": 20,
+              "render": true,
+              "component": {
+                "type": "group",
+                "name": "divi/elements",
+                "props": {
+                  "grouped": false
+                }
+              }
+            }
+          },
+          "html": {},
+          "link": {},
+          "text": {
+            "priority": 20,
+            "component": {
+              "props": {
+                "fields": {
+                  "color": {
+                    "render": true
+                  }
+                }
+              }
+            }
+          }
+        },
+        "decoration": {
+          "animation": {},
+          "attributes": {},
+          "background": {},
+          "conditions": {},
+          "border": {},
+          "disabledOn": {},
+          "filters": {},
+          "interactions": {},
+          "overflow": {},
+          "order": {},
+          "position": {},
+          "scroll": {
+            "groupType": "group-item",
+            "item": {
+              "priority": 20,
+              "render": true,
+              "groupSlug": "advancedScrollModule",
+              "component": {
+                "name": "divi/scroll",
+                "type": "group",
+                "props": {
+                  "grouped": false,
+                  "fields": {
+                    "gridMotion": {
+                      "render": true
+                    }
+                  }
+                }
+              }
+            }
+          },
+          "sizing": {},
+          "spacing": {},
+          "sticky": {},
+          "boxShadow": {},
+          "transform": {},
+          "transition": {},
+          "zIndex": {}
+        }
+      }
+    },
+    "portfolio": {
+      "type": "object",
+      "selector": "{{selector}}",
+      "settings": {
+        "innerContent": {
+          "groupType": "group-items",
+          "items": {
+            "postsNumber": {
+              "groupSlug": "content",
+              "attrName": "portfolio.innerContent",
+              "subName": "postsNumber",
+              "label": "Post Count",
+              "description": "Define the number of projects that should be displayed per page.",
+              "category": "configuration",
+              "priority": 10,
+              "render": true,
+              "features": {
+                "responsive": false,
+                "hover": false,
+                "sticky": false,
+                "preset": "content"
+              },
+              "component": {
+                "type": "field",
+                "name": "divi/text",
+                "props": {
+                  "showPlaceholderOnEmpty": true
+                }
+              }
+            },
+            "includedCategories": {
+              "groupSlug": "content",
+              "attrName": "portfolio.innerContent",
+              "subName": "includedCategories",
+              "label": "Included Categories",
+              "description": "Select the categories that you would like to include in the feed.",
+              "category": "basic_option",
+              "priority": 10,
+              "render": true,
+              "features": {
+                "responsive": false,
+                "hover": false,
+                "sticky": false,
+                "preset": "content"
+              },
+              "component": {
+                "type": "field",
+                "name": "divi/checkboxes",
+                "props": {
+                  "options": [],
+                  "value": []
+                }
+              }
+            }
+          }
+        },
+        "advanced": {
+          "showTitle": {
+            "groupType": "group-item",
+            "item": {
+              "groupSlug": "contentElements",
+              "attrName": "portfolio.advanced.showTitle",
+              "label": "Show Title",
+              "description": "Turn project titles on or off.",
+              "category": "configuration",
+              "priority": 10,
+              "render": true,
+              "features": {
+                "sticky": false,
+                "preset": [
+                  "html"
+                ]
+              },
+              "component": {
+                "type": "field",
+                "name": "divi/toggle"
+              }
+            }
+          },
+          "showCategories": {
+            "groupType": "group-item",
+            "item": {
+              "groupSlug": "contentElements",
+              "attrName": "portfolio.advanced.showCategories",
+              "label": "Show Categories",
+              "description": "Turn the category links on or off.",
+              "category": "configuration",
+              "priority": 10,
+              "render": true,
+              "features": {
+                "sticky": false,
+                "preset": [
+                  "html"
+                ]
+              },
+              "component": {
+                "type": "field",
+                "name": "divi/toggle"
+              }
+            }
+          },
+          "showPagination": {
+            "groupType": "group-item",
+            "item": {
+              "groupSlug": "contentElements",
+              "attrName": "portfolio.advanced.showPagination",
+              "label": "Show Pagination",
+              "description": "Turn the pagination on or off.",
+              "category": "configuration",
+              "priority": 10,
+              "render": true,
+              "features": {
+                "sticky": false,
+                "preset": [
+                  "html"
+                ]
+              },
+              "component": {
+                "type": "field",
+                "name": "divi/toggle"
+              }
+            }
+          }
+        }
+      }
+    },
+    "portfolioGrid": {
+      "type": "object",
+      "selector": "{{selector}} .et_pb_posts",
+      "elementType": "wrapper",
+      "attributes": {
+        "class": "et_pb_ajax_pagination_container"
+      },
+      "settings": {
+        "advanced": {},
+        "decoration": {
+          "layout": {
+            "groupType": "group-item",
+            "item": {
+              "groupSlug": "designLayout",
+              "priority": 10,
+              "render": true,
+              "component": {
+                "type": "group",
+                "name": "divi/layout",
+                "props": {
+                  "grouped": false,
+                  "defaultGroupAttr": {
+                    "desktop": {
+                      "value": {
+                        "display": "grid",
+                        "gridColumnCount": "4",
+                        "flexDirection": "column"
+                      }
+                    }
+                  },
+                  "fields": {
+                    "gridColumnCount": {
+                      "baseFieldDefault": "4"
+                    }
+                  }
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "title": {
+      "type": "object",
+      "selector": "{{selector}} .et_pb_module_header",
+      "supportsCustomAttributes": true,
+      "elementType": "heading",
+      "attributes": {
+        "class": "et_pb_module_header"
+      },
+      "styleProps": {
+        "font": {
+          "important": true
+        }
+      },
+      "settings": {
+        "decoration": {
+          "font": {
+            "component": {
+              "props": {
+                "fieldLabel": "Title",
+                "groupLabel": "Title Text",
+                "dynamicSubgroupHost": true,
+                "fields": {
+                  "headingLevel": {
+                    "render": true
+                  }
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "overlay": {
+      "type": "object",
+      "selector": "{{selector}} .et_pb_portfolio_item .et_overlay",
+      "settings": {
+        "advanced": {
+          "iconColor": {
+            "groupType": "group-item",
+            "item": {
+              "groupSlug": "designOverlay",
+              "attrName": "overlay.advanced.iconColor",
+              "label": "Zoom Icon Color",
+              "description": "Here you can define a custom color for the zoom icon.",
+              "priority": 5,
+              "render": true,
+              "features": {
+                "dynamicContent": {
+                  "type": "color"
+                }
+              },
+              "component": {
+                "type": "field",
+                "name": "divi/color-picker"
+              }
+            }
+          },
+          "hoverIcon": {
+            "groupType": "group-item",
+            "item": {
+              "groupSlug": "designOverlay",
+              "attrName": "overlay.advanced.hoverIcon",
+              "label": "Hover Icon Picker",
+              "description": "Here you can define a custom icon for the overlay.",
+              "category": "configuration",
+              "priority": 20,
+              "render": true,
+              "features": {
+                "preset": [
+                  "html"
+                ]
+              },
+              "component": {
+                "type": "field",
+                "name": "divi/icon-picker"
+              }
+            }
+          }
+        },
+        "decoration": {
+          "background": {
+            "groupType": "group-item",
+            "item": {
+              "groupSlug": "designOverlay",
+              "attrName": "overlay.decoration.background",
+              "subName": "color",
+              "label": "Hover Overlay Color",
+              "description": "Here you can define a custom color for the overlay.",
+              "priority": 10,
+              "render": true,
+              "features": {
+                "dynamicContent": {
+                  "type": "color"
+                }
+              },
+              "component": {
+                "type": "field",
+                "name": "divi/color-picker"
+              }
+            }
+          }
+        }
+      }
+    },
+    "image": {
+      "type": "object",
+      "selector": "{{selector}} .et_portfolio_image",
+      "supportsCustomAttributes": true,
+      "styleProps": {
+        "fit": {
+          "selector": "{{selector}} .et_portfolio_image img"
+        },
+        "sizing": {
+          "propertySelectors": {
+            "desktop": {
+              "value": {
+                "aspect-ratio": "{{selector}} .et_portfolio_image img"
+              }
+            }
+          }
+        },
+        "boxShadow": {
+          "useOverlay": true
+        }
+      },
+      "styleComponentsProps": {
+        "background": false,
+        "boxShadow": {
+          "settings": {
+            "overlay": true
+          }
+        }
+      },
+      "settings": {
+        "decoration": {
+          "image": {
+            "panel": "design",
+            "groupType": "group",
+            "groupName": "image",
+            "priority": 10,
+            "component": {
+              "type": "group",
+              "name": "divi/image",
+              "props": {
+                "attrName": "image",
+                "groupLabel": "Image",
+                "grouped": true,
+                "dynamicSubgroupHost": true,
+                "presetGroup": "divi/image"
+              }
+            }
+          }
+        }
+      }
+    },
+    "meta": {
+      "type": "object",
+      "selector": "{{selector}} .et_pb_portfolio_item .post-meta, {{selector}} .et_pb_portfolio_item .post-meta a, {{selector}} .et_pb_portfolio_item .post-meta a:hover",
+      "supportsCustomAttributes": true,
+      "attributes": {
+        "class": "post-meta"
+      },
+      "settings": {
+        "decoration": {
+          "font": {
+            "component": {
+              "props": {
+                "fieldLabel": "Meta",
+                "groupLabel": "Meta Text",
+                "dynamicSubgroupHost": true
+              }
+            }
+          }
+        }
+      }
+    },
+    "pagination": {
+      "type": "object",
+      "selector": "{{selector}} .wp-pagenavi a, {{selector}} .wp-pagenavi span, {{selector}} .pagination a",
+      "supportsCustomAttributes": true,
+      "attributes": {
+        "class": "pagination clearfix"
+      },
+      "settings": {
+        "decoration": {
+          "font": {
+            "component": {
+              "props": {
+                "fieldLabel": "Pagination",
+                "groupLabel": "Pagination Text",
+                "dynamicSubgroupHost": true
+              }
+            }
+          }
+        }
+      }
+    }
+  },
+  "defaults": {
+    "render": {
+      "_comment": "!!! THIS IS AN AUTOMATICALLY GENERATED FILE - DO NOT EDIT !!!",
+      "module": {
+        "meta": {
+          "adminLabel": {
+            "desktop": {
+              "value": "Portfolio"
+            }
+          }
+        },
+        "advanced": {
+          "text": {
+            "text": {
+              "desktop": {
+                "value": {
+                  "color": "light"
+                }
+              }
+            }
+          }
+        }
+      },
+      "portfolio": {
+        "innerContent": {
+          "desktop": {
+            "value": {
+              "postsNumber": "10"
+            }
+          }
+        },
+        "advanced": {
+          "showCategories": {
+            "desktop": {
+              "value": "on"
+            }
+          },
+          "showTitle": {
+            "desktop": {
+              "value": "on"
+            }
+          },
+          "showPagination": {
+            "desktop": {
+              "value": "on"
+            }
+          },
+          "layout": {
+            "desktop": {
+              "value": "fullwidth"
+            }
+          }
+        }
+      },
+      "title": {
+        "decoration": {
+          "font": {
+            "font": {
+              "desktop": {
+                "value": {
+                  "headingLevel": "h2"
+                }
+              }
+            }
+          }
+        }
+      },
+      "portfolioGrid": {
+        "advanced": {
+          "flexType": {
+            "desktop": {
+              "value": "24_24"
+            }
+          }
+        },
+        "decoration": {
+          "layout": {
+            "desktop": {
+              "value": {
+                "display": "grid",
+                "gridColumnCount": "4"
+              }
+            }
+          }
+        }
+      },
+      "overlay": {
+        "advanced": {
+          "hoverIcon": {
+            "desktop": {
+              "value": {
+                "unicode": ""
+              }
+            }
+          }
+        }
+      }
+    },
+    "printedStyle": {
+      "_comment": "!!! THIS IS AN AUTOMATICALLY GENERATED FILE - DO NOT EDIT !!!",
+      "portfolioGrid": {
+        "decoration": {
+          "layout": {
+            "desktop": {
+              "value": {
+                "display": "grid",
+                "flexDirection": "column",
+                "gridColumnCount": "4"
+              }
+            }
+          }
+        }
+      },
+      "title": {
+        "decoration": {
+          "font": {
+            "font": {
+              "desktop": {
+                "value": {
+                  "headingLevel": "h2",
+                  "size": "18px"
+                }
+              }
+            }
+          }
+        }
+      }
+    }
+  }
+}

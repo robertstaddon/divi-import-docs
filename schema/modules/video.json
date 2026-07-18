@@ -1,0 +1,612 @@
+{
+  "schemaVersion": 1,
+  "source": "video/module.json",
+  "name": "divi/video",
+  "slug": "video",
+  "title": "Video",
+  "titles": "Videos",
+  "category": "module",
+  "d4Shortcode": "et_pb_video",
+  "childrenName": [],
+  "elements": [
+    "module",
+    "overlay",
+    "video",
+    "playIcon"
+  ],
+  "groups": [
+    {
+      "path": "module.advanced.elements",
+      "element": "module",
+      "area": "advanced",
+      "group": "elements"
+    },
+    {
+      "path": "module.advanced.html",
+      "element": "module",
+      "area": "advanced",
+      "group": "html"
+    },
+    {
+      "path": "module.decoration.layout",
+      "element": "module",
+      "area": "decoration",
+      "group": "layout"
+    },
+    {
+      "path": "module.decoration.animation",
+      "element": "module",
+      "area": "decoration",
+      "group": "animation"
+    },
+    {
+      "path": "module.decoration.attributes",
+      "element": "module",
+      "area": "decoration",
+      "group": "attributes"
+    },
+    {
+      "path": "module.decoration.border",
+      "element": "module",
+      "area": "decoration",
+      "group": "border"
+    },
+    {
+      "path": "module.decoration.background",
+      "element": "module",
+      "area": "decoration",
+      "group": "background"
+    },
+    {
+      "path": "module.decoration.boxShadow",
+      "element": "module",
+      "area": "decoration",
+      "group": "boxShadow"
+    },
+    {
+      "path": "module.decoration.conditions",
+      "element": "module",
+      "area": "decoration",
+      "group": "conditions"
+    },
+    {
+      "path": "module.decoration.disabledOn",
+      "element": "module",
+      "area": "decoration",
+      "group": "disabledOn"
+    },
+    {
+      "path": "module.decoration.filters",
+      "element": "module",
+      "area": "decoration",
+      "group": "filters"
+    },
+    {
+      "path": "module.decoration.interactions",
+      "element": "module",
+      "area": "decoration",
+      "group": "interactions"
+    },
+    {
+      "path": "module.decoration.overflow",
+      "element": "module",
+      "area": "decoration",
+      "group": "overflow"
+    },
+    {
+      "path": "module.decoration.order",
+      "element": "module",
+      "area": "decoration",
+      "group": "order"
+    },
+    {
+      "path": "module.decoration.position",
+      "element": "module",
+      "area": "decoration",
+      "group": "position"
+    },
+    {
+      "path": "module.decoration.scroll",
+      "element": "module",
+      "area": "decoration",
+      "group": "scroll"
+    },
+    {
+      "path": "module.decoration.sizing",
+      "element": "module",
+      "area": "decoration",
+      "group": "sizing"
+    },
+    {
+      "path": "module.decoration.spacing",
+      "element": "module",
+      "area": "decoration",
+      "group": "spacing"
+    },
+    {
+      "path": "module.decoration.sticky",
+      "element": "module",
+      "area": "decoration",
+      "group": "sticky"
+    },
+    {
+      "path": "module.decoration.transform",
+      "element": "module",
+      "area": "decoration",
+      "group": "transform"
+    },
+    {
+      "path": "module.decoration.transition",
+      "element": "module",
+      "area": "decoration",
+      "group": "transition"
+    },
+    {
+      "path": "module.decoration.zIndex",
+      "element": "module",
+      "area": "decoration",
+      "group": "zIndex"
+    },
+    {
+      "path": "module.meta.meta",
+      "element": "module",
+      "area": "meta",
+      "group": "meta"
+    },
+    {
+      "path": "overlay.innerContent.groupType",
+      "element": "overlay",
+      "area": "innerContent",
+      "group": "groupType"
+    },
+    {
+      "path": "overlay.innerContent.items",
+      "element": "overlay",
+      "area": "innerContent",
+      "group": "items"
+    },
+    {
+      "path": "overlay.decoration.background",
+      "element": "overlay",
+      "area": "decoration",
+      "group": "background",
+      "groupType": "group-item"
+    },
+    {
+      "path": "video.innerContent.groupType",
+      "element": "video",
+      "area": "innerContent",
+      "group": "groupType"
+    },
+    {
+      "path": "video.innerContent.items",
+      "element": "video",
+      "area": "innerContent",
+      "group": "items"
+    },
+    {
+      "path": "playIcon.decoration.icon",
+      "element": "playIcon",
+      "area": "decoration",
+      "group": "icon",
+      "groupType": "group-items"
+    }
+  ],
+  "fields": [
+    {
+      "path": "overlay.decoration.background.color",
+      "attrName": "overlay.decoration.background",
+      "subName": "color",
+      "traversalPath": "overlay.settings.decoration.background.item",
+      "label": "Overlay Background Color",
+      "description": "Pick a color to use for the overlay that appears behind the play icon when hovering over the video.",
+      "groupSlug": "designOverlay",
+      "component": "divi/color-picker",
+      "componentType": "field",
+      "features": {
+        "dynamicContent": {
+          "type": "color"
+        }
+      },
+      "render": true,
+      "priority": 10
+    },
+    {
+      "path": "playIcon.decoration.icon",
+      "attrName": "playIcon.decoration.icon",
+      "traversalPath": "playIcon.settings.decoration.icon.items.playIconIcon",
+      "label": "Play Icon",
+      "description": "Choose an icon to display",
+      "groupSlug": "designPlayIcon",
+      "component": "divi/icon",
+      "componentType": "group",
+      "render": true,
+      "priority": 10
+    },
+    {
+      "path": "thumbnail.innerContent.src",
+      "attrName": "thumbnail.innerContent",
+      "subName": "src",
+      "traversalPath": "overlay.settings.innerContent.items.image",
+      "label": "Overlay Image",
+      "description": "Upload your desired image, or type in the URL to the image you would like to display over your video. You can also generate a still image from your video.",
+      "category": "basic_option",
+      "groupSlug": "contentOverlay",
+      "component": "divi/composite",
+      "features": {
+        "dynamicContent": {
+          "type": "image"
+        },
+        "sticky": false,
+        "preset": "content"
+      },
+      "render": true,
+      "priority": 10
+    },
+    {
+      "path": "video.innerContent.src",
+      "attrName": "video.innerContent",
+      "subName": "src",
+      "traversalPath": "video.settings.innerContent.items.video",
+      "label": "Video MP4 File Or Youtube URL",
+      "description": "Upload your desired video in .MP4 format, or type in the URL to the video you would like to display.",
+      "category": "basic_option",
+      "groupSlug": "contentVideo",
+      "component": "divi/upload",
+      "componentType": "field",
+      "features": {
+        "sticky": false,
+        "preset": "content"
+      },
+      "render": true,
+      "priority": 10
+    },
+    {
+      "path": "video.innerContent.webm",
+      "attrName": "video.innerContent",
+      "subName": "webm",
+      "traversalPath": "video.settings.innerContent.items.webm",
+      "label": "Video WEBM File",
+      "description": "Upload the .WEBM version of your video here. All uploaded videos should be in both .MP4 .WEBM formats to ensure maximum compatibility in all browsers.",
+      "category": "basic_option",
+      "groupSlug": "contentVideo",
+      "component": "divi/upload",
+      "componentType": "field",
+      "features": {
+        "sticky": false,
+        "preset": "content"
+      },
+      "render": true,
+      "priority": 10
+    }
+  ],
+  "attributeDefinitions": {
+    "module": {
+      "type": "object",
+      "selector": "{{selector}}",
+      "styleProps": {
+        "border": {
+          "propertySelectors": {
+            "desktop": {
+              "value": {
+                "border-radius": "{{selector}},{{selector}} iframe"
+              }
+            }
+          }
+        },
+        "spacing": {
+          "important": {
+            "desktop": {
+              "value": {
+                "margin": true
+              }
+            }
+          }
+        },
+        "sizing": {
+          "important": {
+            "desktop": {
+              "value": {
+                "margin-left": true,
+                "margin-right": true,
+                "width": true,
+                "height": true,
+                "min-height": true,
+                "max-height": true
+              }
+            }
+          },
+          "propertySelectors": {
+            "desktop": {
+              "value": {
+                "height": "{{selector}}, {{selector}} .et_pb_video_box, {{selector}} .et_pb_video_box .fluid-width-video-wrapper, {{selector}} .et_pb_video_box .fluid-width-video-wrapper iframe, {{selector}} .et_pb_video_box .fluid-width-video-wrapper object, {{selector}} .et_pb_video_box .fluid-width-video-wrapper embed, {{selector}} .et_pb_video_box video",
+                "min-height": "{{selector}}, {{selector}} .et_pb_video_box, {{selector}} .et_pb_video_box .fluid-width-video-wrapper, {{selector}} .et_pb_video_box .fluid-width-video-wrapper iframe, {{selector}} .et_pb_video_box .fluid-width-video-wrapper object, {{selector}} .et_pb_video_box .fluid-width-video-wrapper embed, {{selector}} .et_pb_video_box video",
+                "max-height": "{{selector}}, {{selector}} .et_pb_video_box, {{selector}} .et_pb_video_box .fluid-width-video-wrapper, {{selector}} .et_pb_video_box .fluid-width-video-wrapper iframe, {{selector}} .et_pb_video_box .fluid-width-video-wrapper object, {{selector}} .et_pb_video_box .fluid-width-video-wrapper embed, {{selector}} .et_pb_video_box video",
+                "aspect-ratio": "{{selector}}, {{selector}} .et_pb_video_box, {{selector}} .et_pb_video_box .fluid-width-video-wrapper, {{selector}} .et_pb_video_box .fluid-width-video-wrapper iframe, {{selector}} .et_pb_video_box .fluid-width-video-wrapper object, {{selector}} .et_pb_video_box .fluid-width-video-wrapper embed, {{selector}} .et_pb_video_box video"
+              }
+            }
+          }
+        }
+      },
+      "styleComponentsProps": {
+        "boxShadow": {
+          "settings": {
+            "overlay": true
+          }
+        }
+      },
+      "settings": {
+        "meta": {
+          "meta": {}
+        },
+        "advanced": {
+          "elements": {},
+          "html": {}
+        },
+        "decoration": {
+          "layout": {},
+          "animation": {},
+          "attributes": {},
+          "border": {},
+          "background": {},
+          "boxShadow": {},
+          "conditions": {},
+          "disabledOn": {},
+          "filters": {},
+          "interactions": {},
+          "overflow": {},
+          "order": {},
+          "position": {},
+          "scroll": {},
+          "sizing": {},
+          "spacing": {},
+          "sticky": {},
+          "transform": {},
+          "transition": {},
+          "zIndex": {}
+        }
+      }
+    },
+    "overlay": {
+      "type": "object",
+      "selector": "{{selector}} .et_pb_video_overlay_hover:hover",
+      "settings": {
+        "innerContent": {
+          "groupType": "group-items",
+          "items": {
+            "image": {
+              "groupSlug": "contentOverlay",
+              "attrName": "thumbnail.innerContent",
+              "subName": "src",
+              "priority": 10,
+              "render": true,
+              "label": "Overlay Image",
+              "description": "Upload your desired image, or type in the URL to the image you would like to display over your video. You can also generate a still image from your video.",
+              "category": "basic_option",
+              "features": {
+                "dynamicContent": {
+                  "type": "image"
+                },
+                "sticky": false,
+                "preset": "content"
+              },
+              "component": {
+                "name": "divi/composite"
+              }
+            }
+          }
+        },
+        "decoration": {
+          "background": {
+            "groupType": "group-item",
+            "item": {
+              "groupSlug": "designOverlay",
+              "attrName": "overlay.decoration.background",
+              "subName": "color",
+              "priority": 10,
+              "render": true,
+              "label": "Overlay Background Color",
+              "description": "Pick a color to use for the overlay that appears behind the play icon when hovering over the video.",
+              "features": {
+                "dynamicContent": {
+                  "type": "color"
+                }
+              },
+              "component": {
+                "name": "divi/color-picker",
+                "type": "field"
+              }
+            }
+          }
+        }
+      }
+    },
+    "video": {
+      "type": "object",
+      "selector": "{{selector}} .et_pb_video",
+      "elementType": "element",
+      "settings": {
+        "innerContent": {
+          "groupType": "group-items",
+          "items": {
+            "video": {
+              "groupSlug": "contentVideo",
+              "attrName": "video.innerContent",
+              "subName": "src",
+              "priority": 10,
+              "render": true,
+              "label": "Video MP4 File Or Youtube URL",
+              "description": "Upload your desired video in .MP4 format, or type in the URL to the video you would like to display.",
+              "category": "basic_option",
+              "features": {
+                "sticky": false,
+                "preset": "content"
+              },
+              "component": {
+                "name": "divi/upload",
+                "type": "field",
+                "props": {
+                  "dataType": "video",
+                  "chooseText": "Choose a Video MP4 File",
+                  "uploadButtonText": "Upload a Video"
+                }
+              }
+            },
+            "webm": {
+              "groupSlug": "contentVideo",
+              "attrName": "video.innerContent",
+              "subName": "webm",
+              "priority": 10,
+              "render": true,
+              "label": "Video WEBM File",
+              "description": "Upload the .WEBM version of your video here. All uploaded videos should be in both .MP4 .WEBM formats to ensure maximum compatibility in all browsers.",
+              "category": "basic_option",
+              "features": {
+                "sticky": false,
+                "preset": "content"
+              },
+              "component": {
+                "name": "divi/upload",
+                "type": "field",
+                "props": {
+                  "dataType": "video",
+                  "chooseText": "Choose a Video WEBM File",
+                  "uploadButtonText": "Upload a Video"
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "playIcon": {
+      "type": "object",
+      "selector": "{{selector}} .et_pb_video_overlay .et_pb_video_play",
+      "supportsCustomAttributes": true,
+      "styleProps": {
+        "icon": {
+          "selector": "{{selector}} .et_pb_video_overlay .et_pb_video_play",
+          "propertySelectors": {
+            "desktop": {
+              "value": {
+                "font-family": "{{selector}} .et_pb_video_overlay .et_pb_video_play:before",
+                "content": "{{selector}} .et_pb_video_overlay .et_pb_video_play:before",
+                "font-weight": "{{selector}} .et_pb_video_overlay .et_pb_video_play:before"
+              }
+            }
+          },
+          "important": {
+            "desktop": {
+              "value": {
+                "font-family": true,
+                "content": true,
+                "font-weight": true
+              }
+            }
+          }
+        }
+      },
+      "settings": {
+        "decoration": {
+          "icon": {
+            "groupType": "group-items",
+            "items": {
+              "playIconIcon": {
+                "groupSlug": "designPlayIcon",
+                "attrName": "playIcon.decoration.icon",
+                "label": "Play Icon",
+                "description": "Choose an icon to display",
+                "render": true,
+                "priority": 10,
+                "component": {
+                  "name": "divi/icon",
+                  "type": "group",
+                  "props": {
+                    "grouped": false,
+                    "fieldLabel": "Play Icon",
+                    "fields": {
+                      "icon": {
+                        "render": true
+                      },
+                      "size": {
+                        "render": true
+                      },
+                      "useSize": {
+                        "render": true
+                      }
+                    }
+                  }
+                }
+              }
+            }
+          }
+        }
+      }
+    }
+  },
+  "defaults": {
+    "render": {
+      "_comment": "!!! THIS IS AN AUTOMATICALLY GENERATED FILE - DO NOT EDIT !!!",
+      "module": {
+        "meta": {
+          "adminLabel": {
+            "desktop": {
+              "value": "Video"
+            }
+          }
+        }
+      },
+      "overlay": {
+        "decoration": {
+          "background": {
+            "desktop": {
+              "value": {
+                "color": "rgba(0,0,0,.6)"
+              }
+            }
+          }
+        }
+      },
+      "playIcon": {
+        "decoration": {
+          "icon": {
+            "desktop": {
+              "value": {
+                "size": "96px",
+                "useSize": "off"
+              }
+            }
+          }
+        }
+      }
+    },
+    "printedStyle": {
+      "_comment": "!!! THIS IS AN AUTOMATICALLY GENERATED FILE - DO NOT EDIT !!!",
+      "module": {
+        "decoration": {
+          "layout": {
+            "desktop": {
+              "value": {
+                "flexDirection": "column"
+              }
+            }
+          },
+          "position": {
+            "desktop": {
+              "value": {
+                "mode": "relative",
+                "offset": {
+                  "horizontal": "0px",
+                  "vertical": "0px"
+                },
+                "origin": {
+                  "relative": "top left"
+                }
+              }
+            }
+          }
+        }
+      }
+    }
+  }
+}

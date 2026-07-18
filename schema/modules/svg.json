@@ -1,0 +1,611 @@
+{
+  "schemaVersion": 1,
+  "source": "svg/module.json",
+  "name": "divi/svg",
+  "slug": "svg",
+  "title": "SVG",
+  "titles": "SVGs",
+  "category": "module",
+  "d4Shortcode": "et_pb_svg",
+  "childrenName": [],
+  "moduleClassName": "et_pb_svg",
+  "elements": [
+    "module",
+    "svg"
+  ],
+  "groups": [
+    {
+      "path": "module.advanced.elements",
+      "element": "module",
+      "area": "advanced",
+      "group": "elements"
+    },
+    {
+      "path": "module.advanced.html",
+      "element": "module",
+      "area": "advanced",
+      "group": "html"
+    },
+    {
+      "path": "module.advanced.loop",
+      "element": "module",
+      "area": "advanced",
+      "group": "loop"
+    },
+    {
+      "path": "module.decoration.animation",
+      "element": "module",
+      "area": "decoration",
+      "group": "animation"
+    },
+    {
+      "path": "module.decoration.attributes",
+      "element": "module",
+      "area": "decoration",
+      "group": "attributes"
+    },
+    {
+      "path": "module.decoration.background",
+      "element": "module",
+      "area": "decoration",
+      "group": "background"
+    },
+    {
+      "path": "module.decoration.border",
+      "element": "module",
+      "area": "decoration",
+      "group": "border"
+    },
+    {
+      "path": "module.decoration.boxShadow",
+      "element": "module",
+      "area": "decoration",
+      "group": "boxShadow"
+    },
+    {
+      "path": "module.decoration.conditions",
+      "element": "module",
+      "area": "decoration",
+      "group": "conditions"
+    },
+    {
+      "path": "module.decoration.disabledOn",
+      "element": "module",
+      "area": "decoration",
+      "group": "disabledOn"
+    },
+    {
+      "path": "module.decoration.filters",
+      "element": "module",
+      "area": "decoration",
+      "group": "filters"
+    },
+    {
+      "path": "module.decoration.interactions",
+      "element": "module",
+      "area": "decoration",
+      "group": "interactions"
+    },
+    {
+      "path": "module.decoration.layout",
+      "element": "module",
+      "area": "decoration",
+      "group": "layout"
+    },
+    {
+      "path": "module.decoration.overflow",
+      "element": "module",
+      "area": "decoration",
+      "group": "overflow"
+    },
+    {
+      "path": "module.decoration.order",
+      "element": "module",
+      "area": "decoration",
+      "group": "order"
+    },
+    {
+      "path": "module.decoration.position",
+      "element": "module",
+      "area": "decoration",
+      "group": "position"
+    },
+    {
+      "path": "module.decoration.scroll",
+      "element": "module",
+      "area": "decoration",
+      "group": "scroll"
+    },
+    {
+      "path": "module.decoration.sizing",
+      "element": "module",
+      "area": "decoration",
+      "group": "sizing"
+    },
+    {
+      "path": "module.decoration.spacing",
+      "element": "module",
+      "area": "decoration",
+      "group": "spacing"
+    },
+    {
+      "path": "module.decoration.sticky",
+      "element": "module",
+      "area": "decoration",
+      "group": "sticky"
+    },
+    {
+      "path": "module.decoration.transform",
+      "element": "module",
+      "area": "decoration",
+      "group": "transform"
+    },
+    {
+      "path": "module.decoration.transition",
+      "element": "module",
+      "area": "decoration",
+      "group": "transition"
+    },
+    {
+      "path": "module.decoration.zIndex",
+      "element": "module",
+      "area": "decoration",
+      "group": "zIndex"
+    },
+    {
+      "path": "module.meta.meta",
+      "element": "module",
+      "area": "meta",
+      "group": "meta"
+    },
+    {
+      "path": "svg.innerContent.groupType",
+      "element": "svg",
+      "area": "innerContent",
+      "group": "groupType"
+    },
+    {
+      "path": "svg.innerContent.items",
+      "element": "svg",
+      "area": "innerContent",
+      "group": "items"
+    },
+    {
+      "path": "svg.advanced.fill",
+      "element": "svg",
+      "area": "advanced",
+      "group": "fill",
+      "groupType": "group-items"
+    },
+    {
+      "path": "svg.advanced.stroke",
+      "element": "svg",
+      "area": "advanced",
+      "group": "stroke",
+      "groupType": "group-items"
+    }
+  ],
+  "fields": [],
+  "attributeDefinitions": {
+    "module": {
+      "type": "object",
+      "selector": "{{selector}}",
+      "styleProps": {
+        "spacing": {
+          "important": {
+            "desktop": {
+              "value": {
+                "margin-bottom": true
+              }
+            }
+          }
+        }
+      },
+      "settings": {
+        "meta": {
+          "meta": {}
+        },
+        "advanced": {
+          "elements": {},
+          "html": {},
+          "loop": {}
+        },
+        "decoration": {
+          "animation": {},
+          "attributes": {},
+          "background": {},
+          "border": {},
+          "boxShadow": {},
+          "conditions": {},
+          "disabledOn": {},
+          "filters": {},
+          "interactions": {},
+          "layout": {},
+          "overflow": {},
+          "order": {},
+          "position": {},
+          "scroll": {},
+          "sizing": {},
+          "spacing": {},
+          "sticky": {},
+          "transform": {},
+          "transition": {},
+          "zIndex": {}
+        }
+      }
+    },
+    "svg": {
+      "type": "object",
+      "label": "SVG",
+      "selector": "{{selector}} .et_pb_svg_inner svg",
+      "supportsCustomAttributes": true,
+      "settings": {
+        "innerContent": {
+          "groupType": "group-items",
+          "items": {
+            "sourceType": {
+              "groupSlug": "contentSvgSource",
+              "subName": "sourceType",
+              "label": "Source Type",
+              "description": "Choose whether to render SVG from pasted code or uploaded source.",
+              "category": "basic_option",
+              "priority": 5,
+              "render": true,
+              "features": {
+                "responsive": false,
+                "hover": false,
+                "sticky": false,
+                "preset": "content"
+              },
+              "component": {
+                "type": "field",
+                "name": "divi/select",
+                "props": {
+                  "defaultValue": "code",
+                  "options": {
+                    "code": {
+                      "label": "SVG Code"
+                    },
+                    "src": {
+                      "label": "Uploaded SVG"
+                    }
+                  }
+                }
+              }
+            },
+            "code": {
+              "groupSlug": "contentSvgSource",
+              "subName": "code",
+              "label": "SVG Code",
+              "description": "Paste sanitized SVG markup.",
+              "category": "basic_option",
+              "priority": 10,
+              "render": true,
+              "features": {
+                "dynamicContent": {
+                  "type": "text"
+                },
+                "preset": "content"
+              },
+              "component": {
+                "type": "field",
+                "name": "divi/code",
+                "props": {
+                  "mode": "html"
+                }
+              }
+            },
+            "src": {
+              "groupSlug": "contentSvgSource",
+              "subName": "src",
+              "label": "SVG File",
+              "description": "Upload an SVG file.",
+              "category": "basic_option",
+              "priority": 15,
+              "render": true,
+              "features": {
+                "dynamicContent": {
+                  "type": "url"
+                },
+                "preset": "content"
+              },
+              "component": {
+                "type": "field",
+                "name": "divi/upload",
+                "props": {
+                  "dataType": "svg",
+                  "chooseText": "Choose an SVG file",
+                  "uploadButtonText": "Upload an SVG file"
+                }
+              }
+            },
+            "srcNotice": {
+              "groupSlug": "contentSvgSource",
+              "subName": "srcNotice",
+              "label": "",
+              "description": "",
+              "render": true,
+              "priority": 16,
+              "features": {
+                "responsive": false,
+                "sticky": false,
+                "hover": false,
+                "preset": "content"
+              },
+              "component": {
+                "type": "field",
+                "name": "divi/warning",
+                "props": {
+                  "message": "You must <a href=\"https://help.elegantthemes.com/en/articles/11982083-how-to-upload-svg-and-json-files\" target=\"_blank\" rel=\"noopener\">enable SVG uploads</a> before uploading svg files."
+                }
+              }
+            },
+            "title": {
+              "groupSlug": "contentSvgSource",
+              "subName": "title",
+              "label": "Title",
+              "description": "Optional SVG title element.",
+              "category": "configuration",
+              "priority": 18,
+              "render": true,
+              "features": {
+                "responsive": false,
+                "hover": false,
+                "sticky": false,
+                "preset": "content"
+              },
+              "component": {
+                "type": "field",
+                "name": "divi/text"
+              }
+            },
+            "linkUrl": {
+              "groupSlug": "contentSvgLink",
+              "subName": "linkUrl",
+              "label": "Link URL",
+              "description": "Set a URL to wrap the SVG with a link.",
+              "category": "basic_option",
+              "priority": 20,
+              "render": true,
+              "features": {
+                "dynamicContent": {
+                  "type": "url"
+                },
+                "responsive": false,
+                "hover": false,
+                "sticky": false,
+                "preset": "content"
+              },
+              "component": {
+                "type": "field",
+                "name": "divi/text"
+              }
+            },
+            "linkTarget": {
+              "groupSlug": "contentSvgLink",
+              "subName": "linkTarget",
+              "label": "Link Target",
+              "description": "Choose where the link opens.",
+              "category": "configuration",
+              "priority": 25,
+              "render": true,
+              "features": {
+                "responsive": false,
+                "hover": false,
+                "sticky": false,
+                "preset": "content"
+              },
+              "component": {
+                "type": "field",
+                "name": "divi/select",
+                "props": {
+                  "defaultValue": "off",
+                  "options": {
+                    "off": {
+                      "label": "In The Current Tab"
+                    },
+                    "on": {
+                      "label": "In A New Tab"
+                    }
+                  }
+                }
+              }
+            },
+            "rel": {
+              "groupSlug": "contentSvgLink",
+              "subName": "rel",
+              "label": "Link Rel",
+              "description": "Optional rel attribute for the link.",
+              "category": "configuration",
+              "priority": 30,
+              "render": true,
+              "features": {
+                "responsive": false,
+                "hover": false,
+                "sticky": false,
+                "preset": "content"
+              },
+              "component": {
+                "type": "field",
+                "name": "divi/text"
+              }
+            }
+          }
+        },
+        "advanced": {
+          "fill": {
+            "groupType": "group-items",
+            "items": {
+              "color": {
+                "groupSlug": "designSvgFill",
+                "subName": "color",
+                "label": "Fill Color",
+                "description": "Primary fill color for the SVG.",
+                "category": "layout",
+                "priority": 10,
+                "render": true,
+                "features": {
+                  "dynamicContent": {
+                    "type": "color"
+                  },
+                  "preset": [
+                    "style"
+                  ]
+                },
+                "component": {
+                  "type": "field",
+                  "name": "divi/color-picker"
+                }
+              },
+              "opacity": {
+                "groupSlug": "designSvgFill",
+                "subName": "opacity",
+                "label": "Fill Opacity",
+                "description": "Opacity for SVG fill color.",
+                "className": "et-vb-field-input-range-filter et-vb-field-input-range-filter--opacity",
+                "category": "layout",
+                "priority": 30,
+                "render": true,
+                "features": {
+                  "dynamicContent": {
+                    "type": "number"
+                  },
+                  "preset": [
+                    "style"
+                  ]
+                },
+                "component": {
+                  "type": "field",
+                  "name": "divi/range",
+                  "props": {
+                    "cssProperty": "fill-opacity",
+                    "cssSliderUI": true,
+                    "minLimit": 0,
+                    "maxLimit": 1,
+                    "step": 0.01,
+                    "defaultValue": "1",
+                    "defaultUnit": ""
+                  }
+                }
+              }
+            }
+          },
+          "stroke": {
+            "groupType": "group-items",
+            "items": {
+              "color": {
+                "groupSlug": "designSvgStroke",
+                "subName": "color",
+                "label": "Stroke Color",
+                "description": "Stroke color for the SVG.",
+                "category": "layout",
+                "priority": 10,
+                "render": true,
+                "features": {
+                  "dynamicContent": {
+                    "type": "color"
+                  },
+                  "preset": [
+                    "style"
+                  ]
+                },
+                "component": {
+                  "type": "field",
+                  "name": "divi/color-picker"
+                }
+              },
+              "width": {
+                "groupSlug": "designSvgStroke",
+                "subName": "width",
+                "label": "Stroke Width",
+                "description": "Stroke width for the SVG.",
+                "category": "layout",
+                "priority": 20,
+                "render": true,
+                "features": {
+                  "dynamicContent": {
+                    "type": "number"
+                  },
+                  "preset": [
+                    "style"
+                  ]
+                },
+                "component": {
+                  "type": "field",
+                  "name": "divi/range",
+                  "props": {
+                    "cssProperty": "stroke-width",
+                    "minLimit": 0,
+                    "maxLimit": 50,
+                    "step": 1,
+                    "defaultUnit": "px"
+                  }
+                }
+              },
+              "opacity": {
+                "groupSlug": "designSvgStroke",
+                "subName": "opacity",
+                "label": "Stroke Opacity",
+                "description": "Opacity for SVG stroke color.",
+                "className": "et-vb-field-input-range-filter et-vb-field-input-range-filter--opacity",
+                "category": "layout",
+                "priority": 30,
+                "render": true,
+                "features": {
+                  "dynamicContent": {
+                    "type": "number"
+                  },
+                  "preset": [
+                    "style"
+                  ]
+                },
+                "component": {
+                  "type": "field",
+                  "name": "divi/range",
+                  "props": {
+                    "cssProperty": "stroke-opacity",
+                    "cssSliderUI": true,
+                    "minLimit": 0,
+                    "maxLimit": 1,
+                    "step": 0.01,
+                    "defaultValue": "1",
+                    "defaultUnit": ""
+                  }
+                }
+              }
+            }
+          }
+        },
+        "decoration": {}
+      },
+      "styleProps": {}
+    }
+  },
+  "defaults": {
+    "render": {
+      "_comment": "!!! THIS IS AN AUTOMATICALLY GENERATED FILE - DO NOT EDIT !!!",
+      "module": {
+        "meta": {
+          "adminLabel": {
+            "desktop": {
+              "value": "SVG"
+            }
+          }
+        }
+      },
+      "svg": {
+        "innerContent": {
+          "desktop": {
+            "value": {
+              "sourceType": "code",
+              "linkTarget": "off"
+            }
+          }
+        }
+      }
+    },
+    "printedStyle": {
+      "_comment": "!!! THIS IS AN AUTOMATICALLY GENERATED FILE - DO NOT EDIT !!!"
+    }
+  }
+}

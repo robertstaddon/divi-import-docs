@@ -1,0 +1,1209 @@
+{
+  "schemaVersion": 1,
+  "source": "contact-field/module.json",
+  "name": "divi/contact-field",
+  "slug": "contact-field",
+  "title": "Field",
+  "titles": "Fields",
+  "category": "child-module",
+  "d4Shortcode": "et_pb_contact_field",
+  "childrenName": [],
+  "moduleClassName": "et_pb_contact_field",
+  "elements": [
+    "module",
+    "field",
+    "checkbox",
+    "radio",
+    "fieldTitle",
+    "fieldItem",
+    "conditionalLogic"
+  ],
+  "groups": [
+    {
+      "path": "module.advanced.elements",
+      "element": "module",
+      "area": "advanced",
+      "group": "elements"
+    },
+    {
+      "path": "module.advanced.html",
+      "element": "module",
+      "area": "advanced",
+      "group": "html"
+    },
+    {
+      "path": "module.advanced.link",
+      "element": "module",
+      "area": "advanced",
+      "group": "link"
+    },
+    {
+      "path": "module.advanced.loop",
+      "element": "module",
+      "area": "advanced",
+      "group": "loop"
+    },
+    {
+      "path": "module.advanced.text",
+      "element": "module",
+      "area": "advanced",
+      "group": "text"
+    },
+    {
+      "path": "module.decoration.layout",
+      "element": "module",
+      "area": "decoration",
+      "group": "layout"
+    },
+    {
+      "path": "module.decoration.background",
+      "element": "module",
+      "area": "decoration",
+      "group": "background"
+    },
+    {
+      "path": "module.decoration.border",
+      "element": "module",
+      "area": "decoration",
+      "group": "border"
+    },
+    {
+      "path": "module.decoration.animation",
+      "element": "module",
+      "area": "decoration",
+      "group": "animation"
+    },
+    {
+      "path": "module.decoration.attributes",
+      "element": "module",
+      "area": "decoration",
+      "group": "attributes"
+    },
+    {
+      "path": "module.decoration.boxShadow",
+      "element": "module",
+      "area": "decoration",
+      "group": "boxShadow"
+    },
+    {
+      "path": "module.decoration.conditions",
+      "element": "module",
+      "area": "decoration",
+      "group": "conditions"
+    },
+    {
+      "path": "module.decoration.disabledOn",
+      "element": "module",
+      "area": "decoration",
+      "group": "disabledOn"
+    },
+    {
+      "path": "module.decoration.filters",
+      "element": "module",
+      "area": "decoration",
+      "group": "filters"
+    },
+    {
+      "path": "module.decoration.interactions",
+      "element": "module",
+      "area": "decoration",
+      "group": "interactions"
+    },
+    {
+      "path": "module.decoration.overflow",
+      "element": "module",
+      "area": "decoration",
+      "group": "overflow"
+    },
+    {
+      "path": "module.decoration.order",
+      "element": "module",
+      "area": "decoration",
+      "group": "order"
+    },
+    {
+      "path": "module.decoration.position",
+      "element": "module",
+      "area": "decoration",
+      "group": "position"
+    },
+    {
+      "path": "module.decoration.scroll",
+      "element": "module",
+      "area": "decoration",
+      "group": "scroll"
+    },
+    {
+      "path": "module.decoration.sizing",
+      "element": "module",
+      "area": "decoration",
+      "group": "sizing"
+    },
+    {
+      "path": "module.decoration.spacing",
+      "element": "module",
+      "area": "decoration",
+      "group": "spacing"
+    },
+    {
+      "path": "module.decoration.sticky",
+      "element": "module",
+      "area": "decoration",
+      "group": "sticky"
+    },
+    {
+      "path": "module.decoration.transform",
+      "element": "module",
+      "area": "decoration",
+      "group": "transform"
+    },
+    {
+      "path": "module.decoration.transition",
+      "element": "module",
+      "area": "decoration",
+      "group": "transition"
+    },
+    {
+      "path": "module.decoration.zIndex",
+      "element": "module",
+      "area": "decoration",
+      "group": "zIndex"
+    },
+    {
+      "path": "module.meta.meta",
+      "element": "module",
+      "area": "meta",
+      "group": "meta"
+    },
+    {
+      "path": "fieldTitle.decoration.font",
+      "element": "fieldTitle",
+      "area": "decoration",
+      "group": "font"
+    },
+    {
+      "path": "fieldItem.innerContent.groupType",
+      "element": "fieldItem",
+      "area": "innerContent",
+      "group": "groupType"
+    },
+    {
+      "path": "fieldItem.innerContent.item",
+      "element": "fieldItem",
+      "area": "innerContent",
+      "group": "item",
+      "component": "divi/text"
+    },
+    {
+      "path": "fieldItem.advanced.id",
+      "element": "fieldItem",
+      "area": "advanced",
+      "group": "id",
+      "groupType": "group-item"
+    },
+    {
+      "path": "fieldItem.advanced.type",
+      "element": "fieldItem",
+      "area": "advanced",
+      "group": "type",
+      "groupType": "group-item"
+    },
+    {
+      "path": "fieldItem.advanced.minLength",
+      "element": "fieldItem",
+      "area": "advanced",
+      "group": "minLength",
+      "groupType": "group-item"
+    },
+    {
+      "path": "fieldItem.advanced.maxLength",
+      "element": "fieldItem",
+      "area": "advanced",
+      "group": "maxLength",
+      "groupType": "group-item"
+    },
+    {
+      "path": "fieldItem.advanced.allowedSymbols",
+      "element": "fieldItem",
+      "area": "advanced",
+      "group": "allowedSymbols",
+      "groupType": "group-item"
+    },
+    {
+      "path": "fieldItem.advanced.checkboxOptions",
+      "element": "fieldItem",
+      "area": "advanced",
+      "group": "checkboxOptions",
+      "groupType": "group-item"
+    },
+    {
+      "path": "fieldItem.advanced.radioOptions",
+      "element": "fieldItem",
+      "area": "advanced",
+      "group": "radioOptions",
+      "groupType": "group-item"
+    },
+    {
+      "path": "fieldItem.advanced.selectOptions",
+      "element": "fieldItem",
+      "area": "advanced",
+      "group": "selectOptions",
+      "groupType": "group-item"
+    },
+    {
+      "path": "fieldItem.advanced.required",
+      "element": "fieldItem",
+      "area": "advanced",
+      "group": "required",
+      "groupType": "group-item"
+    },
+    {
+      "path": "conditionalLogic.innerContent.groupType",
+      "element": "conditionalLogic",
+      "area": "innerContent",
+      "group": "groupType"
+    },
+    {
+      "path": "conditionalLogic.innerContent.item",
+      "element": "conditionalLogic",
+      "area": "innerContent",
+      "group": "item",
+      "component": "divi/conditions"
+    },
+    {
+      "path": "conditionalLogic.advanced.enable",
+      "element": "conditionalLogic",
+      "area": "advanced",
+      "group": "enable",
+      "groupType": "group-item"
+    },
+    {
+      "path": "conditionalLogic.advanced.relation",
+      "element": "conditionalLogic",
+      "area": "advanced",
+      "group": "relation",
+      "groupType": "group-item"
+    }
+  ],
+  "fields": [
+    {
+      "path": "conditionalLogic.advanced.enable",
+      "attrName": "conditionalLogic.advanced.enable",
+      "traversalPath": "conditionalLogic.settings.advanced.enable.item",
+      "label": "Enable",
+      "description": "Enabling conditional logic makes this field only visible when any or all of the rules below are fulfilled<br><strong>Note:</strong> Only fields with an unique and non-empty field ID can be used",
+      "category": "layout",
+      "groupSlug": "contentConditionalLogic",
+      "component": "divi/toggle",
+      "componentType": "field",
+      "features": {
+        "responsive": false,
+        "hover": false,
+        "sticky": false,
+        "preset": "content"
+      },
+      "render": true,
+      "priority": 5
+    },
+    {
+      "path": "conditionalLogic.advanced.relation",
+      "attrName": "conditionalLogic.advanced.relation",
+      "traversalPath": "conditionalLogic.settings.advanced.relation.item",
+      "label": "Relation",
+      "description": "Choose whether any or all of the rules should be fulfilled",
+      "category": "layout",
+      "groupSlug": "contentConditionalLogic",
+      "component": "divi/toggle",
+      "componentType": "field",
+      "options": [
+        "off",
+        "on"
+      ],
+      "features": {
+        "responsive": false,
+        "hover": false,
+        "sticky": false,
+        "preset": "content"
+      },
+      "render": true,
+      "priority": 5
+    },
+    {
+      "path": "conditionalLogic.innerContent",
+      "attrName": "conditionalLogic.innerContent",
+      "traversalPath": "conditionalLogic.settings.innerContent.item",
+      "label": "Rules",
+      "category": "layout",
+      "groupSlug": "contentConditionalLogic",
+      "component": "divi/conditions",
+      "componentType": "field",
+      "features": {
+        "responsive": false,
+        "hover": false,
+        "sticky": false,
+        "preset": "content"
+      },
+      "render": true,
+      "priority": 10
+    },
+    {
+      "path": "fieldItem.advanced.allowedSymbols",
+      "attrName": "fieldItem.advanced.allowedSymbols",
+      "traversalPath": "fieldItem.settings.advanced.allowedSymbols.item",
+      "label": "Allowed Symbols",
+      "category": "basic_option",
+      "groupSlug": "contentFieldOptions",
+      "component": "divi/select",
+      "componentType": "field",
+      "options": [
+        "all",
+        "letters",
+        "numbers",
+        "alphanumeric"
+      ],
+      "features": {
+        "sticky": false,
+        "responsive": false,
+        "hover": false,
+        "preset": "content"
+      },
+      "render": true,
+      "priority": 5
+    },
+    {
+      "path": "fieldItem.advanced.checkboxOptions",
+      "attrName": "fieldItem.advanced.checkboxOptions",
+      "traversalPath": "fieldItem.settings.advanced.checkboxOptions.item",
+      "label": "Options",
+      "category": "basic_option",
+      "groupSlug": "contentFieldOptions",
+      "component": "divi/sortable-list",
+      "componentType": "field",
+      "features": {
+        "sticky": false,
+        "responsive": false,
+        "hover": false,
+        "preset": "content"
+      },
+      "render": true,
+      "priority": 5
+    },
+    {
+      "path": "fieldItem.advanced.id",
+      "attrName": "fieldItem.advanced.id",
+      "traversalPath": "fieldItem.settings.advanced.id.item",
+      "label": "Field ID",
+      "description": "Define the unique ID of this field. You should use only English characters without special characters and spaces.",
+      "category": "basic_option",
+      "groupSlug": "contentText",
+      "component": "divi/text",
+      "componentType": "field",
+      "features": {
+        "sticky": false,
+        "responsive": false,
+        "hover": false,
+        "preset": "content",
+        "dynamicContent": {
+          "type": "text"
+        }
+      },
+      "render": true,
+      "priority": 5
+    },
+    {
+      "path": "fieldItem.advanced.maxLength",
+      "attrName": "fieldItem.advanced.maxLength",
+      "traversalPath": "fieldItem.settings.advanced.maxLength.item",
+      "label": "Maximum Length",
+      "description": "Leave at 0 to remove restriction",
+      "category": "basic_option",
+      "groupSlug": "contentFieldOptions",
+      "component": "divi/range",
+      "componentType": "field",
+      "features": {
+        "sticky": false,
+        "responsive": false,
+        "hover": false,
+        "preset": "content"
+      },
+      "render": true,
+      "priority": 5
+    },
+    {
+      "path": "fieldItem.advanced.minLength",
+      "attrName": "fieldItem.advanced.minLength",
+      "traversalPath": "fieldItem.settings.advanced.minLength.item",
+      "label": "Minimum Length",
+      "description": "Leave at 0 to remove restriction",
+      "category": "basic_option",
+      "groupSlug": "contentFieldOptions",
+      "component": "divi/range",
+      "componentType": "field",
+      "features": {
+        "sticky": false,
+        "responsive": false,
+        "hover": false,
+        "preset": "content"
+      },
+      "render": true,
+      "priority": 5
+    },
+    {
+      "path": "fieldItem.advanced.radioOptions",
+      "attrName": "fieldItem.advanced.radioOptions",
+      "traversalPath": "fieldItem.settings.advanced.radioOptions.item",
+      "label": "Options",
+      "category": "basic_option",
+      "groupSlug": "contentFieldOptions",
+      "component": "divi/sortable-list",
+      "componentType": "field",
+      "features": {
+        "sticky": false,
+        "responsive": false,
+        "hover": false,
+        "preset": "content"
+      },
+      "render": true,
+      "priority": 5
+    },
+    {
+      "path": "fieldItem.advanced.required",
+      "attrName": "fieldItem.advanced.required",
+      "traversalPath": "fieldItem.settings.advanced.required.item",
+      "label": "Required Field",
+      "description": "Define whether the field should be required or optional",
+      "category": "configuration",
+      "groupSlug": "contentFieldOptions",
+      "component": "divi/toggle",
+      "componentType": "field",
+      "features": {
+        "sticky": false,
+        "responsive": false,
+        "hover": false,
+        "preset": "content"
+      },
+      "render": true,
+      "priority": 5
+    },
+    {
+      "path": "fieldItem.advanced.selectOptions",
+      "attrName": "fieldItem.advanced.selectOptions",
+      "traversalPath": "fieldItem.settings.advanced.selectOptions.item",
+      "label": "Options",
+      "category": "basic_option",
+      "groupSlug": "contentFieldOptions",
+      "component": "divi/sortable-list",
+      "componentType": "field",
+      "features": {
+        "sticky": false,
+        "responsive": false,
+        "hover": false,
+        "preset": "content"
+      },
+      "render": true,
+      "priority": 5
+    },
+    {
+      "path": "fieldItem.advanced.type",
+      "attrName": "fieldItem.advanced.type",
+      "traversalPath": "fieldItem.settings.advanced.type.item",
+      "label": "Type",
+      "description": "Choose the type of field",
+      "category": "basic_option",
+      "groupSlug": "contentFieldOptions",
+      "component": "divi/select",
+      "componentType": "field",
+      "options": [
+        "input",
+        "email",
+        "text",
+        "checkbox",
+        "radio",
+        "select"
+      ],
+      "features": {
+        "sticky": false,
+        "responsive": false,
+        "hover": false,
+        "preset": "content"
+      },
+      "render": true,
+      "priority": 5
+    },
+    {
+      "path": "fieldItem.innerContent",
+      "attrName": "fieldItem.innerContent",
+      "traversalPath": "fieldItem.settings.innerContent.item",
+      "label": "Title",
+      "description": "Here you can define the content that will be placed within the current tab.",
+      "category": "basic_option",
+      "groupSlug": "contentText",
+      "component": "divi/text",
+      "componentType": "field",
+      "features": {
+        "sticky": false,
+        "preset": "content",
+        "dynamicContent": {
+          "type": "text"
+        }
+      },
+      "render": true,
+      "priority": 10
+    }
+  ],
+  "attributeDefinitions": {
+    "module": {
+      "type": "object",
+      "selector": "{{selector}}",
+      "elementType": "element",
+      "styleProps": {
+        "background": {
+          "selector": "{{selector}}"
+        },
+        "sizing": {
+          "selector": "{{selector}} input[type=text], {{selector}} input[type=email], {{selector}} textarea, {{selector}}[data-type=checkbox], {{selector}}[data-type=radio], {{selector}}[data-type=select], {{selector}}[data-type=select] select"
+        },
+        "spacing": {
+          "propertySelectors": {
+            "desktop": {
+              "value": {
+                "padding": "{{selectorPrefix}}p{{baseSelector}}"
+              }
+            }
+          },
+          "important": {
+            "desktop": {
+              "value": {
+                "margin": true
+              }
+            }
+          }
+        },
+        "border": {
+          "selector": ".et_pb_contact_form_container {{selector}}.et_pb_contact_field",
+          "propertySelectors": {
+            "desktop": {
+              "value": {
+                "border-radius": ".et_pb_contact_form_container {{selector}}.et_pb_contact_field .input, .et_pb_contact_form_container {{selector}}.et_pb_contact_field .input[type=\"checkbox\"] + label i, .et_pb_contact_form_container {{selector}}.et_pb_contact_field .input[type=\"radio\"] + label i",
+                "border-style": ".et_pb_contact_form_container {{selector}}.et_pb_contact_field .input, .et_pb_contact_form_container {{selector}}.et_pb_contact_field .input[type=\"checkbox\"] + label i, .et_pb_contact_form_container {{selector}}.et_pb_contact_field .input[type=\"radio\"] + label i"
+              }
+            }
+          }
+        },
+        "boxShadow": {
+          "selector": "{{selector}} input, {{selector}} select, {{selector}} textarea, {{selector}} .et_pb_contact_field_options_list label > i",
+          "important": true
+        },
+        "filters": {
+          "selector": "{{selector}} input, {{selector}} textarea, {{selector}} label"
+        }
+      },
+      "settings": {
+        "meta": {
+          "meta": {}
+        },
+        "advanced": {
+          "elements": {},
+          "html": {},
+          "link": {},
+          "loop": {},
+          "text": {
+            "component": {
+              "props": {
+                "fields": {
+                  "orientation": {
+                    "component": {
+                      "props": {
+                        "allowClickToUnset": true,
+                        "renderEmptyStringAsDefaultValue": true
+                      }
+                    }
+                  },
+                  "color": {
+                    "render": false
+                  },
+                  "textShadowGroup": {
+                    "render": false
+                  }
+                }
+              }
+            }
+          }
+        },
+        "decoration": {
+          "layout": {},
+          "background": {},
+          "border": {
+            "component": {
+              "props": {
+                "fieldLabel": "Input"
+              }
+            }
+          },
+          "animation": {},
+          "attributes": {},
+          "boxShadow": {},
+          "conditions": {},
+          "disabledOn": {},
+          "filters": {},
+          "interactions": {},
+          "overflow": {},
+          "order": {},
+          "position": {},
+          "scroll": {},
+          "sizing": {},
+          "spacing": {},
+          "sticky": {},
+          "transform": {},
+          "transition": {},
+          "zIndex": {}
+        }
+      }
+    },
+    "field": {
+      "type": "object",
+      "elementType": "field",
+      "selector": "{{selector}}.et_pb_contact_field .input:not([type=checkbox]):not([type=radio])",
+      "settings": {
+        "decoration": {},
+        "advanced": {}
+      }
+    },
+    "checkbox": {
+      "type": "object",
+      "elementType": "field",
+      "selector": "{{selector}} [type=checkbox]",
+      "styleProps": {
+        "selector": "{{selector}} [type=checkbox]",
+        "selectors": {
+          "desktop": {
+            "value": "{{selector}}.et_pb_contact_field .input[type=checkbox] + label i",
+            "hover": "{{selector}}.et_pb_contact_field .input[type=checkbox]:hover + label i"
+          }
+        }
+      },
+      "settings": {
+        "decoration": {},
+        "advanced": {}
+      }
+    },
+    "radio": {
+      "type": "object",
+      "elementType": "field",
+      "selector": "{{selector}} [type=radio]",
+      "styleProps": {
+        "selector": "{{selector}} [type=radio]",
+        "selectors": {
+          "desktop": {
+            "value": "{{selector}}.et_pb_contact_field .input[type=radio] + label i",
+            "hover": "{{selector}}.et_pb_contact_field .input[type=radio]:hover + label i"
+          }
+        }
+      },
+      "settings": {
+        "decoration": {},
+        "advanced": {}
+      }
+    },
+    "fieldTitle": {
+      "type": "object",
+      "selector": "{{selector}}.et_pb_contact_field .et_pb_contact_field_options_title",
+      "settings": {
+        "decoration": {
+          "font": {
+            "priority": 10,
+            "component": {
+              "props": {
+                "groupLabel": "Title Text",
+                "fieldLabel": "Title"
+              }
+            }
+          }
+        }
+      },
+      "styleProps": {
+        "font": {
+          "important": {
+            "font": {
+              "desktop": {
+                "value": {
+                  "color": true
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "fieldItem": {
+      "type": "object",
+      "label": "Field",
+      "elementType": "element",
+      "selector": "{{selector}} .et_pb_contact_form_label",
+      "attributes": {
+        "class": "et_pb_contact_form_label"
+      },
+      "tagName": "label",
+      "inlineEditor": "plainText",
+      "allowHtml": true,
+      "childrenSanitizer": "et_core_esc_previously",
+      "settings": {
+        "advanced": {
+          "id": {
+            "groupType": "group-item",
+            "item": {
+              "groupSlug": "contentText",
+              "priority": 5,
+              "render": true,
+              "attrName": "fieldItem.advanced.id",
+              "label": "Field ID",
+              "description": "Define the unique ID of this field. You should use only English characters without special characters and spaces.",
+              "category": "basic_option",
+              "features": {
+                "sticky": false,
+                "responsive": false,
+                "hover": false,
+                "preset": "content",
+                "dynamicContent": {
+                  "type": "text"
+                }
+              },
+              "component": {
+                "name": "divi/text",
+                "type": "field"
+              }
+            }
+          },
+          "type": {
+            "groupType": "group-item",
+            "item": {
+              "groupSlug": "contentFieldOptions",
+              "priority": 5,
+              "render": true,
+              "attrName": "fieldItem.advanced.type",
+              "label": "Type",
+              "description": "Choose the type of field",
+              "category": "basic_option",
+              "features": {
+                "sticky": false,
+                "responsive": false,
+                "hover": false,
+                "preset": "content"
+              },
+              "component": {
+                "name": "divi/select",
+                "type": "field",
+                "props": {
+                  "options": {
+                    "input": {
+                      "label": "Input Field"
+                    },
+                    "email": {
+                      "label": "Email Field"
+                    },
+                    "text": {
+                      "label": "Textarea"
+                    },
+                    "checkbox": {
+                      "label": "Checkboxes"
+                    },
+                    "radio": {
+                      "label": "Radio Buttons"
+                    },
+                    "select": {
+                      "label": "Select Dropdown"
+                    }
+                  }
+                }
+              }
+            }
+          },
+          "minLength": {
+            "groupType": "group-item",
+            "item": {
+              "groupSlug": "contentFieldOptions",
+              "priority": 5,
+              "render": true,
+              "attrName": "fieldItem.advanced.minLength",
+              "label": "Minimum Length",
+              "description": "Leave at 0 to remove restriction",
+              "category": "basic_option",
+              "features": {
+                "sticky": false,
+                "responsive": false,
+                "hover": false,
+                "preset": "content"
+              },
+              "component": {
+                "name": "divi/range",
+                "type": "field",
+                "props": {
+                  "allowedUnits": [],
+                  "defaultUnit": ""
+                }
+              }
+            }
+          },
+          "maxLength": {
+            "groupType": "group-item",
+            "item": {
+              "groupSlug": "contentFieldOptions",
+              "priority": 5,
+              "render": true,
+              "attrName": "fieldItem.advanced.maxLength",
+              "label": "Maximum Length",
+              "description": "Leave at 0 to remove restriction",
+              "category": "basic_option",
+              "features": {
+                "sticky": false,
+                "responsive": false,
+                "hover": false,
+                "preset": "content"
+              },
+              "component": {
+                "name": "divi/range",
+                "type": "field",
+                "props": {
+                  "allowedUnits": [],
+                  "defaultUnit": ""
+                }
+              }
+            }
+          },
+          "allowedSymbols": {
+            "groupType": "group-item",
+            "item": {
+              "groupSlug": "contentFieldOptions",
+              "priority": 5,
+              "render": true,
+              "attrName": "fieldItem.advanced.allowedSymbols",
+              "label": "Allowed Symbols",
+              "category": "basic_option",
+              "features": {
+                "sticky": false,
+                "responsive": false,
+                "hover": false,
+                "preset": "content"
+              },
+              "component": {
+                "name": "divi/select",
+                "type": "field",
+                "props": {
+                  "options": {
+                    "all": {
+                      "label": "All"
+                    },
+                    "letters": {
+                      "label": "Letters Only (A-Z)"
+                    },
+                    "numbers": {
+                      "label": "Numbers Only (0-9)"
+                    },
+                    "alphanumeric": {
+                      "label": "Alphanumeric Only (A-Z, 0-9)"
+                    }
+                  }
+                }
+              }
+            }
+          },
+          "checkboxOptions": {
+            "groupType": "group-item",
+            "item": {
+              "groupSlug": "contentFieldOptions",
+              "priority": 5,
+              "render": true,
+              "attrName": "fieldItem.advanced.checkboxOptions",
+              "label": "Options",
+              "category": "basic_option",
+              "features": {
+                "sticky": false,
+                "responsive": false,
+                "hover": false,
+                "preset": "content"
+              },
+              "component": {
+                "name": "divi/sortable-list",
+                "type": "field",
+                "props": {
+                  "isCheckbox": true,
+                  "addFirstOnMount": true,
+                  "actions": {
+                    "right": [
+                      "move",
+                      "link",
+                      "copy",
+                      "delete"
+                    ]
+                  }
+                }
+              }
+            }
+          },
+          "radioOptions": {
+            "groupType": "group-item",
+            "item": {
+              "groupSlug": "contentFieldOptions",
+              "priority": 5,
+              "render": true,
+              "attrName": "fieldItem.advanced.radioOptions",
+              "label": "Options",
+              "category": "basic_option",
+              "features": {
+                "sticky": false,
+                "responsive": false,
+                "hover": false,
+                "preset": "content"
+              },
+              "component": {
+                "name": "divi/sortable-list",
+                "type": "field",
+                "props": {
+                  "isRadio": true,
+                  "addFirstOnMount": true,
+                  "actions": {
+                    "right": [
+                      "move",
+                      "link",
+                      "copy",
+                      "delete"
+                    ]
+                  }
+                }
+              }
+            }
+          },
+          "selectOptions": {
+            "groupType": "group-item",
+            "item": {
+              "groupSlug": "contentFieldOptions",
+              "priority": 5,
+              "render": true,
+              "attrName": "fieldItem.advanced.selectOptions",
+              "label": "Options",
+              "category": "basic_option",
+              "features": {
+                "sticky": false,
+                "responsive": false,
+                "hover": false,
+                "preset": "content"
+              },
+              "component": {
+                "name": "divi/sortable-list",
+                "type": "field",
+                "props": {
+                  "addFirstOnMount": true,
+                  "actions": {
+                    "right": [
+                      "move",
+                      "copy",
+                      "delete"
+                    ]
+                  }
+                }
+              }
+            }
+          },
+          "required": {
+            "groupType": "group-item",
+            "item": {
+              "groupSlug": "contentFieldOptions",
+              "priority": 5,
+              "render": true,
+              "attrName": "fieldItem.advanced.required",
+              "label": "Required Field",
+              "description": "Define whether the field should be required or optional",
+              "category": "configuration",
+              "features": {
+                "sticky": false,
+                "responsive": false,
+                "hover": false,
+                "preset": "content"
+              },
+              "component": {
+                "name": "divi/toggle",
+                "type": "field"
+              }
+            }
+          }
+        },
+        "innerContent": {
+          "groupType": "group-item",
+          "item": {
+            "groupSlug": "contentText",
+            "priority": 10,
+            "render": true,
+            "attrName": "fieldItem.innerContent",
+            "label": "Title",
+            "description": "Here you can define the content that will be placed within the current tab.",
+            "category": "basic_option",
+            "features": {
+              "sticky": false,
+              "preset": "content",
+              "dynamicContent": {
+                "type": "text"
+              }
+            },
+            "component": {
+              "name": "divi/text",
+              "type": "field"
+            }
+          }
+        }
+      }
+    },
+    "conditionalLogic": {
+      "type": "object",
+      "settings": {
+        "innerContent": {
+          "groupType": "group-item",
+          "item": {
+            "groupSlug": "contentConditionalLogic",
+            "priority": 10,
+            "render": true,
+            "attrName": "conditionalLogic.innerContent",
+            "label": "Rules",
+            "category": "layout",
+            "features": {
+              "responsive": false,
+              "hover": false,
+              "sticky": false,
+              "preset": "content"
+            },
+            "component": {
+              "name": "divi/conditions",
+              "type": "field"
+            }
+          }
+        },
+        "advanced": {
+          "enable": {
+            "groupType": "group-item",
+            "item": {
+              "groupSlug": "contentConditionalLogic",
+              "priority": 5,
+              "render": true,
+              "attrName": "conditionalLogic.advanced.enable",
+              "label": "Enable",
+              "description": "Enabling conditional logic makes this field only visible when any or all of the rules below are fulfilled<br><strong>Note:</strong> Only fields with an unique and non-empty field ID can be used",
+              "category": "layout",
+              "features": {
+                "responsive": false,
+                "hover": false,
+                "sticky": false,
+                "preset": "content"
+              },
+              "component": {
+                "name": "divi/toggle",
+                "type": "field"
+              }
+            }
+          },
+          "relation": {
+            "groupType": "group-item",
+            "item": {
+              "groupSlug": "contentConditionalLogic",
+              "priority": 5,
+              "render": true,
+              "attrName": "conditionalLogic.advanced.relation",
+              "label": "Relation",
+              "description": "Choose whether any or all of the rules should be fulfilled",
+              "category": "layout",
+              "features": {
+                "responsive": false,
+                "hover": false,
+                "sticky": false,
+                "preset": "content"
+              },
+              "component": {
+                "name": "divi/toggle",
+                "type": "field",
+                "props": {
+                  "options": {
+                    "off": "Any",
+                    "on": "All"
+                  }
+                }
+              }
+            }
+          }
+        }
+      }
+    }
+  },
+  "defaults": {
+    "render": {
+      "_comment": "!!! THIS IS AN AUTOMATICALLY GENERATED FILE - DO NOT EDIT !!!",
+      "module": {
+        "decoration": {
+          "sizing": {
+            "desktop": {
+              "value": {
+                "flexType": "24_24"
+              }
+            }
+          }
+        }
+      },
+      "fieldItem": {
+        "advanced": {
+          "id": {
+            "desktop": {
+              "value": ""
+            }
+          },
+          "type": {
+            "desktop": {
+              "value": "input"
+            }
+          },
+          "required": {
+            "desktop": {
+              "value": "on"
+            }
+          }
+        },
+        "innerContent": {
+          "desktop": {
+            "value": "New Field"
+          }
+        }
+      }
+    },
+    "printedStyle": {
+      "_comment": "!!! THIS IS AN AUTOMATICALLY GENERATED FILE - DO NOT EDIT !!!",
+      "module": {
+        "decoration": {
+          "layout": {
+            "desktop": {
+              "value": {
+                "flexDirection": "column",
+                "rowGap": "10px",
+                "columnGap": "10px"
+              }
+            }
+          }
+        }
+      },
+      "fieldItem": {
+        "advanced": {
+          "minLength": {
+            "desktop": {
+              "value": "0"
+            }
+          },
+          "maxLength": {
+            "desktop": {
+              "value": "0"
+            }
+          },
+          "allowedSymbols": {
+            "desktop": {
+              "value": "all"
+            }
+          }
+        }
+      }
+    }
+  }
+}

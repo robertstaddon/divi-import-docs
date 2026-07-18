@@ -1,0 +1,273 @@
+{
+  "schemaVersion": 1,
+  "source": "map-pin/module.json",
+  "name": "divi/map-pin",
+  "slug": "map-pin",
+  "title": "Map Pin",
+  "titles": "Map Pins",
+  "category": "child-module",
+  "d4Shortcode": "et_pb_map_pin",
+  "childrenName": [],
+  "elements": [
+    "pin",
+    "title",
+    "content"
+  ],
+  "groups": [
+    {
+      "path": "pin.innerContent.groupType",
+      "element": "pin",
+      "area": "innerContent",
+      "group": "groupType"
+    },
+    {
+      "path": "pin.innerContent.item",
+      "element": "pin",
+      "area": "innerContent",
+      "group": "item",
+      "component": "divi/map"
+    },
+    {
+      "path": "pin.advanced.html",
+      "element": "pin",
+      "area": "advanced",
+      "group": "html"
+    },
+    {
+      "path": "pin.advanced.loop",
+      "element": "pin",
+      "area": "advanced",
+      "group": "loop"
+    },
+    {
+      "path": "pin.meta.meta",
+      "element": "pin",
+      "area": "meta",
+      "group": "meta"
+    },
+    {
+      "path": "title.innerContent.groupType",
+      "element": "title",
+      "area": "innerContent",
+      "group": "groupType"
+    },
+    {
+      "path": "title.innerContent.item",
+      "element": "title",
+      "area": "innerContent",
+      "group": "item",
+      "component": "divi/text"
+    },
+    {
+      "path": "content.innerContent.groupType",
+      "element": "content",
+      "area": "innerContent",
+      "group": "groupType"
+    },
+    {
+      "path": "content.innerContent.item",
+      "element": "content",
+      "area": "innerContent",
+      "group": "item",
+      "component": "divi/richtext"
+    }
+  ],
+  "fields": [
+    {
+      "path": "content.innerContent",
+      "attrName": "content.innerContent",
+      "traversalPath": "content.settings.innerContent.item",
+      "label": "Body",
+      "description": "Here you can define the content that will be placed within the infobox for the pin.",
+      "category": "basic_option",
+      "groupSlug": "contentText",
+      "component": "divi/richtext",
+      "componentType": "field",
+      "features": {
+        "sticky": false,
+        "dynamicContent": {
+          "type": "text"
+        },
+        "preset": [
+          "style"
+        ]
+      },
+      "render": true,
+      "priority": 10
+    },
+    {
+      "path": "pin.innerContent",
+      "attrName": "pin.innerContent",
+      "traversalPath": "pin.settings.innerContent.item",
+      "label": "Map Pin Address",
+      "description": "Enter an address for this map pin, and the address will be geocoded and displayed on the map below.",
+      "category": "basic_option",
+      "groupSlug": "contentMap",
+      "component": "divi/map",
+      "componentType": "field",
+      "features": {
+        "responsive": false,
+        "hover": false,
+        "sticky": false,
+        "preset": "content",
+        "dynamicContent": {
+          "type": "text"
+        }
+      },
+      "render": true,
+      "priority": 10
+    },
+    {
+      "path": "title.innerContent",
+      "attrName": "title.innerContent",
+      "traversalPath": "title.settings.innerContent.item",
+      "label": "Title",
+      "description": "The title will be used within the tab button for this tab.",
+      "category": "basic_option",
+      "groupSlug": "contentText",
+      "component": "divi/text",
+      "componentType": "field",
+      "features": {
+        "dynamicContent": {
+          "type": "text"
+        },
+        "sticky": false,
+        "preset": "content"
+      },
+      "render": true,
+      "priority": 10
+    }
+  ],
+  "attributeDefinitions": {
+    "pin": {
+      "type": "object",
+      "selector": "{{selector}}",
+      "settings": {
+        "innerContent": {
+          "groupType": "group-item",
+          "item": {
+            "groupSlug": "contentMap",
+            "attrName": "pin.innerContent",
+            "label": "Map Pin Address",
+            "description": "Enter an address for this map pin, and the address will be geocoded and displayed on the map below.",
+            "category": "basic_option",
+            "priority": 10,
+            "render": true,
+            "features": {
+              "responsive": false,
+              "hover": false,
+              "sticky": false,
+              "preset": "content",
+              "dynamicContent": {
+                "type": "text"
+              }
+            },
+            "component": {
+              "type": "field",
+              "name": "divi/map",
+              "props": {
+                "hideUpdateButton": false,
+                "readonly": false,
+                "hasMarker": false
+              }
+            }
+          }
+        },
+        "meta": {
+          "meta": {}
+        },
+        "advanced": {
+          "html": {},
+          "loop": {}
+        }
+      }
+    },
+    "title": {
+      "type": "object",
+      "selector": "{{selector}} h3",
+      "tagName": "h3",
+      "inlineEditor": "plainText",
+      "childrenSanitizer": "et_core_esc_previously",
+      "settings": {
+        "innerContent": {
+          "groupType": "group-item",
+          "item": {
+            "groupSlug": "contentText",
+            "attrName": "title.innerContent",
+            "label": "Title",
+            "description": "The title will be used within the tab button for this tab.",
+            "category": "basic_option",
+            "priority": 10,
+            "render": true,
+            "features": {
+              "dynamicContent": {
+                "type": "text"
+              },
+              "sticky": false,
+              "preset": "content"
+            },
+            "component": {
+              "type": "field",
+              "name": "divi/text"
+            }
+          }
+        }
+      }
+    },
+    "content": {
+      "type": "object",
+      "selector": "{{selector}} .infowindow",
+      "elementType": "content",
+      "attributes": {
+        "class": "infowindow"
+      },
+      "settings": {
+        "innerContent": {
+          "groupType": "group-item",
+          "item": {
+            "groupSlug": "contentText",
+            "attrName": "content.innerContent",
+            "label": "Body",
+            "description": "Here you can define the content that will be placed within the infobox for the pin.",
+            "category": "basic_option",
+            "priority": 10,
+            "render": true,
+            "features": {
+              "sticky": false,
+              "dynamicContent": {
+                "type": "text"
+              },
+              "preset": [
+                "style"
+              ]
+            },
+            "component": {
+              "type": "field",
+              "name": "divi/richtext"
+            }
+          }
+        }
+      }
+    }
+  },
+  "defaults": {
+    "render": {
+      "_comment": "!!! THIS IS AN AUTOMATICALLY GENERATED FILE - DO NOT EDIT !!!",
+      "pin": {
+        "innerContent": {
+          "desktop": {
+            "value": {
+              "address": "",
+              "zoom": 18,
+              "lat": 0,
+              "lng": 0
+            }
+          }
+        }
+      }
+    },
+    "printedStyle": {
+      "_comment": "!!! THIS IS AN AUTOMATICALLY GENERATED FILE - DO NOT EDIT !!!"
+    }
+  }
+}

@@ -1,0 +1,799 @@
+{
+  "schemaVersion": 1,
+  "source": "social-media-follow/module.json",
+  "name": "divi/social-media-follow",
+  "slug": "social-media-follow",
+  "title": "Social Media Follow",
+  "titles": "Social Media Follows",
+  "category": "module",
+  "d4Shortcode": "et_pb_social_media_follow",
+  "childrenName": [
+    "divi/social-media-follow-network"
+  ],
+  "elements": [
+    "module",
+    "icon",
+    "socialNetwork",
+    "button"
+  ],
+  "groups": [
+    {
+      "path": "module.advanced.elements",
+      "element": "module",
+      "area": "advanced",
+      "group": "elements",
+      "groupType": "group-item"
+    },
+    {
+      "path": "module.advanced.html",
+      "element": "module",
+      "area": "advanced",
+      "group": "html"
+    },
+    {
+      "path": "module.advanced.loop",
+      "element": "module",
+      "area": "advanced",
+      "group": "loop"
+    },
+    {
+      "path": "module.advanced.text",
+      "element": "module",
+      "area": "advanced",
+      "group": "text",
+      "groupType": "group-items"
+    },
+    {
+      "path": "module.decoration.background",
+      "element": "module",
+      "area": "decoration",
+      "group": "background"
+    },
+    {
+      "path": "module.decoration.sizing",
+      "element": "module",
+      "area": "decoration",
+      "group": "sizing"
+    },
+    {
+      "path": "module.decoration.spacing",
+      "element": "module",
+      "area": "decoration",
+      "group": "spacing"
+    },
+    {
+      "path": "module.decoration.border",
+      "element": "module",
+      "area": "decoration",
+      "group": "border"
+    },
+    {
+      "path": "module.decoration.boxShadow",
+      "element": "module",
+      "area": "decoration",
+      "group": "boxShadow"
+    },
+    {
+      "path": "module.decoration.filters",
+      "element": "module",
+      "area": "decoration",
+      "group": "filters"
+    },
+    {
+      "path": "module.decoration.interactions",
+      "element": "module",
+      "area": "decoration",
+      "group": "interactions"
+    },
+    {
+      "path": "module.decoration.transform",
+      "element": "module",
+      "area": "decoration",
+      "group": "transform"
+    },
+    {
+      "path": "module.decoration.animation",
+      "element": "module",
+      "area": "decoration",
+      "group": "animation"
+    },
+    {
+      "path": "module.decoration.attributes",
+      "element": "module",
+      "area": "decoration",
+      "group": "attributes"
+    },
+    {
+      "path": "module.decoration.conditions",
+      "element": "module",
+      "area": "decoration",
+      "group": "conditions"
+    },
+    {
+      "path": "module.decoration.disabledOn",
+      "element": "module",
+      "area": "decoration",
+      "group": "disabledOn"
+    },
+    {
+      "path": "module.decoration.layout",
+      "element": "module",
+      "area": "decoration",
+      "group": "layout",
+      "groupType": "group-item"
+    },
+    {
+      "path": "module.decoration.overflow",
+      "element": "module",
+      "area": "decoration",
+      "group": "overflow"
+    },
+    {
+      "path": "module.decoration.order",
+      "element": "module",
+      "area": "decoration",
+      "group": "order"
+    },
+    {
+      "path": "module.decoration.transition",
+      "element": "module",
+      "area": "decoration",
+      "group": "transition"
+    },
+    {
+      "path": "module.decoration.position",
+      "element": "module",
+      "area": "decoration",
+      "group": "position"
+    },
+    {
+      "path": "module.decoration.zIndex",
+      "element": "module",
+      "area": "decoration",
+      "group": "zIndex"
+    },
+    {
+      "path": "module.decoration.sticky",
+      "element": "module",
+      "area": "decoration",
+      "group": "sticky"
+    },
+    {
+      "path": "module.decoration.scroll",
+      "element": "module",
+      "area": "decoration",
+      "group": "scroll"
+    },
+    {
+      "path": "module.meta.meta",
+      "element": "module",
+      "area": "meta",
+      "group": "meta"
+    },
+    {
+      "path": "icon.advanced.color",
+      "element": "icon",
+      "area": "advanced",
+      "group": "color",
+      "groupType": "group-item"
+    },
+    {
+      "path": "icon.advanced.size",
+      "element": "icon",
+      "area": "advanced",
+      "group": "size",
+      "groupType": "group-items"
+    },
+    {
+      "path": "socialNetwork.advanced.followButton",
+      "element": "socialNetwork",
+      "area": "advanced",
+      "group": "followButton",
+      "groupType": "group-item"
+    },
+    {
+      "path": "button.innerContent.groupType",
+      "element": "button",
+      "area": "innerContent",
+      "group": "groupType"
+    },
+    {
+      "path": "button.innerContent.item",
+      "element": "button",
+      "area": "innerContent",
+      "group": "item",
+      "component": "divi/button-link"
+    },
+    {
+      "path": "button.decoration.button",
+      "element": "button",
+      "area": "decoration",
+      "group": "button",
+      "component": "divi/button"
+    }
+  ],
+  "fields": [
+    {
+      "path": "button",
+      "attrName": "button",
+      "traversalPath": "button.settings.decoration.button.component.props"
+    },
+    {
+      "path": "icon.advanced.color",
+      "attrName": "icon.advanced.color",
+      "traversalPath": "icon.settings.advanced.color.item",
+      "label": "Icon Color",
+      "description": "Here you can define a custom color for the social network icon.",
+      "groupSlug": "designIcon",
+      "component": "divi/color-picker",
+      "componentType": "field",
+      "features": {
+        "dynamicContent": {
+          "type": "color"
+        }
+      },
+      "render": true,
+      "priority": 10
+    },
+    {
+      "path": "icon.advanced.size.size",
+      "attrName": "icon.advanced.size",
+      "subName": "size",
+      "traversalPath": "icon.settings.advanced.size.items.iconAdvancedSize",
+      "label": "Icon Font Size",
+      "description": "Control the size of the icon by increasing or decreasing the font size.",
+      "category": "font_option",
+      "groupSlug": "designIcon",
+      "component": "divi/range",
+      "componentType": "field",
+      "features": {
+        "dynamicContent": {
+          "type": "number"
+        }
+      },
+      "render": true,
+      "priority": 30
+    },
+    {
+      "path": "icon.advanced.size.useSize",
+      "attrName": "icon.advanced.size",
+      "subName": "useSize",
+      "traversalPath": "icon.settings.advanced.size.items.iconAdvancedUseSize",
+      "label": "Use Custom Icon Size",
+      "description": "If you would like to control the size of the icon, you must first enable this option.",
+      "category": "font_option",
+      "groupSlug": "designIcon",
+      "component": "divi/toggle",
+      "componentType": "field",
+      "features": {
+        "sticky": false
+      },
+      "render": true,
+      "priority": 20
+    },
+    {
+      "path": "module.advanced.text.text.orientation",
+      "attrName": "module.advanced.text.text",
+      "subName": "orientation",
+      "traversalPath": "module.settings.advanced.text.items.moduleAdvancedOrientation",
+      "label": "Module Alignment",
+      "description": "This controls how your text is aligned within the module.",
+      "groupSlug": "designAlignment",
+      "component": "divi/button-options",
+      "componentType": "field",
+      "options": [
+        "left",
+        "center",
+        "right"
+      ],
+      "features": {
+        "hover": false,
+        "sticky": false
+      },
+      "render": true,
+      "priority": 10
+    },
+    {
+      "path": "socialNetwork.advanced.followButton",
+      "attrName": "socialNetwork.advanced.followButton",
+      "traversalPath": "socialNetwork.settings.advanced.followButton.item",
+      "label": "Follow Button",
+      "description": "Here you can choose whether or not to include the follow button next to the icon.",
+      "category": "configuration",
+      "groupSlug": "contentIcon",
+      "component": "divi/toggle",
+      "componentType": "field",
+      "options": [
+        "off",
+        "on"
+      ],
+      "features": {
+        "sticky": false,
+        "preset": [
+          "html"
+        ]
+      },
+      "render": true,
+      "priority": 20
+    },
+    {
+      "path": "socialNetwork.advanced.followButton",
+      "attrName": "socialNetwork.advanced.followButton",
+      "traversalPath": "button.settings.innerContent.item",
+      "groupSlug": "contentIcon",
+      "component": "divi/button-link",
+      "componentType": "group",
+      "render": true,
+      "priority": 10
+    }
+  ],
+  "attributeDefinitions": {
+    "module": {
+      "type": "object",
+      "selector": "{{selectorPrefix}}ul{{baseSelector}}",
+      "styleProps": {
+        "border": {
+          "selector": "{{selectorPrefix}}ul{{baseSelector}} a.icon"
+        },
+        "boxShadow": {
+          "selector": "{{selector}} .et_pb_social_icon a"
+        },
+        "sizing": {
+          "propertySelectors": {
+            "desktop": {
+              "value": {
+                "margin-left": "{{selector}}.et_pb_module",
+                "margin-right": "{{selector}}.et_pb_module"
+              }
+            }
+          },
+          "important": {
+            "desktop": {
+              "value": {
+                "margin-left": true,
+                "margin-right": true
+              }
+            }
+          },
+          "html": {}
+        },
+        "spacing": {
+          "important": true
+        },
+        "layout": {
+          "selector": "{{selector}}.et_pb_module"
+        }
+      },
+      "settings": {
+        "meta": {
+          "meta": {}
+        },
+        "innerContent": {},
+        "decoration": {
+          "background": {},
+          "sizing": {},
+          "spacing": {},
+          "border": {},
+          "boxShadow": {},
+          "filters": {},
+          "interactions": {},
+          "transform": {},
+          "animation": {},
+          "attributes": {},
+          "conditions": {},
+          "disabledOn": {},
+          "layout": {
+            "groupType": "group-item",
+            "item": {
+              "groupSlug": "designLayout",
+              "priority": 10,
+              "render": true,
+              "component": {
+                "type": "group",
+                "name": "divi/layout",
+                "props": {
+                  "grouped": false
+                }
+              }
+            }
+          },
+          "overflow": {},
+          "order": {},
+          "transition": {},
+          "position": {},
+          "zIndex": {},
+          "sticky": {},
+          "scroll": {}
+        },
+        "advanced": {
+          "elements": {
+            "groupType": "group-item",
+            "item": {
+              "groupSlug": "contentElements",
+              "priority": 5,
+              "render": true,
+              "component": {
+                "type": "group",
+                "name": "divi/elements",
+                "props": {
+                  "grouped": false
+                }
+              }
+            }
+          },
+          "html": {},
+          "loop": {},
+          "text": {
+            "groupType": "group-items",
+            "items": {
+              "moduleAdvancedOrientation": {
+                "groupSlug": "designAlignment",
+                "attrName": "module.advanced.text.text",
+                "subName": "orientation",
+                "label": "Module Alignment",
+                "description": "This controls how your text is aligned within the module.",
+                "priority": 10,
+                "render": true,
+                "multipleChoices": false,
+                "features": {
+                  "hover": false,
+                  "sticky": false
+                },
+                "component": {
+                  "name": "divi/button-options",
+                  "type": "field",
+                  "props": {
+                    "options": {
+                      "left": {
+                        "icon": "divi/align-left"
+                      },
+                      "center": {
+                        "icon": "divi/align-center"
+                      },
+                      "right": {
+                        "icon": "divi/align-right"
+                      }
+                    }
+                  }
+                }
+              },
+              "moduleAdvancedText": {
+                "groupSlug": "designText",
+                "priority": 20,
+                "render": true,
+                "component": {
+                  "type": "group",
+                  "name": "divi/text",
+                  "props": {
+                    "fields": {
+                      "orientation": {
+                        "render": false
+                      }
+                    },
+                    "grouped": false
+                  }
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "icon": {
+      "type": "object",
+      "selector": "{{selector}} li.et_pb_social_icon a.icon, {{selector}} li.et_pb_social_icon a.icon:before",
+      "settings": {
+        "advanced": {
+          "color": {
+            "groupType": "group-item",
+            "item": {
+              "groupSlug": "designIcon",
+              "attrName": "icon.advanced.color",
+              "priority": 10,
+              "render": true,
+              "label": "Icon Color",
+              "description": "Here you can define a custom color for the social network icon.",
+              "features": {
+                "dynamicContent": {
+                  "type": "color"
+                }
+              },
+              "component": {
+                "name": "divi/color-picker",
+                "type": "field"
+              }
+            }
+          },
+          "size": {
+            "groupType": "group-items",
+            "items": {
+              "iconAdvancedUseSize": {
+                "groupSlug": "designIcon",
+                "attrName": "icon.advanced.size",
+                "subName": "useSize",
+                "priority": 20,
+                "render": true,
+                "label": "Use Custom Icon Size",
+                "description": "If you would like to control the size of the icon, you must first enable this option.",
+                "category": "font_option",
+                "features": {
+                  "sticky": false
+                },
+                "component": {
+                  "name": "divi/toggle",
+                  "type": "field"
+                }
+              },
+              "iconAdvancedSize": {
+                "groupSlug": "designIcon",
+                "attrName": "icon.advanced.size",
+                "subName": "size",
+                "priority": 30,
+                "render": true,
+                "label": "Icon Font Size",
+                "description": "Control the size of the icon by increasing or decreasing the font size.",
+                "category": "font_option",
+                "features": {
+                  "dynamicContent": {
+                    "type": "number"
+                  }
+                },
+                "component": {
+                  "name": "divi/range",
+                  "type": "field",
+                  "props": {
+                    "cssProperty": "font-size",
+                    "min": 1,
+                    "max": 120
+                  }
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "socialNetwork": {
+      "type": "object",
+      "settings": {
+        "advanced": {
+          "followButton": {
+            "groupType": "group-item",
+            "item": {
+              "groupSlug": "contentIcon",
+              "attrName": "socialNetwork.advanced.followButton",
+              "priority": 20,
+              "render": true,
+              "label": "Follow Button",
+              "description": "Here you can choose whether or not to include the follow button next to the icon.",
+              "category": "configuration",
+              "features": {
+                "sticky": false,
+                "preset": [
+                  "html"
+                ]
+              },
+              "component": {
+                "type": "field",
+                "name": "divi/toggle",
+                "props": {
+                  "options": {
+                    "off": "Off",
+                    "on": "On"
+                  }
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "button": {
+      "type": "object",
+      "selector": "body #page-container .et_pb_section ul{{baseSelector}} .follow_button",
+      "customPostTypeSelector": "body.et-db #page-container #et-boc .et-l ul{{baseSelector}} .follow_button",
+      "elementType": "button",
+      "settings": {
+        "innerContent": {
+          "groupType": "group-item",
+          "item": {
+            "groupSlug": "contentIcon",
+            "attrName": "socialNetwork.advanced.followButton",
+            "priority": 10,
+            "render": true,
+            "component": {
+              "type": "group",
+              "name": "divi/button-link",
+              "props": {
+                "fieldLabel": "",
+                "fields": {
+                  "url": {
+                    "render": false
+                  },
+                  "target": {
+                    "features": {
+                      "preset": [
+                        "html"
+                      ]
+                    }
+                  }
+                },
+                "grouped": false
+              }
+            }
+          }
+        },
+        "decoration": {
+          "button": {
+            "component": {
+              "name": "divi/button",
+              "props": {
+                "attrName": "button",
+                "groupLabel": "Follow Button",
+                "fieldLabel": "Follow Button",
+                "dynamicSubgroupHost": true,
+                "fields": {
+                  "alignment": {
+                    "render": false
+                  },
+                  "buttonIconGroup": {
+                    "render": false
+                  },
+                  "fontGroup": {
+                    "component": {
+                      "props": {
+                        "fields": {
+                          "lineHeight": {
+                            "render": true
+                          },
+                          "textAlign": {
+                            "render": false
+                          }
+                        }
+                      }
+                    }
+                  }
+                }
+              }
+            }
+          }
+        }
+      }
+    }
+  },
+  "defaults": {
+    "render": {
+      "_comment": "!!! THIS IS AN AUTOMATICALLY GENERATED FILE - DO NOT EDIT !!!",
+      "module": {
+        "meta": {
+          "adminLabel": {
+            "desktop": {
+              "value": "Social Media Follow"
+            }
+          }
+        },
+        "advanced": {
+          "html": {
+            "desktop": {
+              "value": {
+                "elementType": "ul"
+              }
+            }
+          },
+          "text": {
+            "text": {
+              "desktop": {
+                "value": {
+                  "color": "light"
+                }
+              }
+            }
+          }
+        },
+        "decoration": {
+          "background": {
+            "desktop": {
+              "value": {
+                "color": ""
+              }
+            }
+          }
+        }
+      },
+      "icon": {
+        "advanced": {
+          "size": {
+            "desktop": {
+              "value": {
+                "useSize": "off",
+                "size": "16px"
+              }
+            }
+          }
+        }
+      },
+      "socialNetwork": {
+        "advanced": {
+          "followButton": {
+            "desktop": {
+              "value": "off"
+            }
+          }
+        }
+      }
+    },
+    "printedStyle": {
+      "_comment": "!!! THIS IS AN AUTOMATICALLY GENERATED FILE - DO NOT EDIT !!!",
+      "module": {
+        "decoration": {
+          "layout": {
+            "desktop": {
+              "value": {
+                "flexDirection": "row",
+                "columnGap": "10px",
+                "rowGap": "10px"
+              }
+            }
+          },
+          "border": {
+            "desktop": {
+              "value": {
+                "radius": {
+                  "sync": "on",
+                  "topLeft": "3px",
+                  "topRight": "3px",
+                  "bottomRight": "3px",
+                  "bottomLeft": "3px"
+                },
+                "styles": {
+                  "all": {
+                    "width": "0px"
+                  }
+                }
+              }
+            }
+          }
+        }
+      },
+      "button": {
+        "decoration": {
+          "background": {
+            "desktop": {
+              "value": {
+                "color": ""
+              }
+            }
+          },
+          "font": {
+            "font": {
+              "desktop": {
+                "value": {
+                  "size": "14px",
+                  "color": ""
+                }
+              }
+            }
+          },
+          "border": {
+            "desktop": {
+              "value": {
+                "radius": {
+                  "bottomLeft": "3px",
+                  "bottomRight": "3px",
+                  "sync": "on",
+                  "topLeft": "3px",
+                  "topRight": "3px"
+                },
+                "styles": {
+                  "all": {
+                    "width": "0px"
+                  }
+                }
+              }
+            }
+          }
+        }
+      }
+    }
+  }
+}

@@ -1,0 +1,7 @@
+node_modules/
+*.log
+.DS_Store
+Thumbs.db
+
+# Private client work. Keep generated layouts, builders, reports, and assets here.
+/client-projects/

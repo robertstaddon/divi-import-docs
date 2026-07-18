@@ -1,0 +1,1841 @@
+{
+  "schemaVersion": 1,
+  "generatedFrom": "includes/builder-5/visual-builder/packages/module-library/src/components",
+  "count": 108,
+  "modules": [
+    {
+      "name": "divi/accordion",
+      "slug": "accordion",
+      "title": "Accordion",
+      "titles": "Accordions",
+      "category": "module",
+      "d4Shortcode": "et_pb_accordion",
+      "childrenName": [
+        "divi/accordion-item"
+      ],
+      "elements": [
+        "module",
+        "title",
+        "closedToggleIcon",
+        "content",
+        "openToggle",
+        "closedToggle"
+      ]
+    },
+    {
+      "name": "divi/accordion-item",
+      "slug": "accordion-item",
+      "title": "Accordion Item",
+      "titles": "Accordion Items",
+      "category": "child-module",
+      "d4Shortcode": "et_pb_accordion_item",
+      "childrenName": [],
+      "elements": [
+        "module",
+        "title",
+        "closedToggleIcon",
+        "openToggle",
+        "closedToggle",
+        "content"
+      ]
+    },
+    {
+      "name": "divi/audio",
+      "slug": "audio",
+      "title": "Audio",
+      "titles": "Audios",
+      "category": "module",
+      "d4Shortcode": "et_pb_audio",
+      "childrenName": [],
+      "elements": [
+        "module",
+        "caption",
+        "artistName",
+        "albumName",
+        "audio",
+        "title",
+        "image"
+      ]
+    },
+    {
+      "name": "divi/before-after-image",
+      "slug": "before-after-image",
+      "title": "Before/After Image",
+      "titles": "Before/After Images",
+      "category": "module",
+      "d4Shortcode": "et_pb_before_after_image",
+      "childrenName": [],
+      "elements": [
+        "module",
+        "beforeImage",
+        "afterImage",
+        "slider",
+        "beforeLabel",
+        "afterLabel",
+        "labels"
+      ]
+    },
+    {
+      "name": "divi/blog",
+      "slug": "blog",
+      "title": "Blog",
+      "titles": "Blogs",
+      "category": "module",
+      "d4Shortcode": "et_pb_blog",
+      "childrenName": [],
+      "elements": [
+        "module",
+        "post",
+        "image",
+        "readMore",
+        "pagination",
+        "meta",
+        "title",
+        "content",
+        "overlay",
+        "overlayIcon",
+        "fullwidth",
+        "blogGrid",
+        "masonry"
+      ]
+    },
+    {
+      "name": "divi/blurb",
+      "slug": "blurb",
+      "title": "Blurb",
+      "titles": "Blurbs",
+      "category": "module",
+      "d4Shortcode": "et_pb_blurb",
+      "childrenName": [],
+      "elements": [
+        "imageIcon",
+        "module",
+        "title",
+        "content",
+        "contentContainer"
+      ]
+    },
+    {
+      "name": "divi/breadcrumbs",
+      "slug": "breadcrumbs",
+      "title": "Breadcrumbs",
+      "titles": "Breadcrumbs",
+      "category": "module",
+      "childrenName": [],
+      "elements": [
+        "module",
+        "trail",
+        "breadcrumb",
+        "breadcrumbLink",
+        "home",
+        "separator"
+      ]
+    },
+    {
+      "name": "divi/button",
+      "slug": "button",
+      "title": "Button",
+      "titles": "Buttons",
+      "category": "module",
+      "d4Shortcode": "et_pb_button",
+      "childrenName": [],
+      "elements": [
+        "module",
+        "button"
+      ]
+    },
+    {
+      "name": "divi/canvas-portal",
+      "slug": "canvas-portal",
+      "title": "Canvas Portal",
+      "titles": "Canvas Portals",
+      "category": "module",
+      "d4Shortcode": "et_pb_canvas_portal",
+      "childrenName": [],
+      "elements": [
+        "module",
+        "canvas",
+        "css"
+      ]
+    },
+    {
+      "name": "divi/circle-counter",
+      "slug": "circle-counter",
+      "title": "Circle Counter",
+      "titles": "Circle Counters",
+      "category": "module",
+      "d4Shortcode": "et_pb_circle_counter",
+      "childrenName": [],
+      "elements": [
+        "module",
+        "circle",
+        "title",
+        "number",
+        "contentContainer"
+      ]
+    },
+    {
+      "name": "divi/code",
+      "slug": "code",
+      "title": "Code",
+      "titles": "Codes",
+      "category": "module",
+      "d4Shortcode": "et_pb_code",
+      "childrenName": [],
+      "elements": [
+        "module",
+        "content"
+      ]
+    },
+    {
+      "name": "divi/column",
+      "slug": "column",
+      "title": "Column",
+      "titles": "Columns",
+      "category": "structure",
+      "d4Shortcode": "et_pb_column",
+      "childrenName": [],
+      "elements": [
+        "module"
+      ]
+    },
+    {
+      "name": "divi/column-inner",
+      "slug": "column-inner",
+      "title": "Inner Column",
+      "titles": "Inner Columns",
+      "category": "structure",
+      "d4Shortcode": "et_pb_column_inner",
+      "childrenName": [],
+      "elements": [
+        "module"
+      ]
+    },
+    {
+      "name": "divi/comments",
+      "slug": "comments",
+      "title": "Comments",
+      "titles": "Comments",
+      "category": "module",
+      "d4Shortcode": "et_pb_comments",
+      "childrenName": [],
+      "elements": [
+        "module",
+        "image",
+        "field",
+        "button",
+        "commentCount",
+        "formTitle",
+        "meta",
+        "commentText"
+      ]
+    },
+    {
+      "name": "divi/contact-field",
+      "slug": "contact-field",
+      "title": "Field",
+      "titles": "Fields",
+      "category": "child-module",
+      "d4Shortcode": "et_pb_contact_field",
+      "childrenName": [],
+      "elements": [
+        "module",
+        "field",
+        "checkbox",
+        "radio",
+        "fieldTitle",
+        "fieldItem",
+        "conditionalLogic"
+      ]
+    },
+    {
+      "name": "divi/contact-form",
+      "slug": "contact-form",
+      "title": "Contact Form",
+      "titles": "Contact Forms",
+      "category": "module",
+      "d4Shortcode": "et_pb_contact_form",
+      "childrenName": [
+        "divi/contact-field"
+      ],
+      "elements": [
+        "module",
+        "title",
+        "captcha",
+        "field",
+        "checkbox",
+        "radio",
+        "button",
+        "email",
+        "redirect"
+      ]
+    },
+    {
+      "name": "divi/contact-form-7",
+      "slug": "contact-form-7",
+      "title": "Contact Form 7 Styler",
+      "titles": "Contact Form 7 Stylers",
+      "category": "module",
+      "d4Shortcode": "et_pb_contact_form_7",
+      "childrenName": [],
+      "elements": [
+        "module",
+        "form",
+        "field",
+        "radioButton",
+        "checkbox",
+        "button",
+        "messageValidation",
+        "messageSuccess",
+        "messageInvalid",
+        "messageAcceptance",
+        "messageSpam",
+        "messageFailure"
+      ]
+    },
+    {
+      "name": "divi/countdown-timer",
+      "slug": "countdown-timer",
+      "title": "Countdown Timer",
+      "titles": "Countdown Timers",
+      "category": "module",
+      "d4Shortcode": "et_pb_countdown_timer",
+      "childrenName": [],
+      "elements": [
+        "module",
+        "title",
+        "content",
+        "number",
+        "separator",
+        "label"
+      ]
+    },
+    {
+      "name": "divi/counter",
+      "slug": "counter",
+      "title": "Bar Counter",
+      "titles": "Bar Counter",
+      "category": "child-module",
+      "d4Shortcode": "et_pb_counter",
+      "childrenName": [],
+      "elements": [
+        "module",
+        "barCounter",
+        "title",
+        "barProgress"
+      ]
+    },
+    {
+      "name": "divi/counters",
+      "slug": "counters",
+      "title": "Bar Counters",
+      "titles": "Bar Counters",
+      "category": "module",
+      "d4Shortcode": "et_pb_counters",
+      "childrenName": [
+        "divi/counter"
+      ],
+      "elements": [
+        "module",
+        "barCounter",
+        "title",
+        "barProgress",
+        "children"
+      ]
+    },
+    {
+      "name": "divi/cta",
+      "slug": "cta",
+      "title": "Call To Action",
+      "titles": "Call To Actions",
+      "category": "module",
+      "d4Shortcode": "et_pb_cta",
+      "childrenName": [],
+      "elements": [
+        "module",
+        "title",
+        "content",
+        "button"
+      ]
+    },
+    {
+      "name": "divi/divider",
+      "slug": "divider",
+      "title": "Divider",
+      "titles": "Dividers",
+      "category": "module",
+      "d4Shortcode": "et_pb_divider",
+      "childrenName": [],
+      "elements": [
+        "module",
+        "divider"
+      ]
+    },
+    {
+      "name": "divi/dropdown",
+      "slug": "dropdown",
+      "title": "Dropdown",
+      "titles": "Dropdowns",
+      "category": "module",
+      "d4Shortcode": "et_pb_dropdown",
+      "childrenName": [],
+      "elements": [
+        "module"
+      ]
+    },
+    {
+      "name": "divi/filterable-portfolio",
+      "slug": "filterable-portfolio",
+      "title": "Filterable Portfolio",
+      "titles": "Filterable Portfolios",
+      "category": "module",
+      "d4Shortcode": "et_pb_filterable_portfolio",
+      "childrenName": [],
+      "elements": [
+        "module",
+        "portfolio",
+        "portfolioGrid",
+        "portfolioItem",
+        "title",
+        "overlay",
+        "image",
+        "filter",
+        "meta",
+        "pagination"
+      ]
+    },
+    {
+      "name": "divi/fullwidth-code",
+      "slug": "fullwidth-code",
+      "title": "Fullwidth Code",
+      "titles": "Fullwidth Codes",
+      "category": "fullwidth-module",
+      "d4Shortcode": "et_pb_fullwidth_code",
+      "childrenName": [],
+      "elements": [
+        "module",
+        "content"
+      ]
+    },
+    {
+      "name": "divi/fullwidth-header",
+      "slug": "fullwidth-header",
+      "title": "Hero",
+      "titles": "Heroes",
+      "category": "fullwidth-module",
+      "d4Shortcode": "et_pb_fullwidth_header",
+      "childrenName": [],
+      "elements": [
+        "module",
+        "image",
+        "logo",
+        "title",
+        "subhead",
+        "content",
+        "buttonOne",
+        "buttonTwo",
+        "scrollDown",
+        "overlay"
+      ]
+    },
+    {
+      "name": "divi/fullwidth-image",
+      "slug": "fullwidth-image",
+      "title": "Fullwidth Image",
+      "titles": "Fullwidth Images",
+      "category": "fullwidth-module",
+      "d4Shortcode": "et_pb_fullwidth_image",
+      "childrenName": [],
+      "elements": [
+        "module",
+        "image"
+      ]
+    },
+    {
+      "name": "divi/fullwidth-map",
+      "slug": "fullwidth-map",
+      "title": "Fullwidth Map",
+      "titles": "Fullwidth Maps",
+      "category": "fullwidth-module",
+      "d4Shortcode": "et_pb_fullwidth_map",
+      "childrenName": [
+        "divi/map-pin"
+      ],
+      "elements": [
+        "map",
+        "module"
+      ]
+    },
+    {
+      "name": "divi/fullwidth-menu",
+      "slug": "fullwidth-menu",
+      "title": "Fullwidth Menu",
+      "titles": "Fullwidth Menus",
+      "category": "fullwidth-module",
+      "d4Shortcode": "et_pb_fullwidth_menu",
+      "childrenName": [],
+      "elements": [
+        "module",
+        "logo",
+        "menu",
+        "menuDropdown",
+        "menuMobile",
+        "cartQuantity",
+        "cartIcon",
+        "searchIcon",
+        "hamburgerMenuIcon"
+      ]
+    },
+    {
+      "name": "divi/fullwidth-portfolio",
+      "slug": "fullwidth-portfolio",
+      "title": "Post Carousel",
+      "titles": "Post Carousels",
+      "category": "fullwidth-module",
+      "d4Shortcode": "et_pb_fullwidth_portfolio",
+      "childrenName": [],
+      "elements": [
+        "module",
+        "portfolio",
+        "title",
+        "overlay",
+        "image",
+        "meta",
+        "portfolioGrid",
+        "portfolioItemTitle"
+      ]
+    },
+    {
+      "name": "divi/fullwidth-post-content",
+      "slug": "fullwidth-post-content",
+      "title": "Fullwidth Post Content",
+      "titles": "Fullwidth Post Contents",
+      "category": "fullwidth-module",
+      "d4Shortcode": "et_pb_fullwidth_post_content",
+      "childrenName": [],
+      "elements": [
+        "module",
+        "image"
+      ]
+    },
+    {
+      "name": "divi/fullwidth-post-slider",
+      "slug": "fullwidth-post-slider",
+      "title": "Fullwidth Post Slider",
+      "titles": "Fullwidth Post Sliders",
+      "category": "fullwidth-module",
+      "d4Shortcode": "et_pb_fullwidth_post_slider",
+      "childrenName": [],
+      "elements": [
+        "module",
+        "title",
+        "content",
+        "meta",
+        "image",
+        "button",
+        "post",
+        "arrows",
+        "pagination",
+        "slideOverlay",
+        "contentOverlay"
+      ]
+    },
+    {
+      "name": "divi/fullwidth-post-title",
+      "slug": "fullwidth-post-title",
+      "title": "Fullwidth Post Title",
+      "titles": "Fullwidth Post Titles",
+      "category": "fullwidth-module",
+      "d4Shortcode": "et_pb_fullwidth_post_title",
+      "childrenName": [],
+      "elements": [
+        "module",
+        "title",
+        "meta",
+        "textWrapper",
+        "featuredImage"
+      ]
+    },
+    {
+      "name": "divi/fullwidth-slider",
+      "slug": "fullwidth-slider",
+      "title": "Fullwidth Slider",
+      "titles": "Fullwidth Sliders",
+      "category": "fullwidth-module",
+      "d4Shortcode": "et_pb_fullwidth_slider",
+      "childrenName": [
+        "divi/slide"
+      ],
+      "elements": [
+        "module",
+        "arrows",
+        "pagination",
+        "title",
+        "button",
+        "content",
+        "children",
+        "image",
+        "dotNav"
+      ]
+    },
+    {
+      "name": "divi/gallery",
+      "slug": "gallery",
+      "title": "Gallery",
+      "titles": "Galleries",
+      "category": "module",
+      "d4Shortcode": "et_pb_gallery",
+      "childrenName": [],
+      "elements": [
+        "module",
+        "title",
+        "caption",
+        "pagination",
+        "item",
+        "image",
+        "overlay",
+        "galleryGrid"
+      ]
+    },
+    {
+      "name": "divi/global-layout",
+      "slug": "global-layout",
+      "title": "Global Layout",
+      "titles": "Global Layouts",
+      "category": "structure",
+      "childrenName": [],
+      "elements": []
+    },
+    {
+      "name": "divi/group",
+      "slug": "group",
+      "title": "Group",
+      "titles": "Groups",
+      "category": "structure",
+      "d4Shortcode": "",
+      "childrenName": [],
+      "elements": [
+        "module"
+      ]
+    },
+    {
+      "name": "divi/group-carousel",
+      "slug": "group-carousel",
+      "title": "Group Carousel",
+      "titles": "Group Carousels",
+      "category": "module",
+      "childrenName": [
+        "divi/group"
+      ],
+      "elements": [
+        "module",
+        "arrows",
+        "dotNav",
+        "children",
+        "activeGroups"
+      ]
+    },
+    {
+      "name": "divi/heading",
+      "slug": "heading",
+      "title": "Heading",
+      "titles": "Headings",
+      "category": "module",
+      "d4Shortcode": "et_pb_heading",
+      "childrenName": [],
+      "elements": [
+        "module",
+        "title"
+      ]
+    },
+    {
+      "name": "divi/icon",
+      "slug": "icon",
+      "title": "Icon",
+      "titles": "Icons",
+      "category": "module",
+      "d4Shortcode": "et_pb_icon",
+      "childrenName": [],
+      "elements": [
+        "module",
+        "icon",
+        "iconLink"
+      ]
+    },
+    {
+      "name": "divi/icon-list",
+      "slug": "icon-list",
+      "title": "Icon List",
+      "titles": "Icon Lists",
+      "category": "module",
+      "d4Shortcode": "et_pb_icon_list",
+      "childrenName": [
+        "divi/icon-list-item"
+      ],
+      "elements": [
+        "module",
+        "icon",
+        "listItem"
+      ]
+    },
+    {
+      "name": "divi/icon-list-item",
+      "slug": "icon-list-item",
+      "title": "Icon List Item",
+      "titles": "Icon List Items",
+      "category": "child-module",
+      "d4Shortcode": "et_pb_icon_list_item",
+      "childrenName": [],
+      "elements": [
+        "module",
+        "content",
+        "icon"
+      ]
+    },
+    {
+      "name": "divi/image",
+      "slug": "image",
+      "title": "Image",
+      "titles": "Images",
+      "category": "module",
+      "d4Shortcode": "et_pb_image",
+      "childrenName": [],
+      "elements": [
+        "module",
+        "image"
+      ]
+    },
+    {
+      "name": "divi/instagram-feed",
+      "slug": "instagram-feed",
+      "title": "Instagram Feed",
+      "titles": "Instagram Feeds",
+      "category": "module",
+      "d4Shortcode": "et_pb_instagram_feed",
+      "childrenName": [],
+      "elements": [
+        "module",
+        "feed",
+        "item",
+        "media",
+        "followButton"
+      ]
+    },
+    {
+      "name": "divi/link",
+      "slug": "link",
+      "title": "Link",
+      "titles": "Links",
+      "category": "module",
+      "d4Shortcode": "et_pb_link",
+      "childrenName": [],
+      "elements": [
+        "module",
+        "content",
+        "icon"
+      ]
+    },
+    {
+      "name": "divi/login",
+      "slug": "login",
+      "title": "Login",
+      "titles": "Logins",
+      "category": "module",
+      "d4Shortcode": "et_pb_login",
+      "childrenName": [],
+      "elements": [
+        "module",
+        "title",
+        "content",
+        "field",
+        "button"
+      ]
+    },
+    {
+      "name": "divi/lottie",
+      "slug": "lottie",
+      "title": "Lottie",
+      "titles": "Lottie Animations",
+      "category": "module",
+      "d4Shortcode": "et_pb_lottie",
+      "childrenName": [],
+      "elements": [
+        "module",
+        "lottie"
+      ]
+    },
+    {
+      "name": "divi/map",
+      "slug": "map",
+      "title": "Map",
+      "titles": "Maps",
+      "category": "module",
+      "d4Shortcode": "et_pb_map",
+      "childrenName": [
+        "divi/map-pin"
+      ],
+      "elements": [
+        "module",
+        "map"
+      ]
+    },
+    {
+      "name": "divi/map-pin",
+      "slug": "map-pin",
+      "title": "Map Pin",
+      "titles": "Map Pins",
+      "category": "child-module",
+      "d4Shortcode": "et_pb_map_pin",
+      "childrenName": [],
+      "elements": [
+        "pin",
+        "title",
+        "content"
+      ]
+    },
+    {
+      "name": "divi/menu",
+      "slug": "menu",
+      "title": "Menu",
+      "titles": "Menus",
+      "category": "module",
+      "d4Shortcode": "et_pb_menu",
+      "childrenName": [],
+      "elements": [
+        "module",
+        "logo",
+        "menu",
+        "menuDropdown",
+        "menuContent",
+        "menuMobile",
+        "cartQuantity",
+        "cartIcon",
+        "searchIcon",
+        "hamburgerMenuIcon"
+      ]
+    },
+    {
+      "name": "divi/number-counter",
+      "slug": "number-counter",
+      "title": "Number Counter",
+      "titles": "Number Counters",
+      "category": "module",
+      "d4Shortcode": "et_pb_number_counter",
+      "childrenName": [],
+      "elements": [
+        "module",
+        "title",
+        "number"
+      ]
+    },
+    {
+      "name": "divi/portfolio",
+      "slug": "portfolio",
+      "title": "Portfolio",
+      "titles": "Portfolios",
+      "category": "module",
+      "d4Shortcode": "et_pb_portfolio",
+      "childrenName": [],
+      "elements": [
+        "module",
+        "portfolio",
+        "portfolioGrid",
+        "title",
+        "overlay",
+        "image",
+        "meta",
+        "pagination"
+      ]
+    },
+    {
+      "name": "divi/post-content",
+      "slug": "post-content",
+      "title": "Post Content",
+      "titles": "Post Contents",
+      "category": "module",
+      "d4Shortcode": "et_pb_post_content",
+      "childrenName": [],
+      "elements": [
+        "module",
+        "image"
+      ]
+    },
+    {
+      "name": "divi/post-nav",
+      "slug": "post-nav",
+      "title": "Pagination",
+      "titles": "Paginations",
+      "category": "module",
+      "d4Shortcode": "et_pb_post_nav",
+      "childrenName": [],
+      "elements": [
+        "module",
+        "links"
+      ]
+    },
+    {
+      "name": "divi/post-slider",
+      "slug": "post-slider",
+      "title": "Post Slider",
+      "titles": "Post Sliders",
+      "category": "module",
+      "d4Shortcode": "et_pb_post_slider",
+      "childrenName": [],
+      "elements": [
+        "module",
+        "title",
+        "content",
+        "meta",
+        "image",
+        "button",
+        "post",
+        "arrows",
+        "pagination",
+        "slideOverlay",
+        "contentOverlay"
+      ]
+    },
+    {
+      "name": "divi/post-title",
+      "slug": "post-title",
+      "title": "Post Title",
+      "titles": "Post Titles",
+      "category": "module",
+      "d4Shortcode": "et_pb_post_title",
+      "childrenName": [],
+      "elements": [
+        "module",
+        "title",
+        "meta",
+        "textWrapper",
+        "image"
+      ]
+    },
+    {
+      "name": "divi/pricing-table",
+      "slug": "pricing-table",
+      "title": "Pricing Table",
+      "titles": "Pricing Table Items",
+      "category": "child-module",
+      "d4Shortcode": "et_pb_pricing_table",
+      "childrenName": [],
+      "elements": [
+        "module",
+        "currencyFrequency",
+        "subtitle",
+        "title",
+        "price",
+        "button",
+        "excluded",
+        "content"
+      ]
+    },
+    {
+      "name": "divi/pricing-tables",
+      "slug": "pricing-tables",
+      "title": "Pricing Tables",
+      "titles": "Pricing Tables",
+      "category": "module",
+      "d4Shortcode": "et_pb_pricing_tables",
+      "childrenName": [
+        "divi/pricing-table"
+      ],
+      "elements": [
+        "module",
+        "title",
+        "subtitle",
+        "price",
+        "currencyFrequency",
+        "content",
+        "excluded",
+        "featuredTable",
+        "featuredTitle",
+        "featuredContent",
+        "featuredSubtitle",
+        "featuredPrice",
+        "featuredCurrencyFrequency",
+        "featuredExcluded",
+        "button",
+        "children"
+      ]
+    },
+    {
+      "name": "divi/row",
+      "slug": "row",
+      "title": "Row",
+      "titles": "Rows",
+      "category": "structure",
+      "d4Shortcode": "et_pb_row",
+      "childrenName": [],
+      "elements": [
+        "module"
+      ]
+    },
+    {
+      "name": "divi/row-inner",
+      "slug": "row-inner",
+      "title": "Inner Row",
+      "titles": "Inner Rows",
+      "category": "structure",
+      "d4Shortcode": "et_pb_row_inner",
+      "childrenName": [],
+      "elements": [
+        "module"
+      ]
+    },
+    {
+      "name": "divi/search",
+      "slug": "search",
+      "title": "Search",
+      "titles": "Searches",
+      "category": "module",
+      "d4Shortcode": "et_pb_search",
+      "childrenName": [],
+      "elements": [
+        "searchPlaceholder",
+        "search",
+        "module",
+        "field",
+        "button"
+      ]
+    },
+    {
+      "name": "divi/section",
+      "slug": "section",
+      "title": "Section",
+      "titles": "Sections",
+      "category": "structure",
+      "d4Shortcode": "et_pb_section",
+      "childrenName": [
+        "divi/row"
+      ],
+      "elements": [
+        "module",
+        "column1",
+        "column2",
+        "column3",
+        "innerSizing"
+      ]
+    },
+    {
+      "name": "divi/shop",
+      "slug": "shop",
+      "title": "Woo Products",
+      "titles": "Woo Products",
+      "category": "module",
+      "d4Shortcode": "et_pb_shop",
+      "childrenName": [],
+      "elements": [
+        "module",
+        "title",
+        "image",
+        "overlay",
+        "overlayIcon",
+        "content",
+        "elements",
+        "price",
+        "rating",
+        "saleBadge",
+        "salePrice"
+      ]
+    },
+    {
+      "name": "divi/sidebar",
+      "slug": "sidebar",
+      "title": "Sidebar",
+      "titles": "Sidebars",
+      "category": "module",
+      "d4Shortcode": "et_pb_sidebar",
+      "childrenName": [],
+      "elements": [
+        "module",
+        "title",
+        "sidebar",
+        "sidebarWidgets"
+      ]
+    },
+    {
+      "name": "divi/signup",
+      "slug": "signup",
+      "title": "Email Optin",
+      "titles": "Email Optins",
+      "category": "module",
+      "d4Shortcode": "et_pb_signup",
+      "childrenName": [],
+      "elements": [
+        "module",
+        "title",
+        "content",
+        "resultMessage",
+        "formField",
+        "button",
+        "field",
+        "checkbox",
+        "radio",
+        "footerContent",
+        "customFields",
+        "success"
+      ]
+    },
+    {
+      "name": "divi/signup-custom-field",
+      "slug": "signup-custom-field",
+      "title": "Custom Field",
+      "titles": "Custom Fields",
+      "category": "child-module",
+      "d4Shortcode": "et_pb_signup_custom_field",
+      "childrenName": [],
+      "elements": [
+        "module",
+        "field",
+        "checkbox",
+        "radio",
+        "fieldItem",
+        "conditionalLogic"
+      ]
+    },
+    {
+      "name": "divi/slide",
+      "slug": "slide",
+      "title": "Slide",
+      "titles": "Slides",
+      "category": "child-module",
+      "d4Shortcode": "et_pb_slide",
+      "childrenName": [],
+      "elements": [
+        "module",
+        "image",
+        "title",
+        "contentOverlay",
+        "button",
+        "content",
+        "slideOverlay",
+        "arrows",
+        "dotNav",
+        "video"
+      ]
+    },
+    {
+      "name": "divi/slider",
+      "slug": "slider",
+      "title": "Slider",
+      "titles": "Sliders",
+      "category": "module",
+      "d4Shortcode": "et_pb_slider",
+      "childrenName": [
+        "divi/slide"
+      ],
+      "elements": [
+        "module",
+        "arrows",
+        "pagination",
+        "title",
+        "button",
+        "content",
+        "children",
+        "image",
+        "dotNav"
+      ]
+    },
+    {
+      "name": "divi/social-media-follow",
+      "slug": "social-media-follow",
+      "title": "Social Media Follow",
+      "titles": "Social Media Follows",
+      "category": "module",
+      "d4Shortcode": "et_pb_social_media_follow",
+      "childrenName": [
+        "divi/social-media-follow-network"
+      ],
+      "elements": [
+        "module",
+        "icon",
+        "socialNetwork",
+        "button"
+      ]
+    },
+    {
+      "name": "divi/social-media-follow-network",
+      "slug": "social-media-follow-network",
+      "title": "Social Network",
+      "titles": "Social Networks",
+      "category": "child-module",
+      "d4Shortcode": "et_pb_social_media_follow_network",
+      "childrenName": [],
+      "elements": [
+        "module",
+        "icon",
+        "socialNetwork",
+        "iconLink",
+        "button"
+      ]
+    },
+    {
+      "name": "divi/svg",
+      "slug": "svg",
+      "title": "SVG",
+      "titles": "SVGs",
+      "category": "module",
+      "d4Shortcode": "et_pb_svg",
+      "childrenName": [],
+      "elements": [
+        "module",
+        "svg"
+      ]
+    },
+    {
+      "name": "divi/tab",
+      "slug": "tab",
+      "title": "Tab",
+      "titles": "Tabs",
+      "category": "child-module",
+      "d4Shortcode": "et_pb_tab",
+      "childrenName": [],
+      "elements": [
+        "module",
+        "content",
+        "title"
+      ]
+    },
+    {
+      "name": "divi/table-of-contents",
+      "slug": "table-of-contents",
+      "title": "Table of Contents",
+      "titles": "Table of Contents",
+      "category": "module",
+      "d4Shortcode": "et_pb_table_of_contents",
+      "childrenName": [],
+      "elements": [
+        "module",
+        "title",
+        "list",
+        "list1",
+        "list2",
+        "list3",
+        "list4",
+        "list5",
+        "list6",
+        "marker",
+        "emptyState"
+      ]
+    },
+    {
+      "name": "divi/tabs",
+      "slug": "tabs",
+      "title": "Tabs",
+      "titles": "Tabs",
+      "category": "module",
+      "d4Shortcode": "et_pb_tabs",
+      "childrenName": [
+        "divi/tab"
+      ],
+      "elements": [
+        "module",
+        "content",
+        "tab",
+        "activeTab"
+      ]
+    },
+    {
+      "name": "divi/team-member",
+      "slug": "team-member",
+      "title": "Person",
+      "titles": "Persons",
+      "category": "module",
+      "d4Shortcode": "et_pb_team_member",
+      "childrenName": [],
+      "elements": [
+        "module",
+        "name",
+        "position",
+        "image",
+        "content",
+        "social"
+      ]
+    },
+    {
+      "name": "divi/testimonial",
+      "slug": "testimonial",
+      "title": "Testimonial",
+      "titles": "Testimonials",
+      "category": "module",
+      "d4Shortcode": "et_pb_testimonial",
+      "childrenName": [],
+      "elements": [
+        "module",
+        "company",
+        "quoteIcon",
+        "content",
+        "author",
+        "jobTitle",
+        "portrait",
+        "testimonialDescription"
+      ]
+    },
+    {
+      "name": "divi/text",
+      "slug": "text",
+      "title": "Text",
+      "titles": "Texts",
+      "category": "module",
+      "d4Shortcode": "et_pb_text",
+      "childrenName": [],
+      "elements": [
+        "module",
+        "content"
+      ]
+    },
+    {
+      "name": "divi/timeline",
+      "slug": "timeline",
+      "title": "Timeline",
+      "titles": "Timelines",
+      "category": "module",
+      "d4Shortcode": "et_pb_timeline",
+      "childrenName": [
+        "divi/timeline-item"
+      ],
+      "elements": [
+        "module",
+        "track",
+        "item",
+        "itemEven",
+        "spacer",
+        "spacerEven",
+        "children",
+        "connector",
+        "marker",
+        "card",
+        "cardEven",
+        "date",
+        "dateEven",
+        "title",
+        "titleEven",
+        "content",
+        "contentEven"
+      ]
+    },
+    {
+      "name": "divi/timeline-item",
+      "slug": "timeline-item",
+      "title": "Timeline Item",
+      "titles": "Timeline Items",
+      "category": "child-module",
+      "d4Shortcode": "et_pb_timeline_item",
+      "childrenName": [],
+      "elements": [
+        "module",
+        "spacer",
+        "connector",
+        "marker",
+        "card",
+        "date",
+        "title",
+        "content"
+      ]
+    },
+    {
+      "name": "divi/toggle",
+      "slug": "toggle",
+      "title": "Toggle",
+      "titles": "Toggles",
+      "category": "module",
+      "d4Shortcode": "et_pb_toggle",
+      "childrenName": [],
+      "elements": [
+        "module",
+        "openToggleIcon",
+        "closedToggleIcon",
+        "title",
+        "closedTitle",
+        "content",
+        "openToggle",
+        "closedToggle"
+      ]
+    },
+    {
+      "name": "divi/tooltip",
+      "slug": "tooltip",
+      "title": "Tooltip",
+      "titles": "Tooltips",
+      "category": "module",
+      "d4Shortcode": "",
+      "childrenName": [],
+      "elements": [
+        "content",
+        "module"
+      ]
+    },
+    {
+      "name": "divi/video",
+      "slug": "video",
+      "title": "Video",
+      "titles": "Videos",
+      "category": "module",
+      "d4Shortcode": "et_pb_video",
+      "childrenName": [],
+      "elements": [
+        "module",
+        "overlay",
+        "video",
+        "playIcon"
+      ]
+    },
+    {
+      "name": "divi/video-slider",
+      "slug": "video-slider",
+      "title": "Video Slider",
+      "titles": "Video Sliders",
+      "category": "module",
+      "d4Shortcode": "et_pb_video_slider",
+      "childrenName": [
+        "divi/video-slider-item"
+      ],
+      "elements": [
+        "module",
+        "video",
+        "overlay",
+        "playIcon",
+        "sliderControls"
+      ]
+    },
+    {
+      "name": "divi/video-slider-item",
+      "slug": "video-slider-item",
+      "title": "Video Slider Item",
+      "titles": "Video Slider Items",
+      "category": "child-module",
+      "d4Shortcode": "et_pb_video_slider_item",
+      "childrenName": [],
+      "elements": [
+        "module",
+        "overlay",
+        "playIcon",
+        "sliderControls",
+        "video"
+      ]
+    },
+    {
+      "name": "divi/woocommerce-breadcrumb",
+      "slug": "woocommerce-breadcrumb",
+      "title": "Woo Breadcrumbs",
+      "titles": "Woo Breadcrumbs",
+      "category": "module",
+      "d4Shortcode": "et_pb_wc_breadcrumb",
+      "childrenName": [],
+      "elements": [
+        "module",
+        "content"
+      ]
+    },
+    {
+      "name": "divi/woocommerce-cart-notice",
+      "slug": "woocommerce-cart-notice",
+      "title": "Woo Notice",
+      "titles": "Woo Notice",
+      "category": "module",
+      "d4Shortcode": "et_pb_wc_cart_notice",
+      "childrenName": [],
+      "elements": [
+        "module",
+        "content",
+        "button",
+        "field",
+        "form",
+        "title"
+      ]
+    },
+    {
+      "name": "divi/woocommerce-cart-products",
+      "slug": "woocommerce-cart-products",
+      "title": "Woo Cart Products",
+      "titles": "Woo Cart Products",
+      "category": "module",
+      "d4Shortcode": "et_pb_wc_cart_products",
+      "childrenName": [],
+      "elements": [
+        "module",
+        "elements",
+        "layout",
+        "tableHeader",
+        "content",
+        "table",
+        "tableRow",
+        "tableCell",
+        "removeIcon",
+        "image",
+        "field",
+        "button",
+        "disabledButton"
+      ]
+    },
+    {
+      "name": "divi/woocommerce-cart-totals",
+      "slug": "woocommerce-cart-totals",
+      "title": "Woo Cart Totals",
+      "titles": "Woo Cart Totals",
+      "category": "module",
+      "d4Shortcode": "et_pb_wc_cart_totals",
+      "childrenName": [],
+      "elements": [
+        "module",
+        "title",
+        "content",
+        "button",
+        "columnLabel",
+        "field",
+        "table",
+        "tableCell",
+        "tableRow"
+      ]
+    },
+    {
+      "name": "divi/woocommerce-checkout-additional-info",
+      "slug": "woocommerce-checkout-additional-info",
+      "title": "Woo Checkout Information",
+      "titles": "Woo Checkout Information",
+      "category": "module",
+      "d4Shortcode": "et_pb_wc_checkout_additional_info",
+      "childrenName": [],
+      "elements": [
+        "module",
+        "title",
+        "elements",
+        "field"
+      ]
+    },
+    {
+      "name": "divi/woocommerce-checkout-billing",
+      "slug": "woocommerce-checkout-billing",
+      "title": "Woo Checkout Billing",
+      "titles": "Woo Checkout Billing",
+      "category": "module",
+      "d4Shortcode": "et_pb_wc_checkout_billing",
+      "childrenName": [],
+      "elements": [
+        "module",
+        "title",
+        "field",
+        "formNotice",
+        "layout"
+      ]
+    },
+    {
+      "name": "divi/woocommerce-checkout-order-details",
+      "slug": "woocommerce-checkout-order-details",
+      "title": "Woo Checkout Details",
+      "titles": "Woo Checkout Details",
+      "category": "module",
+      "d4Shortcode": "et_pb_wc_checkout_order_details",
+      "childrenName": [],
+      "elements": [
+        "module",
+        "title",
+        "content",
+        "columnLabel",
+        "table",
+        "tableCell",
+        "tableRow"
+      ]
+    },
+    {
+      "name": "divi/woocommerce-checkout-payment-info",
+      "slug": "woocommerce-checkout-payment-info",
+      "title": "Woo Checkout Payment",
+      "titles": "Woo Checkout Payment",
+      "category": "module",
+      "d4Shortcode": "et_pb_wc_checkout_payment_info",
+      "childrenName": [],
+      "elements": [
+        "module",
+        "content",
+        "button",
+        "formNotice",
+        "radioButton",
+        "selectedRadioButton",
+        "tooltip"
+      ]
+    },
+    {
+      "name": "divi/woocommerce-checkout-shipping",
+      "slug": "woocommerce-checkout-shipping",
+      "title": "Woo Checkout Shipping",
+      "titles": "Woo Checkout Shipping",
+      "category": "module",
+      "d4Shortcode": "et_pb_wc_checkout_shipping",
+      "childrenName": [],
+      "elements": [
+        "module",
+        "title",
+        "field",
+        "checkbox",
+        "radio",
+        "layout"
+      ]
+    },
+    {
+      "name": "divi/woocommerce-cross-sells",
+      "slug": "woocommerce-cross-sells",
+      "title": "Woo Cross Sells",
+      "titles": "Woo Cross Sells",
+      "category": "module",
+      "d4Shortcode": "et_pb_wc_cross_sells",
+      "childrenName": [],
+      "elements": [
+        "module",
+        "title",
+        "price"
+      ]
+    },
+    {
+      "name": "divi/woocommerce-product-add-to-cart",
+      "slug": "woocommerce-product-add-to-cart",
+      "title": "Woo Product Add To Cart",
+      "titles": "Woo Product Add To Cart",
+      "category": "module",
+      "d4Shortcode": "et_pb_wc_add_to_cart",
+      "childrenName": [],
+      "elements": [
+        "module",
+        "content",
+        "button",
+        "dropdownMenus",
+        "elements",
+        "field",
+        "fieldLabels"
+      ]
+    },
+    {
+      "name": "divi/woocommerce-product-additional-info",
+      "slug": "woocommerce-product-additional-info",
+      "title": "Woo Product Information",
+      "titles": "Woo Product Information",
+      "category": "module",
+      "d4Shortcode": "et_pb_wc_additional_info",
+      "childrenName": [],
+      "elements": [
+        "module",
+        "title",
+        "content",
+        "attribute",
+        "elements",
+        "table",
+        "tableCell",
+        "tableRow"
+      ]
+    },
+    {
+      "name": "divi/woocommerce-product-description",
+      "slug": "woocommerce-product-description",
+      "title": "Woo Product Description",
+      "titles": "Woo Product Description",
+      "category": "module",
+      "d4Shortcode": "et_pb_wc_description",
+      "childrenName": [],
+      "elements": [
+        "module",
+        "content"
+      ]
+    },
+    {
+      "name": "divi/woocommerce-product-gallery",
+      "slug": "woocommerce-product-gallery",
+      "title": "Woo Product Gallery",
+      "titles": "Woo Product Gallery",
+      "category": "module",
+      "d4Shortcode": "et_pb_wc_gallery",
+      "childrenName": [],
+      "elements": [
+        "module",
+        "title",
+        "image",
+        "content",
+        "caption",
+        "layout",
+        "galleryGrid",
+        "pagination",
+        "overlay",
+        "overlayIcon"
+      ]
+    },
+    {
+      "name": "divi/woocommerce-product-images",
+      "slug": "woocommerce-product-images",
+      "title": "Woo Product Images",
+      "titles": "Woo Product Images",
+      "category": "module",
+      "d4Shortcode": "et_pb_wc_images",
+      "childrenName": [],
+      "elements": [
+        "module",
+        "image",
+        "content",
+        "elements",
+        "saleBadge",
+        "galleryGrid"
+      ]
+    },
+    {
+      "name": "divi/woocommerce-product-meta",
+      "slug": "woocommerce-product-meta",
+      "title": "Woo Product Meta",
+      "titles": "Woo Product Meta",
+      "category": "module",
+      "d4Shortcode": "et_pb_wc_meta",
+      "childrenName": [],
+      "elements": [
+        "module",
+        "content",
+        "elements",
+        "layout"
+      ]
+    },
+    {
+      "name": "divi/woocommerce-product-price",
+      "slug": "woocommerce-product-price",
+      "title": "Woo Product Price",
+      "titles": "Woo Product Price",
+      "category": "module",
+      "d4Shortcode": "et_pb_wc_price",
+      "childrenName": [],
+      "elements": [
+        "module",
+        "content",
+        "price",
+        "saleNewPrice",
+        "saleOldPrice"
+      ]
+    },
+    {
+      "name": "divi/woocommerce-product-rating",
+      "slug": "woocommerce-product-rating",
+      "title": "Woo Product Rating",
+      "titles": "Woo Product Rating",
+      "category": "module",
+      "d4Shortcode": "et_pb_wc_rating",
+      "childrenName": [],
+      "elements": [
+        "module",
+        "content",
+        "body",
+        "elements",
+        "layout",
+        "rating"
+      ]
+    },
+    {
+      "name": "divi/woocommerce-product-reviews",
+      "slug": "woocommerce-product-reviews",
+      "title": "Woo Product Reviews",
+      "titles": "Woo Product Reviews",
+      "category": "module",
+      "d4Shortcode": "et_pb_wc_reviews",
+      "childrenName": [],
+      "elements": [
+        "module",
+        "image",
+        "content",
+        "button",
+        "comment",
+        "elements",
+        "field",
+        "formTitle",
+        "meta",
+        "reviewCount",
+        "starRating"
+      ]
+    },
+    {
+      "name": "divi/woocommerce-product-stock",
+      "slug": "woocommerce-product-stock",
+      "title": "Woo Product Stock",
+      "titles": "Woo Product Stock",
+      "category": "module",
+      "d4Shortcode": "et_pb_wc_stock",
+      "childrenName": [],
+      "elements": [
+        "module",
+        "content",
+        "inStock",
+        "onBackorder",
+        "outOfStock"
+      ]
+    },
+    {
+      "name": "divi/woocommerce-product-tabs",
+      "slug": "woocommerce-product-tabs",
+      "title": "Woo Product Tabs",
+      "titles": "Woo Product Tabs",
+      "category": "module",
+      "d4Shortcode": "et_pb_wc_tabs",
+      "childrenName": [],
+      "elements": [
+        "module",
+        "content",
+        "activeTab",
+        "inactiveTab",
+        "tab"
+      ]
+    },
+    {
+      "name": "divi/woocommerce-product-title",
+      "slug": "woocommerce-product-title",
+      "title": "Woo Product Title",
+      "titles": "Woo Product Title",
+      "category": "module",
+      "d4Shortcode": "et_pb_wc_title",
+      "childrenName": [],
+      "elements": [
+        "module",
+        "title",
+        "content"
+      ]
+    },
+    {
+      "name": "divi/woocommerce-product-upsell",
+      "slug": "woocommerce-product-upsell",
+      "title": "Woo Product Upsell",
+      "titles": "Woo Product Upsells",
+      "category": "module",
+      "d4Shortcode": "et_pb_wc_upsells",
+      "childrenName": [],
+      "elements": [
+        "module",
+        "title",
+        "image",
+        "content",
+        "elements",
+        "overlay",
+        "overlayIcon",
+        "price",
+        "productTitle",
+        "rating",
+        "saleBadge",
+        "salePrice"
+      ]
+    },
+    {
+      "name": "divi/woocommerce-related-products",
+      "slug": "woocommerce-related-products",
+      "title": "Woo Related Products",
+      "titles": "Woo Related Products",
+      "category": "module",
+      "d4Shortcode": "et_pb_wc_related_products",
+      "childrenName": [],
+      "elements": [
+        "module",
+        "title",
+        "image",
+        "content",
+        "elements",
+        "overlay",
+        "overlayIcon",
+        "price",
+        "productTitle",
+        "rating",
+        "saleBadge",
+        "salePrice"
+      ]
+    }
+  ]
+}

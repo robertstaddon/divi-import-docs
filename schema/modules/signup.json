@@ -1,0 +1,1872 @@
+{
+  "schemaVersion": 1,
+  "source": "signup/module.json",
+  "name": "divi/signup",
+  "slug": "signup",
+  "title": "Email Optin",
+  "titles": "Email Optins",
+  "category": "module",
+  "d4Shortcode": "et_pb_signup",
+  "childrenName": [],
+  "moduleClassName": "et_pb_signup",
+  "elements": [
+    "module",
+    "title",
+    "content",
+    "resultMessage",
+    "formField",
+    "button",
+    "field",
+    "checkbox",
+    "radio",
+    "footerContent",
+    "customFields",
+    "success"
+  ],
+  "groups": [
+    {
+      "path": "module.advanced.elements",
+      "element": "module",
+      "area": "advanced",
+      "group": "elements"
+    },
+    {
+      "path": "module.advanced.html",
+      "element": "module",
+      "area": "advanced",
+      "group": "html"
+    },
+    {
+      "path": "module.advanced.link",
+      "element": "module",
+      "area": "advanced",
+      "group": "link"
+    },
+    {
+      "path": "module.advanced.loop",
+      "element": "module",
+      "area": "advanced",
+      "group": "loop"
+    },
+    {
+      "path": "module.advanced.text",
+      "element": "module",
+      "area": "advanced",
+      "group": "text"
+    },
+    {
+      "path": "module.decoration.animation",
+      "element": "module",
+      "area": "decoration",
+      "group": "animation"
+    },
+    {
+      "path": "module.decoration.attributes",
+      "element": "module",
+      "area": "decoration",
+      "group": "attributes"
+    },
+    {
+      "path": "module.decoration.background",
+      "element": "module",
+      "area": "decoration",
+      "group": "background"
+    },
+    {
+      "path": "module.decoration.border",
+      "element": "module",
+      "area": "decoration",
+      "group": "border"
+    },
+    {
+      "path": "module.decoration.boxShadow",
+      "element": "module",
+      "area": "decoration",
+      "group": "boxShadow"
+    },
+    {
+      "path": "module.decoration.conditions",
+      "element": "module",
+      "area": "decoration",
+      "group": "conditions"
+    },
+    {
+      "path": "module.decoration.disabledOn",
+      "element": "module",
+      "area": "decoration",
+      "group": "disabledOn"
+    },
+    {
+      "path": "module.decoration.filters",
+      "element": "module",
+      "area": "decoration",
+      "group": "filters"
+    },
+    {
+      "path": "module.decoration.interactions",
+      "element": "module",
+      "area": "decoration",
+      "group": "interactions"
+    },
+    {
+      "path": "module.decoration.layout",
+      "element": "module",
+      "area": "decoration",
+      "group": "layout",
+      "groupType": "group-item"
+    },
+    {
+      "path": "module.decoration.overflow",
+      "element": "module",
+      "area": "decoration",
+      "group": "overflow"
+    },
+    {
+      "path": "module.decoration.order",
+      "element": "module",
+      "area": "decoration",
+      "group": "order"
+    },
+    {
+      "path": "module.decoration.position",
+      "element": "module",
+      "area": "decoration",
+      "group": "position"
+    },
+    {
+      "path": "module.decoration.scroll",
+      "element": "module",
+      "area": "decoration",
+      "group": "scroll"
+    },
+    {
+      "path": "module.decoration.sizing",
+      "element": "module",
+      "area": "decoration",
+      "group": "sizing"
+    },
+    {
+      "path": "module.decoration.spacing",
+      "element": "module",
+      "area": "decoration",
+      "group": "spacing"
+    },
+    {
+      "path": "module.decoration.sticky",
+      "element": "module",
+      "area": "decoration",
+      "group": "sticky"
+    },
+    {
+      "path": "module.decoration.transform",
+      "element": "module",
+      "area": "decoration",
+      "group": "transform"
+    },
+    {
+      "path": "module.decoration.transition",
+      "element": "module",
+      "area": "decoration",
+      "group": "transition"
+    },
+    {
+      "path": "module.decoration.zIndex",
+      "element": "module",
+      "area": "decoration",
+      "group": "zIndex"
+    },
+    {
+      "path": "module.meta.meta",
+      "element": "module",
+      "area": "meta",
+      "group": "meta"
+    },
+    {
+      "path": "title.decoration.font",
+      "element": "title",
+      "area": "decoration",
+      "group": "font"
+    },
+    {
+      "path": "content.innerContent.groupType",
+      "element": "content",
+      "area": "innerContent",
+      "group": "groupType"
+    },
+    {
+      "path": "content.innerContent.item",
+      "element": "content",
+      "area": "innerContent",
+      "group": "item",
+      "component": "divi/richtext"
+    },
+    {
+      "path": "content.decoration.bodyFont",
+      "element": "content",
+      "area": "decoration",
+      "group": "bodyFont"
+    },
+    {
+      "path": "resultMessage.decoration.font",
+      "element": "resultMessage",
+      "area": "decoration",
+      "group": "font",
+      "groupType": "group"
+    },
+    {
+      "path": "button.innerContent.groupType",
+      "element": "button",
+      "area": "innerContent",
+      "group": "groupType"
+    },
+    {
+      "path": "button.innerContent.groups",
+      "element": "button",
+      "area": "innerContent",
+      "group": "groups"
+    },
+    {
+      "path": "button.decoration.background",
+      "element": "button",
+      "area": "decoration",
+      "group": "background"
+    },
+    {
+      "path": "button.decoration.border",
+      "element": "button",
+      "area": "decoration",
+      "group": "border"
+    },
+    {
+      "path": "button.decoration.boxShadow",
+      "element": "button",
+      "area": "decoration",
+      "group": "boxShadow"
+    },
+    {
+      "path": "button.decoration.button",
+      "element": "button",
+      "area": "decoration",
+      "group": "button"
+    },
+    {
+      "path": "button.decoration.font",
+      "element": "button",
+      "area": "decoration",
+      "group": "font"
+    },
+    {
+      "path": "button.decoration.sizing",
+      "element": "button",
+      "area": "decoration",
+      "group": "sizing"
+    },
+    {
+      "path": "button.decoration.spacing",
+      "element": "button",
+      "area": "decoration",
+      "group": "spacing"
+    },
+    {
+      "path": "field.advanced.nameFieldOnly",
+      "element": "field",
+      "area": "advanced",
+      "group": "nameFieldOnly",
+      "groupType": "group-item"
+    },
+    {
+      "path": "field.advanced.nameField",
+      "element": "field",
+      "area": "advanced",
+      "group": "nameField",
+      "groupType": "group-item"
+    },
+    {
+      "path": "field.advanced.firstNameField",
+      "element": "field",
+      "area": "advanced",
+      "group": "firstNameField",
+      "groupType": "group-item"
+    },
+    {
+      "path": "field.advanced.lastNameField",
+      "element": "field",
+      "area": "advanced",
+      "group": "lastNameField",
+      "groupType": "group-item"
+    },
+    {
+      "path": "field.advanced.nameFullwidth",
+      "element": "field",
+      "area": "advanced",
+      "group": "nameFullwidth",
+      "groupType": "group-item"
+    },
+    {
+      "path": "field.advanced.firstNameFullwidth",
+      "element": "field",
+      "area": "advanced",
+      "group": "firstNameFullwidth",
+      "groupType": "group-item"
+    },
+    {
+      "path": "field.advanced.lastNameFullwidth",
+      "element": "field",
+      "area": "advanced",
+      "group": "lastNameFullwidth",
+      "groupType": "group-item"
+    },
+    {
+      "path": "field.advanced.emailFullwidth",
+      "element": "field",
+      "area": "advanced",
+      "group": "emailFullwidth",
+      "groupType": "group-item"
+    },
+    {
+      "path": "field.advanced.ipAddress",
+      "element": "field",
+      "area": "advanced",
+      "group": "ipAddress",
+      "groupType": "group-item"
+    },
+    {
+      "path": "footerContent.innerContent.groupType",
+      "element": "footerContent",
+      "area": "innerContent",
+      "group": "groupType"
+    },
+    {
+      "path": "footerContent.innerContent.item",
+      "element": "footerContent",
+      "area": "innerContent",
+      "group": "item",
+      "component": "divi/richtext"
+    },
+    {
+      "path": "customFields.advanced.enable",
+      "element": "customFields",
+      "area": "advanced",
+      "group": "enable",
+      "groupType": "group-item"
+    },
+    {
+      "path": "customFields.advanced.fields",
+      "element": "customFields",
+      "area": "advanced",
+      "group": "fields",
+      "groupType": "group-item"
+    },
+    {
+      "path": "customFields.advanced.notice",
+      "element": "customFields",
+      "area": "advanced",
+      "group": "notice",
+      "groupType": "group-item"
+    },
+    {
+      "path": "success.advanced.action",
+      "element": "success",
+      "area": "advanced",
+      "group": "action",
+      "groupType": "group-item"
+    },
+    {
+      "path": "success.advanced.message",
+      "element": "success",
+      "area": "advanced",
+      "group": "message",
+      "groupType": "group-item"
+    },
+    {
+      "path": "success.advanced.redirectUrl",
+      "element": "success",
+      "area": "advanced",
+      "group": "redirectUrl",
+      "groupType": "group-item"
+    },
+    {
+      "path": "success.advanced.redirectQuery",
+      "element": "success",
+      "area": "advanced",
+      "group": "redirectQuery",
+      "groupType": "group-item"
+    }
+  ],
+  "fields": [
+    {
+      "path": "button.innerContent.text",
+      "attrName": "button.innerContent",
+      "subName": "text",
+      "traversalPath": "button.settings.innerContent.groups.text.item",
+      "label": "Button",
+      "description": "Define the text which will be displayed on \"Read More\" button. leave blank for default ( Read More )",
+      "category": "basic_option",
+      "groupSlug": "contentText",
+      "component": "divi/text",
+      "componentType": "field",
+      "features": {
+        "dynamicContent": {
+          "type": "text"
+        },
+        "sticky": false,
+        "preset": "content"
+      },
+      "render": true,
+      "priority": 20
+    },
+    {
+      "path": "content.innerContent",
+      "attrName": "content.innerContent",
+      "traversalPath": "content.settings.innerContent.item",
+      "label": "Body",
+      "description": "This content will appear below the title.",
+      "category": "basic_option",
+      "groupSlug": "contentText",
+      "component": "divi/richtext",
+      "componentType": "field",
+      "features": {
+        "dynamicContent": {
+          "type": "text"
+        },
+        "sticky": false,
+        "preset": "content"
+      },
+      "render": true,
+      "priority": 30
+    },
+    {
+      "path": "customFields.advanced.enable",
+      "attrName": "customFields.advanced.enable",
+      "traversalPath": "customFields.settings.advanced.enable.item",
+      "label": "Use Custom Fields",
+      "description": "Enable this option to use custom fields in your opt-in form. Learn more <a href=\"https://www.elegantthemes.com/documentation/divi/modules/adding-custom-fields-to-the-divi-email-optin-module\">here</a>",
+      "category": "configuration",
+      "groupSlug": "contentFields",
+      "component": "divi/toggle",
+      "componentType": "field",
+      "features": {
+        "responsive": false,
+        "sticky": false,
+        "hover": false,
+        "preset": "content"
+      },
+      "render": true,
+      "priority": 20
+    },
+    {
+      "path": "field.advanced.emailFullwidth",
+      "attrName": "field.advanced.emailFullwidth",
+      "traversalPath": "field.settings.advanced.emailFullwidth.item",
+      "label": "Email Fullwidth",
+      "description": "Enabling this will extend the input field to 100% of the width of the module.",
+      "category": "configuration",
+      "groupSlug": "designLayout",
+      "component": "divi/toggle",
+      "componentType": "field",
+      "features": {
+        "sticky": false,
+        "hover": false,
+        "preset": [
+          "html"
+        ]
+      },
+      "render": true,
+      "priority": 20
+    },
+    {
+      "path": "field.advanced.firstNameField",
+      "attrName": "field.advanced.firstNameField",
+      "traversalPath": "field.settings.advanced.firstNameField.item",
+      "label": "Show First Name Field",
+      "description": "Whether or not the First Name field should be included in the opt-in form.",
+      "category": "configuration",
+      "groupSlug": "contentFields",
+      "component": "divi/toggle",
+      "componentType": "field",
+      "features": {
+        "responsive": false,
+        "sticky": false,
+        "hover": false,
+        "preset": "content"
+      },
+      "render": true,
+      "priority": 20
+    },
+    {
+      "path": "field.advanced.firstNameFullwidth",
+      "attrName": "field.advanced.firstNameFullwidth",
+      "traversalPath": "field.settings.advanced.firstNameFullwidth.item",
+      "label": "First Name Fullwidth",
+      "description": "Enabling this will extend the input field to 100% of the width of the module.",
+      "category": "configuration",
+      "groupSlug": "designLayout",
+      "component": "divi/toggle",
+      "componentType": "field",
+      "features": {
+        "sticky": false,
+        "hover": false,
+        "preset": [
+          "html"
+        ]
+      },
+      "render": true,
+      "priority": 20
+    },
+    {
+      "path": "field.advanced.ipAddress",
+      "attrName": "field.advanced.ipAddress",
+      "traversalPath": "field.settings.advanced.ipAddress.item",
+      "label": "Include IP Address",
+      "description": "Include the subscriber's ip address in the data sent to your email provider.",
+      "category": "configuration",
+      "groupSlug": "advancedPrivacy",
+      "component": "divi/toggle",
+      "componentType": "field",
+      "features": {
+        "responsive": false,
+        "sticky": false,
+        "hover": false,
+        "preset": [
+          "html"
+        ]
+      },
+      "render": true,
+      "priority": 20
+    },
+    {
+      "path": "field.advanced.lastNameField",
+      "attrName": "field.advanced.lastNameField",
+      "traversalPath": "field.settings.advanced.lastNameField.item",
+      "label": "Show Last Name Field",
+      "description": "Whether or not the Last Name field should be included in the opt-in form.",
+      "category": "configuration",
+      "groupSlug": "contentFields",
+      "component": "divi/toggle",
+      "componentType": "field",
+      "features": {
+        "responsive": false,
+        "sticky": false,
+        "hover": false,
+        "preset": "content"
+      },
+      "render": true,
+      "priority": 20
+    },
+    {
+      "path": "field.advanced.lastNameFullwidth",
+      "attrName": "field.advanced.lastNameFullwidth",
+      "traversalPath": "field.settings.advanced.lastNameFullwidth.item",
+      "label": "Last Name Fullwidth",
+      "description": "Enabling this will extend the input field to 100% of the width of the module.",
+      "category": "configuration",
+      "groupSlug": "designLayout",
+      "component": "divi/toggle",
+      "componentType": "field",
+      "features": {
+        "sticky": false,
+        "hover": false,
+        "preset": [
+          "html"
+        ]
+      },
+      "render": true,
+      "priority": 20
+    },
+    {
+      "path": "field.advanced.nameField",
+      "attrName": "field.advanced.nameField",
+      "traversalPath": "field.settings.advanced.nameField.item",
+      "label": "Use Single Name Field",
+      "description": "Whether or not to use a single Name field in the opt-in form.",
+      "category": "configuration",
+      "groupSlug": "contentFields",
+      "component": "divi/toggle",
+      "componentType": "field",
+      "features": {
+        "responsive": false,
+        "sticky": false,
+        "hover": false,
+        "preset": "content"
+      },
+      "render": true,
+      "priority": 20
+    },
+    {
+      "path": "field.advanced.nameFieldOnly",
+      "attrName": "field.advanced.nameFieldOnly",
+      "traversalPath": "field.settings.advanced.nameFieldOnly.item",
+      "label": "Name",
+      "description": "Whether or not the Name field should be included in the opt-in form.",
+      "category": "configuration",
+      "groupSlug": "contentFields",
+      "component": "divi/toggle",
+      "componentType": "field",
+      "features": {
+        "responsive": false,
+        "sticky": false,
+        "hover": false,
+        "preset": "content"
+      },
+      "render": true,
+      "priority": 20
+    },
+    {
+      "path": "field.advanced.nameFullwidth",
+      "attrName": "field.advanced.nameFullwidth",
+      "traversalPath": "field.settings.advanced.nameFullwidth.item",
+      "label": "Name Fullwidth",
+      "description": "Enabling this will extend the input field to 100% of the width of the module.",
+      "category": "configuration",
+      "groupSlug": "designLayout",
+      "component": "divi/toggle",
+      "componentType": "field",
+      "features": {
+        "sticky": false,
+        "hover": false,
+        "preset": [
+          "html"
+        ]
+      },
+      "render": true,
+      "priority": 20
+    },
+    {
+      "path": "footerContent.innerContent",
+      "attrName": "footerContent.innerContent",
+      "traversalPath": "footerContent.settings.innerContent.item",
+      "label": "Footer",
+      "description": "This content will appear below the subscribe button.",
+      "category": "basic_option",
+      "groupSlug": "contentText",
+      "component": "divi/richtext",
+      "componentType": "field",
+      "features": {
+        "dynamicContent": {
+          "type": "text"
+        },
+        "sticky": false,
+        "preset": "content"
+      },
+      "render": true,
+      "priority": 30
+    },
+    {
+      "path": "success.advanced.action",
+      "attrName": "success.advanced.action",
+      "traversalPath": "success.settings.advanced.action.item",
+      "label": "Action",
+      "description": "Choose what happens when a site visitor has been successfully subscribed to your list.",
+      "category": "configuration",
+      "groupSlug": "contentSuccessAction",
+      "component": "divi/select",
+      "componentType": "field",
+      "options": [
+        "message",
+        "redirect"
+      ],
+      "features": {
+        "responsive": false,
+        "sticky": false,
+        "hover": false,
+        "preset": "content"
+      },
+      "render": true,
+      "priority": 20
+    },
+    {
+      "path": "success.advanced.message",
+      "attrName": "success.advanced.message",
+      "traversalPath": "success.settings.advanced.message.item",
+      "label": "Message",
+      "description": "The message that will be shown to site visitors who subscribe to your list.",
+      "category": "configuration",
+      "groupSlug": "contentSuccessAction",
+      "component": "divi/text",
+      "componentType": "field",
+      "features": {
+        "responsive": false,
+        "sticky": false,
+        "hover": false,
+        "preset": "content",
+        "dynamicContent": {
+          "type": "text"
+        }
+      },
+      "render": true,
+      "priority": 20
+    },
+    {
+      "path": "success.advanced.redirectQuery",
+      "attrName": "success.advanced.redirectQuery",
+      "traversalPath": "success.settings.advanced.redirectQuery.item",
+      "label": "Redirect URL Query",
+      "description": "Choose what data (if any) to include in the redirect URL as query arguments.",
+      "category": "configuration",
+      "groupSlug": "contentSuccessAction",
+      "component": "divi/checkboxes",
+      "componentType": "field",
+      "options": [
+        "0",
+        "1",
+        "2",
+        "3",
+        "4"
+      ],
+      "features": {
+        "responsive": false,
+        "sticky": false,
+        "hover": false,
+        "preset": "content"
+      },
+      "render": true,
+      "priority": 20
+    },
+    {
+      "path": "success.advanced.redirectUrl",
+      "attrName": "success.advanced.redirectUrl",
+      "traversalPath": "success.settings.advanced.redirectUrl.item",
+      "label": "Redirect URL",
+      "description": "Site visitors who subscribe to your list will be redirected to this URL.",
+      "category": "configuration",
+      "groupSlug": "contentSuccessAction",
+      "component": "divi/text",
+      "componentType": "field",
+      "features": {
+        "responsive": false,
+        "sticky": false,
+        "hover": false,
+        "preset": "content",
+        "dynamicContent": {
+          "type": "url"
+        }
+      },
+      "render": true,
+      "priority": 20
+    }
+  ],
+  "attributeDefinitions": {
+    "module": {
+      "type": "object",
+      "selector": "{{selector}}",
+      "elementType": "element",
+      "settings": {
+        "meta": {
+          "meta": {}
+        },
+        "advanced": {
+          "elements": {},
+          "html": {},
+          "link": {},
+          "loop": {},
+          "text": {}
+        },
+        "decoration": {
+          "animation": {},
+          "attributes": {},
+          "background": {},
+          "border": {},
+          "boxShadow": {},
+          "conditions": {},
+          "disabledOn": {},
+          "filters": {},
+          "interactions": {},
+          "layout": {
+            "groupType": "group-item",
+            "item": {
+              "groupSlug": "designLayout",
+              "priority": 20,
+              "render": true,
+              "component": {
+                "type": "group",
+                "name": "divi/layout",
+                "props": {
+                  "grouped": false
+                }
+              }
+            }
+          },
+          "overflow": {},
+          "order": {},
+          "position": {},
+          "scroll": {},
+          "sizing": {},
+          "spacing": {},
+          "sticky": {},
+          "transform": {},
+          "transition": {},
+          "zIndex": {}
+        }
+      },
+      "styleProps": {
+        "spacing": {
+          "important": true
+        }
+      }
+    },
+    "title": {
+      "type": "object",
+      "label": "Title",
+      "selector": "{{selector}} .et_pb_newsletter_description h2, {{selector}} .et_pb_newsletter_description h1.et_pb_module_header, {{selector}} .et_pb_newsletter_description h3.et_pb_module_header, {{selector}} .et_pb_newsletter_description h4.et_pb_module_header, {{selector}} .et_pb_newsletter_description h5.et_pb_module_header, {{selector}} .et_pb_newsletter_description h6.et_pb_module_header",
+      "supportsCustomAttributes": true,
+      "elementType": "heading",
+      "attributes": {
+        "class": "et_pb_module_header"
+      },
+      "tagName": "h2",
+      "inlineEditor": "plainText",
+      "allowHtml": true,
+      "childrenSanitizer": "et_core_esc_previously",
+      "styleProps": {
+        "selector": "{{selector}}.et_pb_subscribe .et_pb_newsletter_description h2, {{selector}}.et_pb_subscribe .et_pb_newsletter_description h1.et_pb_module_header, {{selector}}.et_pb_subscribe .et_pb_newsletter_description h3.et_pb_module_header, {{selector}}.et_pb_subscribe .et_pb_newsletter_description h4.et_pb_module_header, {{selector}}.et_pb_subscribe .et_pb_newsletter_description h5.et_pb_module_header, {{selector}}.et_pb_subscribe .et_pb_newsletter_description h6.et_pb_module_header",
+        "font": {
+          "important": true
+        }
+      },
+      "settings": {
+        "innerContent": {},
+        "decoration": {
+          "font": {
+            "component": {
+              "props": {
+                "dynamicSubgroupHost": true
+              }
+            }
+          }
+        }
+      }
+    },
+    "content": {
+      "type": "object",
+      "label": "Description",
+      "selector": "{{selector}} .et_pb_newsletter_description div",
+      "supportsCustomAttributes": true,
+      "elementType": "content",
+      "attributes": {
+        "class": "et_pb_newsletter_description_content"
+      },
+      "tagName": "div",
+      "inlineEditor": "richText",
+      "childrenSanitizer": "et_core_esc_previously",
+      "styleProps": {
+        "selector": "{{selector}}.et_pb_subscribe .et_pb_newsletter_description_content, {{selector}}.et_pb_subscribe .et_pb_newsletter_footer",
+        "bodyFont": {
+          "important": {
+            "body": {
+              "font": {
+                "desktop": {
+                  "value": {
+                    "font-size": true
+                  }
+                }
+              }
+            }
+          },
+          "propertySelectors": {
+            "body": {
+              "font": {
+                "desktop": {
+                  "value": {
+                    "line-height": "{{selector}}.et_pb_subscribe p",
+                    "text-align": "{{selector}}.et_pb_subscribe p"
+                  }
+                }
+              }
+            },
+            "link": {
+              "font": {
+                "desktop": {
+                  "value": {
+                    "font-family": "{{selector}}.et_pb_subscribe .et_pb_newsletter_description_content, {{selector}}.et_pb_subscribe .et_pb_newsletter_footer",
+                    "font-size": "{{selector}}.et_pb_subscribe .et_pb_newsletter_description_content, {{selector}}.et_pb_subscribe .et_pb_newsletter_footer",
+                    "color": "{{selector}}.et_pb_subscribe .et_pb_newsletter_description_content, {{selector}}.et_pb_subscribe .et_pb_newsletter_footer"
+                  }
+                }
+              }
+            },
+            "ul": {
+              "list": {
+                "desktop": {
+                  "value": {
+                    "padding-left": "{{selector}}.et_pb_subscribe .et_pb_newsletter_description ul"
+                  }
+                }
+              }
+            },
+            "ol": {
+              "list": {
+                "desktop": {
+                  "value": {
+                    "padding-left": "{{selector}}.et_pb_subscribe .et_pb_newsletter_description ol"
+                  }
+                }
+              }
+            }
+          }
+        }
+      },
+      "settings": {
+        "innerContent": {
+          "groupType": "group-item",
+          "item": {
+            "priority": 30,
+            "groupSlug": "contentText",
+            "render": true,
+            "attrName": "content.innerContent",
+            "label": "Body",
+            "description": "This content will appear below the title.",
+            "category": "basic_option",
+            "features": {
+              "dynamicContent": {
+                "type": "text"
+              },
+              "sticky": false,
+              "preset": "content"
+            },
+            "component": {
+              "name": "divi/richtext",
+              "type": "field"
+            }
+          }
+        },
+        "decoration": {
+          "bodyFont": {
+            "component": {
+              "props": {
+                "dynamicSubgroupHost": true
+              }
+            }
+          }
+        }
+      }
+    },
+    "resultMessage": {
+      "type": "object",
+      "selector": "",
+      "elementType": "element",
+      "styleProps": {
+        "selector": "{{selector}}.et_pb_subscribe .et_pb_newsletter_form .et_pb_newsletter_result h2"
+      },
+      "settings": {
+        "decoration": {
+          "font": {
+            "groupType": "group",
+            "priority": 40,
+            "component": {
+              "props": {
+                "groupLabel": "Result Message Text",
+                "fieldLabel": "Result Message",
+                "dynamicSubgroupHost": true
+              }
+            }
+          }
+        }
+      }
+    },
+    "formField": {
+      "type": "object",
+      "selector": "",
+      "elementType": "element",
+      "styleProps": {
+        "selectors": {
+          "desktop": {
+            "value": "{{selector}}.et_pb_contact_field .et_pb_contact_field_options_title, {{selector}}.et_pb_subscribe .et_pb_newsletter_form .input:not([type=checkbox]):not([type=radio]), {{selector}}.et_pb_subscribe .et_pb_newsletter_form .input:not([type=checkbox]):not([type=radio])::-webkit-input-placeholder, {{selector}}.et_pb_subscribe .et_pb_newsletter_form .input:not([type=checkbox]):not([type=radio])::-moz-placeholder, {{selector}}.et_pb_subscribe .et_pb_newsletter_form .input:not([type=checkbox]):not([type=radio]):-ms-input-placeholder",
+            "hover": "{{selector}}.et_pb_contact_field .et_pb_contact_field_options_title:hover, {{selector}}.et_pb_subscribe .et_pb_newsletter_form .input:not([type=checkbox]):not([type=radio]):hover, {{selector}}.et_pb_subscribe .et_pb_newsletter_form .input:not([type=checkbox]):not([type=radio]):hover::-webkit-input-placeholder, {{selector}}.et_pb_subscribe .et_pb_newsletter_form .input:not([type=checkbox]):not([type=radio]):hover::-moz-placeholder, {{selector}}.et_pb_subscribe .et_pb_newsletter_form .input:not([type=checkbox]):not([type=radio]):hover:-ms-input-placeholder"
+          }
+        },
+        "selector": "{{selector}} .et_pb_newsletter_form p .input"
+      }
+    },
+    "button": {
+      "type": "object",
+      "selector": "body #page-container {{selector}}.et_pb_subscribe .et_pb_newsletter_button.et_pb_button",
+      "supportsCustomAttributes": true,
+      "elementType": "button",
+      "tagName": "a",
+      "attributes": {
+        "class": "et_pb_newsletter_button"
+      },
+      "elementProps": {
+        "allowEmptyUrl": true,
+        "type": "link",
+        "hasWrapper": false
+      },
+      "childrenSanitizer": "et_core_esc_previously",
+      "styleProps": {
+        "selector": "body #page-container {{selector}}.et_pb_subscribe .et_pb_newsletter_button.et_pb_button",
+        "customPostTypeSelector": "body.et-db #page-container #et-boc .et-l {{baseSelector}}.et_pb_subscribe .et_pb_newsletter_button.et_pb_button",
+        "boxShadow": {
+          "propertySelectors": {
+            "desktop": {
+              "value": {
+                "box-shadow": "{{selector}} .et_pb_newsletter_button"
+              }
+            }
+          },
+          "selector": "{{selector}} .et_pb_newsletter_button"
+        },
+        "spacing": {
+          "important": true
+        }
+      },
+      "settings": {
+        "innerContent": {
+          "groupType": "into-multiple-groups",
+          "groups": {
+            "text": {
+              "groupType": "group-item",
+              "item": {
+                "priority": 20,
+                "groupSlug": "contentText",
+                "render": true,
+                "attrName": "button.innerContent",
+                "subName": "text",
+                "label": "Button",
+                "description": "Define the text which will be displayed on \"Read More\" button. leave blank for default ( Read More )",
+                "category": "basic_option",
+                "features": {
+                  "dynamicContent": {
+                    "type": "text"
+                  },
+                  "sticky": false,
+                  "preset": "content"
+                },
+                "component": {
+                  "name": "divi/text",
+                  "type": "field"
+                }
+              }
+            },
+            "link": {
+              "groupType": "group-item",
+              "item": {
+                "groupSlug": "contentText",
+                "render": false
+              }
+            }
+          }
+        },
+        "decoration": {
+          "background": {},
+          "border": {},
+          "boxShadow": {},
+          "button": {
+            "component": {
+              "props": {
+                "dynamicSubgroupHost": true,
+                "fields": {
+                  "alignment": {
+                    "render": false
+                  }
+                }
+              }
+            }
+          },
+          "font": {},
+          "sizing": {},
+          "spacing": {}
+        }
+      }
+    },
+    "field": {
+      "type": "object",
+      "selector": "{{selector}} .input:not([type=checkbox]):not([type=radio])",
+      "supportsCustomAttributes": true,
+      "elementType": "field",
+      "attributes": {
+        "class": "input"
+      },
+      "styleProps": {
+        "border": {
+          "propertySelectors": {
+            "desktop": {
+              "value": {
+                "border-radius": "{{selector}} .et_pb_newsletter_form p input[type=\"text\"], {{selector}} .et_pb_newsletter_form p textarea, {{selector}} .et_pb_newsletter_form p select",
+                "border-style": "{{selector}} .et_pb_newsletter_form p input[type=\"text\"], {{selector}} .et_pb_newsletter_form p textarea, {{selector}} .et_pb_newsletter_form p select"
+              }
+            }
+          }
+        },
+        "boxShadow": {
+          "selector": "{{selector}} .et_pb_newsletter_form .input"
+        }
+      },
+      "settings": {
+        "advanced": {
+          "nameFieldOnly": {
+            "groupType": "group-item",
+            "item": {
+              "priority": 20,
+              "groupSlug": "contentFields",
+              "render": true,
+              "attrName": "field.advanced.nameFieldOnly",
+              "label": "Name",
+              "description": "Whether or not the Name field should be included in the opt-in form.",
+              "category": "configuration",
+              "features": {
+                "responsive": false,
+                "sticky": false,
+                "hover": false,
+                "preset": "content"
+              },
+              "component": {
+                "name": "divi/toggle",
+                "type": "field"
+              }
+            }
+          },
+          "nameField": {
+            "groupType": "group-item",
+            "item": {
+              "priority": 20,
+              "groupSlug": "contentFields",
+              "render": true,
+              "attrName": "field.advanced.nameField",
+              "label": "Use Single Name Field",
+              "description": "Whether or not to use a single Name field in the opt-in form.",
+              "category": "configuration",
+              "features": {
+                "responsive": false,
+                "sticky": false,
+                "hover": false,
+                "preset": "content"
+              },
+              "component": {
+                "name": "divi/toggle",
+                "type": "field"
+              }
+            }
+          },
+          "firstNameField": {
+            "groupType": "group-item",
+            "item": {
+              "priority": 20,
+              "groupSlug": "contentFields",
+              "render": true,
+              "attrName": "field.advanced.firstNameField",
+              "label": "Show First Name Field",
+              "description": "Whether or not the First Name field should be included in the opt-in form.",
+              "category": "configuration",
+              "features": {
+                "responsive": false,
+                "sticky": false,
+                "hover": false,
+                "preset": "content"
+              },
+              "component": {
+                "name": "divi/toggle",
+                "type": "field"
+              }
+            }
+          },
+          "lastNameField": {
+            "groupType": "group-item",
+            "item": {
+              "priority": 20,
+              "groupSlug": "contentFields",
+              "render": true,
+              "attrName": "field.advanced.lastNameField",
+              "label": "Show Last Name Field",
+              "description": "Whether or not the Last Name field should be included in the opt-in form.",
+              "category": "configuration",
+              "features": {
+                "responsive": false,
+                "sticky": false,
+                "hover": false,
+                "preset": "content"
+              },
+              "component": {
+                "name": "divi/toggle",
+                "type": "field"
+              }
+            }
+          },
+          "nameFullwidth": {
+            "groupType": "group-item",
+            "item": {
+              "priority": 20,
+              "groupSlug": "designLayout",
+              "render": true,
+              "attrName": "field.advanced.nameFullwidth",
+              "label": "Name Fullwidth",
+              "description": "Enabling this will extend the input field to 100% of the width of the module.",
+              "category": "configuration",
+              "features": {
+                "sticky": false,
+                "hover": false,
+                "preset": [
+                  "html"
+                ]
+              },
+              "component": {
+                "name": "divi/toggle",
+                "type": "field"
+              }
+            }
+          },
+          "firstNameFullwidth": {
+            "groupType": "group-item",
+            "item": {
+              "priority": 20,
+              "groupSlug": "designLayout",
+              "render": true,
+              "attrName": "field.advanced.firstNameFullwidth",
+              "label": "First Name Fullwidth",
+              "description": "Enabling this will extend the input field to 100% of the width of the module.",
+              "category": "configuration",
+              "features": {
+                "sticky": false,
+                "hover": false,
+                "preset": [
+                  "html"
+                ]
+              },
+              "component": {
+                "name": "divi/toggle",
+                "type": "field"
+              }
+            }
+          },
+          "lastNameFullwidth": {
+            "groupType": "group-item",
+            "item": {
+              "priority": 20,
+              "groupSlug": "designLayout",
+              "render": true,
+              "attrName": "field.advanced.lastNameFullwidth",
+              "label": "Last Name Fullwidth",
+              "description": "Enabling this will extend the input field to 100% of the width of the module.",
+              "category": "configuration",
+              "features": {
+                "sticky": false,
+                "hover": false,
+                "preset": [
+                  "html"
+                ]
+              },
+              "component": {
+                "name": "divi/toggle",
+                "type": "field"
+              }
+            }
+          },
+          "emailFullwidth": {
+            "groupType": "group-item",
+            "item": {
+              "priority": 20,
+              "groupSlug": "designLayout",
+              "render": true,
+              "attrName": "field.advanced.emailFullwidth",
+              "label": "Email Fullwidth",
+              "description": "Enabling this will extend the input field to 100% of the width of the module.",
+              "category": "configuration",
+              "features": {
+                "sticky": false,
+                "hover": false,
+                "preset": [
+                  "html"
+                ]
+              },
+              "component": {
+                "name": "divi/toggle",
+                "type": "field"
+              }
+            }
+          },
+          "ipAddress": {
+            "groupType": "group-item",
+            "item": {
+              "priority": 20,
+              "groupSlug": "advancedPrivacy",
+              "render": true,
+              "attrName": "field.advanced.ipAddress",
+              "label": "Include IP Address",
+              "description": "Include the subscriber's ip address in the data sent to your email provider.",
+              "category": "configuration",
+              "features": {
+                "responsive": false,
+                "sticky": false,
+                "hover": false,
+                "preset": [
+                  "html"
+                ]
+              },
+              "component": {
+                "name": "divi/toggle",
+                "type": "field"
+              }
+            }
+          }
+        },
+        "decoration": {}
+      }
+    },
+    "checkbox": {
+      "type": "object",
+      "elementType": "field",
+      "selector": "{{selector}} [type=checkbox]",
+      "styleProps": {
+        "selector": "{{selector}} [type=checkbox]",
+        "selectors": {
+          "desktop": {
+            "value": "{{selector}}.et_pb_subscribe .et_pb_newsletter_form .input[type=checkbox] + label i",
+            "hover": "{{selector}}.et_pb_subscribe .et_pb_newsletter_form .input[type=checkbox]:hover + label i"
+          }
+        }
+      },
+      "settings": {
+        "decoration": {},
+        "advanced": {}
+      }
+    },
+    "radio": {
+      "type": "object",
+      "elementType": "field",
+      "selector": "{{selector}} [type=radio]",
+      "styleProps": {
+        "selector": "{{selector}} [type=radio]",
+        "selectors": {
+          "desktop": {
+            "value": "{{selector}}.et_pb_subscribe .et_pb_newsletter_form .input[type=radio] + label i",
+            "hover": "{{selector}}.et_pb_subscribe .et_pb_newsletter_form .input[type=radio]:hover + label i"
+          }
+        }
+      },
+      "settings": {
+        "decoration": {},
+        "advanced": {}
+      }
+    },
+    "footerContent": {
+      "type": "object",
+      "label": "Footer",
+      "selector": "{{selector}} .et_pb_newsletter_footer",
+      "supportsCustomAttributes": true,
+      "attributes": {
+        "class": "et_pb_newsletter_footer"
+      },
+      "elementType": "content",
+      "tagName": "div",
+      "inlineEditor": "richText",
+      "childrenSanitizer": "et_core_esc_previously",
+      "settings": {
+        "innerContent": {
+          "groupType": "group-item",
+          "item": {
+            "priority": 30,
+            "groupSlug": "contentText",
+            "render": true,
+            "attrName": "footerContent.innerContent",
+            "label": "Footer",
+            "description": "This content will appear below the subscribe button.",
+            "category": "basic_option",
+            "features": {
+              "dynamicContent": {
+                "type": "text"
+              },
+              "sticky": false,
+              "preset": "content"
+            },
+            "component": {
+              "name": "divi/richtext",
+              "type": "field"
+            }
+          }
+        }
+      }
+    },
+    "customFields": {
+      "type": "object",
+      "settings": {
+        "advanced": {
+          "enable": {
+            "groupType": "group-item",
+            "item": {
+              "priority": 20,
+              "groupSlug": "contentFields",
+              "render": true,
+              "attrName": "customFields.advanced.enable",
+              "label": "Use Custom Fields",
+              "description": "Enable this option to use custom fields in your opt-in form. Learn more <a href=\"https://www.elegantthemes.com/documentation/divi/modules/adding-custom-fields-to-the-divi-email-optin-module\">here</a>",
+              "category": "configuration",
+              "features": {
+                "responsive": false,
+                "sticky": false,
+                "hover": false,
+                "preset": "content"
+              },
+              "component": {
+                "name": "divi/toggle",
+                "type": "field"
+              }
+            }
+          },
+          "fields": {
+            "groupType": "group-item",
+            "item": {
+              "priority": 20,
+              "groupSlug": "contentFields",
+              "render": true,
+              "attrName": "",
+              "features": {
+                "responsive": false,
+                "sticky": false,
+                "hover": false,
+                "preset": "content"
+              },
+              "component": {
+                "name": "divi/draggable-list",
+                "type": "field"
+              }
+            }
+          },
+          "notice": {
+            "groupType": "group-item",
+            "item": {
+              "priority": 20,
+              "groupSlug": "contentFields",
+              "attrName": "",
+              "label": "",
+              "render": true,
+              "category": "configuration",
+              "features": {
+                "responsive": false,
+                "sticky": false,
+                "hover": false,
+                "preset": "content"
+              },
+              "component": {
+                "name": "divi/warning",
+                "type": "field",
+                "props": {
+                  "message": "You have not defined any custom fields in your email provider account. Once you have defined some fields, click the \"Fetch Lists\" button in the Email Account toggle above. Learn more <a href=\"https://www.elegantthemes.com/documentation/divi/modules/adding-custom-fields-to-the-divi-email-optin-module\">here</a>"
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "success": {
+      "type": "object",
+      "settings": {
+        "advanced": {
+          "action": {
+            "groupType": "group-item",
+            "item": {
+              "priority": 20,
+              "groupSlug": "contentSuccessAction",
+              "render": true,
+              "attrName": "success.advanced.action",
+              "label": "Action",
+              "description": "Choose what happens when a site visitor has been successfully subscribed to your list.",
+              "category": "configuration",
+              "features": {
+                "responsive": false,
+                "sticky": false,
+                "hover": false,
+                "preset": "content"
+              },
+              "component": {
+                "name": "divi/select",
+                "type": "field",
+                "props": {
+                  "options": {
+                    "message": {
+                      "label": "Display a message."
+                    },
+                    "redirect": {
+                      "label": "Redirect to a custom URL."
+                    }
+                  }
+                }
+              }
+            }
+          },
+          "message": {
+            "groupType": "group-item",
+            "item": {
+              "priority": 20,
+              "groupSlug": "contentSuccessAction",
+              "render": true,
+              "attrName": "success.advanced.message",
+              "label": "Message",
+              "description": "The message that will be shown to site visitors who subscribe to your list.",
+              "category": "configuration",
+              "features": {
+                "responsive": false,
+                "sticky": false,
+                "hover": false,
+                "preset": "content",
+                "dynamicContent": {
+                  "type": "text"
+                }
+              },
+              "component": {
+                "name": "divi/text",
+                "type": "field"
+              }
+            }
+          },
+          "redirectUrl": {
+            "groupType": "group-item",
+            "item": {
+              "priority": 20,
+              "groupSlug": "contentSuccessAction",
+              "render": true,
+              "attrName": "success.advanced.redirectUrl",
+              "label": "Redirect URL",
+              "description": "Site visitors who subscribe to your list will be redirected to this URL.",
+              "category": "configuration",
+              "features": {
+                "responsive": false,
+                "sticky": false,
+                "hover": false,
+                "preset": "content",
+                "dynamicContent": {
+                  "type": "url"
+                }
+              },
+              "component": {
+                "name": "divi/text",
+                "type": "field"
+              }
+            }
+          },
+          "redirectQuery": {
+            "groupType": "group-item",
+            "item": {
+              "priority": 20,
+              "groupSlug": "contentSuccessAction",
+              "render": true,
+              "attrName": "success.advanced.redirectQuery",
+              "label": "Redirect URL Query",
+              "description": "Choose what data (if any) to include in the redirect URL as query arguments.",
+              "category": "configuration",
+              "features": {
+                "responsive": false,
+                "sticky": false,
+                "hover": false,
+                "preset": "content"
+              },
+              "component": {
+                "name": "divi/checkboxes",
+                "type": "field",
+                "props": {
+                  "options": [
+                    {
+                      "value": "name",
+                      "label": "Name"
+                    },
+                    {
+                      "value": "last_name",
+                      "label": "Last Name"
+                    },
+                    {
+                      "value": "email",
+                      "label": "Email"
+                    },
+                    {
+                      "value": "ip_address",
+                      "label": "IP Address"
+                    },
+                    {
+                      "value": "css_id",
+                      "label": "CSS ID"
+                    }
+                  ]
+                }
+              }
+            }
+          }
+        }
+      }
+    }
+  },
+  "defaults": {
+    "render": {
+      "_comment": "!!! THIS IS AN AUTOMATICALLY GENERATED FILE - DO NOT EDIT !!!",
+      "module": {
+        "meta": {
+          "adminLabel": {
+            "desktop": {
+              "value": "Email Optin"
+            }
+          }
+        },
+        "advanced": {
+          "text": {
+            "text": {
+              "desktop": {
+                "value": {
+                  "color": "dark"
+                }
+              }
+            }
+          },
+          "spamProtection": {
+            "desktop": {
+              "value": {
+                "enabled": "off"
+              }
+            }
+          }
+        },
+        "decoration": {
+          "background": {
+            "desktop": {
+              "value": {
+                "color": "$variable({\"type\":\"color\",\"value\":{\"name\":\"gcid-primary-color\",\"settings\":{}}})$",
+                "enableColor": "on"
+              }
+            }
+          }
+        }
+      },
+      "title": {
+        "decoration": {
+          "font": {
+            "font": {
+              "desktop": {
+                "value": {
+                  "headingLevel": "h2"
+                }
+              }
+            }
+          }
+        }
+      },
+      "content": {
+        "decoration": {
+          "bodyFont": {
+            "body": {
+              "font": {
+                "desktop": {
+                  "value": {
+                    "size": "14px"
+                  }
+                }
+              }
+            },
+            "link": {
+              "font": {
+                "desktop": {
+                  "value": {
+                    "size": "14px"
+                  }
+                }
+              }
+            },
+            "ul": {
+              "font": {
+                "desktop": {
+                  "value": {
+                    "size": "14px"
+                  }
+                }
+              }
+            },
+            "ol": {
+              "font": {
+                "desktop": {
+                  "value": {
+                    "size": "14px"
+                  }
+                }
+              }
+            },
+            "quote": {
+              "font": {
+                "desktop": {
+                  "value": {
+                    "size": "14px"
+                  }
+                }
+              }
+            }
+          }
+        }
+      },
+      "resultMessage": {
+        "decoration": {
+          "font": {
+            "font": {
+              "desktop": {
+                "value": {
+                  "lineHeight": "1em",
+                  "size": "26px"
+                }
+              }
+            }
+          }
+        }
+      },
+      "button": {
+        "innerContent": {
+          "desktop": {
+            "value": {
+              "text": "Subscribe",
+              "linkUrl": "#"
+            }
+          }
+        },
+        "decoration": {
+          "button": {
+            "desktop": {
+              "value": {
+                "icon": {
+                  "enable": "on"
+                }
+              }
+            }
+          }
+        }
+      },
+      "field": {
+        "advanced": {
+          "nameFieldOnly": {
+            "desktop": {
+              "value": "on"
+            }
+          },
+          "nameField": {
+            "desktop": {
+              "value": "off"
+            }
+          },
+          "firstNameField": {
+            "desktop": {
+              "value": "on"
+            }
+          },
+          "lastNameField": {
+            "desktop": {
+              "value": "on"
+            }
+          },
+          "firstNameFullwidth": {
+            "desktop": {
+              "value": "on"
+            }
+          },
+          "lastNameFullwidth": {
+            "desktop": {
+              "value": "on"
+            }
+          },
+          "nameFullwidth": {
+            "desktop": {
+              "value": "on"
+            }
+          },
+          "emailFullwidth": {
+            "desktop": {
+              "value": "on"
+            }
+          },
+          "ipAddress": {
+            "desktop": {
+              "value": "on"
+            }
+          },
+          "focusUseBorder": {
+            "desktop": {
+              "value": "off"
+            }
+          }
+        }
+      },
+      "customFields": {
+        "advanced": {
+          "enable": {
+            "desktop": {
+              "value": "off"
+            }
+          }
+        }
+      },
+      "success": {
+        "advanced": {
+          "action": {
+            "desktop": {
+              "value": "message"
+            }
+          },
+          "message": {
+            "desktop": {
+              "value": "Success!"
+            }
+          }
+        }
+      }
+    },
+    "printedStyle": {
+      "_comment": "!!! THIS IS AN AUTOMATICALLY GENERATED FILE - DO NOT EDIT !!!",
+      "module": {
+        "decoration": {
+          "layout": {
+            "desktop": {
+              "value": {
+                "flexDirection": "column"
+              }
+            }
+          }
+        }
+      },
+      "button": {
+        "innerContent": {
+          "desktop": {
+            "value": {
+              "text": "Subscribe"
+            }
+          }
+        },
+        "decoration": {
+          "button": {
+            "desktop": {
+              "value": {
+                "icon": {
+                  "enable": "on"
+                }
+              }
+            }
+          }
+        }
+      },
+      "field": {
+        "advanced": {
+          "focus": {
+            "border": {
+              "desktop": {
+                "value": {
+                  "radius": {
+                    "sync": "on",
+                    "topLeft": "3px",
+                    "topRight": "3px",
+                    "bottomLeft": "3px",
+                    "bottomRight": "3px"
+                  }
+                }
+              }
+            }
+          }
+        },
+        "decoration": {
+          "border": {
+            "desktop": {
+              "value": {
+                "radius": {
+                  "sync": "on",
+                  "topLeft": "3px",
+                  "topRight": "3px",
+                  "bottomLeft": "3px",
+                  "bottomRight": "3px"
+                }
+              }
+            }
+          }
+        }
+      }
+    }
+  }
+}

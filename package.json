@@ -1,0 +1,17 @@
+{
+  "name": "divi-import-docs",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Agent-oriented Divi 5 portability JSON schemas, module catalogs, examples, and validation tools.",
+  "scripts": {
+    "generate": "node tools/generate.js",
+    "build:example": "node tools/build-example.js",
+    "embed:images": "node tools/embed-images.js",
+    "validate:gold": "node tools/validate.js examples/gold-standard-export.json",
+    "validate:example": "node tools/validate.js examples/landing-page.json",
+    "check": "node tools/generate.js && node tools/build-example.js && node tools/validate.js examples/gold-standard-export.json && node tools/validate.js examples/landing-page.json"
+  },
+  "engines": {
+    "node": ">=18"
+  }
+}

@@ -1,0 +1,829 @@
+{
+  "schemaVersion": 1,
+  "source": "team-member/module.json",
+  "name": "divi/team-member",
+  "slug": "team-member",
+  "title": "Person",
+  "titles": "Persons",
+  "category": "module",
+  "d4Shortcode": "et_pb_team_member",
+  "childrenName": [],
+  "moduleClassName": "et_pb_team_member",
+  "elements": [
+    "module",
+    "name",
+    "position",
+    "image",
+    "content",
+    "social"
+  ],
+  "groups": [
+    {
+      "path": "module.advanced.elements",
+      "element": "module",
+      "area": "advanced",
+      "group": "elements"
+    },
+    {
+      "path": "module.advanced.html",
+      "element": "module",
+      "area": "advanced",
+      "group": "html"
+    },
+    {
+      "path": "module.advanced.link",
+      "element": "module",
+      "area": "advanced",
+      "group": "link"
+    },
+    {
+      "path": "module.advanced.loop",
+      "element": "module",
+      "area": "advanced",
+      "group": "loop"
+    },
+    {
+      "path": "module.advanced.text",
+      "element": "module",
+      "area": "advanced",
+      "group": "text"
+    },
+    {
+      "path": "module.decoration.layout",
+      "element": "module",
+      "area": "decoration",
+      "group": "layout"
+    },
+    {
+      "path": "module.decoration.animation",
+      "element": "module",
+      "area": "decoration",
+      "group": "animation",
+      "groupType": "group-item"
+    },
+    {
+      "path": "module.decoration.attributes",
+      "element": "module",
+      "area": "decoration",
+      "group": "attributes"
+    },
+    {
+      "path": "module.decoration.background",
+      "element": "module",
+      "area": "decoration",
+      "group": "background"
+    },
+    {
+      "path": "module.decoration.border",
+      "element": "module",
+      "area": "decoration",
+      "group": "border"
+    },
+    {
+      "path": "module.decoration.boxShadow",
+      "element": "module",
+      "area": "decoration",
+      "group": "boxShadow"
+    },
+    {
+      "path": "module.decoration.conditions",
+      "element": "module",
+      "area": "decoration",
+      "group": "conditions"
+    },
+    {
+      "path": "module.decoration.disabledOn",
+      "element": "module",
+      "area": "decoration",
+      "group": "disabledOn"
+    },
+    {
+      "path": "module.decoration.filters",
+      "element": "module",
+      "area": "decoration",
+      "group": "filters"
+    },
+    {
+      "path": "module.decoration.interactions",
+      "element": "module",
+      "area": "decoration",
+      "group": "interactions"
+    },
+    {
+      "path": "module.decoration.overflow",
+      "element": "module",
+      "area": "decoration",
+      "group": "overflow"
+    },
+    {
+      "path": "module.decoration.order",
+      "element": "module",
+      "area": "decoration",
+      "group": "order"
+    },
+    {
+      "path": "module.decoration.position",
+      "element": "module",
+      "area": "decoration",
+      "group": "position"
+    },
+    {
+      "path": "module.decoration.scroll",
+      "element": "module",
+      "area": "decoration",
+      "group": "scroll"
+    },
+    {
+      "path": "module.decoration.sizing",
+      "element": "module",
+      "area": "decoration",
+      "group": "sizing"
+    },
+    {
+      "path": "module.decoration.spacing",
+      "element": "module",
+      "area": "decoration",
+      "group": "spacing"
+    },
+    {
+      "path": "module.decoration.sticky",
+      "element": "module",
+      "area": "decoration",
+      "group": "sticky"
+    },
+    {
+      "path": "module.decoration.transform",
+      "element": "module",
+      "area": "decoration",
+      "group": "transform"
+    },
+    {
+      "path": "module.decoration.transition",
+      "element": "module",
+      "area": "decoration",
+      "group": "transition"
+    },
+    {
+      "path": "module.decoration.zIndex",
+      "element": "module",
+      "area": "decoration",
+      "group": "zIndex"
+    },
+    {
+      "path": "module.meta.meta",
+      "element": "module",
+      "area": "meta",
+      "group": "meta"
+    },
+    {
+      "path": "name.innerContent.groupType",
+      "element": "name",
+      "area": "innerContent",
+      "group": "groupType"
+    },
+    {
+      "path": "name.innerContent.item",
+      "element": "name",
+      "area": "innerContent",
+      "group": "item",
+      "component": "divi/text"
+    },
+    {
+      "path": "name.decoration.font",
+      "element": "name",
+      "area": "decoration",
+      "group": "font"
+    },
+    {
+      "path": "position.innerContent.groupType",
+      "element": "position",
+      "area": "innerContent",
+      "group": "groupType"
+    },
+    {
+      "path": "position.innerContent.item",
+      "element": "position",
+      "area": "innerContent",
+      "group": "item",
+      "component": "divi/text"
+    },
+    {
+      "path": "position.decoration.font",
+      "element": "position",
+      "area": "decoration",
+      "group": "font"
+    },
+    {
+      "path": "image.innerContent.groupType",
+      "element": "image",
+      "area": "innerContent",
+      "group": "groupType"
+    },
+    {
+      "path": "image.innerContent.items",
+      "element": "image",
+      "area": "innerContent",
+      "group": "items"
+    },
+    {
+      "path": "image.decoration.image",
+      "element": "image",
+      "area": "decoration",
+      "group": "image",
+      "groupType": "group",
+      "component": "divi/image"
+    },
+    {
+      "path": "content.innerContent.groupType",
+      "element": "content",
+      "area": "innerContent",
+      "group": "groupType"
+    },
+    {
+      "path": "content.innerContent.item",
+      "element": "content",
+      "area": "innerContent",
+      "group": "item",
+      "component": "divi/richtext"
+    },
+    {
+      "path": "content.decoration.bodyFont",
+      "element": "content",
+      "area": "decoration",
+      "group": "bodyFont",
+      "component": "divi/font-body"
+    },
+    {
+      "path": "social.innerContent.groupType",
+      "element": "social",
+      "area": "innerContent",
+      "group": "groupType"
+    },
+    {
+      "path": "social.innerContent.items",
+      "element": "social",
+      "area": "innerContent",
+      "group": "items"
+    },
+    {
+      "path": "social.decoration.icon",
+      "element": "social",
+      "area": "decoration",
+      "group": "icon",
+      "groupType": "group-item"
+    }
+  ],
+  "fields": [
+    {
+      "path": "image",
+      "attrName": "image",
+      "traversalPath": "image.settings.decoration.image.component.props"
+    }
+  ],
+  "attributeDefinitions": {
+    "module": {
+      "type": "object",
+      "selector": "{{selector}}",
+      "styleProps": {
+        "spacing": {
+          "important": true
+        },
+        "sizing": {
+          "propertySelectors": {
+            "desktop": {
+              "value": {
+                "margin-left": "{{selector}}.et_pb_team_member.et_pb_module",
+                "margin-right": "{{selector}}.et_pb_team_member.et_pb_module"
+              }
+            }
+          },
+          "important": {
+            "desktop": {
+              "value": {
+                "margin-left": true,
+                "margin-right": true
+              }
+            }
+          }
+        }
+      },
+      "settings": {
+        "meta": {
+          "meta": {}
+        },
+        "advanced": {
+          "elements": {},
+          "html": {},
+          "link": {},
+          "loop": {},
+          "text": {}
+        },
+        "decoration": {
+          "layout": {},
+          "animation": {
+            "groupType": "group-item",
+            "item": {
+              "groupSlug": "designAnimation",
+              "priority": 10,
+              "render": true,
+              "component": {
+                "type": "group",
+                "name": "divi/animation",
+                "props": {
+                  "grouped": false
+                }
+              }
+            }
+          },
+          "attributes": {},
+          "background": {},
+          "border": {},
+          "boxShadow": {},
+          "conditions": {},
+          "disabledOn": {},
+          "filters": {},
+          "interactions": {},
+          "overflow": {},
+          "order": {},
+          "position": {},
+          "scroll": {},
+          "sizing": {},
+          "spacing": {},
+          "sticky": {},
+          "transform": {},
+          "transition": {},
+          "zIndex": {}
+        }
+      }
+    },
+    "name": {
+      "type": "object",
+      "selector": "{{selector}}.et_pb_team_member h4, {{selector}}.et_pb_team_member h1.et_pb_module_header, {{selector}}.et_pb_team_member h2.et_pb_module_header, {{selector}}.et_pb_team_member h3.et_pb_module_header, {{selector}}.et_pb_team_member h5.et_pb_module_header, {{selector}}.et_pb_team_member h6.et_pb_module_header",
+      "supportsCustomAttributes": true,
+      "attributes": {
+        "class": "et_pb_module_header"
+      },
+      "elementType": "heading",
+      "tagName": "h4",
+      "inlineEditor": "plainText",
+      "allowHtml": true,
+      "childrenSanitizer": "et_core_esc_previously",
+      "settings": {
+        "innerContent": {
+          "groupType": "group-item",
+          "item": {
+            "groupSlug": "contentText",
+            "priority": 5,
+            "render": true,
+            "label": "Name",
+            "description": "Input the name of the person.",
+            "category": "basic_option",
+            "features": {
+              "dynamicContent": {
+                "type": "text"
+              },
+              "sticky": false,
+              "preset": "content"
+            },
+            "component": {
+              "name": "divi/text",
+              "type": "field"
+            }
+          }
+        },
+        "decoration": {
+          "font": {
+            "priority": 20,
+            "component": {
+              "props": {
+                "groupLabel": "Title Text",
+                "fieldLabel": "Title",
+                "dynamicSubgroupHost": true,
+                "fields": {
+                  "headingLevel": {
+                    "render": true
+                  }
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "position": {
+      "type": "object",
+      "selector": "{{selector}}.et_pb_team_member .et_pb_member_position",
+      "supportsCustomAttributes": true,
+      "attributes": {
+        "class": "et_pb_member_position"
+      },
+      "tagName": "p",
+      "inlineEditor": "plainText",
+      "allowHtml": true,
+      "childrenSanitizer": "et_core_esc_previously",
+      "settings": {
+        "innerContent": {
+          "groupType": "group-item",
+          "item": {
+            "groupSlug": "contentText",
+            "priority": 10,
+            "render": true,
+            "label": "Position",
+            "description": "Input the person's position.",
+            "category": "basic_option",
+            "features": {
+              "dynamicContent": {
+                "type": "text"
+              },
+              "sticky": false,
+              "preset": "content"
+            },
+            "component": {
+              "name": "divi/text",
+              "type": "field"
+            }
+          }
+        },
+        "decoration": {
+          "font": {
+            "priority": 30,
+            "component": {
+              "props": {
+                "groupLabel": "Position Text",
+                "fieldLabel": "Position",
+                "dynamicSubgroupHost": true,
+                "fields": {}
+              }
+            }
+          }
+        }
+      }
+    },
+    "image": {
+      "type": "object",
+      "selector": "{{selector}} .et_pb_team_member_image img",
+      "supportsCustomAttributes": true,
+      "elementType": "image",
+      "scriptDataProps": {
+        "animation": {
+          "selector": "{{selector}} .et_pb_team_member_image"
+        }
+      },
+      "styleProps": {
+        "selector": "{{selector}} .et_pb_team_member_image",
+        "fit": {
+          "selector": "{{selector}} .et_pb_team_member_image img"
+        },
+        "border": {
+          "propertySelectors": {
+            "desktop": {
+              "value": {
+                "border-radius": "{{selector}}.et_pb_team_member .et_pb_team_member_image",
+                "border-style": "{{selector}}.et_pb_team_member .et_pb_team_member_image"
+              }
+            }
+          }
+        }
+      },
+      "settings": {
+        "innerContent": {
+          "groupType": "group-items",
+          "items": {
+            "animation": {
+              "groupSlug": "designAnimation",
+              "priority": 30,
+              "render": true,
+              "subName": "animation",
+              "label": "Image Animation",
+              "description": "This controls the direction of the lazy-loading animation.",
+              "features": {
+                "preset": [
+                  "script"
+                ]
+              },
+              "component": {
+                "name": "divi/select",
+                "type": "field",
+                "props": {
+                  "options": {
+                    "off": {
+                      "label": "No Animation"
+                    },
+                    "fade_in": {
+                      "label": "Fade In"
+                    },
+                    "left": {
+                      "label": "Left To Right"
+                    },
+                    "right": {
+                      "label": "Right To Left"
+                    },
+                    "top": {
+                      "label": "Top To Bottom"
+                    },
+                    "bottom": {
+                      "label": "Bottom To Top"
+                    }
+                  }
+                }
+              }
+            },
+            "url": {
+              "groupSlug": "contentImage",
+              "priority": 10,
+              "render": true,
+              "subName": "url",
+              "label": "Image",
+              "description": "Upload your desired image, or type in the URL to the image you would like to display.",
+              "category": "basic_option",
+              "features": {
+                "dynamicContent": {
+                  "type": "image"
+                },
+                "sticky": false,
+                "preset": "content"
+              },
+              "component": {
+                "name": "divi/upload",
+                "type": "field",
+                "props": {
+                  "syncImageData": {
+                    "src": "url",
+                    "id": true,
+                    "alt": false,
+                    "titleText": true
+                  }
+                }
+              }
+            }
+          }
+        },
+        "decoration": {
+          "image": {
+            "panel": "design",
+            "groupType": "group",
+            "groupName": "image",
+            "priority": 10,
+            "component": {
+              "type": "group",
+              "name": "divi/image",
+              "props": {
+                "attrName": "image",
+                "groupLabel": "Image",
+                "grouped": true,
+                "dynamicSubgroupHost": true,
+                "presetGroup": "divi/image"
+              }
+            }
+          }
+        }
+      }
+    },
+    "content": {
+      "type": "object",
+      "selector": "{{selector}} .et_pb_team_member_description_content > div",
+      "supportsCustomAttributes": true,
+      "elementType": "content",
+      "attributes": {
+        "class": "et_pb_team_member_description_content"
+      },
+      "styleProps": {
+        "selector": "{{selector}}.et_pb_team_member .et_pb_team_member_description_content"
+      },
+      "settings": {
+        "innerContent": {
+          "groupType": "group-item",
+          "item": {
+            "groupSlug": "contentText",
+            "priority": 35,
+            "render": true,
+            "label": "Body",
+            "description": "Input the main text content for your module here.",
+            "category": "basic_option",
+            "features": {
+              "sticky": false,
+              "dynamicContent": {
+                "type": "text"
+              }
+            },
+            "component": {
+              "name": "divi/richtext",
+              "type": "field"
+            }
+          }
+        },
+        "decoration": {
+          "bodyFont": {
+            "priority": 25,
+            "component": {
+              "name": "divi/font-body",
+              "type": "group",
+              "props": {
+                "groupLabel": "Body Text",
+                "fieldLabel": "Body",
+                "dynamicSubgroupHost": true,
+                "fields": {}
+              }
+            }
+          }
+        }
+      }
+    },
+    "social": {
+      "type": "object",
+      "selector": "{{selector}} .et_pb_member_social_links a",
+      "settings": {
+        "innerContent": {
+          "groupType": "group-items",
+          "items": {
+            "facebookUrl": {
+              "groupSlug": "contentText",
+              "priority": 15,
+              "render": true,
+              "subName": "facebookUrl",
+              "label": "Facebook Profile Url",
+              "description": "Input Facebook Profile Url.",
+              "category": "basic_option",
+              "features": {
+                "dynamicContent": {
+                  "type": "url"
+                },
+                "sticky": false,
+                "responsive": false,
+                "hover": false,
+                "preset": "content"
+              },
+              "component": {
+                "name": "divi/text",
+                "type": "field"
+              }
+            },
+            "twitterUrl": {
+              "groupSlug": "contentText",
+              "priority": 20,
+              "render": true,
+              "subName": "twitterUrl",
+              "label": "X Profile Url",
+              "description": "Input X Profile Url.",
+              "category": "basic_option",
+              "features": {
+                "dynamicContent": {
+                  "type": "url"
+                },
+                "sticky": false,
+                "responsive": false,
+                "hover": false,
+                "preset": "content"
+              },
+              "component": {
+                "name": "divi/text",
+                "type": "field"
+              }
+            },
+            "linkedinUrl": {
+              "groupSlug": "contentText",
+              "priority": 30,
+              "render": true,
+              "subName": "linkedinUrl",
+              "label": "LinkedIn Profile Url",
+              "description": "Input LinkedIn Profile Url.",
+              "category": "basic_option",
+              "features": {
+                "dynamicContent": {
+                  "type": "url"
+                },
+                "sticky": false,
+                "responsive": false,
+                "hover": false,
+                "preset": "content"
+              },
+              "component": {
+                "name": "divi/text",
+                "type": "field"
+              }
+            }
+          }
+        },
+        "decoration": {
+          "icon": {
+            "groupType": "group-item",
+            "item": {
+              "groupSlug": "designIcon",
+              "priority": 10,
+              "render": true,
+              "component": {
+                "type": "group",
+                "name": "divi/icon",
+                "props": {
+                  "grouped": false,
+                  "fieldLabel": "Icon",
+                  "fields": {
+                    "icon": {
+                      "render": false
+                    }
+                  }
+                }
+              }
+            }
+          }
+        }
+      }
+    }
+  },
+  "defaults": {
+    "render": {
+      "_comment": "!!! THIS IS AN AUTOMATICALLY GENERATED FILE - DO NOT EDIT !!!",
+      "module": {
+        "meta": {
+          "adminLabel": {
+            "desktop": {
+              "value": "Person"
+            }
+          }
+        },
+        "advanced": {
+          "text": {
+            "text": {
+              "desktop": {
+                "value": {
+                  "color": "light"
+                }
+              }
+            }
+          }
+        }
+      },
+      "name": {
+        "decoration": {
+          "font": {
+            "font": {
+              "desktop": {
+                "value": {
+                  "headingLevel": "h4"
+                }
+              }
+            }
+          }
+        }
+      },
+      "image": {
+        "innerContent": {
+          "desktop": {
+            "value": {
+              "animation": "off"
+            }
+          }
+        }
+      },
+      "social": {
+        "decoration": {
+          "icon": {
+            "desktop": {
+              "value": {
+                "size": "16px"
+              }
+            }
+          }
+        }
+      }
+    },
+    "printedStyle": {
+      "_comment": "!!! THIS IS AN AUTOMATICALLY GENERATED FILE - DO NOT EDIT !!!",
+      "module": {
+        "decoration": {
+          "layout": {
+            "desktop": {
+              "value": {
+                "rowGap": "20px"
+              }
+            }
+          }
+        }
+      },
+      "name": {
+        "decoration": {
+          "font": {
+            "font": {
+              "desktop": {
+                "value": {
+                  "lineHeight": "1em"
+                }
+              }
+            }
+          }
+        }
+      },
+      "social": {
+        "decoration": {
+          "icon": {
+            "desktop": {
+              "value": {
+                "size": "16px"
+              }
+            }
+          }
+        }
+      }
+    }
+  }
+}

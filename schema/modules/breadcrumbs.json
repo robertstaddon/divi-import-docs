@@ -1,0 +1,866 @@
+{
+  "schemaVersion": 1,
+  "source": "breadcrumbs/module.json",
+  "name": "divi/breadcrumbs",
+  "slug": "breadcrumbs",
+  "title": "Breadcrumbs",
+  "titles": "Breadcrumbs",
+  "category": "module",
+  "childrenName": [],
+  "moduleClassName": "et_pb_breadcrumbs",
+  "elements": [
+    "module",
+    "trail",
+    "breadcrumb",
+    "breadcrumbLink",
+    "home",
+    "separator"
+  ],
+  "groups": [
+    {
+      "path": "module.advanced.elements",
+      "element": "module",
+      "area": "advanced",
+      "group": "elements"
+    },
+    {
+      "path": "module.advanced.html",
+      "element": "module",
+      "area": "advanced",
+      "group": "html",
+      "component": "divi/html"
+    },
+    {
+      "path": "module.advanced.link",
+      "element": "module",
+      "area": "advanced",
+      "group": "link"
+    },
+    {
+      "path": "module.advanced.loop",
+      "element": "module",
+      "area": "advanced",
+      "group": "loop"
+    },
+    {
+      "path": "module.decoration.animation",
+      "element": "module",
+      "area": "decoration",
+      "group": "animation"
+    },
+    {
+      "path": "module.decoration.attributes",
+      "element": "module",
+      "area": "decoration",
+      "group": "attributes"
+    },
+    {
+      "path": "module.decoration.background",
+      "element": "module",
+      "area": "decoration",
+      "group": "background"
+    },
+    {
+      "path": "module.decoration.border",
+      "element": "module",
+      "area": "decoration",
+      "group": "border"
+    },
+    {
+      "path": "module.decoration.boxShadow",
+      "element": "module",
+      "area": "decoration",
+      "group": "boxShadow"
+    },
+    {
+      "path": "module.decoration.conditions",
+      "element": "module",
+      "area": "decoration",
+      "group": "conditions"
+    },
+    {
+      "path": "module.decoration.disabledOn",
+      "element": "module",
+      "area": "decoration",
+      "group": "disabledOn"
+    },
+    {
+      "path": "module.decoration.filters",
+      "element": "module",
+      "area": "decoration",
+      "group": "filters"
+    },
+    {
+      "path": "module.decoration.interactions",
+      "element": "module",
+      "area": "decoration",
+      "group": "interactions"
+    },
+    {
+      "path": "module.decoration.layout",
+      "element": "module",
+      "area": "decoration",
+      "group": "layout"
+    },
+    {
+      "path": "module.decoration.overflow",
+      "element": "module",
+      "area": "decoration",
+      "group": "overflow"
+    },
+    {
+      "path": "module.decoration.position",
+      "element": "module",
+      "area": "decoration",
+      "group": "position"
+    },
+    {
+      "path": "module.decoration.scroll",
+      "element": "module",
+      "area": "decoration",
+      "group": "scroll"
+    },
+    {
+      "path": "module.decoration.sizing",
+      "element": "module",
+      "area": "decoration",
+      "group": "sizing"
+    },
+    {
+      "path": "module.decoration.spacing",
+      "element": "module",
+      "area": "decoration",
+      "group": "spacing"
+    },
+    {
+      "path": "module.decoration.sticky",
+      "element": "module",
+      "area": "decoration",
+      "group": "sticky"
+    },
+    {
+      "path": "module.decoration.transform",
+      "element": "module",
+      "area": "decoration",
+      "group": "transform"
+    },
+    {
+      "path": "module.decoration.transition",
+      "element": "module",
+      "area": "decoration",
+      "group": "transition"
+    },
+    {
+      "path": "module.decoration.zIndex",
+      "element": "module",
+      "area": "decoration",
+      "group": "zIndex"
+    },
+    {
+      "path": "module.meta.meta",
+      "element": "module",
+      "area": "meta",
+      "group": "meta"
+    },
+    {
+      "path": "breadcrumb.decoration.background",
+      "element": "breadcrumb",
+      "area": "decoration",
+      "group": "background"
+    },
+    {
+      "path": "breadcrumb.decoration.border",
+      "element": "breadcrumb",
+      "area": "decoration",
+      "group": "border"
+    },
+    {
+      "path": "breadcrumb.decoration.boxShadow",
+      "element": "breadcrumb",
+      "area": "decoration",
+      "group": "boxShadow"
+    },
+    {
+      "path": "breadcrumb.decoration.font",
+      "element": "breadcrumb",
+      "area": "decoration",
+      "group": "font"
+    },
+    {
+      "path": "breadcrumb.decoration.sizing",
+      "element": "breadcrumb",
+      "area": "decoration",
+      "group": "sizing"
+    },
+    {
+      "path": "breadcrumb.decoration.spacing",
+      "element": "breadcrumb",
+      "area": "decoration",
+      "group": "spacing"
+    },
+    {
+      "path": "breadcrumbLink.decoration.background",
+      "element": "breadcrumbLink",
+      "area": "decoration",
+      "group": "background"
+    },
+    {
+      "path": "breadcrumbLink.decoration.border",
+      "element": "breadcrumbLink",
+      "area": "decoration",
+      "group": "border"
+    },
+    {
+      "path": "breadcrumbLink.decoration.boxShadow",
+      "element": "breadcrumbLink",
+      "area": "decoration",
+      "group": "boxShadow"
+    },
+    {
+      "path": "breadcrumbLink.decoration.font",
+      "element": "breadcrumbLink",
+      "area": "decoration",
+      "group": "font"
+    },
+    {
+      "path": "breadcrumbLink.decoration.sizing",
+      "element": "breadcrumbLink",
+      "area": "decoration",
+      "group": "sizing"
+    },
+    {
+      "path": "breadcrumbLink.decoration.spacing",
+      "element": "breadcrumbLink",
+      "area": "decoration",
+      "group": "spacing"
+    },
+    {
+      "path": "home.innerContent.groupType",
+      "element": "home",
+      "area": "innerContent",
+      "group": "groupType"
+    },
+    {
+      "path": "home.innerContent.items",
+      "element": "home",
+      "area": "innerContent",
+      "group": "items"
+    },
+    {
+      "path": "home.decoration.background",
+      "element": "home",
+      "area": "decoration",
+      "group": "background"
+    },
+    {
+      "path": "home.decoration.border",
+      "element": "home",
+      "area": "decoration",
+      "group": "border"
+    },
+    {
+      "path": "home.decoration.boxShadow",
+      "element": "home",
+      "area": "decoration",
+      "group": "boxShadow"
+    },
+    {
+      "path": "home.decoration.font",
+      "element": "home",
+      "area": "decoration",
+      "group": "font"
+    },
+    {
+      "path": "home.decoration.sizing",
+      "element": "home",
+      "area": "decoration",
+      "group": "sizing"
+    },
+    {
+      "path": "home.decoration.spacing",
+      "element": "home",
+      "area": "decoration",
+      "group": "spacing"
+    },
+    {
+      "path": "separator.innerContent.groupType",
+      "element": "separator",
+      "area": "innerContent",
+      "group": "groupType"
+    },
+    {
+      "path": "separator.innerContent.item",
+      "element": "separator",
+      "area": "innerContent",
+      "group": "item",
+      "component": "divi/text"
+    },
+    {
+      "path": "separator.decoration.background",
+      "element": "separator",
+      "area": "decoration",
+      "group": "background"
+    },
+    {
+      "path": "separator.decoration.border",
+      "element": "separator",
+      "area": "decoration",
+      "group": "border"
+    },
+    {
+      "path": "separator.decoration.boxShadow",
+      "element": "separator",
+      "area": "decoration",
+      "group": "boxShadow"
+    },
+    {
+      "path": "separator.decoration.font",
+      "element": "separator",
+      "area": "decoration",
+      "group": "font"
+    },
+    {
+      "path": "separator.decoration.sizing",
+      "element": "separator",
+      "area": "decoration",
+      "group": "sizing"
+    },
+    {
+      "path": "separator.decoration.spacing",
+      "element": "separator",
+      "area": "decoration",
+      "group": "spacing"
+    }
+  ],
+  "fields": [
+    {
+      "path": "home.innerContent.text",
+      "attrName": "home.innerContent",
+      "subName": "text",
+      "traversalPath": "home.settings.innerContent.items.text",
+      "label": "Home Text",
+      "description": "Set the Home item text in the breadcrumb trail.",
+      "category": "basic_option",
+      "groupSlug": "contentBreadcrumbs",
+      "component": "divi/text",
+      "componentType": "field",
+      "features": {
+        "dynamicContent": {
+          "type": "text"
+        },
+        "sticky": false,
+        "psuedo": true,
+        "responsive": true,
+        "preset": "content"
+      },
+      "render": true,
+      "priority": 10
+    },
+    {
+      "path": "home.innerContent.url",
+      "attrName": "home.innerContent",
+      "subName": "url",
+      "traversalPath": "home.settings.innerContent.items.url",
+      "label": "Home URL",
+      "description": "Set the Home item URL in the breadcrumb trail.",
+      "category": "basic_option",
+      "groupSlug": "contentBreadcrumbs",
+      "component": "divi/text",
+      "componentType": "field",
+      "features": {
+        "dynamicContent": {
+          "type": "url"
+        },
+        "sticky": false,
+        "psuedo": true,
+        "responsive": true,
+        "preset": "content"
+      },
+      "render": true,
+      "priority": 20
+    },
+    {
+      "path": "separator.innerContent.text",
+      "attrName": "separator.innerContent",
+      "subName": "text",
+      "traversalPath": "separator.settings.innerContent.item",
+      "label": "Separator",
+      "description": "Set the separator used between breadcrumb items.",
+      "category": "basic_option",
+      "groupSlug": "contentBreadcrumbs",
+      "component": "divi/text",
+      "componentType": "field",
+      "features": {
+        "dynamicContent": {
+          "type": "text"
+        },
+        "sticky": false,
+        "psuedo": true,
+        "responsive": true,
+        "preset": "content"
+      },
+      "render": true,
+      "priority": 30
+    },
+    {
+      "path": "trail.advanced.htmlTag",
+      "attrName": "trail.advanced.htmlTag",
+      "traversalPath": "module.settings.advanced.html.component.props.fields.trailAdvancedHtmltag",
+      "label": "Trail HTML Tag",
+      "description": "Choose the wrapper tag used for the breadcrumb trail.",
+      "category": "configuration",
+      "component": "divi/select",
+      "componentType": "field",
+      "options": [
+        "nav",
+        "div",
+        "span",
+        "p"
+      ],
+      "features": {
+        "sticky": false,
+        "psuedo": false,
+        "responsive": false,
+        "preset": [
+          "html"
+        ]
+      },
+      "render": true,
+      "priority": 40
+    }
+  ],
+  "attributeDefinitions": {
+    "module": {
+      "type": "object",
+      "selector": "{{selector}}",
+      "settings": {
+        "meta": {
+          "meta": {}
+        },
+        "advanced": {
+          "elements": {},
+          "html": {
+            "component": {
+              "type": "group",
+              "name": "divi/html",
+              "props": {
+                "fields": {
+                  "trailAdvancedHtmltag": {
+                    "render": true,
+                    "priority": 40,
+                    "label": "Trail HTML Tag",
+                    "description": "Choose the wrapper tag used for the breadcrumb trail.",
+                    "attrName": "trail.advanced.htmlTag",
+                    "groupName": "divi/html",
+                    "category": "configuration",
+                    "features": {
+                      "sticky": false,
+                      "psuedo": false,
+                      "responsive": false,
+                      "preset": [
+                        "html"
+                      ]
+                    },
+                    "component": {
+                      "type": "field",
+                      "name": "divi/select",
+                      "props": {
+                        "defaultValue": "nav",
+                        "options": {
+                          "nav": {
+                            "label": "nav"
+                          },
+                          "div": {
+                            "label": "div"
+                          },
+                          "span": {
+                            "label": "span"
+                          },
+                          "p": {
+                            "label": "p"
+                          }
+                        }
+                      }
+                    }
+                  }
+                }
+              }
+            }
+          },
+          "link": {},
+          "loop": {}
+        },
+        "decoration": {
+          "animation": {},
+          "attributes": {},
+          "background": {},
+          "border": {},
+          "boxShadow": {},
+          "conditions": {},
+          "disabledOn": {},
+          "filters": {},
+          "interactions": {},
+          "layout": {},
+          "overflow": {},
+          "position": {},
+          "scroll": {},
+          "sizing": {},
+          "spacing": {},
+          "sticky": {},
+          "transform": {},
+          "transition": {},
+          "zIndex": {}
+        }
+      }
+    },
+    "trail": {
+      "type": "object"
+    },
+    "breadcrumb": {
+      "type": "object",
+      "label": "Breadcrumb",
+      "elementType": "element",
+      "elementProps": {
+        "groupedOptionGroup": true
+      },
+      "selector": "{{selector}} .et_pb_breadcrumbs--trail .et_pb_breadcrumbs--breadcrumb",
+      "settings": {
+        "decoration": {
+          "background": {
+            "item": {
+              "groupSlug": "designBreadcrumb",
+              "component": {
+                "props": {
+                  "hidePanels": [
+                    "mask",
+                    "pattern",
+                    "video"
+                  ],
+                  "fields": {
+                    "image": {
+                      "parallaxEnabled": {
+                        "render": false
+                      },
+                      "parallaxMethod": {
+                        "render": false
+                      }
+                    }
+                  }
+                }
+              }
+            }
+          },
+          "border": {},
+          "boxShadow": {},
+          "font": {},
+          "sizing": {},
+          "spacing": {}
+        }
+      }
+    },
+    "breadcrumbLink": {
+      "type": "object",
+      "label": "Breadcrumb Link",
+      "elementType": "element",
+      "elementProps": {
+        "groupedOptionGroup": true
+      },
+      "selector": "{{selector}} .et_pb_breadcrumbs--trail a.et_pb_breadcrumbs--breadcrumb:not(.et_pb_breadcrumbs--home)",
+      "settings": {
+        "decoration": {
+          "background": {
+            "item": {
+              "groupSlug": "designBreadcrumblink",
+              "component": {
+                "props": {
+                  "hidePanels": [
+                    "mask",
+                    "pattern",
+                    "video"
+                  ],
+                  "fields": {
+                    "image": {
+                      "parallaxEnabled": {
+                        "render": false
+                      },
+                      "parallaxMethod": {
+                        "render": false
+                      }
+                    }
+                  }
+                }
+              }
+            }
+          },
+          "border": {},
+          "boxShadow": {},
+          "font": {},
+          "sizing": {},
+          "spacing": {}
+        }
+      }
+    },
+    "home": {
+      "type": "object",
+      "label": "Home Link",
+      "elementType": "element",
+      "elementProps": {
+        "groupedOptionGroup": true
+      },
+      "selector": "{{selector}} .et_pb_breadcrumbs--trail a.et_pb_breadcrumbs--home",
+      "settings": {
+        "innerContent": {
+          "groupType": "group-items",
+          "items": {
+            "text": {
+              "groupSlug": "contentBreadcrumbs",
+              "attrName": "home.innerContent",
+              "subName": "text",
+              "label": "Home Text",
+              "description": "Set the Home item text in the breadcrumb trail.",
+              "category": "basic_option",
+              "priority": 10,
+              "render": true,
+              "features": {
+                "dynamicContent": {
+                  "type": "text"
+                },
+                "sticky": false,
+                "psuedo": true,
+                "responsive": true,
+                "preset": "content"
+              },
+              "component": {
+                "type": "field",
+                "name": "divi/text"
+              }
+            },
+            "url": {
+              "groupSlug": "contentBreadcrumbs",
+              "attrName": "home.innerContent",
+              "subName": "url",
+              "label": "Home URL",
+              "description": "Set the Home item URL in the breadcrumb trail.",
+              "category": "basic_option",
+              "priority": 20,
+              "render": true,
+              "features": {
+                "dynamicContent": {
+                  "type": "url"
+                },
+                "sticky": false,
+                "psuedo": true,
+                "responsive": true,
+                "preset": "content"
+              },
+              "component": {
+                "type": "field",
+                "name": "divi/text"
+              }
+            }
+          }
+        },
+        "decoration": {
+          "background": {
+            "item": {
+              "groupSlug": "designHome",
+              "component": {
+                "props": {
+                  "hidePanels": [
+                    "mask",
+                    "pattern",
+                    "video"
+                  ],
+                  "fields": {
+                    "image": {
+                      "parallaxEnabled": {
+                        "render": false
+                      },
+                      "parallaxMethod": {
+                        "render": false
+                      }
+                    }
+                  }
+                }
+              }
+            }
+          },
+          "border": {},
+          "boxShadow": {},
+          "font": {},
+          "sizing": {},
+          "spacing": {}
+        }
+      }
+    },
+    "separator": {
+      "type": "object",
+      "label": "Separator",
+      "elementType": "element",
+      "elementProps": {
+        "groupedOptionGroup": true
+      },
+      "selector": "{{selector}} .et_pb_breadcrumbs--trail .et_pb_breadcrumbs--separator",
+      "settings": {
+        "innerContent": {
+          "groupType": "group-item",
+          "item": {
+            "groupSlug": "contentBreadcrumbs",
+            "attrName": "separator.innerContent",
+            "subName": "text",
+            "label": "Separator",
+            "description": "Set the separator used between breadcrumb items.",
+            "category": "basic_option",
+            "priority": 30,
+            "render": true,
+            "features": {
+              "dynamicContent": {
+                "type": "text"
+              },
+              "sticky": false,
+              "psuedo": true,
+              "responsive": true,
+              "preset": "content"
+            },
+            "component": {
+              "type": "field",
+              "name": "divi/text"
+            }
+          }
+        },
+        "decoration": {
+          "background": {
+            "item": {
+              "groupSlug": "designSeparator",
+              "component": {
+                "props": {
+                  "hidePanels": [
+                    "mask",
+                    "pattern",
+                    "video"
+                  ],
+                  "fields": {
+                    "image": {
+                      "parallaxEnabled": {
+                        "render": false
+                      },
+                      "parallaxMethod": {
+                        "render": false
+                      }
+                    }
+                  }
+                }
+              }
+            }
+          },
+          "border": {},
+          "boxShadow": {},
+          "font": {},
+          "sizing": {},
+          "spacing": {}
+        }
+      }
+    }
+  },
+  "defaults": {
+    "render": {
+      "_comment": "!!! THIS IS AN AUTOMATICALLY GENERATED FILE - DO NOT EDIT !!!",
+      "module": {
+        "meta": {
+          "adminLabel": {
+            "desktop": {
+              "value": "Breadcrumbs"
+            }
+          }
+        },
+        "decoration": {
+          "layout": {
+            "desktop": {
+              "value": {
+                "flexDirection": "row"
+              }
+            }
+          },
+          "spacing": {
+            "desktop": {
+              "value": {
+                "margin": {
+                  "bottom": "0px"
+                }
+              }
+            }
+          }
+        }
+      },
+      "trail": {
+        "advanced": {
+          "htmlTag": {
+            "desktop": {
+              "value": "nav"
+            }
+          }
+        }
+      },
+      "home": {
+        "innerContent": {
+          "desktop": {
+            "value": {
+              "text": "Home",
+              "url": ""
+            }
+          }
+        }
+      },
+      "separator": {
+        "innerContent": {
+          "desktop": {
+            "value": {
+              "text": "/"
+            }
+          }
+        }
+      }
+    },
+    "printedStyle": {
+      "_comment": "!!! THIS IS AN AUTOMATICALLY GENERATED FILE - DO NOT EDIT !!!",
+      "module": {
+        "decoration": {
+          "layout": {
+            "desktop": {
+              "value": {
+                "flexDirection": "row"
+              }
+            }
+          }
+        }
+      },
+      "trail": {
+        "decoration": {
+          "font": {
+            "font": {
+              "desktop": {
+                "value": {
+                  "lineHeight": "1.7em"
+                }
+              }
+            }
+          }
+        }
+      },
+      "separator": {
+        "decoration": {
+          "spacing": {
+            "desktop": {
+              "value": {
+                "margin": {
+                  "left": "0.35em",
+                  "right": "0.35em"
+                }
+              }
+            }
+          }
+        }
+      }
+    }
+  }
+}

@@ -1,0 +1,1116 @@
+{
+  "schemaVersion": 1,
+  "source": "woocommerce/product-additional-info/module.json",
+  "name": "divi/woocommerce-product-additional-info",
+  "slug": "woocommerce-product-additional-info",
+  "title": "Woo Product Information",
+  "titles": "Woo Product Information",
+  "category": "module",
+  "d4Shortcode": "et_pb_wc_additional_info",
+  "childrenName": [],
+  "moduleClassName": "et_pb_wc_additional_info",
+  "elements": [
+    "module",
+    "title",
+    "content",
+    "attribute",
+    "elements",
+    "table",
+    "tableCell",
+    "tableRow"
+  ],
+  "groups": [
+    {
+      "path": "module.advanced.html",
+      "element": "module",
+      "area": "advanced",
+      "group": "html"
+    },
+    {
+      "path": "module.advanced.link",
+      "element": "module",
+      "area": "advanced",
+      "group": "link"
+    },
+    {
+      "path": "module.advanced.text",
+      "element": "module",
+      "area": "advanced",
+      "group": "text",
+      "groupType": "group-item"
+    },
+    {
+      "path": "module.decoration.animation",
+      "element": "module",
+      "area": "decoration",
+      "group": "animation"
+    },
+    {
+      "path": "module.decoration.attributes",
+      "element": "module",
+      "area": "decoration",
+      "group": "attributes"
+    },
+    {
+      "path": "module.decoration.background",
+      "element": "module",
+      "area": "decoration",
+      "group": "background"
+    },
+    {
+      "path": "module.decoration.border",
+      "element": "module",
+      "area": "decoration",
+      "group": "border"
+    },
+    {
+      "path": "module.decoration.boxShadow",
+      "element": "module",
+      "area": "decoration",
+      "group": "boxShadow"
+    },
+    {
+      "path": "module.decoration.conditions",
+      "element": "module",
+      "area": "decoration",
+      "group": "conditions"
+    },
+    {
+      "path": "module.decoration.disabledOn",
+      "element": "module",
+      "area": "decoration",
+      "group": "disabledOn"
+    },
+    {
+      "path": "module.decoration.filters",
+      "element": "module",
+      "area": "decoration",
+      "group": "filters"
+    },
+    {
+      "path": "module.decoration.interactions",
+      "element": "module",
+      "area": "decoration",
+      "group": "interactions"
+    },
+    {
+      "path": "module.decoration.overflow",
+      "element": "module",
+      "area": "decoration",
+      "group": "overflow"
+    },
+    {
+      "path": "module.decoration.order",
+      "element": "module",
+      "area": "decoration",
+      "group": "order"
+    },
+    {
+      "path": "module.decoration.position",
+      "element": "module",
+      "area": "decoration",
+      "group": "position"
+    },
+    {
+      "path": "module.decoration.scroll",
+      "element": "module",
+      "area": "decoration",
+      "group": "scroll"
+    },
+    {
+      "path": "module.decoration.sizing",
+      "element": "module",
+      "area": "decoration",
+      "group": "sizing"
+    },
+    {
+      "path": "module.decoration.spacing",
+      "element": "module",
+      "area": "decoration",
+      "group": "spacing"
+    },
+    {
+      "path": "module.decoration.sticky",
+      "element": "module",
+      "area": "decoration",
+      "group": "sticky"
+    },
+    {
+      "path": "module.decoration.transform",
+      "element": "module",
+      "area": "decoration",
+      "group": "transform"
+    },
+    {
+      "path": "module.decoration.transition",
+      "element": "module",
+      "area": "decoration",
+      "group": "transition"
+    },
+    {
+      "path": "module.decoration.zIndex",
+      "element": "module",
+      "area": "decoration",
+      "group": "zIndex"
+    },
+    {
+      "path": "module.meta.meta",
+      "element": "module",
+      "area": "meta",
+      "group": "meta"
+    },
+    {
+      "path": "title.decoration.font",
+      "element": "title",
+      "area": "decoration",
+      "group": "font",
+      "groupType": "group-item"
+    },
+    {
+      "path": "content.advanced.product",
+      "element": "content",
+      "area": "advanced",
+      "group": "product",
+      "groupType": "group-item"
+    },
+    {
+      "path": "content.decoration.bodyFont",
+      "element": "content",
+      "area": "decoration",
+      "group": "bodyFont",
+      "groupType": "group-item"
+    },
+    {
+      "path": "attribute.decoration.font",
+      "element": "attribute",
+      "area": "decoration",
+      "group": "font",
+      "groupType": "group-item"
+    },
+    {
+      "path": "elements.advanced.showTitle",
+      "element": "elements",
+      "area": "advanced",
+      "group": "showTitle",
+      "groupType": "group-item"
+    },
+    {
+      "path": "table.decoration.background",
+      "element": "table",
+      "area": "decoration",
+      "group": "background",
+      "groupType": "group-item"
+    },
+    {
+      "path": "table.decoration.spacing",
+      "element": "table",
+      "area": "decoration",
+      "group": "spacing",
+      "groupType": "group-item"
+    },
+    {
+      "path": "table.decoration.border",
+      "element": "table",
+      "area": "decoration",
+      "group": "border",
+      "groupType": "group-item"
+    },
+    {
+      "path": "table.decoration.boxShadow",
+      "element": "table",
+      "area": "decoration",
+      "group": "boxShadow",
+      "groupType": "group-item"
+    },
+    {
+      "path": "tableCell.decoration.background",
+      "element": "tableCell",
+      "area": "decoration",
+      "group": "background",
+      "groupType": "group-item"
+    },
+    {
+      "path": "tableCell.decoration.spacing",
+      "element": "tableCell",
+      "area": "decoration",
+      "group": "spacing",
+      "groupType": "group-item"
+    },
+    {
+      "path": "tableCell.decoration.border",
+      "element": "tableCell",
+      "area": "decoration",
+      "group": "border",
+      "groupType": "group-item"
+    },
+    {
+      "path": "tableCell.decoration.boxShadow",
+      "element": "tableCell",
+      "area": "decoration",
+      "group": "boxShadow",
+      "groupType": "group-item"
+    },
+    {
+      "path": "tableRow.decoration.background",
+      "element": "tableRow",
+      "area": "decoration",
+      "group": "background",
+      "groupType": "group-item"
+    },
+    {
+      "path": "tableRow.decoration.spacing",
+      "element": "tableRow",
+      "area": "decoration",
+      "group": "spacing",
+      "groupType": "group-item"
+    },
+    {
+      "path": "tableRow.decoration.border",
+      "element": "tableRow",
+      "area": "decoration",
+      "group": "border",
+      "groupType": "group-item"
+    },
+    {
+      "path": "tableRow.decoration.boxShadow",
+      "element": "tableRow",
+      "area": "decoration",
+      "group": "boxShadow",
+      "groupType": "group-item"
+    }
+  ],
+  "fields": [
+    {
+      "path": "content.advanced.product",
+      "attrName": "content.advanced.product",
+      "traversalPath": "content.settings.advanced.product.item",
+      "label": "Product",
+      "description": "Here you can select the Product.",
+      "groupSlug": "contentMainContent",
+      "componentType": "field",
+      "features": {
+        "responsive": false,
+        "hover": false,
+        "sticky": false,
+        "preset": "content"
+      },
+      "render": true,
+      "priority": 10
+    },
+    {
+      "path": "elements.advanced.showTitle",
+      "attrName": "elements.advanced.showTitle",
+      "traversalPath": "elements.settings.advanced.showTitle.item",
+      "label": "Show Title",
+      "description": "Here you can choose to display the title.",
+      "category": "configuration",
+      "groupSlug": "contentElements",
+      "component": "divi/toggle",
+      "componentType": "field",
+      "render": true,
+      "priority": 10
+    },
+    {
+      "path": "table.decoration.background.color",
+      "attrName": "table.decoration.background",
+      "subName": "color",
+      "traversalPath": "table.settings.decoration.background.item",
+      "label": "Table Background Color",
+      "description": "Pick a color to fill the module's input fields.",
+      "groupSlug": "designTable",
+      "component": "divi/color-picker",
+      "componentType": "field",
+      "features": {
+        "dynamicContent": {
+          "type": "color"
+        }
+      },
+      "render": true,
+      "priority": 10
+    },
+    {
+      "path": "table.decoration.border",
+      "attrName": "table.decoration.border",
+      "traversalPath": "table.settings.decoration.border.item",
+      "groupSlug": "designTable",
+      "component": "divi/border",
+      "componentType": "group",
+      "render": true,
+      "priority": 30
+    },
+    {
+      "path": "table.decoration.boxShadow",
+      "attrName": "table.decoration.boxShadow",
+      "traversalPath": "table.settings.decoration.boxShadow.item",
+      "groupSlug": "designTable",
+      "component": "divi/box-shadow",
+      "componentType": "group",
+      "render": true,
+      "priority": 40
+    },
+    {
+      "path": "table.decoration.spacing",
+      "attrName": "table.decoration.spacing",
+      "traversalPath": "table.settings.decoration.spacing.item",
+      "groupSlug": "designTable",
+      "component": "divi/spacing",
+      "componentType": "group",
+      "render": true,
+      "priority": 20
+    },
+    {
+      "path": "tableCell.decoration.background.color",
+      "attrName": "tableCell.decoration.background",
+      "subName": "color",
+      "traversalPath": "tableCell.settings.decoration.background.item",
+      "label": "Table Cell Background Color",
+      "description": "Pick a color to fill the module's input fields.",
+      "groupSlug": "designTableCell",
+      "component": "divi/color-picker",
+      "componentType": "field",
+      "features": {
+        "dynamicContent": {
+          "type": "color"
+        }
+      },
+      "render": true,
+      "priority": 10
+    },
+    {
+      "path": "tableCell.decoration.border",
+      "attrName": "tableCell.decoration.border",
+      "traversalPath": "tableCell.settings.decoration.border.item",
+      "groupSlug": "designTableCell",
+      "component": "divi/border",
+      "componentType": "group",
+      "render": true,
+      "priority": 30
+    },
+    {
+      "path": "tableCell.decoration.boxShadow",
+      "attrName": "tableCell.decoration.boxShadow",
+      "traversalPath": "tableCell.settings.decoration.boxShadow.item",
+      "groupSlug": "designTableCell",
+      "component": "divi/box-shadow",
+      "componentType": "group",
+      "render": true,
+      "priority": 40
+    },
+    {
+      "path": "tableCell.decoration.spacing",
+      "attrName": "tableCell.decoration.spacing",
+      "traversalPath": "tableCell.settings.decoration.spacing.item",
+      "groupSlug": "designTableCell",
+      "component": "divi/spacing",
+      "componentType": "group",
+      "render": true,
+      "priority": 20
+    },
+    {
+      "path": "tableRow.decoration.background.color",
+      "attrName": "tableRow.decoration.background",
+      "subName": "color",
+      "traversalPath": "tableRow.settings.decoration.background.item",
+      "label": "Table Row Background Color",
+      "description": "Pick a color to fill the module's input fields.",
+      "groupSlug": "designTableRow",
+      "component": "divi/color-picker",
+      "componentType": "field",
+      "features": {
+        "dynamicContent": {
+          "type": "color"
+        }
+      },
+      "render": true,
+      "priority": 10
+    },
+    {
+      "path": "tableRow.decoration.border",
+      "attrName": "tableRow.decoration.border",
+      "traversalPath": "tableRow.settings.decoration.border.item",
+      "groupSlug": "designTableRow",
+      "component": "divi/border",
+      "componentType": "group",
+      "render": true,
+      "priority": 30
+    },
+    {
+      "path": "tableRow.decoration.boxShadow",
+      "attrName": "tableRow.decoration.boxShadow",
+      "traversalPath": "tableRow.settings.decoration.boxShadow.item",
+      "groupSlug": "designTableRow",
+      "component": "divi/box-shadow",
+      "componentType": "group",
+      "render": true,
+      "priority": 40
+    },
+    {
+      "path": "tableRow.decoration.spacing",
+      "attrName": "tableRow.decoration.spacing",
+      "traversalPath": "tableRow.settings.decoration.spacing.item",
+      "groupSlug": "designTableRow",
+      "component": "divi/spacing",
+      "componentType": "group",
+      "render": true,
+      "priority": 20
+    }
+  ],
+  "attributeDefinitions": {
+    "module": {
+      "type": "object",
+      "selector": "{{selector}}",
+      "settings": {
+        "advanced": {
+          "html": {},
+          "link": {},
+          "text": {
+            "groupType": "group-item",
+            "item": {
+              "groupSlug": "designText",
+              "priority": 100,
+              "render": true,
+              "component": {
+                "type": "group",
+                "name": "divi/text",
+                "props": {
+                  "grouped": false,
+                  "fieldLabel": "Text",
+                  "groupLabel": "Text",
+                  "fields": {
+                    "textShadowGroup": {
+                      "render": false
+                    }
+                  }
+                }
+              }
+            }
+          }
+        },
+        "decoration": {
+          "animation": {},
+          "attributes": {},
+          "background": {},
+          "border": {},
+          "boxShadow": {},
+          "conditions": {},
+          "disabledOn": {},
+          "filters": {},
+          "interactions": {},
+          "overflow": {},
+          "order": {},
+          "position": {},
+          "scroll": {},
+          "sizing": {},
+          "spacing": {},
+          "sticky": {},
+          "transform": {},
+          "transition": {},
+          "zIndex": {}
+        },
+        "meta": {
+          "meta": {}
+        }
+      }
+    },
+    "title": {
+      "type": "object",
+      "settings": {
+        "decoration": {
+          "font": {
+            "groupType": "group-item",
+            "item": {
+              "groupSlug": "designTitleText",
+              "priority": 10,
+              "render": true,
+              "component": {
+                "type": "group",
+                "name": "divi/font",
+                "props": {
+                  "grouped": false,
+                  "fieldLabel": "Title",
+                  "groupLabel": "Title"
+                }
+              }
+            }
+          }
+        }
+      },
+      "styleProps": {
+        "font": {
+          "selector": "{{selector}} h2",
+          "important": {
+            "font": {
+              "desktop": {
+                "value": {
+                  "color": true
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "content": {
+      "type": "object",
+      "settings": {
+        "advanced": {
+          "product": {
+            "groupType": "group-item",
+            "item": {
+              "groupSlug": "contentMainContent",
+              "attrName": "content.advanced.product",
+              "label": "Product",
+              "description": "Here you can select the Product.",
+              "priority": 10,
+              "render": true,
+              "features": {
+                "responsive": false,
+                "hover": false,
+                "sticky": false,
+                "preset": "content"
+              },
+              "component": {
+                "type": "field"
+              }
+            }
+          }
+        },
+        "decoration": {
+          "bodyFont": {
+            "groupType": "group-item",
+            "item": {
+              "groupSlug": "designText",
+              "priority": 10,
+              "render": true,
+              "component": {
+                "type": "group",
+                "name": "divi/font-body",
+                "props": {
+                  "grouped": false,
+                  "dynamicSubgroupHost": true,
+                  "groups": {
+                    "body": {
+                      "fieldLabel": "Text",
+                      "fields": {
+                        "textAlign": {
+                          "render": false
+                        }
+                      }
+                    },
+                    "ul": {
+                      "render": false
+                    },
+                    "ol": {
+                      "render": false
+                    },
+                    "quote": {
+                      "render": false
+                    }
+                  }
+                }
+              }
+            }
+          }
+        }
+      },
+      "styleProps": {
+        "bodyFont": {
+          "selector": "{{selector}} td",
+          "important": {
+            "body": {
+              "font": {
+                "desktop": {
+                  "value": {
+                    "color": true,
+                    "line-height": true
+                  }
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "attribute": {
+      "type": "object",
+      "settings": {
+        "decoration": {
+          "font": {
+            "groupType": "group-item",
+            "item": {
+              "groupSlug": "designAttributeText",
+              "priority": 10,
+              "render": true,
+              "component": {
+                "type": "group",
+                "name": "divi/font",
+                "props": {
+                  "grouped": false,
+                  "fieldLabel": "Attribute",
+                  "groupLabel": "Attribute"
+                }
+              }
+            }
+          }
+        }
+      },
+      "styleProps": {
+        "font": {
+          "selector": "{{selector}} th",
+          "propertySelectors": {
+            "font": {
+              "desktop": {
+                "value": {
+                  "text-align": "{{selector}} th, {{selector}} td"
+                }
+              }
+            }
+          },
+          "important": true
+        }
+      }
+    },
+    "elements": {
+      "type": "object",
+      "settings": {
+        "advanced": {
+          "showTitle": {
+            "groupType": "group-item",
+            "item": {
+              "groupSlug": "contentElements",
+              "attrName": "elements.advanced.showTitle",
+              "label": "Show Title",
+              "description": "Here you can choose to display the title.",
+              "category": "configuration",
+              "priority": 10,
+              "render": true,
+              "component": {
+                "type": "field",
+                "name": "divi/toggle"
+              }
+            }
+          }
+        }
+      }
+    },
+    "table": {
+      "type": "object",
+      "elementType": "field",
+      "selector": "{{selector}} table.shop_attributes",
+      "settings": {
+        "decoration": {
+          "background": {
+            "groupType": "group-item",
+            "item": {
+              "groupSlug": "designTable",
+              "attrName": "table.decoration.background",
+              "subName": "color",
+              "label": "Table Background Color",
+              "description": "Pick a color to fill the module's input fields.",
+              "priority": 10,
+              "render": true,
+              "features": {
+                "dynamicContent": {
+                  "type": "color"
+                }
+              },
+              "component": {
+                "type": "field",
+                "name": "divi/color-picker"
+              }
+            }
+          },
+          "spacing": {
+            "groupType": "group-item",
+            "item": {
+              "groupSlug": "designTable",
+              "attrName": "table.decoration.spacing",
+              "priority": 20,
+              "render": true,
+              "component": {
+                "type": "group",
+                "name": "divi/spacing",
+                "props": {
+                  "grouped": true,
+                  "fieldLabel": "Table",
+                  "fields": {
+                    "padding": {
+                      "render": false
+                    }
+                  }
+                }
+              }
+            }
+          },
+          "border": {
+            "groupType": "group-item",
+            "item": {
+              "groupSlug": "designTable",
+              "attrName": "table.decoration.border",
+              "priority": 30,
+              "render": true,
+              "component": {
+                "type": "group",
+                "name": "divi/border",
+                "props": {
+                  "grouped": true,
+                  "fieldLabel": "Table"
+                }
+              }
+            }
+          },
+          "boxShadow": {
+            "groupType": "group-item",
+            "item": {
+              "groupSlug": "designTable",
+              "attrName": "table.decoration.boxShadow",
+              "priority": 40,
+              "render": true,
+              "component": {
+                "type": "group",
+                "name": "divi/box-shadow",
+                "props": {
+                  "grouped": true,
+                  "fieldLabel": "Table"
+                }
+              }
+            }
+          }
+        }
+      },
+      "styleProps": {
+        "border": {
+          "propertySelectors": {
+            "desktop": {
+              "value": {
+                "border-radius": "{{selector}} table.shop_attributes",
+                "border-style": "{{selector}} table.shop_attributes"
+              }
+            }
+          }
+        },
+        "boxShadow": {
+          "selector": "{{selector}} table.shop_attributes tr"
+        },
+        "background": {
+          "selector": "{{selector}} table.shop_attributes"
+        }
+      }
+    },
+    "tableCell": {
+      "type": "object",
+      "elementType": "field",
+      "selector": "{{selector}} table.shop_attributes tr th, {{selector}} table.shop_attributes tr td",
+      "settings": {
+        "decoration": {
+          "background": {
+            "groupType": "group-item",
+            "item": {
+              "groupSlug": "designTableCell",
+              "attrName": "tableCell.decoration.background",
+              "subName": "color",
+              "label": "Table Cell Background Color",
+              "description": "Pick a color to fill the module's input fields.",
+              "priority": 10,
+              "render": true,
+              "features": {
+                "dynamicContent": {
+                  "type": "color"
+                }
+              },
+              "component": {
+                "type": "field",
+                "name": "divi/color-picker"
+              }
+            }
+          },
+          "spacing": {
+            "groupType": "group-item",
+            "item": {
+              "groupSlug": "designTableCell",
+              "attrName": "tableCell.decoration.spacing",
+              "priority": 20,
+              "render": true,
+              "component": {
+                "type": "group",
+                "name": "divi/spacing",
+                "props": {
+                  "grouped": true,
+                  "fieldLabel": "Table Cell",
+                  "fields": {
+                    "margin": {
+                      "render": false
+                    }
+                  }
+                }
+              }
+            }
+          },
+          "border": {
+            "groupType": "group-item",
+            "item": {
+              "groupSlug": "designTableCell",
+              "attrName": "tableCell.decoration.border",
+              "priority": 30,
+              "render": true,
+              "component": {
+                "type": "group",
+                "name": "divi/border",
+                "props": {
+                  "grouped": true,
+                  "fieldLabel": "Table Cell"
+                }
+              }
+            }
+          },
+          "boxShadow": {
+            "groupType": "group-item",
+            "item": {
+              "groupSlug": "designTableCell",
+              "attrName": "tableCell.decoration.boxShadow",
+              "priority": 40,
+              "render": true,
+              "component": {
+                "type": "group",
+                "name": "divi/box-shadow",
+                "props": {
+                  "grouped": true,
+                  "fieldLabel": "Table Cell"
+                }
+              }
+            }
+          }
+        }
+      },
+      "styleProps": {
+        "border": {
+          "propertySelectors": {
+            "desktop": {
+              "value": {
+                "border-radius": "{{selector}} table.shop_attributes tr th, {{selector}} table.shop_attributes tr td",
+                "border-style": "{{selector}} table.shop_attributes tr th,{{selector}} table.shop_attributes tr td"
+              }
+            }
+          }
+        },
+        "boxShadow": {
+          "selector": "{{selector}} table.shop_attributes tr th, {{selector}} table.shop_attributes td"
+        },
+        "background": {
+          "selector": "{{selector}} table.shop_attributes tr th, {{selector}} table.shop_attributes td"
+        }
+      }
+    },
+    "tableRow": {
+      "type": "object",
+      "elementType": "field",
+      "selector": "{{selector}} table.shop_attributes tr th, {{selector}} table.shop_attributes tr td",
+      "settings": {
+        "decoration": {
+          "background": {
+            "groupType": "group-item",
+            "item": {
+              "groupSlug": "designTableRow",
+              "attrName": "tableRow.decoration.background",
+              "subName": "color",
+              "label": "Table Row Background Color",
+              "description": "Pick a color to fill the module's input fields.",
+              "priority": 10,
+              "render": true,
+              "features": {
+                "dynamicContent": {
+                  "type": "color"
+                }
+              },
+              "component": {
+                "type": "field",
+                "name": "divi/color-picker"
+              }
+            }
+          },
+          "spacing": {
+            "groupType": "group-item",
+            "item": {
+              "groupSlug": "designTableRow",
+              "attrName": "tableRow.decoration.spacing",
+              "priority": 20,
+              "render": true,
+              "component": {
+                "type": "group",
+                "name": "divi/spacing",
+                "props": {
+                  "grouped": true,
+                  "fieldLabel": "Table Row",
+                  "fields": {
+                    "margin": {
+                      "render": false
+                    }
+                  }
+                }
+              }
+            }
+          },
+          "border": {
+            "groupType": "group-item",
+            "item": {
+              "groupSlug": "designTableRow",
+              "attrName": "tableRow.decoration.border",
+              "priority": 30,
+              "render": true,
+              "component": {
+                "type": "group",
+                "name": "divi/border",
+                "props": {
+                  "grouped": true,
+                  "fieldLabel": "Table Row"
+                }
+              }
+            }
+          },
+          "boxShadow": {
+            "groupType": "group-item",
+            "item": {
+              "groupSlug": "designTableRow",
+              "attrName": "tableRow.decoration.boxShadow",
+              "priority": 40,
+              "render": true,
+              "component": {
+                "type": "group",
+                "name": "divi/box-shadow",
+                "props": {
+                  "grouped": true,
+                  "fieldLabel": "Table Row"
+                }
+              }
+            }
+          }
+        }
+      },
+      "styleProps": {
+        "border": {
+          "propertySelectors": {
+            "desktop": {
+              "value": {
+                "border-radius": "{{selector}} table.shop_attributes th, {{selector}} table.shop_attributes td",
+                "border-style": "{{selector}} table.shop_attributes th, {{selector}} table.shop_attributes td"
+              }
+            }
+          }
+        },
+        "boxShadow": {
+          "selector": "{{selector}} table.shop_attributes tr"
+        },
+        "background": {
+          "selector": "{{selector}} table.shop_attributes tr"
+        }
+      }
+    }
+  },
+  "defaults": {
+    "render": {
+      "_comment": "!!! THIS IS AN AUTOMATICALLY GENERATED FILE - DO NOT EDIT !!!",
+      "module": {
+        "meta": {
+          "adminLabel": {
+            "desktop": {
+              "value": "Woo Product Information"
+            }
+          }
+        }
+      },
+      "content": {
+        "advanced": {
+          "product": {
+            "desktop": {
+              "value": "dynamic"
+            }
+          }
+        }
+      },
+      "elements": {
+        "advanced": {
+          "showTitle": {
+            "desktop": {
+              "value": "on"
+            }
+          }
+        }
+      }
+    },
+    "printedStyle": {
+      "_comment": "!!! THIS IS AN AUTOMATICALLY GENERATED FILE - DO NOT EDIT !!!",
+      "module": {
+        "advanced": {
+          "text": {
+            "text": {
+              "desktop": {
+                "value": {
+                  "color": "light",
+                  "orientation": "left"
+                }
+              }
+            }
+          }
+        }
+      },
+      "title": {
+        "decoration": {
+          "font": {
+            "font": {
+              "desktop": {
+                "value": {
+                  "lineHeight": "1em",
+                  "size": "26px"
+                }
+              }
+            }
+          }
+        }
+      },
+      "content": {
+        "decoration": {
+          "bodyFont": {
+            "body": {
+              "font": {
+                "desktop": {
+                  "value": {
+                    "lineHeight": "1.5em",
+                    "size": "14px",
+                    "style": [
+                      "italic"
+                    ]
+                  }
+                }
+              }
+            },
+            "link": {
+              "font": {
+                "desktop": {
+                  "value": {
+                    "lineHeight": "1.5em",
+                    "size": "14px"
+                  }
+                }
+              }
+            }
+          }
+        }
+      },
+      "attribute": {
+        "decoration": {
+          "font": {
+            "font": {
+              "desktop": {
+                "value": {
+                  "weight": "700",
+                  "lineHeight": "1.5em",
+                  "size": "14px"
+                }
+              }
+            }
+          }
+        }
+      }
+    }
+  }
+}

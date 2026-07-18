@@ -1,0 +1,584 @@
+{
+  "schemaVersion": 1,
+  "source": "video-slider-item/module.json",
+  "name": "divi/video-slider-item",
+  "slug": "video-slider-item",
+  "title": "Video Slider Item",
+  "titles": "Video Slider Items",
+  "category": "child-module",
+  "d4Shortcode": "et_pb_video_slider_item",
+  "childrenName": [],
+  "elements": [
+    "module",
+    "overlay",
+    "playIcon",
+    "sliderControls",
+    "video"
+  ],
+  "groups": [
+    {
+      "path": "module.advanced.html",
+      "element": "module",
+      "area": "advanced",
+      "group": "html"
+    },
+    {
+      "path": "module.decoration.animation",
+      "element": "module",
+      "area": "decoration",
+      "group": "animation"
+    },
+    {
+      "path": "module.decoration.attributes",
+      "element": "module",
+      "area": "decoration",
+      "group": "attributes"
+    },
+    {
+      "path": "module.decoration.conditions",
+      "element": "module",
+      "area": "decoration",
+      "group": "conditions"
+    },
+    {
+      "path": "module.decoration.disabledOn",
+      "element": "module",
+      "area": "decoration",
+      "group": "disabledOn"
+    },
+    {
+      "path": "module.decoration.filters",
+      "element": "module",
+      "area": "decoration",
+      "group": "filters"
+    },
+    {
+      "path": "module.decoration.interactions",
+      "element": "module",
+      "area": "decoration",
+      "group": "interactions"
+    },
+    {
+      "path": "module.decoration.overflow",
+      "element": "module",
+      "area": "decoration",
+      "group": "overflow"
+    },
+    {
+      "path": "module.decoration.order",
+      "element": "module",
+      "area": "decoration",
+      "group": "order"
+    },
+    {
+      "path": "module.decoration.position",
+      "element": "module",
+      "area": "decoration",
+      "group": "position"
+    },
+    {
+      "path": "module.decoration.sticky",
+      "element": "module",
+      "area": "decoration",
+      "group": "sticky",
+      "groupType": "group-item"
+    },
+    {
+      "path": "module.decoration.transform",
+      "element": "module",
+      "area": "decoration",
+      "group": "transform"
+    },
+    {
+      "path": "module.decoration.transition",
+      "element": "module",
+      "area": "decoration",
+      "group": "transition"
+    },
+    {
+      "path": "module.decoration.zIndex",
+      "element": "module",
+      "area": "decoration",
+      "group": "zIndex"
+    },
+    {
+      "path": "module.meta.meta",
+      "element": "module",
+      "area": "meta",
+      "group": "meta"
+    },
+    {
+      "path": "overlay.innerContent.groupType",
+      "element": "overlay",
+      "area": "innerContent",
+      "group": "groupType"
+    },
+    {
+      "path": "overlay.innerContent.items",
+      "element": "overlay",
+      "area": "innerContent",
+      "group": "items"
+    },
+    {
+      "path": "overlay.decoration.background",
+      "element": "overlay",
+      "area": "decoration",
+      "group": "background",
+      "groupType": "group-item"
+    },
+    {
+      "path": "playIcon.decoration.icon",
+      "element": "playIcon",
+      "area": "decoration",
+      "group": "icon",
+      "groupType": "group-item"
+    },
+    {
+      "path": "sliderControls.advanced.color",
+      "element": "sliderControls",
+      "area": "advanced",
+      "group": "color",
+      "groupType": "group-item"
+    },
+    {
+      "path": "video.innerContent.groupType",
+      "element": "video",
+      "area": "innerContent",
+      "group": "groupType"
+    },
+    {
+      "path": "video.innerContent.items",
+      "element": "video",
+      "area": "innerContent",
+      "group": "items"
+    }
+  ],
+  "fields": [
+    {
+      "path": "overlay.decoration.background.color",
+      "attrName": "overlay.decoration.background",
+      "subName": "color",
+      "traversalPath": "overlay.settings.decoration.background.item",
+      "label": "Overlay Background Color",
+      "description": "Pick a color to use for the overlay that appears behind the play icon when hovering over the video.",
+      "groupSlug": "designOverlay",
+      "component": "divi/color-picker",
+      "componentType": "field",
+      "features": {
+        "dynamicContent": {
+          "type": "color"
+        }
+      },
+      "render": true,
+      "priority": 10
+    },
+    {
+      "path": "playIcon.decoration.icon",
+      "attrName": "playIcon.decoration.icon",
+      "traversalPath": "playIcon.settings.decoration.icon.item",
+      "label": "Play Icon",
+      "groupSlug": "designControls",
+      "component": "divi/icon",
+      "componentType": "group",
+      "render": true,
+      "priority": 10
+    },
+    {
+      "path": "sliderControls.advanced.color",
+      "attrName": "sliderControls.advanced",
+      "subName": "color",
+      "traversalPath": "sliderControls.settings.advanced.color.item",
+      "label": "Slider Arrows Color",
+      "description": "This setting will make your slider arrows either light or dark in color.",
+      "groupSlug": "designControls",
+      "component": "divi/select",
+      "componentType": "field",
+      "options": [
+        "dark",
+        "light"
+      ],
+      "render": true,
+      "priority": 10
+    },
+    {
+      "path": "thumbnail.innerContent.src",
+      "attrName": "thumbnail.innerContent",
+      "subName": "src",
+      "traversalPath": "overlay.settings.innerContent.items.image",
+      "label": "Overlay Image",
+      "description": "Upload your desired image, or type in the URL to the image you would like to display over your video. You can also generate a still image from your video.",
+      "category": "basic_option",
+      "groupSlug": "contentOverlay",
+      "component": "divi/composite",
+      "features": {
+        "dynamicContent": {
+          "type": "image"
+        },
+        "sticky": false,
+        "preset": "content"
+      },
+      "render": true,
+      "priority": 10
+    },
+    {
+      "path": "video.innerContent.src",
+      "attrName": "video.innerContent",
+      "subName": "src",
+      "traversalPath": "video.settings.innerContent.items.video",
+      "label": "Video MP4 File Or Youtube URL",
+      "description": "Upload your desired video in .MP4 format, or type in the URL to the video you would like to display.",
+      "category": "basic_option",
+      "groupSlug": "contentVideo",
+      "component": "divi/upload",
+      "componentType": "field",
+      "features": {
+        "sticky": false,
+        "preset": "content"
+      },
+      "render": true,
+      "priority": 10
+    },
+    {
+      "path": "video.innerContent.webm",
+      "attrName": "video.innerContent",
+      "subName": "webm",
+      "traversalPath": "video.settings.innerContent.items.webm",
+      "label": "Video WEBM File",
+      "description": "Upload the .WEBM version of your video here. All uploaded videos should be in both .MP4 .WEBM formats to ensure maximum compatibility in all browsers.",
+      "category": "basic_option",
+      "groupSlug": "contentVideo",
+      "component": "divi/upload",
+      "componentType": "field",
+      "features": {
+        "sticky": false,
+        "preset": "content"
+      },
+      "render": true,
+      "priority": 10
+    }
+  ],
+  "attributeDefinitions": {
+    "module": {
+      "type": "object",
+      "selector": "{{selector}}",
+      "styleProps": {
+        "position": {
+          "important": {
+            "desktop": {
+              "value": {
+                "position": true
+              }
+            }
+          }
+        }
+      },
+      "settings": {
+        "meta": {
+          "meta": {}
+        },
+        "advanced": {
+          "html": {}
+        },
+        "decoration": {
+          "animation": {},
+          "attributes": {},
+          "conditions": {},
+          "disabledOn": {
+            "component": {
+              "props": {
+                "fields": {
+                  "disabledOnGroup": {
+                    "render": false
+                  }
+                }
+              }
+            }
+          },
+          "filters": {},
+          "interactions": {},
+          "overflow": {},
+          "order": {},
+          "position": {},
+          "sticky": {
+            "groupType": "group-item",
+            "item": {
+              "priority": 10,
+              "render": true,
+              "groupSlug": "advancedScrollModule",
+              "component": {
+                "name": "divi/sticky",
+                "type": "group",
+                "props": {
+                  "grouped": false
+                }
+              }
+            }
+          },
+          "transform": {},
+          "transition": {},
+          "zIndex": {}
+        }
+      }
+    },
+    "overlay": {
+      "type": "object",
+      "selector": "{{selector}} .et_pb_video_overlay_hover:hover",
+      "settings": {
+        "innerContent": {
+          "groupType": "group-items",
+          "items": {
+            "image": {
+              "groupSlug": "contentOverlay",
+              "attrName": "thumbnail.innerContent",
+              "subName": "src",
+              "label": "Overlay Image",
+              "description": "Upload your desired image, or type in the URL to the image you would like to display over your video. You can also generate a still image from your video.",
+              "category": "basic_option",
+              "priority": 10,
+              "render": true,
+              "features": {
+                "dynamicContent": {
+                  "type": "image"
+                },
+                "sticky": false,
+                "preset": "content"
+              },
+              "component": {
+                "name": "divi/composite"
+              }
+            }
+          }
+        },
+        "decoration": {
+          "background": {
+            "groupType": "group-item",
+            "item": {
+              "groupSlug": "designOverlay",
+              "attrName": "overlay.decoration.background",
+              "subName": "color",
+              "label": "Overlay Background Color",
+              "description": "Pick a color to use for the overlay that appears behind the play icon when hovering over the video.",
+              "priority": 10,
+              "render": true,
+              "features": {
+                "dynamicContent": {
+                  "type": "color"
+                }
+              },
+              "component": {
+                "name": "divi/color-picker",
+                "type": "field"
+              }
+            }
+          }
+        }
+      }
+    },
+    "playIcon": {
+      "type": "object",
+      "selector": "{{selector}} .et_pb_video_overlay .et_pb_video_play",
+      "supportsCustomAttributes": true,
+      "styleProps": {
+        "icon": {
+          "selector": "{{selector}}.et_pb_slide .et_pb_video_play",
+          "propertySelectors": {
+            "desktop": {
+              "value": {
+                "font-family": "{{selector}}.et_pb_slide .et_pb_video_play:before",
+                "content": "{{selector}}.et_pb_slide .et_pb_video_play:before",
+                "font-weight": "{{selector}}.et_pb_slide .et_pb_video_play:before",
+                "color": "{{selector}}.et_pb_slide .et_pb_video_play"
+              }
+            }
+          },
+          "important": {
+            "desktop": {
+              "value": {
+                "font-family": true,
+                "content": true,
+                "font-weight": true,
+                "color": true
+              }
+            }
+          }
+        }
+      },
+      "settings": {
+        "decoration": {
+          "icon": {
+            "groupType": "group-item",
+            "item": {
+              "groupSlug": "designControls",
+              "attrName": "playIcon.decoration.icon",
+              "priority": 10,
+              "render": true,
+              "label": "Play Icon",
+              "component": {
+                "type": "group",
+                "name": "divi/icon",
+                "props": {
+                  "grouped": false,
+                  "fieldLabel": "Play Icon",
+                  "fields": {
+                    "icon": {
+                      "render": true
+                    }
+                  }
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "sliderControls": {
+      "type": "object",
+      "settings": {
+        "advanced": {
+          "color": {
+            "groupType": "group-item",
+            "item": {
+              "groupSlug": "designControls",
+              "attrName": "sliderControls.advanced",
+              "subName": "color",
+              "label": "Slider Arrows Color",
+              "description": "This setting will make your slider arrows either light or dark in color.",
+              "priority": 10,
+              "render": true,
+              "defaultAttr": {
+                "desktop": {
+                  "value": {
+                    "color": "light"
+                  }
+                }
+              },
+              "component": {
+                "type": "field",
+                "name": "divi/select",
+                "props": {
+                  "options": {
+                    "dark": {
+                      "label": "Dark"
+                    },
+                    "light": {
+                      "label": "Light"
+                    }
+                  }
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "video": {
+      "type": "object",
+      "selector": "{{selector}} .et_pb_video_wrap .et_pb_video_box",
+      "attributes": {
+        "class": "et_pb_video_box"
+      },
+      "tagName": "div",
+      "childrenSanitizer": "et_core_esc_previously",
+      "settings": {
+        "innerContent": {
+          "groupType": "group-items",
+          "items": {
+            "video": {
+              "groupSlug": "contentVideo",
+              "attrName": "video.innerContent",
+              "subName": "src",
+              "label": "Video MP4 File Or Youtube URL",
+              "description": "Upload your desired video in .MP4 format, or type in the URL to the video you would like to display.",
+              "category": "basic_option",
+              "priority": 10,
+              "render": true,
+              "features": {
+                "sticky": false,
+                "preset": "content"
+              },
+              "component": {
+                "type": "field",
+                "name": "divi/upload",
+                "props": {
+                  "dataType": "video",
+                  "chooseText": "Choose a Video MP4 File",
+                  "uploadButtonText": "Upload a Video"
+                }
+              }
+            },
+            "webm": {
+              "groupSlug": "contentVideo",
+              "attrName": "video.innerContent",
+              "subName": "webm",
+              "label": "Video WEBM File",
+              "description": "Upload the .WEBM version of your video here. All uploaded videos should be in both .MP4 .WEBM formats to ensure maximum compatibility in all browsers.",
+              "category": "basic_option",
+              "priority": 10,
+              "render": true,
+              "features": {
+                "sticky": false,
+                "preset": "content"
+              },
+              "component": {
+                "type": "field",
+                "name": "divi/upload",
+                "props": {
+                  "dataType": "video",
+                  "chooseText": "Choose a Video WEBM File",
+                  "uploadButtonText": "Upload a Video"
+                }
+              }
+            }
+          }
+        }
+      }
+    }
+  },
+  "defaults": {
+    "render": {
+      "_comment": "!!! THIS IS AN AUTOMATICALLY GENERATED FILE - DO NOT EDIT !!!",
+      "module": {
+        "meta": {
+          "adminLabel": {
+            "desktop": {
+              "value": "Video Slider Item"
+            }
+          }
+        }
+      },
+      "overlay": {
+        "advanced": {
+          "desktop": {
+            "value": {
+              "showImageOverlay": "off"
+            }
+          }
+        }
+      },
+      "playIcon": {
+        "decoration": {
+          "icon": {
+            "desktop": {
+              "value": {
+                "size": "96px",
+                "useSize": "off"
+              }
+            }
+          }
+        }
+      },
+      "sliderControls": {
+        "advanced": {
+          "desktop": {
+            "value": {
+              "color": "dark"
+            }
+          }
+        }
+      }
+    },
+    "printedStyle": {
+      "_comment": "!!! THIS IS AN AUTOMATICALLY GENERATED FILE - DO NOT EDIT !!!"
+    }
+  }
+}

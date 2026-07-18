@@ -1,0 +1,1239 @@
+{
+  "schemaVersion": 1,
+  "source": "woocommerce/product-gallery/module.json",
+  "name": "divi/woocommerce-product-gallery",
+  "slug": "woocommerce-product-gallery",
+  "title": "Woo Product Gallery",
+  "titles": "Woo Product Gallery",
+  "category": "module",
+  "d4Shortcode": "et_pb_wc_gallery",
+  "childrenName": [],
+  "moduleClassName": "et_pb_wc_gallery et_pb_gallery",
+  "elements": [
+    "module",
+    "title",
+    "image",
+    "content",
+    "caption",
+    "layout",
+    "galleryGrid",
+    "pagination",
+    "overlay",
+    "overlayIcon"
+  ],
+  "groups": [
+    {
+      "path": "module.advanced.html",
+      "element": "module",
+      "area": "advanced",
+      "group": "html"
+    },
+    {
+      "path": "module.advanced.text",
+      "element": "module",
+      "area": "advanced",
+      "group": "text",
+      "groupType": "group-item"
+    },
+    {
+      "path": "module.decoration.animation",
+      "element": "module",
+      "area": "decoration",
+      "group": "animation"
+    },
+    {
+      "path": "module.decoration.attributes",
+      "element": "module",
+      "area": "decoration",
+      "group": "attributes"
+    },
+    {
+      "path": "module.decoration.background",
+      "element": "module",
+      "area": "decoration",
+      "group": "background"
+    },
+    {
+      "path": "module.decoration.border",
+      "element": "module",
+      "area": "decoration",
+      "group": "border"
+    },
+    {
+      "path": "module.decoration.boxShadow",
+      "element": "module",
+      "area": "decoration",
+      "group": "boxShadow"
+    },
+    {
+      "path": "module.decoration.conditions",
+      "element": "module",
+      "area": "decoration",
+      "group": "conditions"
+    },
+    {
+      "path": "module.decoration.disabledOn",
+      "element": "module",
+      "area": "decoration",
+      "group": "disabledOn"
+    },
+    {
+      "path": "module.decoration.filters",
+      "element": "module",
+      "area": "decoration",
+      "group": "filters"
+    },
+    {
+      "path": "module.decoration.interactions",
+      "element": "module",
+      "area": "decoration",
+      "group": "interactions"
+    },
+    {
+      "path": "module.decoration.overflow",
+      "element": "module",
+      "area": "decoration",
+      "group": "overflow"
+    },
+    {
+      "path": "module.decoration.order",
+      "element": "module",
+      "area": "decoration",
+      "group": "order"
+    },
+    {
+      "path": "module.decoration.position",
+      "element": "module",
+      "area": "decoration",
+      "group": "position"
+    },
+    {
+      "path": "module.decoration.scroll",
+      "element": "module",
+      "area": "decoration",
+      "group": "scroll",
+      "groupType": "group-item"
+    },
+    {
+      "path": "module.decoration.sizing",
+      "element": "module",
+      "area": "decoration",
+      "group": "sizing"
+    },
+    {
+      "path": "module.decoration.spacing",
+      "element": "module",
+      "area": "decoration",
+      "group": "spacing"
+    },
+    {
+      "path": "module.decoration.sticky",
+      "element": "module",
+      "area": "decoration",
+      "group": "sticky"
+    },
+    {
+      "path": "module.decoration.transform",
+      "element": "module",
+      "area": "decoration",
+      "group": "transform"
+    },
+    {
+      "path": "module.decoration.transition",
+      "element": "module",
+      "area": "decoration",
+      "group": "transition"
+    },
+    {
+      "path": "module.decoration.zIndex",
+      "element": "module",
+      "area": "decoration",
+      "group": "zIndex"
+    },
+    {
+      "path": "module.meta.meta",
+      "element": "module",
+      "area": "meta",
+      "group": "meta"
+    },
+    {
+      "path": "title.decoration.font",
+      "element": "title",
+      "area": "decoration",
+      "group": "font",
+      "groupType": "group-item"
+    },
+    {
+      "path": "image.advanced.galleryIds",
+      "element": "image",
+      "area": "advanced",
+      "group": "galleryIds"
+    },
+    {
+      "path": "image.advanced.galleryOrderby",
+      "element": "image",
+      "area": "advanced",
+      "group": "galleryOrderby"
+    },
+    {
+      "path": "image.advanced.postsNumber",
+      "element": "image",
+      "area": "advanced",
+      "group": "postsNumber"
+    },
+    {
+      "path": "image.advanced.galleryCaptions",
+      "element": "image",
+      "area": "advanced",
+      "group": "galleryCaptions"
+    },
+    {
+      "path": "image.decoration.sizing",
+      "element": "image",
+      "area": "decoration",
+      "group": "sizing",
+      "groupType": "group-item"
+    },
+    {
+      "path": "image.decoration.border",
+      "element": "image",
+      "area": "decoration",
+      "group": "border",
+      "groupType": "group-item"
+    },
+    {
+      "path": "image.decoration.boxShadow",
+      "element": "image",
+      "area": "decoration",
+      "group": "boxShadow",
+      "groupType": "group-item"
+    },
+    {
+      "path": "image.decoration.filters",
+      "element": "image",
+      "area": "decoration",
+      "group": "filters",
+      "groupType": "group-item"
+    },
+    {
+      "path": "content.advanced.product",
+      "element": "content",
+      "area": "advanced",
+      "group": "product",
+      "groupType": "group-item"
+    },
+    {
+      "path": "content.advanced.showPagination",
+      "element": "content",
+      "area": "advanced",
+      "group": "showPagination",
+      "groupType": "group-item"
+    },
+    {
+      "path": "content.advanced.showTitleAndCaption",
+      "element": "content",
+      "area": "advanced",
+      "group": "showTitleAndCaption",
+      "groupType": "group-item"
+    },
+    {
+      "path": "content.advanced.postsNumber",
+      "element": "content",
+      "area": "advanced",
+      "group": "postsNumber"
+    },
+    {
+      "path": "caption.decoration.font",
+      "element": "caption",
+      "area": "decoration",
+      "group": "font",
+      "groupType": "group-item"
+    },
+    {
+      "path": "layout.advanced.fullwidth",
+      "element": "layout",
+      "area": "advanced",
+      "group": "fullwidth",
+      "groupType": "group-item"
+    },
+    {
+      "path": "layout.advanced.orientation",
+      "element": "layout",
+      "area": "advanced",
+      "group": "orientation",
+      "groupType": "group-item"
+    },
+    {
+      "path": "galleryGrid.decoration.layout",
+      "element": "galleryGrid",
+      "area": "decoration",
+      "group": "layout",
+      "groupType": "group-item"
+    },
+    {
+      "path": "pagination.decoration.font",
+      "element": "pagination",
+      "area": "decoration",
+      "group": "font",
+      "groupType": "group-item"
+    },
+    {
+      "path": "overlay.decoration.background",
+      "element": "overlay",
+      "area": "decoration",
+      "group": "background",
+      "groupType": "group-item"
+    },
+    {
+      "path": "overlayIcon.decoration.icon",
+      "element": "overlayIcon",
+      "area": "decoration",
+      "group": "icon",
+      "groupType": "group-items"
+    }
+  ],
+  "fields": [
+    {
+      "path": "content.advanced.product",
+      "attrName": "content.advanced.product",
+      "traversalPath": "content.settings.advanced.product.item",
+      "label": "Product",
+      "description": "Here you can select the Product.",
+      "groupSlug": "contentMainContent",
+      "componentType": "field",
+      "render": true,
+      "priority": 10
+    },
+    {
+      "path": "content.advanced.showPagination",
+      "attrName": "content.advanced.showPagination",
+      "traversalPath": "content.settings.advanced.showPagination.item",
+      "label": "Show Pagination",
+      "description": "Enable or disable pagination for this feed.",
+      "groupSlug": "contentMainContent",
+      "component": "divi/toggle",
+      "componentType": "field",
+      "render": true,
+      "priority": 30
+    },
+    {
+      "path": "content.advanced.showTitleAndCaption",
+      "attrName": "content.advanced.showTitleAndCaption",
+      "traversalPath": "content.settings.advanced.showTitleAndCaption.item",
+      "label": "Show Title and Caption",
+      "description": "Whether or not to show the title and caption for images (if available).",
+      "groupSlug": "contentMainContent",
+      "component": "divi/toggle",
+      "componentType": "field",
+      "render": true,
+      "priority": 40
+    },
+    {
+      "path": "image.decoration.border",
+      "attrName": "image.decoration.border",
+      "traversalPath": "image.settings.decoration.border.item",
+      "groupSlug": "designImage",
+      "component": "divi/border",
+      "componentType": "group",
+      "render": true,
+      "priority": 20
+    },
+    {
+      "path": "image.decoration.border",
+      "attrName": "image.decoration.border",
+      "traversalPath": "image.settings.decoration.boxShadow.item",
+      "groupSlug": "designImage",
+      "component": "divi/box-shadow",
+      "componentType": "group",
+      "render": true,
+      "priority": 30
+    },
+    {
+      "path": "image.decoration.border",
+      "attrName": "image.decoration.border",
+      "traversalPath": "image.settings.decoration.filters.item",
+      "groupSlug": "designImage",
+      "component": "divi/filters",
+      "componentType": "group",
+      "render": true,
+      "priority": 40
+    },
+    {
+      "path": "image.decoration.sizing",
+      "attrName": "image.decoration.sizing",
+      "traversalPath": "image.settings.decoration.sizing.item",
+      "groupSlug": "designImage",
+      "component": "divi/sizing",
+      "componentType": "group",
+      "render": true,
+      "priority": 10
+    },
+    {
+      "path": "layout.advanced.fullwidth",
+      "attrName": "layout.advanced.fullwidth",
+      "traversalPath": "layout.settings.advanced.fullwidth.item",
+      "label": "Layout",
+      "description": "Toggle between the various gallery layout types.",
+      "groupSlug": "designLayout",
+      "component": "divi/select",
+      "componentType": "field",
+      "options": [
+        "off",
+        "on"
+      ],
+      "features": {
+        "responsive": false,
+        "hover": false,
+        "sticky": false
+      },
+      "render": true,
+      "priority": 10
+    },
+    {
+      "path": "layout.advanced.orientation",
+      "attrName": "layout.advanced.orientation",
+      "traversalPath": "layout.settings.advanced.orientation.item",
+      "label": "Thumbnail Orientation",
+      "description": "Choose the orientation of the gallery thumbnails.<br><small><em><strong>Note:</strong> If this option appears to have no effect, you might need to <a href=\"//wordpress.org/plugins/force-regenerate-thumbnails\" target=\"_blank\">regenerate your thumbnails</a>.</em></small>",
+      "groupSlug": "designLayout",
+      "component": "divi/select",
+      "componentType": "field",
+      "options": [
+        "landscape",
+        "portrait"
+      ],
+      "render": true,
+      "priority": 10
+    },
+    {
+      "path": "overlay.decoration.background.color",
+      "attrName": "overlay.decoration.background",
+      "subName": "color",
+      "traversalPath": "overlay.settings.decoration.background.item",
+      "label": "Overlay Background Color",
+      "description": "Here you can define a custom color for the overlay.",
+      "groupSlug": "designOverlay",
+      "component": "divi/color-picker",
+      "componentType": "field",
+      "features": {
+        "dynamicContent": {
+          "type": "color"
+        }
+      },
+      "render": true,
+      "priority": 10
+    },
+    {
+      "path": "overlayIcon.decoration.icon",
+      "attrName": "overlayIcon.decoration.icon",
+      "traversalPath": "overlayIcon.settings.decoration.icon.items.icon",
+      "label": "Overlay Icon",
+      "description": "Here you can define a custom icon for the overlay.",
+      "groupSlug": "designOverlay",
+      "component": "divi/icon-picker",
+      "componentType": "field",
+      "features": {
+        "hover": false
+      },
+      "render": true,
+      "priority": 40
+    },
+    {
+      "path": "overlayIcon.decoration.icon.color",
+      "attrName": "overlayIcon.decoration.icon",
+      "subName": "color",
+      "traversalPath": "overlayIcon.settings.decoration.icon.items.color",
+      "label": "Overlay Icon Color",
+      "description": "Here you can define a custom color for the overlay icon.",
+      "groupSlug": "designOverlay",
+      "component": "divi/color-picker",
+      "componentType": "field",
+      "features": {
+        "hover": false,
+        "dynamicContent": {
+          "type": "color"
+        }
+      },
+      "render": true,
+      "priority": 20
+    }
+  ],
+  "attributeDefinitions": {
+    "module": {
+      "type": "object",
+      "selector": "{{selector}}",
+      "settings": {
+        "advanced": {
+          "html": {},
+          "text": {
+            "groupType": "group-item",
+            "item": {
+              "groupSlug": "designText",
+              "priority": 10,
+              "render": true,
+              "component": {
+                "type": "group",
+                "name": "divi/text",
+                "props": {
+                  "grouped": false
+                }
+              }
+            }
+          }
+        },
+        "decoration": {
+          "animation": {},
+          "attributes": {},
+          "background": {},
+          "border": {},
+          "boxShadow": {},
+          "conditions": {},
+          "disabledOn": {},
+          "filters": {},
+          "interactions": {},
+          "overflow": {},
+          "order": {},
+          "position": {},
+          "scroll": {
+            "groupType": "group-item",
+            "item": {
+              "priority": 20,
+              "render": true,
+              "groupSlug": "advancedScrollModule",
+              "component": {
+                "type": "group",
+                "name": "divi/scroll",
+                "props": {
+                  "grouped": false,
+                  "fields": {
+                    "gridMotion": {
+                      "render": true
+                    }
+                  }
+                }
+              }
+            }
+          },
+          "sizing": {},
+          "spacing": {},
+          "sticky": {},
+          "transform": {},
+          "transition": {},
+          "zIndex": {}
+        },
+        "meta": {
+          "meta": {}
+        }
+      },
+      "styleProps": {
+        "border": {
+          "propertySelectors": {
+            "desktop": {
+              "value": {
+                "border-radius": "{{selector}}.et_pb_gallery .et_pb_gallery_item",
+                "border-style": "{{selector}}.et_pb_gallery .et_pb_gallery_item"
+              }
+            }
+          }
+        },
+        "text": {
+          "selector": "{{selector}}.et_pb_gallery.et_pb_gallery_grid"
+        }
+      }
+    },
+    "title": {
+      "type": "object",
+      "settings": {
+        "decoration": {
+          "font": {
+            "groupType": "group-item",
+            "item": {
+              "groupSlug": "designTitleText",
+              "priority": 10,
+              "render": true,
+              "component": {
+                "type": "group",
+                "name": "divi/font",
+                "props": {
+                  "grouped": false,
+                  "fieldLabel": "Title",
+                  "groupLabel": "Title",
+                  "fields": {
+                    "headingLevel": {
+                      "render": true
+                    }
+                  }
+                }
+              }
+            }
+          }
+        }
+      },
+      "styleProps": {
+        "selector": "{{selector}}.et_pb_gallery .et_pb_gallery_title",
+        "font": {
+          "important": {
+            "font": {
+              "desktop": {
+                "value": {
+                  "color": true
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "image": {
+      "type": "object",
+      "settings": {
+        "advanced": {
+          "galleryIds": {},
+          "galleryOrderby": {},
+          "postsNumber": {},
+          "galleryCaptions": {}
+        },
+        "decoration": {
+          "sizing": {
+            "groupType": "group-item",
+            "item": {
+              "groupSlug": "designImage",
+              "attrName": "image.decoration.sizing",
+              "priority": 10,
+              "render": true,
+              "component": {
+                "type": "group",
+                "name": "divi/sizing",
+                "props": {
+                  "grouped": true,
+                  "fieldLabel": "Image",
+                  "dynamicSubgroupHostLayoutStyle": "moduleLayout"
+                }
+              }
+            }
+          },
+          "border": {
+            "groupType": "group-item",
+            "item": {
+              "groupSlug": "designImage",
+              "attrName": "image.decoration.border",
+              "priority": 20,
+              "render": true,
+              "component": {
+                "type": "group",
+                "name": "divi/border",
+                "props": {
+                  "grouped": true,
+                  "fieldLabel": "Image"
+                }
+              }
+            }
+          },
+          "boxShadow": {
+            "groupType": "group-item",
+            "item": {
+              "groupSlug": "designImage",
+              "attrName": "image.decoration.border",
+              "priority": 30,
+              "render": true,
+              "component": {
+                "type": "group",
+                "name": "divi/box-shadow",
+                "props": {
+                  "grouped": true,
+                  "fieldLabel": "Image"
+                }
+              }
+            }
+          },
+          "filters": {
+            "groupType": "group-item",
+            "item": {
+              "groupSlug": "designImage",
+              "attrName": "image.decoration.border",
+              "priority": 40,
+              "render": true,
+              "component": {
+                "type": "group",
+                "name": "divi/filters",
+                "props": {
+                  "grouped": true,
+                  "fieldLabel": "Image"
+                }
+              }
+            }
+          }
+        }
+      },
+      "styleProps": {
+        "border": {
+          "selector": "{{selector}}.et_pb_gallery .et_pb_gallery_image"
+        },
+        "boxShadow": {
+          "selector": "{{selector}}.et_pb_gallery .et_pb_gallery_image",
+          "useOverlay": true
+        },
+        "filters": {
+          "selector": "{{selector}} .et_pb_gallery_image img"
+        }
+      },
+      "styleComponentsProps": {
+        "background": false,
+        "boxShadow": {
+          "settings": {
+            "overlay": true
+          }
+        }
+      }
+    },
+    "content": {
+      "type": "object",
+      "settings": {
+        "advanced": {
+          "product": {
+            "groupType": "group-item",
+            "item": {
+              "groupSlug": "contentMainContent",
+              "attrName": "content.advanced.product",
+              "label": "Product",
+              "description": "Here you can select the Product.",
+              "priority": 10,
+              "render": true,
+              "component": {
+                "type": "field"
+              }
+            }
+          },
+          "showPagination": {
+            "groupType": "group-item",
+            "item": {
+              "priority": 30,
+              "render": true,
+              "groupSlug": "contentMainContent",
+              "attrName": "content.advanced.showPagination",
+              "label": "Show Pagination",
+              "description": "Enable or disable pagination for this feed.",
+              "component": {
+                "type": "field",
+                "name": "divi/toggle"
+              }
+            }
+          },
+          "showTitleAndCaption": {
+            "groupType": "group-item",
+            "item": {
+              "priority": 40,
+              "render": true,
+              "groupSlug": "contentMainContent",
+              "attrName": "content.advanced.showTitleAndCaption",
+              "label": "Show Title and Caption",
+              "description": "Whether or not to show the title and caption for images (if available).",
+              "component": {
+                "type": "field",
+                "name": "divi/toggle"
+              }
+            }
+          },
+          "postsNumber": {}
+        }
+      }
+    },
+    "caption": {
+      "type": "object",
+      "settings": {
+        "decoration": {
+          "font": {
+            "groupType": "group-item",
+            "item": {
+              "groupSlug": "designCaptionText",
+              "priority": 10,
+              "render": true,
+              "component": {
+                "type": "group",
+                "name": "divi/font",
+                "props": {
+                  "grouped": false,
+                  "fieldLabel": "Caption",
+                  "groupLabel": "Caption"
+                }
+              }
+            }
+          }
+        }
+      },
+      "styleProps": {
+        "selector": "{{selector}}.et_pb_gallery .mfp-title, {{selector}}.et_pb_gallery .et_pb_gallery_caption",
+        "font": {
+          "important": {
+            "font": {
+              "desktop": {
+                "value": {
+                  "color": true
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "layout": {
+      "type": "object",
+      "settings": {
+        "advanced": {
+          "fullwidth": {
+            "groupType": "group-item",
+            "item": {
+              "groupSlug": "designLayout",
+              "attrName": "layout.advanced.fullwidth",
+              "label": "Layout",
+              "description": "Toggle between the various gallery layout types.",
+              "priority": 10,
+              "render": true,
+              "features": {
+                "responsive": false,
+                "hover": false,
+                "sticky": false
+              },
+              "component": {
+                "type": "field",
+                "name": "divi/select",
+                "props": {
+                  "options": {
+                    "off": {
+                      "label": "Grid"
+                    },
+                    "on": {
+                      "label": "Slider"
+                    }
+                  }
+                }
+              }
+            }
+          },
+          "orientation": {
+            "groupType": "group-item",
+            "item": {
+              "groupSlug": "designLayout",
+              "attrName": "layout.advanced.orientation",
+              "label": "Thumbnail Orientation",
+              "description": "Choose the orientation of the gallery thumbnails.<br><small><em><strong>Note:</strong> If this option appears to have no effect, you might need to <a href=\"//wordpress.org/plugins/force-regenerate-thumbnails\" target=\"_blank\">regenerate your thumbnails</a>.</em></small>",
+              "priority": 10,
+              "render": true,
+              "component": {
+                "type": "field",
+                "name": "divi/select",
+                "props": {
+                  "options": {
+                    "landscape": {
+                      "label": "Landscape"
+                    },
+                    "portrait": {
+                      "label": "Portrait"
+                    }
+                  }
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "galleryGrid": {
+      "type": "object",
+      "selector": "{{selector}} .et_pb_gallery_items",
+      "elementType": "element",
+      "settings": {
+        "decoration": {
+          "layout": {
+            "groupType": "group-item",
+            "item": {
+              "groupSlug": "designLayout",
+              "priority": 10,
+              "render": true,
+              "component": {
+                "type": "group",
+                "name": "divi/layout",
+                "props": {
+                  "grouped": false,
+                  "defaultGroupAttr": {
+                    "desktop": {
+                      "value": {
+                        "display": "grid",
+                        "gridColumnCount": "4"
+                      }
+                    },
+                    "tablet": {
+                      "value": {
+                        "gridColumnCount": "2"
+                      }
+                    },
+                    "phone": {
+                      "value": {
+                        "gridColumnCount": "1"
+                      }
+                    }
+                  },
+                  "fields": {
+                    "gridColumnCount": {
+                      "baseFieldDefault": "4"
+                    }
+                  }
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "pagination": {
+      "type": "object",
+      "settings": {
+        "decoration": {
+          "font": {
+            "groupType": "group-item",
+            "item": {
+              "groupSlug": "designPaginationText",
+              "priority": 10,
+              "render": true,
+              "component": {
+                "type": "group",
+                "name": "divi/font",
+                "props": {
+                  "grouped": false,
+                  "fieldLabel": "Pagination",
+                  "groupLabel": "Pagination"
+                }
+              }
+            }
+          }
+        }
+      },
+      "styleProps": {
+        "selector": "{{selector}}.et_pb_gallery .et_pb_gallery_pagination a",
+        "font": {
+          "propertySelectors": {
+            "font": {
+              "desktop": {
+                "value": {
+                  "text-align": "{{selector}} .et_pb_gallery .et_pb_gallery_pagination ul"
+                }
+              }
+            }
+          },
+          "important": {
+            "font": {
+              "desktop": {
+                "value": {
+                  "color": true
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "overlay": {
+      "type": "object",
+      "selector": "{{selector}} .et_overlay",
+      "settings": {
+        "decoration": {
+          "background": {
+            "groupType": "group-item",
+            "item": {
+              "groupSlug": "designOverlay",
+              "attrName": "overlay.decoration.background",
+              "subName": "color",
+              "label": "Overlay Background Color",
+              "description": "Here you can define a custom color for the overlay.",
+              "priority": 10,
+              "render": true,
+              "features": {
+                "dynamicContent": {
+                  "type": "color"
+                }
+              },
+              "component": {
+                "type": "field",
+                "name": "divi/color-picker"
+              }
+            }
+          }
+        }
+      }
+    },
+    "overlayIcon": {
+      "type": "object",
+      "selector": "{{selector}} .et_overlay::before",
+      "styleProps": {
+        "icon": {
+          "important": true
+        }
+      },
+      "settings": {
+        "decoration": {
+          "icon": {
+            "groupType": "group-items",
+            "items": {
+              "color": {
+                "groupSlug": "designOverlay",
+                "attrName": "overlayIcon.decoration.icon",
+                "subName": "color",
+                "label": "Overlay Icon Color",
+                "description": "Here you can define a custom color for the overlay icon.",
+                "priority": 20,
+                "render": true,
+                "features": {
+                  "hover": false,
+                  "dynamicContent": {
+                    "type": "color"
+                  }
+                },
+                "component": {
+                  "type": "field",
+                  "name": "divi/color-picker"
+                }
+              },
+              "icon": {
+                "groupSlug": "designOverlay",
+                "attrName": "overlayIcon.decoration.icon",
+                "label": "Overlay Icon",
+                "description": "Here you can define a custom icon for the overlay.",
+                "priority": 40,
+                "render": true,
+                "features": {
+                  "hover": false
+                },
+                "component": {
+                  "type": "field",
+                  "name": "divi/icon-picker"
+                }
+              }
+            }
+          }
+        }
+      }
+    }
+  },
+  "defaults": {
+    "render": {
+      "_comment": "!!! THIS IS AN AUTOMATICALLY GENERATED FILE - DO NOT EDIT !!!",
+      "module": {
+        "meta": {
+          "adminLabel": {
+            "desktop": {
+              "value": "Woo Product Gallery"
+            }
+          }
+        }
+      },
+      "title": {
+        "decoration": {
+          "font": {
+            "font": {
+              "desktop": {
+                "value": {
+                  "headingLevel": "h3"
+                }
+              }
+            }
+          }
+        }
+      },
+      "content": {
+        "advanced": {
+          "product": {
+            "desktop": {
+              "value": "dynamic"
+            }
+          },
+          "postsNumber": {
+            "desktop": {
+              "value": "4"
+            }
+          },
+          "showPagination": {
+            "desktop": {
+              "value": "on"
+            }
+          },
+          "showTitleAndCaption": {
+            "desktop": {
+              "value": "on"
+            }
+          }
+        }
+      },
+      "layout": {
+        "advanced": {
+          "fullwidth": {
+            "desktop": {
+              "value": "on"
+            }
+          },
+          "orientation": {
+            "desktop": {
+              "value": "landscape"
+            }
+          }
+        }
+      },
+      "galleryGrid": {
+        "decoration": {
+          "layout": {
+            "desktop": {
+              "value": {
+                "columnGap": "30px",
+                "display": "grid",
+                "gridColumnCount": "4",
+                "rowGap": "30px"
+              }
+            },
+            "tablet": {
+              "value": {
+                "columnGap": "30px",
+                "gridColumnCount": "2",
+                "rowGap": "30px"
+              }
+            },
+            "phone": {
+              "value": {
+                "columnGap": "30px",
+                "gridColumnCount": "1",
+                "rowGap": "30px"
+              }
+            }
+          }
+        }
+      },
+      "image": {
+        "advanced": {
+          "galleryOrderby": {
+            "desktop": {
+              "value": "off"
+            }
+          }
+        }
+      },
+      "overlay": {
+        "decoration": {
+          "background": {
+            "desktop": {
+              "value": {
+                "color": "rgba(255,255,255,0.9)"
+              }
+            }
+          }
+        }
+      },
+      "overlayIcon": {
+        "decoration": {
+          "icon": {
+            "desktop": {
+              "value": {
+                "unicode": "&#x21;",
+                "type": "divi",
+                "weight": "400",
+                "color": "#333333"
+              }
+            }
+          }
+        }
+      }
+    },
+    "printedStyle": {
+      "_comment": "!!! THIS IS AN AUTOMATICALLY GENERATED FILE - DO NOT EDIT !!!",
+      "module": {
+        "advanced": {
+          "text": {
+            "text": {
+              "desktop": {
+                "value": {
+                  "color": "light"
+                }
+              }
+            }
+          }
+        },
+        "decoration": {
+          "position": {
+            "desktop": {
+              "value": {
+                "mode": "relative"
+              }
+            }
+          }
+        }
+      },
+      "title": {
+        "decoration": {
+          "font": {
+            "font": {
+              "desktop": {
+                "value": {
+                  "lineHeight": "1em",
+                  "size": "18px"
+                }
+              }
+            }
+          }
+        }
+      },
+      "caption": {
+        "decoration": {
+          "font": {
+            "font": {
+              "desktop": {
+                "value": {
+                  "lineHeight": "1em",
+                  "size": "14px"
+                }
+              }
+            }
+          }
+        }
+      },
+      "pagination": {
+        "decoration": {
+          "font": {
+            "font": {
+              "desktop": {
+                "value": {
+                  "lineHeight": "16px",
+                  "size": "16px"
+                }
+              }
+            }
+          }
+        }
+      },
+      "galleryGrid": {
+        "decoration": {
+          "layout": {
+            "desktop": {
+              "value": {
+                "columnGap": "30px",
+                "display": "grid",
+                "gridColumnCount": "4",
+                "rowGap": "30px"
+              }
+            },
+            "tablet": {
+              "value": {
+                "columnGap": "30px",
+                "gridColumnCount": "2",
+                "rowGap": "30px"
+              }
+            },
+            "phone": {
+              "value": {
+                "columnGap": "30px",
+                "gridColumnCount": "1",
+                "rowGap": "30px"
+              }
+            }
+          }
+        }
+      }
+    }
+  }
+}

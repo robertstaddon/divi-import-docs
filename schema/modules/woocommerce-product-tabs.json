@@ -1,0 +1,755 @@
+{
+  "schemaVersion": 1,
+  "source": "woocommerce/product-tabs/module.json",
+  "name": "divi/woocommerce-product-tabs",
+  "slug": "woocommerce-product-tabs",
+  "title": "Woo Product Tabs",
+  "titles": "Woo Product Tabs",
+  "category": "module",
+  "d4Shortcode": "et_pb_wc_tabs",
+  "childrenName": [],
+  "moduleClassName": "et_pb_wc_tabs",
+  "elements": [
+    "module",
+    "content",
+    "activeTab",
+    "inactiveTab",
+    "tab"
+  ],
+  "groups": [
+    {
+      "path": "module.advanced.html",
+      "element": "module",
+      "area": "advanced",
+      "group": "html"
+    },
+    {
+      "path": "module.advanced.link",
+      "element": "module",
+      "area": "advanced",
+      "group": "link"
+    },
+    {
+      "path": "module.decoration.animation",
+      "element": "module",
+      "area": "decoration",
+      "group": "animation"
+    },
+    {
+      "path": "module.decoration.attributes",
+      "element": "module",
+      "area": "decoration",
+      "group": "attributes"
+    },
+    {
+      "path": "module.decoration.background",
+      "element": "module",
+      "area": "decoration",
+      "group": "background"
+    },
+    {
+      "path": "module.decoration.border",
+      "element": "module",
+      "area": "decoration",
+      "group": "border"
+    },
+    {
+      "path": "module.decoration.boxShadow",
+      "element": "module",
+      "area": "decoration",
+      "group": "boxShadow"
+    },
+    {
+      "path": "module.decoration.conditions",
+      "element": "module",
+      "area": "decoration",
+      "group": "conditions"
+    },
+    {
+      "path": "module.decoration.disabledOn",
+      "element": "module",
+      "area": "decoration",
+      "group": "disabledOn"
+    },
+    {
+      "path": "module.decoration.filters",
+      "element": "module",
+      "area": "decoration",
+      "group": "filters"
+    },
+    {
+      "path": "module.decoration.interactions",
+      "element": "module",
+      "area": "decoration",
+      "group": "interactions"
+    },
+    {
+      "path": "module.decoration.overflow",
+      "element": "module",
+      "area": "decoration",
+      "group": "overflow"
+    },
+    {
+      "path": "module.decoration.order",
+      "element": "module",
+      "area": "decoration",
+      "group": "order"
+    },
+    {
+      "path": "module.decoration.position",
+      "element": "module",
+      "area": "decoration",
+      "group": "position"
+    },
+    {
+      "path": "module.decoration.scroll",
+      "element": "module",
+      "area": "decoration",
+      "group": "scroll"
+    },
+    {
+      "path": "module.decoration.sizing",
+      "element": "module",
+      "area": "decoration",
+      "group": "sizing"
+    },
+    {
+      "path": "module.decoration.spacing",
+      "element": "module",
+      "area": "decoration",
+      "group": "spacing"
+    },
+    {
+      "path": "module.decoration.sticky",
+      "element": "module",
+      "area": "decoration",
+      "group": "sticky"
+    },
+    {
+      "path": "module.decoration.transform",
+      "element": "module",
+      "area": "decoration",
+      "group": "transform"
+    },
+    {
+      "path": "module.decoration.transition",
+      "element": "module",
+      "area": "decoration",
+      "group": "transition"
+    },
+    {
+      "path": "module.decoration.zIndex",
+      "element": "module",
+      "area": "decoration",
+      "group": "zIndex"
+    },
+    {
+      "path": "module.meta.meta",
+      "element": "module",
+      "area": "meta",
+      "group": "meta"
+    },
+    {
+      "path": "content.advanced.product",
+      "element": "content",
+      "area": "advanced",
+      "group": "product",
+      "groupType": "group-item"
+    },
+    {
+      "path": "content.advanced.includeTabs",
+      "element": "content",
+      "area": "advanced",
+      "group": "includeTabs",
+      "groupType": "group-item"
+    },
+    {
+      "path": "content.decoration.bodyFont",
+      "element": "content",
+      "area": "decoration",
+      "group": "bodyFont",
+      "groupType": "group-item"
+    },
+    {
+      "path": "activeTab.decoration.background",
+      "element": "activeTab",
+      "area": "decoration",
+      "group": "background",
+      "groupType": "group-item"
+    },
+    {
+      "path": "activeTab.decoration.font",
+      "element": "activeTab",
+      "area": "decoration",
+      "group": "font",
+      "groupType": "group-item"
+    },
+    {
+      "path": "inactiveTab.decoration.background",
+      "element": "inactiveTab",
+      "area": "decoration",
+      "group": "background",
+      "groupType": "group-item"
+    },
+    {
+      "path": "tab.decoration.font",
+      "element": "tab",
+      "area": "decoration",
+      "group": "font",
+      "groupType": "group-item"
+    }
+  ],
+  "fields": [
+    {
+      "path": "activeTab.decoration.background.color",
+      "attrName": "activeTab.decoration.background",
+      "subName": "color",
+      "traversalPath": "activeTab.settings.decoration.background.item",
+      "label": "Active Tab Background Color",
+      "description": "Here you can set the background color for the active tab.",
+      "groupSlug": "designTabText",
+      "component": "divi/color-picker",
+      "componentType": "field",
+      "features": {
+        "dynamicContent": {
+          "type": "color"
+        }
+      },
+      "render": true,
+      "priority": 10
+    },
+    {
+      "path": "activeTab.decoration.font.font.color",
+      "attrName": "activeTab.decoration.font.font",
+      "subName": "color",
+      "traversalPath": "activeTab.settings.decoration.font.item",
+      "label": "Active Tab Text Color",
+      "description": "Here you can set the font for the active tab.",
+      "groupSlug": "designTabText",
+      "component": "divi/color-picker",
+      "componentType": "field",
+      "features": {
+        "dynamicContent": {
+          "type": "color"
+        }
+      },
+      "render": true,
+      "priority": 30
+    },
+    {
+      "path": "content.advanced.includeTabs",
+      "attrName": "content.advanced.includeTabs",
+      "traversalPath": "content.settings.advanced.includeTabs.item",
+      "label": "Included Tabs",
+      "description": "Here you can select the tabs that you would like to display.",
+      "category": "configuration",
+      "groupSlug": "contentMainContent",
+      "component": "divi/checkboxes",
+      "componentType": "field",
+      "options": [],
+      "features": {
+        "preset": "content"
+      },
+      "render": true,
+      "priority": 20
+    },
+    {
+      "path": "content.advanced.product",
+      "attrName": "content.advanced.product",
+      "traversalPath": "content.settings.advanced.product.item",
+      "label": "Product",
+      "description": "Here you can select the Product.",
+      "groupSlug": "contentMainContent",
+      "componentType": "field",
+      "features": {
+        "responsive": false,
+        "hover": false,
+        "sticky": false,
+        "preset": "content"
+      },
+      "render": true,
+      "priority": 10
+    },
+    {
+      "path": "content.decoration.bodyFont",
+      "attrName": "content.decoration.bodyFont",
+      "traversalPath": "content.settings.decoration.bodyFont.item",
+      "groupSlug": "designBodyText",
+      "component": "divi/font-body",
+      "componentType": "group",
+      "render": true,
+      "priority": 10
+    },
+    {
+      "path": "inactiveTab.decoration.background.color",
+      "attrName": "inactiveTab.decoration.background",
+      "subName": "color",
+      "traversalPath": "inactiveTab.settings.decoration.background.item",
+      "label": "Inactive Tab Background Color",
+      "description": "Here you can set the background color for the inactive tab.",
+      "groupSlug": "designTabText",
+      "component": "divi/color-picker",
+      "componentType": "field",
+      "features": {
+        "dynamicContent": {
+          "type": "color"
+        }
+      },
+      "render": true,
+      "priority": 20
+    },
+    {
+      "path": "tab.decoration.font",
+      "attrName": "tab.decoration.font",
+      "traversalPath": "tab.settings.decoration.font.item",
+      "groupSlug": "designTabText",
+      "component": "divi/font",
+      "componentType": "group",
+      "render": true,
+      "priority": 40
+    }
+  ],
+  "attributeDefinitions": {
+    "module": {
+      "type": "object",
+      "selector": "{{selector}}.et_pb_tabs",
+      "settings": {
+        "advanced": {
+          "html": {},
+          "link": {}
+        },
+        "decoration": {
+          "animation": {},
+          "attributes": {},
+          "background": {},
+          "border": {},
+          "boxShadow": {},
+          "conditions": {},
+          "disabledOn": {},
+          "filters": {},
+          "interactions": {},
+          "overflow": {},
+          "order": {},
+          "position": {},
+          "scroll": {},
+          "sizing": {},
+          "spacing": {},
+          "sticky": {},
+          "transform": {},
+          "transition": {},
+          "zIndex": {}
+        },
+        "meta": {
+          "meta": {}
+        }
+      },
+      "styleProps": {
+        "background": {
+          "selector": "{{selector}}.et_pb_tabs .et_pb_all_tabs"
+        },
+        "border": {
+          "selector": "{{selector}}.et_pb_tabs"
+        },
+        "spacing": {
+          "propertySelectors": {
+            "desktop": {
+              "value": {
+                "padding": "{{selector}}.et_pb_tabs .et_pb_tab"
+              }
+            }
+          },
+          "important": {
+            "desktop": {
+              "value": {
+                "margin": true
+              }
+            }
+          }
+        }
+      }
+    },
+    "content": {
+      "type": "object",
+      "selector": "{{selector}}.et_pb_tabs .et_pb_all_tabs",
+      "settings": {
+        "advanced": {
+          "product": {
+            "groupType": "group-item",
+            "item": {
+              "groupSlug": "contentMainContent",
+              "attrName": "content.advanced.product",
+              "label": "Product",
+              "description": "Here you can select the Product.",
+              "priority": 10,
+              "render": true,
+              "features": {
+                "responsive": false,
+                "hover": false,
+                "sticky": false,
+                "preset": "content"
+              },
+              "component": {
+                "type": "field"
+              }
+            }
+          },
+          "includeTabs": {
+            "groupType": "group-item",
+            "item": {
+              "groupSlug": "contentMainContent",
+              "attrName": "content.advanced.includeTabs",
+              "label": "Included Tabs",
+              "description": "Here you can select the tabs that you would like to display.",
+              "category": "configuration",
+              "priority": 20,
+              "render": true,
+              "visible": true,
+              "features": {
+                "preset": "content"
+              },
+              "component": {
+                "type": "field",
+                "name": "divi/checkboxes",
+                "props": {
+                  "options": [],
+                  "value": []
+                }
+              }
+            }
+          }
+        },
+        "decoration": {
+          "bodyFont": {
+            "groupType": "group-item",
+            "item": {
+              "groupSlug": "designBodyText",
+              "attrName": "content.decoration.bodyFont",
+              "priority": 10,
+              "render": true,
+              "component": {
+                "type": "group",
+                "name": "divi/font-body",
+                "props": {
+                  "grouped": false,
+                  "dynamicSubgroupHost": true
+                }
+              }
+            }
+          }
+        }
+      },
+      "styleProps": {
+        "bodyFont": {
+          "selector": "{{selector}}.et_pb_tabs .et_pb_all_tabs .et_pb_tab",
+          "propertySelectors": {
+            "body": {
+              "desktop": {
+                "value": {
+                  "line-height": "{{selector}}.et_pb_tabs .et_pb_tab p"
+                }
+              }
+            },
+            "list": {
+              "desktop": {
+                "value": {
+                  "padding-left": "{{selector}}.et_pb_tabs .et_pb_all_tabs .et_pb_tab ul"
+                }
+              }
+            }
+          },
+          "important": {
+            "body": {
+              "font": {
+                "desktop": {
+                  "value": {
+                    "color": true
+                  }
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "activeTab": {
+      "selector": "{{selector}} .et_pb_tabs_controls li.et_pb_tab_active",
+      "type": "object",
+      "settings": {
+        "decoration": {
+          "background": {
+            "groupType": "group-item",
+            "item": {
+              "groupSlug": "designTabText",
+              "attrName": "activeTab.decoration.background",
+              "subName": "color",
+              "label": "Active Tab Background Color",
+              "description": "Here you can set the background color for the active tab.",
+              "priority": 10,
+              "render": true,
+              "features": {
+                "dynamicContent": {
+                  "type": "color"
+                }
+              },
+              "component": {
+                "type": "field",
+                "name": "divi/color-picker"
+              }
+            }
+          },
+          "font": {
+            "groupType": "group-item",
+            "item": {
+              "groupSlug": "designTabText",
+              "attrName": "activeTab.decoration.font.font",
+              "label": "Active Tab Text Color",
+              "description": "Here you can set the font for the active tab.",
+              "subName": "color",
+              "priority": 30,
+              "render": true,
+              "features": {
+                "dynamicContent": {
+                  "type": "color"
+                }
+              },
+              "component": {
+                "type": "field",
+                "name": "divi/color-picker"
+              }
+            }
+          }
+        }
+      },
+      "styleProps": {
+        "font": {
+          "propertySelectors": {
+            "font": {
+              "desktop": {
+                "value": {
+                  "color": "{{selector}}.et_pb_tabs .et_pb_tabs_controls li.et_pb_tab_active a"
+                }
+              }
+            }
+          },
+          "important": {
+            "font": {
+              "desktop": {
+                "value": {
+                  "color": true
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "inactiveTab": {
+      "type": "object",
+      "selector": "{{selector}} .et_pb_tabs_controls li",
+      "settings": {
+        "decoration": {
+          "background": {
+            "groupType": "group-item",
+            "item": {
+              "groupSlug": "designTabText",
+              "attrName": "inactiveTab.decoration.background",
+              "subName": "color",
+              "label": "Inactive Tab Background Color",
+              "description": "Here you can set the background color for the inactive tab.",
+              "priority": 20,
+              "render": true,
+              "features": {
+                "dynamicContent": {
+                  "type": "color"
+                }
+              },
+              "component": {
+                "type": "field",
+                "name": "divi/color-picker"
+              }
+            }
+          }
+        }
+      }
+    },
+    "tab": {
+      "type": "object",
+      "selector": "{{selector}}.et_pb_tabs .et_pb_tabs_controls li, {{selector}}.et_pb_tabs .et_pb_tabs_controls li a",
+      "settings": {
+        "decoration": {
+          "font": {
+            "groupType": "group-item",
+            "item": {
+              "groupSlug": "designTabText",
+              "attrName": "tab.decoration.font",
+              "priority": 40,
+              "render": true,
+              "component": {
+                "type": "group",
+                "name": "divi/font",
+                "props": {
+                  "grouped": false,
+                  "groupLabel": "Tab",
+                  "fieldLabel": "Tab",
+                  "dynamicSubgroupHost": true,
+                  "fields": {
+                    "textAlign": {
+                      "render": false
+                    },
+                    "color": {
+                      "render": true,
+                      "priority": 5
+                    }
+                  }
+                }
+              }
+            }
+          }
+        }
+      },
+      "styleProps": {
+        "font": {
+          "propertySelectors": {
+            "font": {
+              "desktop": {
+                "value": {
+                  "color": "{{selector}} .et_pb_tabs_controls li a"
+                }
+              }
+            }
+          },
+          "important": {
+            "font": {
+              "desktop": {
+                "value": {
+                  "color": true
+                }
+              }
+            }
+          }
+        }
+      }
+    }
+  },
+  "defaults": {
+    "render": {
+      "_comment": "!!! THIS IS AN AUTOMATICALLY GENERATED FILE - DO NOT EDIT !!!",
+      "module": {
+        "meta": {
+          "adminLabel": {
+            "desktop": {
+              "value": "Woo Product Tabs"
+            }
+          }
+        }
+      },
+      "content": {
+        "advanced": {
+          "includeTabs": {
+            "desktop": {
+              "value": "dynamic"
+            }
+          },
+          "product": {
+            "desktop": {
+              "value": "dynamic"
+            }
+          }
+        }
+      }
+    },
+    "printedStyle": {
+      "_comment": "!!! THIS IS AN AUTOMATICALLY GENERATED FILE - DO NOT EDIT !!!",
+      "module": {
+        "decoration": {
+          "border": {
+            "desktop": {
+              "value": {
+                "radius": {
+                  "sync": "on"
+                },
+                "styles": {
+                  "all": {
+                    "color": "#d9d9d9",
+                    "style": "solid",
+                    "width": "1px"
+                  }
+                }
+              }
+            }
+          }
+        }
+      },
+      "content": {
+        "decoration": {
+          "bodyFont": {
+            "body": {
+              "font": {
+                "desktop": {
+                  "value": {
+                    "lineHeight": "1.7em",
+                    "size": "14px"
+                  }
+                }
+              }
+            },
+            "link": {
+              "font": {
+                "desktop": {
+                  "value": {
+                    "lineHeight": "1em",
+                    "size": "14px"
+                  }
+                }
+              }
+            },
+            "ol": {
+              "font": {
+                "desktop": {
+                  "value": {
+                    "lineHeight": "1em",
+                    "size": "14px"
+                  }
+                }
+              }
+            },
+            "quote": {
+              "font": {
+                "desktop": {
+                  "value": {
+                    "lineHeight": "1em",
+                    "size": "14px"
+                  }
+                }
+              }
+            },
+            "ul": {
+              "font": {
+                "desktop": {
+                  "value": {
+                    "lineHeight": "1em",
+                    "size": "14px"
+                  }
+                }
+              }
+            }
+          }
+        }
+      },
+      "tab": {
+        "decoration": {
+          "font": {
+            "font": {
+              "desktop": {
+                "value": {
+                  "lineHeight": "1.7em",
+                  "size": "14px"
+                }
+              }
+            }
+          }
+        }
+      }
+    }
+  }
+}

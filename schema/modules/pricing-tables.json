@@ -1,0 +1,1656 @@
+{
+  "schemaVersion": 1,
+  "source": "pricing-tables/module.json",
+  "name": "divi/pricing-tables",
+  "slug": "pricing-tables",
+  "title": "Pricing Tables",
+  "titles": "Pricing Tables",
+  "category": "module",
+  "d4Shortcode": "et_pb_pricing_tables",
+  "childrenName": [
+    "divi/pricing-table"
+  ],
+  "elements": [
+    "module",
+    "title",
+    "subtitle",
+    "price",
+    "currencyFrequency",
+    "content",
+    "excluded",
+    "featuredTable",
+    "featuredTitle",
+    "featuredContent",
+    "featuredSubtitle",
+    "featuredPrice",
+    "featuredCurrencyFrequency",
+    "featuredExcluded",
+    "button",
+    "children"
+  ],
+  "groups": [
+    {
+      "path": "module.advanced.elements",
+      "element": "module",
+      "area": "advanced",
+      "group": "elements",
+      "groupType": "group-item"
+    },
+    {
+      "path": "module.advanced.html",
+      "element": "module",
+      "area": "advanced",
+      "group": "html"
+    },
+    {
+      "path": "module.advanced.link",
+      "element": "module",
+      "area": "advanced",
+      "group": "link"
+    },
+    {
+      "path": "module.advanced.loop",
+      "element": "module",
+      "area": "advanced",
+      "group": "loop"
+    },
+    {
+      "path": "module.advanced.text",
+      "element": "module",
+      "area": "advanced",
+      "group": "text",
+      "groupType": "group"
+    },
+    {
+      "path": "module.decoration.animation",
+      "element": "module",
+      "area": "decoration",
+      "group": "animation"
+    },
+    {
+      "path": "module.decoration.attributes",
+      "element": "module",
+      "area": "decoration",
+      "group": "attributes",
+      "groupType": "group-item"
+    },
+    {
+      "path": "module.decoration.background",
+      "element": "module",
+      "area": "decoration",
+      "group": "background"
+    },
+    {
+      "path": "module.decoration.border",
+      "element": "module",
+      "area": "decoration",
+      "group": "border"
+    },
+    {
+      "path": "module.decoration.boxShadow",
+      "element": "module",
+      "area": "decoration",
+      "group": "boxShadow"
+    },
+    {
+      "path": "module.decoration.conditions",
+      "element": "module",
+      "area": "decoration",
+      "group": "conditions"
+    },
+    {
+      "path": "module.decoration.disabledOn",
+      "element": "module",
+      "area": "decoration",
+      "group": "disabledOn"
+    },
+    {
+      "path": "module.decoration.filters",
+      "element": "module",
+      "area": "decoration",
+      "group": "filters"
+    },
+    {
+      "path": "module.decoration.interactions",
+      "element": "module",
+      "area": "decoration",
+      "group": "interactions"
+    },
+    {
+      "path": "module.decoration.layout",
+      "element": "module",
+      "area": "decoration",
+      "group": "layout",
+      "groupType": "group-item"
+    },
+    {
+      "path": "module.decoration.overflow",
+      "element": "module",
+      "area": "decoration",
+      "group": "overflow"
+    },
+    {
+      "path": "module.decoration.order",
+      "element": "module",
+      "area": "decoration",
+      "group": "order"
+    },
+    {
+      "path": "module.decoration.position",
+      "element": "module",
+      "area": "decoration",
+      "group": "position"
+    },
+    {
+      "path": "module.decoration.scroll",
+      "element": "module",
+      "area": "decoration",
+      "group": "scroll"
+    },
+    {
+      "path": "module.decoration.sizing",
+      "element": "module",
+      "area": "decoration",
+      "group": "sizing"
+    },
+    {
+      "path": "module.decoration.spacing",
+      "element": "module",
+      "area": "decoration",
+      "group": "spacing"
+    },
+    {
+      "path": "module.decoration.sticky",
+      "element": "module",
+      "area": "decoration",
+      "group": "sticky"
+    },
+    {
+      "path": "module.decoration.transform",
+      "element": "module",
+      "area": "decoration",
+      "group": "transform"
+    },
+    {
+      "path": "module.decoration.transition",
+      "element": "module",
+      "area": "decoration",
+      "group": "transition"
+    },
+    {
+      "path": "module.decoration.zIndex",
+      "element": "module",
+      "area": "decoration",
+      "group": "zIndex"
+    },
+    {
+      "path": "module.meta.meta",
+      "element": "module",
+      "area": "meta",
+      "group": "meta"
+    },
+    {
+      "path": "title.decoration.background",
+      "element": "title",
+      "area": "decoration",
+      "group": "background",
+      "groupType": "group-item"
+    },
+    {
+      "path": "title.decoration.font",
+      "element": "title",
+      "area": "decoration",
+      "group": "font",
+      "groupType": "group-item"
+    },
+    {
+      "path": "subtitle.decoration.font",
+      "element": "subtitle",
+      "area": "decoration",
+      "group": "font",
+      "groupType": "group-item"
+    },
+    {
+      "path": "price.decoration.background",
+      "element": "price",
+      "area": "decoration",
+      "group": "background",
+      "groupType": "group-item"
+    },
+    {
+      "path": "price.decoration.font",
+      "element": "price",
+      "area": "decoration",
+      "group": "font",
+      "groupType": "group-item"
+    },
+    {
+      "path": "price.decoration.border",
+      "element": "price",
+      "area": "decoration",
+      "group": "border",
+      "groupType": "group-item"
+    },
+    {
+      "path": "currencyFrequency.decoration.font",
+      "element": "currencyFrequency",
+      "area": "decoration",
+      "group": "font",
+      "groupType": "group-item"
+    },
+    {
+      "path": "content.advanced.bulletColor",
+      "element": "content",
+      "area": "advanced",
+      "group": "bulletColor",
+      "groupType": "group-item"
+    },
+    {
+      "path": "content.advanced.showBullet",
+      "element": "content",
+      "area": "advanced",
+      "group": "showBullet",
+      "groupType": "group-item"
+    },
+    {
+      "path": "content.decoration.bodyFont",
+      "element": "content",
+      "area": "decoration",
+      "group": "bodyFont",
+      "groupType": "group-item"
+    },
+    {
+      "path": "excluded.decoration.font",
+      "element": "excluded",
+      "area": "decoration",
+      "group": "font",
+      "groupType": "group-item"
+    },
+    {
+      "path": "featuredTable.advanced.showDropShadow",
+      "element": "featuredTable",
+      "area": "advanced",
+      "group": "showDropShadow",
+      "groupType": "group-item"
+    },
+    {
+      "path": "featuredTable.decoration.background",
+      "element": "featuredTable",
+      "area": "decoration",
+      "group": "background",
+      "groupType": "group-item"
+    },
+    {
+      "path": "featuredTitle.decoration.background",
+      "element": "featuredTitle",
+      "area": "decoration",
+      "group": "background",
+      "groupType": "group-item"
+    },
+    {
+      "path": "featuredTitle.decoration.font",
+      "element": "featuredTitle",
+      "area": "decoration",
+      "group": "font",
+      "groupType": "group-item"
+    },
+    {
+      "path": "featuredContent.advanced.bulletColor",
+      "element": "featuredContent",
+      "area": "advanced",
+      "group": "bulletColor",
+      "groupType": "group-item"
+    },
+    {
+      "path": "featuredContent.decoration.font",
+      "element": "featuredContent",
+      "area": "decoration",
+      "group": "font",
+      "groupType": "group-item"
+    },
+    {
+      "path": "featuredSubtitle.decoration.font",
+      "element": "featuredSubtitle",
+      "area": "decoration",
+      "group": "font",
+      "groupType": "group-item"
+    },
+    {
+      "path": "featuredPrice.decoration.background",
+      "element": "featuredPrice",
+      "area": "decoration",
+      "group": "background",
+      "groupType": "group-item"
+    },
+    {
+      "path": "featuredPrice.decoration.font",
+      "element": "featuredPrice",
+      "area": "decoration",
+      "group": "font",
+      "groupType": "group-item"
+    },
+    {
+      "path": "featuredCurrencyFrequency.decoration.font",
+      "element": "featuredCurrencyFrequency",
+      "area": "decoration",
+      "group": "font",
+      "groupType": "group-item"
+    },
+    {
+      "path": "featuredExcluded.decoration.font",
+      "element": "featuredExcluded",
+      "area": "decoration",
+      "group": "font",
+      "groupType": "group-item"
+    },
+    {
+      "path": "button.innerContent.groups",
+      "element": "button",
+      "area": "innerContent",
+      "group": "groups"
+    },
+    {
+      "path": "button.decoration.background",
+      "element": "button",
+      "area": "decoration",
+      "group": "background"
+    },
+    {
+      "path": "button.decoration.border",
+      "element": "button",
+      "area": "decoration",
+      "group": "border"
+    },
+    {
+      "path": "button.decoration.boxShadow",
+      "element": "button",
+      "area": "decoration",
+      "group": "boxShadow"
+    },
+    {
+      "path": "button.decoration.button",
+      "element": "button",
+      "area": "decoration",
+      "group": "button",
+      "component": "divi/button"
+    },
+    {
+      "path": "button.decoration.font",
+      "element": "button",
+      "area": "decoration",
+      "group": "font"
+    },
+    {
+      "path": "button.decoration.sizing",
+      "element": "button",
+      "area": "decoration",
+      "group": "sizing"
+    },
+    {
+      "path": "button.decoration.spacing",
+      "element": "button",
+      "area": "decoration",
+      "group": "spacing"
+    }
+  ],
+  "fields": [
+    {
+      "path": "featuredContent.decoration.font.font.color",
+      "attrName": "featuredContent.decoration.font.font",
+      "subName": "color",
+      "traversalPath": "featuredContent.settings.decoration.font.item",
+      "label": "Featured Body Text Color",
+      "description": "Pick a unique color to use for body text in featured pricing tables. Unique colors can help featured items stand out from the rest.",
+      "groupSlug": "designBodyText",
+      "component": "divi/color-picker",
+      "componentType": "field",
+      "features": {
+        "dynamicContent": {
+          "type": "color"
+        }
+      },
+      "render": true,
+      "priority": 10
+    },
+    {
+      "path": "featuredCurrencyFrequency.decoration.font.font.color",
+      "attrName": "featuredCurrencyFrequency.decoration.font.font",
+      "subName": "color",
+      "traversalPath": "featuredCurrencyFrequency.settings.decoration.font.item",
+      "label": "Featured Currency & Frequency Text Color",
+      "description": "Pick a unique color to use for currency and frequency text within featured pricing tables. Unique colors can help featured items stand out from the rest.",
+      "groupSlug": "designCurrencyFrequencyText",
+      "component": "divi/color-picker",
+      "componentType": "field",
+      "features": {
+        "dynamicContent": {
+          "type": "color"
+        }
+      },
+      "render": true,
+      "priority": 10
+    },
+    {
+      "path": "featuredExcluded.decoration.font.font.color",
+      "attrName": "featuredExcluded.decoration.font.font",
+      "subName": "color",
+      "traversalPath": "featuredExcluded.settings.decoration.font.item",
+      "label": "Featured Excluded Item Color",
+      "description": "Pick a unique color to use for excluded list items within featured pricing tables. Unique colors can help featured items stand out from the rest.",
+      "groupSlug": "designExcludedItemText",
+      "component": "divi/color-picker",
+      "componentType": "field",
+      "features": {
+        "dynamicContent": {
+          "type": "color"
+        }
+      },
+      "render": true,
+      "priority": 10
+    },
+    {
+      "path": "featuredPrice.decoration.font.font.color",
+      "attrName": "featuredPrice.decoration.font.font",
+      "subName": "color",
+      "traversalPath": "featuredPrice.settings.decoration.font.item",
+      "label": "Featured Price Text Color",
+      "description": "Pick a unique color to use for price text within featured pricing tables. Unique colors can help featured items stand out from the rest.",
+      "groupSlug": "designPriceText",
+      "component": "divi/color-picker",
+      "componentType": "field",
+      "features": {
+        "dynamicContent": {
+          "type": "color"
+        }
+      },
+      "render": true,
+      "priority": 20
+    },
+    {
+      "path": "featuredSubtitle.decoration.font.font.color",
+      "attrName": "featuredSubtitle.decoration.font.font",
+      "subName": "color",
+      "traversalPath": "featuredSubtitle.settings.decoration.font.item",
+      "label": "Featured Subtitle Text Color",
+      "description": "Pick a unique color to use for subtitles in featured pricing tables. Unique colors can help featured items stand out from the rest.",
+      "groupSlug": "designSubtitleText",
+      "component": "divi/color-picker",
+      "componentType": "field",
+      "features": {
+        "dynamicContent": {
+          "type": "color"
+        }
+      },
+      "render": true,
+      "priority": 10
+    },
+    {
+      "path": "featuredTitle.decoration.font.font.color",
+      "attrName": "featuredTitle.decoration.font.font",
+      "subName": "color",
+      "traversalPath": "featuredTitle.settings.decoration.font.item",
+      "label": "Featured Title Text Color",
+      "description": "Pick a unique color to use for title text in featured pricing tables. Unique colors can help featured items stand out from the rest.",
+      "groupSlug": "designTitleText",
+      "component": "divi/color-picker",
+      "componentType": "field",
+      "features": {
+        "dynamicContent": {
+          "type": "color"
+        }
+      },
+      "render": true,
+      "priority": 5
+    }
+  ],
+  "attributeDefinitions": {
+    "module": {
+      "type": "object",
+      "selector": "{{selector}}",
+      "settings": {
+        "meta": {
+          "meta": {}
+        },
+        "advanced": {
+          "elements": {
+            "groupType": "group-item",
+            "item": {
+              "groupSlug": "contentElements",
+              "priority": 5,
+              "render": true,
+              "component": {
+                "type": "group",
+                "name": "divi/elements",
+                "props": {
+                  "grouped": false
+                }
+              }
+            }
+          },
+          "html": {},
+          "link": {},
+          "loop": {},
+          "text": {
+            "groupType": "group",
+            "component": {
+              "props": {
+                "fields": {
+                  "color": {
+                    "render": false
+                  }
+                }
+              }
+            }
+          }
+        },
+        "decoration": {
+          "animation": {},
+          "attributes": {
+            "groupType": "group-item",
+            "item": {
+              "groupSlug": "advancedAttributes",
+              "priority": 5,
+              "render": true,
+              "component": {
+                "type": "group",
+                "name": "divi/attributes",
+                "props": {
+                  "grouped": false
+                }
+              }
+            }
+          },
+          "background": {},
+          "border": {},
+          "boxShadow": {},
+          "conditions": {},
+          "disabledOn": {},
+          "filters": {},
+          "interactions": {},
+          "layout": {
+            "groupType": "group-item",
+            "item": {
+              "groupSlug": "designLayout",
+              "priority": 10,
+              "render": true,
+              "component": {
+                "type": "group",
+                "name": "divi/layout",
+                "props": {
+                  "grouped": false
+                }
+              }
+            }
+          },
+          "overflow": {},
+          "order": {},
+          "position": {},
+          "scroll": {},
+          "sizing": {},
+          "spacing": {},
+          "sticky": {},
+          "transform": {},
+          "transition": {},
+          "zIndex": {}
+        }
+      },
+      "styleProps": {
+        "background": {
+          "selector": "{{selector}} .et_pb_pricing_table"
+        },
+        "border": {
+          "selector": "{{selector}} .et_pb_pricing_table"
+        },
+        "spacing": {
+          "selector": "{{selector}} .et_pb_pricing_heading,{{selector}} .et_pb_pricing_content_top,{{selector}} .et_pb_pricing_content",
+          "propertySelectors": {
+            "desktop": {
+              "value": {
+                "padding-left": "{{selector}} .et_pb_pricing_heading,{{selector}} .et_pb_pricing_content_top,{{selector}} .et_pb_pricing_content,{{selector}} .et_pb_button_wrapper",
+                "padding-right": "{{selector}} .et_pb_pricing_heading,{{selector}} .et_pb_pricing_content_top,{{selector}} .et_pb_pricing_content,{{selector}} .et_pb_button_wrapper",
+                "padding-bottom": "{{selector}} .et_pb_pricing_heading,{{selector}} .et_pb_pricing_content_top,{{selector}} .et_pb_pricing_content"
+              }
+            }
+          },
+          "important": true
+        },
+        "sizing": {
+          "important": {
+            "desktop": {
+              "value": {
+                "margin-left": true,
+                "margin-right": true
+              }
+            }
+          }
+        }
+      }
+    },
+    "title": {
+      "type": "object",
+      "selector": "{{selector}} .et_pb_pricing_heading h2,{{selector}} .et_pb_pricing_heading h1.et_pb_pricing_title,{{selector}} .et_pb_pricing_heading h3.et_pb_pricing_title,{{selector}} .et_pb_pricing_heading h4.et_pb_pricing_title,{{selector}} .et_pb_pricing_heading h5.et_pb_pricing_title,{{selector}} .et_pb_pricing_heading h6.et_pb_pricing_title",
+      "settings": {
+        "decoration": {
+          "background": {
+            "groupType": "group-item",
+            "item": {
+              "groupSlug": "designTitleText",
+              "subName": "color",
+              "label": "Table Header Background Color",
+              "description": "Pick a color to use for the background behind pricing table titles.",
+              "priority": 30,
+              "render": true,
+              "features": {
+                "dynamicContent": {
+                  "type": "color"
+                }
+              },
+              "component": {
+                "type": "field",
+                "name": "divi/color-picker"
+              }
+            }
+          },
+          "font": {
+            "groupType": "group-item",
+            "item": {
+              "groupSlug": "designTitleText",
+              "priority": 40,
+              "render": true,
+              "component": {
+                "name": "divi/font",
+                "type": "group",
+                "props": {
+                  "grouped": false,
+                  "fieldLabel": "Title",
+                  "dynamicSubgroupHost": true,
+                  "fields": {
+                    "headingLevel": {
+                      "render": true
+                    }
+                  }
+                }
+              }
+            }
+          }
+        }
+      },
+      "attributes": {
+        "class": "et_pb_pricing_title"
+      },
+      "tagName": "h2",
+      "inlineEditor": "plainText",
+      "allowHtml": true,
+      "elementType": "heading",
+      "childrenSanitizer": "et_core_esc_previously",
+      "styleProps": {
+        "background": {
+          "selector": "{{selector}} .et_pb_pricing_heading"
+        },
+        "font": {
+          "selector": "{{selector}} .et_pb_pricing_heading h2,{{selector}} .et_pb_pricing_heading h1.et_pb_pricing_title,{{selector}} .et_pb_pricing_heading h3.et_pb_pricing_title,{{selector}} .et_pb_pricing_heading h4.et_pb_pricing_title,{{selector}} .et_pb_pricing_heading h5.et_pb_pricing_title,{{selector}} .et_pb_pricing_heading h6.et_pb_pricing_title",
+          "headingLevel": "h2",
+          "important": true
+        }
+      }
+    },
+    "subtitle": {
+      "type": "object",
+      "selector": "{{selector}} .et_pb_best_value",
+      "settings": {
+        "decoration": {
+          "font": {
+            "groupType": "group-item",
+            "item": {
+              "groupSlug": "designSubtitleText",
+              "priority": 20,
+              "render": true,
+              "component": {
+                "name": "divi/font",
+                "type": "group",
+                "props": {
+                  "grouped": false,
+                  "fieldLabel": "Subtitle",
+                  "dynamicSubgroupHost": true
+                }
+              }
+            }
+          }
+        }
+      },
+      "styleProps": {
+        "font": {
+          "important": {
+            "font": {
+              "desktop": {
+                "value": {
+                  "color": true
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "price": {
+      "type": "object",
+      "selector": "{{selector}} .et_pb_et_price .et_pb_sum,{{selector}} .et_pb_pricing_content_top",
+      "settings": {
+        "decoration": {
+          "background": {
+            "groupType": "group-item",
+            "item": {
+              "groupSlug": "designPriceText",
+              "subName": "color",
+              "label": "Pricing Area Background Color",
+              "description": "Pick a color to use for the background area that appears behind the pricing text.",
+              "priority": 30,
+              "render": true,
+              "features": {
+                "dynamicContent": {
+                  "type": "color"
+                }
+              },
+              "component": {
+                "type": "field",
+                "name": "divi/color-picker"
+              }
+            }
+          },
+          "font": {
+            "groupType": "group-item",
+            "item": {
+              "groupSlug": "designPriceText",
+              "priority": 40,
+              "render": true,
+              "component": {
+                "name": "divi/font",
+                "type": "group",
+                "props": {
+                  "grouped": false,
+                  "fieldLabel": "Price",
+                  "dynamicSubgroupHost": true
+                }
+              }
+            }
+          },
+          "border": {
+            "groupType": "group-item",
+            "item": {
+              "groupSlug": "designPriceText",
+              "priority": 50,
+              "render": true,
+              "component": {
+                "name": "divi/border",
+                "type": "group",
+                "props": {
+                  "grouped": false
+                }
+              }
+            }
+          }
+        }
+      },
+      "styleProps": {
+        "background": {
+          "selector": "{{selector}} .et_pb_pricing_content_top"
+        },
+        "border": {
+          "selector": "{{selector}} .et_pb_pricing_content_top"
+        },
+        "font": {
+          "selector": "{{selector}} .et_pb_sum",
+          "propertySelectors": {
+            "font": {
+              "desktop": {
+                "value": {
+                  "text-align": "{{selector}} .et_pb_pricing_content_top"
+                }
+              }
+            }
+          },
+          "important": {
+            "font": {
+              "desktop": {
+                "value": {
+                  "color": true
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "currencyFrequency": {
+      "type": "object",
+      "selector": "{{selector}} .et_pb_frequency,{{selector}} .et_pb_dollar_sign",
+      "settings": {
+        "decoration": {
+          "font": {
+            "groupType": "group-item",
+            "item": {
+              "groupSlug": "designCurrencyFrequencyText",
+              "priority": 20,
+              "render": true,
+              "component": {
+                "name": "divi/font",
+                "type": "group",
+                "props": {
+                  "grouped": false,
+                  "fieldLabel": "Currency & Frequency",
+                  "dynamicSubgroupHost": true
+                }
+              }
+            }
+          }
+        }
+      },
+      "styleProps": {
+        "font": {
+          "important": {
+            "font": {
+              "desktop": {
+                "value": {
+                  "color": true
+                }
+              }
+            }
+          }
+        },
+        "spacing": {
+          "important": {
+            "desktop": {
+              "value": {
+                "margin-left": true
+              }
+            }
+          }
+        }
+      }
+    },
+    "content": {
+      "type": "object",
+      "selector": "{{selector}} .et_pb_pricing li",
+      "settings": {
+        "decoration": {
+          "bodyFont": {
+            "groupType": "group-item",
+            "item": {
+              "groupSlug": "designBodyText",
+              "priority": 20,
+              "render": true,
+              "component": {
+                "name": "divi/font-body",
+                "type": "group",
+                "props": {
+                  "grouped": false,
+                  "dynamicSubgroupHost": true,
+                  "groups": {
+                    "body": {
+                      "fieldLabel": "Body"
+                    }
+                  }
+                }
+              }
+            }
+          }
+        },
+        "advanced": {
+          "bulletColor": {
+            "groupType": "group-item",
+            "item": {
+              "groupSlug": "designBullet",
+              "label": "Bullet Color",
+              "description": "Pick a color to use for the bullets that appear next to each list item within the pricing table's feature area.",
+              "priority": 20,
+              "render": true,
+              "features": {
+                "dynamicContent": {
+                  "type": "color"
+                }
+              },
+              "component": {
+                "type": "field",
+                "name": "divi/color-picker"
+              }
+            }
+          },
+          "showBullet": {
+            "groupType": "group-item",
+            "item": {
+              "groupSlug": "contentElements",
+              "label": "Show Bullets",
+              "description": "Disabling bullets will remove the bullet points that appear next to each list item within the pricing table's feature area.",
+              "category": "layout",
+              "priority": 10,
+              "render": true,
+              "features": {
+                "sticky": false,
+                "preset": [
+                  "html"
+                ]
+              },
+              "component": {
+                "type": "field",
+                "name": "divi/toggle"
+              }
+            }
+          }
+        }
+      },
+      "styleProps": {
+        "selector": "{{selector}} .et_pb_pricing li",
+        "bodyFont": {
+          "selector": "{{selector}} .et_pb_pricing li"
+        }
+      }
+    },
+    "excluded": {
+      "type": "object",
+      "selector": "{{selector}} ul.et_pb_pricing li.et_pb_not_available,{{selector}} ul.et_pb_pricing li.et_pb_not_available span,{{selector}} ul.et_pb_pricing li.et_pb_not_available a",
+      "settings": {
+        "decoration": {
+          "font": {
+            "groupType": "group-item",
+            "item": {
+              "groupSlug": "designExcludedItemText",
+              "priority": 20,
+              "render": true,
+              "component": {
+                "name": "divi/font",
+                "type": "group",
+                "props": {
+                  "grouped": false,
+                  "fieldLabel": "Excluded Item",
+                  "dynamicSubgroupHost": true
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "featuredTable": {
+      "type": "object",
+      "selector": "{{selector}} .et_pb_featured_table",
+      "settings": {
+        "decoration": {
+          "background": {
+            "groupType": "group-item",
+            "item": {
+              "groupSlug": "designLayout",
+              "subName": "color",
+              "label": "Featured Background Color",
+              "description": "Pick a unique color to be used for the background of featured pricing tables. This helps featured tables stand out from the rest.",
+              "groupName": "divi/background",
+              "priority": 10,
+              "render": true,
+              "features": {
+                "dynamicContent": {
+                  "type": "color"
+                }
+              },
+              "component": {
+                "type": "field",
+                "name": "divi/color-picker"
+              }
+            }
+          }
+        },
+        "advanced": {
+          "showDropShadow": {
+            "groupType": "group-item",
+            "item": {
+              "description": "Featured pricing tables have a drop shadow that helps them stand out from the rest. This shadow can be disabled if you wish.",
+              "groupSlug": "designLayout",
+              "label": "Show Featured Drop Shadow",
+              "category": "layout",
+              "priority": 20,
+              "render": true,
+              "features": {
+                "hover": false,
+                "sticky": false
+              },
+              "component": {
+                "type": "field",
+                "name": "divi/toggle"
+              }
+            }
+          }
+        }
+      }
+    },
+    "featuredTitle": {
+      "type": "object",
+      "selector": "{{selector}} .et_pb_featured_table .et_pb_pricing_heading",
+      "settings": {
+        "decoration": {
+          "background": {
+            "groupType": "group-item",
+            "item": {
+              "groupSlug": "designTitleText",
+              "subName": "color",
+              "label": "Featured Header Background Color",
+              "description": "Pick a unique color to use for the background behind pricing table titles in featured pricing tables. Unique colors can help featured items stand out from the rest.",
+              "priority": 3,
+              "render": true,
+              "features": {
+                "dynamicContent": {
+                  "type": "color"
+                }
+              },
+              "component": {
+                "type": "field",
+                "name": "divi/color-picker"
+              }
+            }
+          },
+          "font": {
+            "groupType": "group-item",
+            "item": {
+              "groupSlug": "designTitleText",
+              "attrName": "featuredTitle.decoration.font.font",
+              "subName": "color",
+              "label": "Featured Title Text Color",
+              "description": "Pick a unique color to use for title text in featured pricing tables. Unique colors can help featured items stand out from the rest.",
+              "priority": 5,
+              "render": true,
+              "features": {
+                "dynamicContent": {
+                  "type": "color"
+                }
+              },
+              "component": {
+                "type": "field",
+                "name": "divi/color-picker"
+              }
+            }
+          }
+        }
+      },
+      "styleProps": {
+        "background": {
+          "important": {
+            "desktop": {
+              "value": {
+                "color": true
+              }
+            }
+          }
+        },
+        "font": {
+          "selector": "{{selector}} .et_pb_featured_table .et_pb_pricing_title",
+          "propertySelectors": {
+            "font": {
+              "desktop": {
+                "value": {
+                  "color": "{{selector}} .et_pb_featured_table .et_pb_pricing_heading h2, {{selector}} .et_pb_featured_table .et_pb_pricing_heading .et_pb_pricing_title"
+                }
+              }
+            }
+          },
+          "important": {
+            "font": {
+              "desktop": {
+                "value": {
+                  "color": true
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "featuredContent": {
+      "type": "object",
+      "selector": "{{selector}} .et_pb_featured_table .et_pb_pricing li",
+      "settings": {
+        "decoration": {
+          "font": {
+            "groupType": "group-item",
+            "item": {
+              "groupSlug": "designBodyText",
+              "attrName": "featuredContent.decoration.font.font",
+              "subName": "color",
+              "label": "Featured Body Text Color",
+              "description": "Pick a unique color to use for body text in featured pricing tables. Unique colors can help featured items stand out from the rest.",
+              "priority": 10,
+              "render": true,
+              "features": {
+                "dynamicContent": {
+                  "type": "color"
+                }
+              },
+              "component": {
+                "type": "field",
+                "name": "divi/color-picker"
+              }
+            }
+          }
+        },
+        "advanced": {
+          "bulletColor": {
+            "groupType": "group-item",
+            "item": {
+              "groupSlug": "designBullet",
+              "label": "Featured Bullet Color",
+              "description": "Pick a unique color to use for the bullets that appear next to each list items within featured tabes. Unique colors can help featured items stand out from the rest.",
+              "priority": 10,
+              "render": true,
+              "features": {
+                "dynamicContent": {
+                  "type": "color"
+                }
+              },
+              "component": {
+                "type": "field",
+                "name": "divi/color-picker"
+              }
+            }
+          }
+        }
+      },
+      "styleProps": {
+        "font": {
+          "selector": "{{selector}} .et_pb_featured_table .et_pb_pricing li",
+          "important": {
+            "font": {
+              "desktop": {
+                "value": {
+                  "color": true
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "featuredSubtitle": {
+      "type": "object",
+      "selector": "{{selector}} .et_pb_featured_table .et_pb_best_value",
+      "settings": {
+        "decoration": {
+          "font": {
+            "groupType": "group-item",
+            "item": {
+              "groupSlug": "designSubtitleText",
+              "attrName": "featuredSubtitle.decoration.font.font",
+              "subName": "color",
+              "label": "Featured Subtitle Text Color",
+              "description": "Pick a unique color to use for subtitles in featured pricing tables. Unique colors can help featured items stand out from the rest.",
+              "priority": 10,
+              "render": true,
+              "features": {
+                "dynamicContent": {
+                  "type": "color"
+                }
+              },
+              "component": {
+                "type": "field",
+                "name": "divi/color-picker"
+              }
+            }
+          }
+        }
+      },
+      "styleProps": {
+        "font": {
+          "selector": "{{selector}} .et_pb_featured_table .et_pb_best_value",
+          "propertySelectors": {
+            "font": {
+              "desktop": {
+                "value": {
+                  "color": "{{selector}} .et_pb_featured_table .et_pb_best_value"
+                }
+              }
+            }
+          },
+          "important": {
+            "font": {
+              "desktop": {
+                "value": {
+                  "color": true
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "featuredPrice": {
+      "type": "object",
+      "selector": "{{selector}} .et_pb_featured_table .et_pb_pricing_content_top",
+      "settings": {
+        "decoration": {
+          "background": {
+            "groupType": "group-item",
+            "item": {
+              "groupSlug": "designPriceText",
+              "subName": "color",
+              "label": "Featured Pricing Area Background Color",
+              "description": "Pick a unique color to use for the background area that appears behind the pricing text in featured tables. Unique colors can help featured items stand out from the rest.",
+              "priority": 10,
+              "render": true,
+              "features": {
+                "dynamicContent": {
+                  "type": "color"
+                }
+              },
+              "component": {
+                "type": "field",
+                "name": "divi/color-picker"
+              }
+            }
+          },
+          "font": {
+            "groupType": "group-item",
+            "item": {
+              "groupSlug": "designPriceText",
+              "attrName": "featuredPrice.decoration.font.font",
+              "subName": "color",
+              "label": "Featured Price Text Color",
+              "description": "Pick a unique color to use for price text within featured pricing tables. Unique colors can help featured items stand out from the rest.",
+              "priority": 20,
+              "render": true,
+              "features": {
+                "dynamicContent": {
+                  "type": "color"
+                }
+              },
+              "component": {
+                "type": "field",
+                "name": "divi/color-picker"
+              }
+            }
+          }
+        }
+      },
+      "styleProps": {
+        "font": {
+          "selector": "{{selector}} .et_pb_featured_table .et_pb_et_price .et_pb_sum",
+          "propertySelectors": {
+            "font": {
+              "desktop": {
+                "value": {
+                  "color": "{{selector}} .et_pb_featured_table .et_pb_sum"
+                }
+              }
+            }
+          },
+          "important": {
+            "font": {
+              "desktop": {
+                "value": {
+                  "color": true
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "featuredCurrencyFrequency": {
+      "type": "object",
+      "settings": {
+        "decoration": {
+          "font": {
+            "groupType": "group-item",
+            "item": {
+              "groupSlug": "designCurrencyFrequencyText",
+              "attrName": "featuredCurrencyFrequency.decoration.font.font",
+              "subName": "color",
+              "label": "Featured Currency & Frequency Text Color",
+              "description": "Pick a unique color to use for currency and frequency text within featured pricing tables. Unique colors can help featured items stand out from the rest.",
+              "priority": 10,
+              "render": true,
+              "features": {
+                "dynamicContent": {
+                  "type": "color"
+                }
+              },
+              "component": {
+                "type": "field",
+                "name": "divi/color-picker"
+              }
+            }
+          }
+        }
+      },
+      "selector": "{{selector}} .et_pb_featured_table .et_pb_frequency,{{selector}} .et_pb_featured_table .et_pb_dollar_sign",
+      "styleProps": {
+        "font": {
+          "selector": "{{selector}} .et_pb_featured_table .et_pb_frequency,{{selector}} .et_pb_featured_table .et_pb_dollar_sign",
+          "important": {
+            "font": {
+              "desktop": {
+                "value": {
+                  "color": true
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "featuredExcluded": {
+      "type": "object",
+      "settings": {
+        "decoration": {
+          "font": {
+            "groupType": "group-item",
+            "item": {
+              "groupSlug": "designExcludedItemText",
+              "attrName": "featuredExcluded.decoration.font.font",
+              "subName": "color",
+              "label": "Featured Excluded Item Color",
+              "description": "Pick a unique color to use for excluded list items within featured pricing tables. Unique colors can help featured items stand out from the rest.",
+              "priority": 10,
+              "render": true,
+              "features": {
+                "dynamicContent": {
+                  "type": "color"
+                }
+              },
+              "component": {
+                "type": "field",
+                "name": "divi/color-picker"
+              }
+            }
+          }
+        }
+      },
+      "selector": "{{selector}} .et_pb_featured_table ul.et_pb_pricing li.et_pb_not_available,{{selector}} .et_pb_featured_table ul.et_pb_pricing li.et_pb_not_available span,{{selector}} .et_pb_featured_table ul.et_pb_pricing li.et_pb_not_available a"
+    },
+    "button": {
+      "type": "object",
+      "selector": "{{selector}} .et_pb_button",
+      "settings": {
+        "innerContent": {
+          "groups": {
+            "text": {
+              "groupType": "group-item",
+              "item": {
+                "render": false,
+                "groupSlug": "contentText"
+              }
+            },
+            "link": {
+              "groupType": "group-item",
+              "item": {
+                "groupSlug": "contentLink",
+                "render": false
+              }
+            },
+            "attributes": {
+              "groupType": "group-item",
+              "item": {
+                "groupSlug": "advancedAttributes",
+                "render": false
+              }
+            }
+          }
+        },
+        "decoration": {
+          "background": {},
+          "border": {},
+          "boxShadow": {},
+          "button": {
+            "component": {
+              "name": "divi/button",
+              "props": {
+                "dynamicSubgroupHost": true,
+                "fields": {
+                  "alignment": {
+                    "description": "Align you button to the left, right or center of the module.",
+                    "visible": true,
+                    "multipleChoices": false,
+                    "component": {
+                      "props": {
+                        "options": {
+                          "left": {
+                            "icon": "divi/align-left"
+                          },
+                          "center": {
+                            "icon": "divi/align-center"
+                          },
+                          "right": {
+                            "icon": "divi/align-right"
+                          }
+                        },
+                        "showLabel": false
+                      }
+                    }
+                  }
+                }
+              }
+            }
+          },
+          "font": {},
+          "sizing": {},
+          "spacing": {}
+        }
+      },
+      "attributes": {
+        "class": "et_pb_pricing_table_button"
+      },
+      "elementType": "button",
+      "styleProps": {
+        "selector": "{{selector}} .et_pb_pricing_table_button.et_pb_button",
+        "border": {
+          "important": {
+            "desktop": {
+              "value": {
+                "border-width": true
+              }
+            }
+          }
+        },
+        "button": {
+          "propertySelectors": {
+            "desktop": {
+              "value": {
+                "text-align": "{{selector}} .et_pb_button_wrapper"
+              }
+            }
+          }
+        },
+        "font": {
+          "selector": "{{selector}} .et_pb_pricing_table_button.et_pb_button",
+          "important": {
+            "font": true
+          }
+        },
+        "spacing": {
+          "selector": "{{selector}} .et_pb_pricing_table_button.et_pb_button",
+          "important": {
+            "desktop": {
+              "value": {
+                "padding": true
+              }
+            }
+          }
+        }
+      }
+    },
+    "children": {
+      "type": "object",
+      "settings": {}
+    }
+  },
+  "defaults": {
+    "render": {
+      "_comment": "!!! THIS IS AN AUTOMATICALLY GENERATED FILE - DO NOT EDIT !!!",
+      "module": {
+        "meta": {
+          "adminLabel": {
+            "desktop": {
+              "value": "Pricing Tables"
+            }
+          }
+        }
+      },
+      "content": {
+        "advanced": {
+          "showBullet": {
+            "desktop": {
+              "value": "on"
+            }
+          }
+        }
+      },
+      "featuredTable": {
+        "advanced": {
+          "showDropShadow": {
+            "desktop": {
+              "value": "on"
+            }
+          }
+        }
+      },
+      "button": {
+        "decoration": {
+          "button": {
+            "desktop": {
+              "value": {
+                "icon": {
+                  "enable": "on"
+                }
+              }
+            }
+          }
+        }
+      },
+      "title": {
+        "decoration": {
+          "font": {
+            "font": {
+              "desktop": {
+                "value": {
+                  "headingLevel": "h2"
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "printedStyle": {
+      "_comment": "!!! THIS IS AN AUTOMATICALLY GENERATED FILE - DO NOT EDIT !!!",
+      "module": {
+        "decoration": {
+          "border": {
+            "desktop": {
+              "value": {
+                "styles": {
+                  "all": {
+                    "width": "1px",
+                    "color": "#bebebe",
+                    "style": "solid"
+                  }
+                }
+              }
+            }
+          },
+          "layout": {
+            "desktop": {
+              "value": {
+                "display": "flex",
+                "flexDirection": "row",
+                "columnGap": "30px",
+                "rowGap": "0px"
+              }
+            },
+            "phone": {
+              "value": {
+                "flexDirection": "column"
+              }
+            }
+          },
+          "position": {
+            "desktop": {
+              "value": {
+                "mode": "relative",
+                "origin": {
+                  "relative": "top left"
+                }
+              }
+            }
+          }
+        }
+      },
+      "title": {
+        "decoration": {
+          "font": {
+            "font": {
+              "desktop": {
+                "value": {
+                  "size": "22px",
+                  "lineHeight": "1em"
+                }
+              }
+            }
+          }
+        }
+      },
+      "subtitle": {
+        "decoration": {
+          "font": {
+            "font": {
+              "desktop": {
+                "value": {
+                  "size": "16px",
+                  "lineHeight": "1em"
+                }
+              }
+            }
+          }
+        }
+      },
+      "price": {
+        "decoration": {
+          "font": {
+            "font": {
+              "desktop": {
+                "value": {
+                  "size": "80px",
+                  "lineHeight": "82px"
+                }
+              }
+            }
+          },
+          "border": {
+            "desktop": {
+              "value": {
+                "styles": {
+                  "all": {
+                    "width": "0px",
+                    "color": "#bebebe",
+                    "style": "solid"
+                  },
+                  "bottom": {
+                    "width": "1px",
+                    "color": "#bebebe",
+                    "style": "solid"
+                  }
+                }
+              }
+            }
+          }
+        }
+      },
+      "currencyFrequency": {
+        "decoration": {
+          "font": {
+            "font": {
+              "desktop": {
+                "value": {
+                  "size": "16px"
+                }
+              }
+            }
+          }
+        }
+      }
+    }
+  }
+}

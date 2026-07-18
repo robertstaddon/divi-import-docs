@@ -1,0 +1,324 @@
+{
+  "schemaVersion": 1,
+  "source": "canvas-portal/module.json",
+  "name": "divi/canvas-portal",
+  "slug": "canvas-portal",
+  "title": "Canvas Portal",
+  "titles": "Canvas Portals",
+  "category": "module",
+  "d4Shortcode": "et_pb_canvas_portal",
+  "childrenName": [],
+  "elements": [
+    "module",
+    "canvas",
+    "css"
+  ],
+  "groups": [
+    {
+      "path": "module.advanced.elements",
+      "element": "module",
+      "area": "advanced",
+      "group": "elements",
+      "groupType": "group-item"
+    },
+    {
+      "path": "module.advanced.html",
+      "element": "module",
+      "area": "advanced",
+      "group": "html"
+    },
+    {
+      "path": "module.advanced.link",
+      "element": "module",
+      "area": "advanced",
+      "group": "link"
+    },
+    {
+      "path": "module.decoration.animation",
+      "element": "module",
+      "area": "decoration",
+      "group": "animation"
+    },
+    {
+      "path": "module.decoration.attributes",
+      "element": "module",
+      "area": "decoration",
+      "group": "attributes"
+    },
+    {
+      "path": "module.decoration.background",
+      "element": "module",
+      "area": "decoration",
+      "group": "background"
+    },
+    {
+      "path": "module.decoration.border",
+      "element": "module",
+      "area": "decoration",
+      "group": "border"
+    },
+    {
+      "path": "module.decoration.conditions",
+      "element": "module",
+      "area": "decoration",
+      "group": "conditions"
+    },
+    {
+      "path": "module.decoration.disabledOn",
+      "element": "module",
+      "area": "decoration",
+      "group": "disabledOn"
+    },
+    {
+      "path": "module.decoration.filters",
+      "element": "module",
+      "area": "decoration",
+      "group": "filters"
+    },
+    {
+      "path": "module.decoration.interactions",
+      "element": "module",
+      "area": "decoration",
+      "group": "interactions"
+    },
+    {
+      "path": "module.decoration.overflow",
+      "element": "module",
+      "area": "decoration",
+      "group": "overflow"
+    },
+    {
+      "path": "module.decoration.order",
+      "element": "module",
+      "area": "decoration",
+      "group": "order"
+    },
+    {
+      "path": "module.decoration.position",
+      "element": "module",
+      "area": "decoration",
+      "group": "position"
+    },
+    {
+      "path": "module.decoration.scroll",
+      "element": "module",
+      "area": "decoration",
+      "group": "scroll"
+    },
+    {
+      "path": "module.decoration.sizing",
+      "element": "module",
+      "area": "decoration",
+      "group": "sizing"
+    },
+    {
+      "path": "module.decoration.spacing",
+      "element": "module",
+      "area": "decoration",
+      "group": "spacing"
+    },
+    {
+      "path": "module.decoration.sticky",
+      "element": "module",
+      "area": "decoration",
+      "group": "sticky"
+    },
+    {
+      "path": "module.decoration.boxShadow",
+      "element": "module",
+      "area": "decoration",
+      "group": "boxShadow"
+    },
+    {
+      "path": "module.decoration.transform",
+      "element": "module",
+      "area": "decoration",
+      "group": "transform"
+    },
+    {
+      "path": "module.decoration.transition",
+      "element": "module",
+      "area": "decoration",
+      "group": "transition"
+    },
+    {
+      "path": "module.decoration.zIndex",
+      "element": "module",
+      "area": "decoration",
+      "group": "zIndex"
+    },
+    {
+      "path": "module.meta.meta",
+      "element": "module",
+      "area": "meta",
+      "group": "meta"
+    },
+    {
+      "path": "canvas.advanced.canvasId",
+      "element": "canvas",
+      "area": "advanced",
+      "group": "canvasId",
+      "groupType": "group-item"
+    },
+    {
+      "path": "css.advanced.customCss",
+      "element": "css",
+      "area": "advanced",
+      "group": "customCss"
+    },
+    {
+      "path": "css.advanced.cssId",
+      "element": "css",
+      "area": "advanced",
+      "group": "cssId"
+    },
+    {
+      "path": "css.advanced.cssClass",
+      "element": "css",
+      "area": "advanced",
+      "group": "cssClass"
+    }
+  ],
+  "fields": [
+    {
+      "path": "canvas.advanced.canvasId",
+      "attrName": "canvas.advanced.canvasId",
+      "traversalPath": "canvas.settings.advanced.canvasId.item",
+      "label": "Canvas",
+      "description": "Select a canvas to display in this portal.",
+      "groupSlug": "canvas",
+      "component": "divi/select",
+      "componentType": "field",
+      "options": [],
+      "features": {
+        "hover": false,
+        "sticky": false,
+        "responsive": false,
+        "preset": "content"
+      },
+      "render": true,
+      "priority": 10
+    }
+  ],
+  "attributeDefinitions": {
+    "module": {
+      "type": "object",
+      "selector": "{{selector}}",
+      "styleProps": {},
+      "settings": {
+        "meta": {
+          "meta": {}
+        },
+        "advanced": {
+          "elements": {
+            "groupType": "group-item",
+            "item": {
+              "groupSlug": "contentElements",
+              "priority": 5,
+              "render": true,
+              "component": {
+                "type": "group",
+                "name": "divi/elements",
+                "props": {
+                  "grouped": false
+                }
+              }
+            }
+          },
+          "html": {},
+          "link": {}
+        },
+        "decoration": {
+          "animation": {},
+          "attributes": {},
+          "background": {},
+          "border": {},
+          "conditions": {},
+          "disabledOn": {},
+          "filters": {},
+          "interactions": {},
+          "overflow": {},
+          "order": {},
+          "position": {},
+          "scroll": {},
+          "sizing": {},
+          "spacing": {},
+          "sticky": {},
+          "boxShadow": {},
+          "transform": {},
+          "transition": {},
+          "zIndex": {}
+        }
+      }
+    },
+    "canvas": {
+      "type": "object",
+      "selector": "{{selector}}",
+      "supportsCustomAttributes": false,
+      "settings": {
+        "advanced": {
+          "canvasId": {
+            "groupType": "group-item",
+            "item": {
+              "groupSlug": "canvas",
+              "attrName": "canvas.advanced.canvasId",
+              "label": "Canvas",
+              "description": "Select a canvas to display in this portal.",
+              "priority": 10,
+              "render": true,
+              "features": {
+                "hover": false,
+                "sticky": false,
+                "responsive": false,
+                "preset": "content"
+              },
+              "component": {
+                "type": "field",
+                "name": "divi/select",
+                "props": {
+                  "options": {}
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "css": {
+      "type": "object",
+      "settings": {
+        "advanced": {
+          "customCss": {},
+          "cssId": {},
+          "cssClass": {}
+        }
+      }
+    }
+  },
+  "defaults": {
+    "render": {
+      "_comment": "!!! THIS IS AN AUTOMATICALLY GENERATED FILE - DO NOT EDIT !!!",
+      "module": {
+        "meta": {
+          "adminLabel": {
+            "desktop": {
+              "value": "Canvas Portal"
+            }
+          }
+        }
+      },
+      "canvas": {
+        "advanced": {
+          "canvasId": {
+            "desktop": {
+              "value": ""
+            }
+          }
+        }
+      }
+    },
+    "printedStyle": {
+      "_comment": "!!! THIS IS AN AUTOMATICALLY GENERATED FILE - DO NOT EDIT !!!"
+    }
+  }
+}

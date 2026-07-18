@@ -1,0 +1,1033 @@
+{
+  "schemaVersion": 1,
+  "source": "tooltip/module.json",
+  "name": "divi/tooltip",
+  "slug": "tooltip",
+  "title": "Tooltip",
+  "titles": "Tooltips",
+  "category": "module",
+  "d4Shortcode": "",
+  "childrenName": [],
+  "moduleClassName": "et_pb_tooltip",
+  "elements": [
+    "content",
+    "module"
+  ],
+  "groups": [
+    {
+      "path": "content.innerContent.groupType",
+      "element": "content",
+      "area": "innerContent",
+      "group": "groupType"
+    },
+    {
+      "path": "content.innerContent.item",
+      "element": "content",
+      "area": "innerContent",
+      "group": "item",
+      "component": "divi/richtext"
+    },
+    {
+      "path": "content.decoration.bodyFont",
+      "element": "content",
+      "area": "decoration",
+      "group": "bodyFont"
+    },
+    {
+      "path": "module.advanced.elements",
+      "element": "module",
+      "area": "advanced",
+      "group": "elements"
+    },
+    {
+      "path": "module.advanced.html",
+      "element": "module",
+      "area": "advanced",
+      "group": "html"
+    },
+    {
+      "path": "module.advanced.link",
+      "element": "module",
+      "area": "advanced",
+      "group": "link"
+    },
+    {
+      "path": "module.advanced.loop",
+      "element": "module",
+      "area": "advanced",
+      "group": "loop"
+    },
+    {
+      "path": "module.advanced.tooltip",
+      "element": "module",
+      "area": "advanced",
+      "group": "tooltip",
+      "groupType": "group-items"
+    },
+    {
+      "path": "module.decoration.animation",
+      "element": "module",
+      "area": "decoration",
+      "group": "animation"
+    },
+    {
+      "path": "module.decoration.attributes",
+      "element": "module",
+      "area": "decoration",
+      "group": "attributes"
+    },
+    {
+      "path": "module.decoration.background",
+      "element": "module",
+      "area": "decoration",
+      "group": "background"
+    },
+    {
+      "path": "module.decoration.border",
+      "element": "module",
+      "area": "decoration",
+      "group": "border"
+    },
+    {
+      "path": "module.decoration.boxShadow",
+      "element": "module",
+      "area": "decoration",
+      "group": "boxShadow"
+    },
+    {
+      "path": "module.decoration.conditions",
+      "element": "module",
+      "area": "decoration",
+      "group": "conditions"
+    },
+    {
+      "path": "module.decoration.disabledOn",
+      "element": "module",
+      "area": "decoration",
+      "group": "disabledOn"
+    },
+    {
+      "path": "module.decoration.filters",
+      "element": "module",
+      "area": "decoration",
+      "group": "filters"
+    },
+    {
+      "path": "module.decoration.interactions",
+      "element": "module",
+      "area": "decoration",
+      "group": "interactions"
+    },
+    {
+      "path": "module.decoration.layout",
+      "element": "module",
+      "area": "decoration",
+      "group": "layout"
+    },
+    {
+      "path": "module.decoration.order",
+      "element": "module",
+      "area": "decoration",
+      "group": "order"
+    },
+    {
+      "path": "module.decoration.overflow",
+      "element": "module",
+      "area": "decoration",
+      "group": "overflow"
+    },
+    {
+      "path": "module.decoration.scroll",
+      "element": "module",
+      "area": "decoration",
+      "group": "scroll"
+    },
+    {
+      "path": "module.decoration.sizing",
+      "element": "module",
+      "area": "decoration",
+      "group": "sizing"
+    },
+    {
+      "path": "module.decoration.spacing",
+      "element": "module",
+      "area": "decoration",
+      "group": "spacing"
+    },
+    {
+      "path": "module.decoration.sticky",
+      "element": "module",
+      "area": "decoration",
+      "group": "sticky"
+    },
+    {
+      "path": "module.decoration.transform",
+      "element": "module",
+      "area": "decoration",
+      "group": "transform"
+    },
+    {
+      "path": "module.decoration.transition",
+      "element": "module",
+      "area": "decoration",
+      "group": "transition"
+    },
+    {
+      "path": "module.decoration.zIndex",
+      "element": "module",
+      "area": "decoration",
+      "group": "zIndex"
+    },
+    {
+      "path": "module.meta.meta",
+      "element": "module",
+      "area": "meta",
+      "group": "meta"
+    }
+  ],
+  "fields": [
+    {
+      "path": "content.innerContent",
+      "attrName": "content.innerContent",
+      "traversalPath": "content.settings.innerContent.item",
+      "label": "Body",
+      "description": "Here you can create the content that will be used within the tooltip.",
+      "category": "basic_option",
+      "groupSlug": "contentText",
+      "component": "divi/richtext",
+      "componentType": "field",
+      "features": {
+        "dynamicContent": {
+          "type": "text"
+        },
+        "sticky": false,
+        "preset": "content"
+      },
+      "render": true,
+      "priority": 5
+    },
+    {
+      "path": "module.advanced.tooltip.arrowColor",
+      "attrName": "module.advanced.tooltip",
+      "subName": "arrowColor",
+      "traversalPath": "module.settings.advanced.tooltip.items.arrowColor",
+      "label": "Tooltip Arrow Color",
+      "description": "Choose the fill color for the tooltip arrow. By default this matches the module background color.",
+      "category": "basic_option",
+      "groupSlug": "designTooltip",
+      "component": "divi/color-picker",
+      "componentType": "field",
+      "features": {
+        "responsive": true,
+        "hover": false,
+        "sticky": false,
+        "preset": [
+          "script",
+          "style"
+        ],
+        "dynamicContent": {
+          "type": "color"
+        }
+      },
+      "render": true,
+      "priority": 90
+    },
+    {
+      "path": "module.advanced.tooltip.arrowOffset",
+      "attrName": "module.advanced.tooltip",
+      "subName": "arrowOffset",
+      "traversalPath": "module.settings.advanced.tooltip.items.arrowOffset",
+      "label": "Tooltip Arrow Position",
+      "description": "Slide the arrow along the edge that faces the target.",
+      "category": "basic_option",
+      "groupSlug": "designTooltip",
+      "component": "divi/range",
+      "componentType": "field",
+      "features": {
+        "responsive": true,
+        "hover": false,
+        "sticky": false,
+        "preset": [
+          "script"
+        ],
+        "dynamicContent": {
+          "type": "number"
+        }
+      },
+      "render": true,
+      "priority": 95
+    },
+    {
+      "path": "module.advanced.tooltip.arrowPlacement",
+      "attrName": "module.advanced.tooltip",
+      "subName": "arrowPlacement",
+      "traversalPath": "module.settings.advanced.tooltip.items.arrowPlacement",
+      "label": "Tooltip Arrow Placement",
+      "description": "Choose which tooltip edge shows the arrow and where it sits along that edge (outer ring).",
+      "category": "basic_option",
+      "groupSlug": "designTooltip",
+      "component": "divi/placement-grid-picker",
+      "componentType": "field",
+      "features": {
+        "responsive": true,
+        "hover": false,
+        "sticky": false,
+        "preset": [
+          "script"
+        ]
+      },
+      "render": true,
+      "priority": 91
+    },
+    {
+      "path": "module.advanced.tooltip.arrowSize",
+      "attrName": "module.advanced.tooltip",
+      "subName": "arrowSize",
+      "traversalPath": "module.settings.advanced.tooltip.items.arrowSize",
+      "label": "Tooltip Arrow Size",
+      "description": "Control how large the arrow appears.",
+      "category": "basic_option",
+      "groupSlug": "designTooltip",
+      "component": "divi/range",
+      "componentType": "field",
+      "features": {
+        "responsive": true,
+        "hover": false,
+        "sticky": false,
+        "preset": [
+          "script"
+        ],
+        "dynamicContent": {
+          "type": "number"
+        }
+      },
+      "render": true,
+      "priority": 96
+    },
+    {
+      "path": "module.advanced.tooltip.closeDelay",
+      "attrName": "module.advanced.tooltip",
+      "subName": "closeDelay",
+      "traversalPath": "module.settings.advanced.tooltip.items.closeDelay",
+      "label": "Tooltip Close Delay",
+      "description": "Delay before the tooltip closes (mainly for hover).",
+      "category": "basic_option",
+      "groupSlug": "designTooltip",
+      "component": "divi/range",
+      "componentType": "field",
+      "features": {
+        "responsive": true,
+        "hover": false,
+        "sticky": false,
+        "preset": [
+          "script"
+        ],
+        "dynamicContent": {
+          "type": "number"
+        }
+      },
+      "render": true,
+      "priority": 80
+    },
+    {
+      "path": "module.advanced.tooltip.distance",
+      "attrName": "module.advanced.tooltip",
+      "subName": "distance",
+      "traversalPath": "module.settings.advanced.tooltip.items.distance",
+      "label": "Tooltip Distance",
+      "description": "Gap from the target along the placement direction (main-axis offset).",
+      "category": "basic_option",
+      "groupSlug": "designTooltip",
+      "component": "divi/range",
+      "componentType": "field",
+      "features": {
+        "responsive": true,
+        "hover": false,
+        "sticky": false,
+        "preset": [
+          "script"
+        ],
+        "dynamicContent": {
+          "type": "number"
+        }
+      },
+      "render": true,
+      "priority": 60
+    },
+    {
+      "path": "module.advanced.tooltip.openDelay",
+      "attrName": "module.advanced.tooltip",
+      "subName": "openDelay",
+      "traversalPath": "module.settings.advanced.tooltip.items.openDelay",
+      "label": "Tooltip Open Delay",
+      "description": "Delay before the tooltip opens.",
+      "category": "basic_option",
+      "groupSlug": "designTooltip",
+      "component": "divi/range",
+      "componentType": "field",
+      "features": {
+        "responsive": true,
+        "hover": false,
+        "sticky": false,
+        "preset": [
+          "script"
+        ],
+        "dynamicContent": {
+          "type": "number"
+        }
+      },
+      "render": true,
+      "priority": 70
+    },
+    {
+      "path": "module.advanced.tooltip.placement",
+      "attrName": "module.advanced.tooltip",
+      "subName": "placement",
+      "traversalPath": "module.settings.advanced.tooltip.items.tooltipPlacementGrid",
+      "label": "Tooltip Position",
+      "description": "Inner grid keeps the tooltip within the target; outer ring places it outside. This sets placement, inside/outside bounds, and edge alignment.",
+      "category": "basic_option",
+      "groupSlug": "designTooltip",
+      "component": "divi/placement-grid-picker",
+      "componentType": "field",
+      "features": {
+        "responsive": true,
+        "hover": false,
+        "sticky": false,
+        "preset": [
+          "script"
+        ]
+      },
+      "render": true,
+      "priority": 22
+    },
+    {
+      "path": "module.advanced.tooltip.positionMode",
+      "attrName": "module.advanced.tooltip",
+      "subName": "positionMode",
+      "traversalPath": "module.settings.advanced.tooltip.items.positionMode",
+      "label": "Tooltip Movement",
+      "description": "Anchored keeps the tooltip fixed relative to the target. Follow cursor moves it with the pointer while open.",
+      "category": "basic_option",
+      "groupSlug": "designTooltip",
+      "component": "divi/select",
+      "componentType": "field",
+      "options": [
+        "anchored",
+        "followCursor"
+      ],
+      "features": {
+        "responsive": true,
+        "hover": false,
+        "sticky": false,
+        "preset": [
+          "script"
+        ]
+      },
+      "render": true,
+      "priority": 15
+    },
+    {
+      "path": "module.advanced.tooltip.showArrow",
+      "attrName": "module.advanced.tooltip",
+      "subName": "showArrow",
+      "traversalPath": "module.settings.advanced.tooltip.items.showArrow",
+      "label": "Show Tooltip Arrow",
+      "description": "Display a small pointer toward the parent module.",
+      "category": "basic_option",
+      "groupSlug": "designTooltip",
+      "component": "divi/toggle",
+      "componentType": "field",
+      "features": {
+        "responsive": true,
+        "hover": false,
+        "sticky": false,
+        "preset": [
+          "script"
+        ]
+      },
+      "render": true,
+      "priority": 85
+    },
+    {
+      "path": "module.advanced.tooltip.skid",
+      "attrName": "module.advanced.tooltip",
+      "subName": "skid",
+      "traversalPath": "module.settings.advanced.tooltip.items.skid",
+      "label": "Tooltip Skid",
+      "description": "Shifts the tooltip along the target edge (cross-axis offset from the placement).",
+      "category": "basic_option",
+      "groupSlug": "designTooltip",
+      "component": "divi/range",
+      "componentType": "field",
+      "features": {
+        "responsive": true,
+        "hover": false,
+        "sticky": false,
+        "preset": [
+          "script"
+        ],
+        "dynamicContent": {
+          "type": "number"
+        }
+      },
+      "render": true,
+      "priority": 50
+    },
+    {
+      "path": "module.advanced.tooltip.trigger",
+      "attrName": "module.advanced.tooltip",
+      "subName": "trigger",
+      "traversalPath": "module.settings.advanced.tooltip.items.trigger",
+      "label": "Show Tooltip On",
+      "description": "Choose when the tooltip is shown to visitors.",
+      "category": "basic_option",
+      "groupSlug": "designTooltip",
+      "component": "divi/select",
+      "componentType": "field",
+      "options": [
+        "hover",
+        "click",
+        "always"
+      ],
+      "features": {
+        "responsive": true,
+        "hover": false,
+        "sticky": false,
+        "preset": [
+          "script"
+        ]
+      },
+      "render": true,
+      "priority": 10
+    }
+  ],
+  "attributeDefinitions": {
+    "content": {
+      "type": "object",
+      "selector": "{{selector}} .et_pb_tooltip_inner",
+      "supportsCustomAttributes": true,
+      "elementType": "content",
+      "attributes": {
+        "class": "et_pb_tooltip_inner"
+      },
+      "settings": {
+        "innerContent": {
+          "groupType": "group-item",
+          "item": {
+            "groupSlug": "contentText",
+            "priority": 5,
+            "render": true,
+            "attrName": "content.innerContent",
+            "label": "Body",
+            "description": "Here you can create the content that will be used within the tooltip.",
+            "category": "basic_option",
+            "features": {
+              "dynamicContent": {
+                "type": "text"
+              },
+              "sticky": false,
+              "preset": "content"
+            },
+            "component": {
+              "type": "field",
+              "name": "divi/richtext"
+            }
+          }
+        },
+        "decoration": {
+          "bodyFont": {}
+        }
+      }
+    },
+    "module": {
+      "type": "object",
+      "selector": "{{selector}}",
+      "styleProps": {
+        "background": {},
+        "border": {},
+        "boxShadow": {},
+        "sizing": {},
+        "spacing": {
+          "important": true
+        },
+        "layout": {},
+        "filters": {},
+        "transform": {},
+        "animation": {},
+        "transition": {},
+        "overflow": {}
+      },
+      "settings": {
+        "meta": {
+          "meta": {}
+        },
+        "advanced": {
+          "elements": {},
+          "html": {},
+          "link": {},
+          "loop": {},
+          "tooltip": {
+            "groupType": "group-items",
+            "items": {
+              "trigger": {
+                "groupSlug": "designTooltip",
+                "priority": 10,
+                "render": true,
+                "attrName": "module.advanced.tooltip",
+                "subName": "trigger",
+                "label": "Show Tooltip On",
+                "description": "Choose when the tooltip is shown to visitors.",
+                "category": "basic_option",
+                "features": {
+                  "responsive": true,
+                  "hover": false,
+                  "sticky": false,
+                  "preset": [
+                    "script"
+                  ]
+                },
+                "component": {
+                  "type": "field",
+                  "name": "divi/select",
+                  "props": {
+                    "defaultValue": "hover",
+                    "options": {
+                      "hover": {
+                        "label": "Hover"
+                      },
+                      "click": {
+                        "label": "Click"
+                      },
+                      "always": {
+                        "label": "Always"
+                      }
+                    }
+                  }
+                }
+              },
+              "positionMode": {
+                "groupSlug": "designTooltip",
+                "priority": 15,
+                "render": true,
+                "attrName": "module.advanced.tooltip",
+                "subName": "positionMode",
+                "label": "Tooltip Movement",
+                "description": "Anchored keeps the tooltip fixed relative to the target. Follow cursor moves it with the pointer while open.",
+                "category": "basic_option",
+                "features": {
+                  "responsive": true,
+                  "hover": false,
+                  "sticky": false,
+                  "preset": [
+                    "script"
+                  ]
+                },
+                "component": {
+                  "type": "field",
+                  "name": "divi/select",
+                  "props": {
+                    "defaultValue": "anchored",
+                    "options": {
+                      "anchored": {
+                        "label": "Anchored"
+                      },
+                      "followCursor": {
+                        "label": "Follow Cursor"
+                      }
+                    }
+                  }
+                }
+              },
+              "tooltipPlacementGrid": {
+                "groupSlug": "designTooltip",
+                "priority": 22,
+                "render": true,
+                "attrName": "module.advanced.tooltip",
+                "subName": "placement",
+                "label": "Tooltip Position",
+                "description": "Inner grid keeps the tooltip within the target; outer ring places it outside. This sets placement, inside/outside bounds, and edge alignment.",
+                "category": "basic_option",
+                "features": {
+                  "responsive": true,
+                  "hover": false,
+                  "sticky": false,
+                  "preset": [
+                    "script"
+                  ]
+                },
+                "component": {
+                  "type": "field",
+                  "name": "divi/placement-grid-picker",
+                  "props": {
+                    "layout": "outer-inner",
+                    "defaultValue": "outside top center"
+                  }
+                }
+              },
+              "skid": {
+                "groupSlug": "designTooltip",
+                "priority": 50,
+                "render": true,
+                "attrName": "module.advanced.tooltip",
+                "subName": "skid",
+                "label": "Tooltip Skid",
+                "description": "Shifts the tooltip along the target edge (cross-axis offset from the placement).",
+                "category": "basic_option",
+                "features": {
+                  "responsive": true,
+                  "hover": false,
+                  "sticky": false,
+                  "preset": [
+                    "script"
+                  ],
+                  "dynamicContent": {
+                    "type": "number"
+                  }
+                },
+                "component": {
+                  "type": "field",
+                  "name": "divi/range",
+                  "props": {
+                    "cssProperty": "margin",
+                    "defaultUnit": "px"
+                  }
+                }
+              },
+              "distance": {
+                "groupSlug": "designTooltip",
+                "priority": 60,
+                "render": true,
+                "attrName": "module.advanced.tooltip",
+                "subName": "distance",
+                "label": "Tooltip Distance",
+                "description": "Gap from the target along the placement direction (main-axis offset).",
+                "category": "basic_option",
+                "features": {
+                  "responsive": true,
+                  "hover": false,
+                  "sticky": false,
+                  "preset": [
+                    "script"
+                  ],
+                  "dynamicContent": {
+                    "type": "number"
+                  }
+                },
+                "component": {
+                  "type": "field",
+                  "name": "divi/range",
+                  "props": {
+                    "cssProperty": "margin",
+                    "defaultUnit": "px"
+                  }
+                }
+              },
+              "openDelay": {
+                "groupSlug": "designTooltip",
+                "priority": 70,
+                "render": true,
+                "attrName": "module.advanced.tooltip",
+                "subName": "openDelay",
+                "label": "Tooltip Open Delay",
+                "description": "Delay before the tooltip opens.",
+                "category": "basic_option",
+                "features": {
+                  "responsive": true,
+                  "hover": false,
+                  "sticky": false,
+                  "preset": [
+                    "script"
+                  ],
+                  "dynamicContent": {
+                    "type": "number"
+                  }
+                },
+                "component": {
+                  "type": "field",
+                  "name": "divi/range",
+                  "props": {
+                    "cssProperty": "transition-duration",
+                    "defaultUnit": "ms",
+                    "minLimit": 0
+                  }
+                }
+              },
+              "closeDelay": {
+                "groupSlug": "designTooltip",
+                "priority": 80,
+                "render": true,
+                "attrName": "module.advanced.tooltip",
+                "subName": "closeDelay",
+                "label": "Tooltip Close Delay",
+                "description": "Delay before the tooltip closes (mainly for hover).",
+                "category": "basic_option",
+                "features": {
+                  "responsive": true,
+                  "hover": false,
+                  "sticky": false,
+                  "preset": [
+                    "script"
+                  ],
+                  "dynamicContent": {
+                    "type": "number"
+                  }
+                },
+                "component": {
+                  "type": "field",
+                  "name": "divi/range",
+                  "props": {
+                    "cssProperty": "transition-duration",
+                    "defaultUnit": "ms",
+                    "minLimit": 0
+                  }
+                }
+              },
+              "showArrow": {
+                "groupSlug": "designTooltip",
+                "priority": 85,
+                "render": true,
+                "attrName": "module.advanced.tooltip",
+                "subName": "showArrow",
+                "label": "Show Tooltip Arrow",
+                "description": "Display a small pointer toward the parent module.",
+                "category": "basic_option",
+                "features": {
+                  "responsive": true,
+                  "hover": false,
+                  "sticky": false,
+                  "preset": [
+                    "script"
+                  ]
+                },
+                "component": {
+                  "type": "field",
+                  "name": "divi/toggle",
+                  "props": {
+                    "defaultValue": "off"
+                  }
+                }
+              },
+              "arrowColor": {
+                "groupSlug": "designTooltip",
+                "priority": 90,
+                "render": true,
+                "attrName": "module.advanced.tooltip",
+                "subName": "arrowColor",
+                "label": "Tooltip Arrow Color",
+                "description": "Choose the fill color for the tooltip arrow. By default this matches the module background color.",
+                "category": "basic_option",
+                "features": {
+                  "responsive": true,
+                  "hover": false,
+                  "sticky": false,
+                  "preset": [
+                    "script",
+                    "style"
+                  ],
+                  "dynamicContent": {
+                    "type": "color"
+                  }
+                },
+                "component": {
+                  "type": "field",
+                  "name": "divi/color-picker"
+                }
+              },
+              "arrowPlacement": {
+                "groupSlug": "designTooltip",
+                "priority": 91,
+                "render": true,
+                "attrName": "module.advanced.tooltip",
+                "subName": "arrowPlacement",
+                "label": "Tooltip Arrow Placement",
+                "description": "Choose which tooltip edge shows the arrow and where it sits along that edge (outer ring).",
+                "category": "basic_option",
+                "features": {
+                  "responsive": true,
+                  "hover": false,
+                  "sticky": false,
+                  "preset": [
+                    "script"
+                  ]
+                },
+                "component": {
+                  "type": "field",
+                  "name": "divi/placement-grid-picker",
+                  "props": {
+                    "layout": "outer-only",
+                    "defaultValue": "outside bottom center"
+                  }
+                }
+              },
+              "arrowOffset": {
+                "groupSlug": "designTooltip",
+                "priority": 95,
+                "render": true,
+                "attrName": "module.advanced.tooltip",
+                "subName": "arrowOffset",
+                "label": "Tooltip Arrow Position",
+                "description": "Slide the arrow along the edge that faces the target.",
+                "category": "basic_option",
+                "features": {
+                  "responsive": true,
+                  "hover": false,
+                  "sticky": false,
+                  "preset": [
+                    "script"
+                  ],
+                  "dynamicContent": {
+                    "type": "number"
+                  }
+                },
+                "component": {
+                  "type": "field",
+                  "name": "divi/range",
+                  "props": {
+                    "cssProperty": "margin",
+                    "defaultUnit": "px"
+                  }
+                }
+              },
+              "arrowSize": {
+                "groupSlug": "designTooltip",
+                "priority": 96,
+                "render": true,
+                "attrName": "module.advanced.tooltip",
+                "subName": "arrowSize",
+                "label": "Tooltip Arrow Size",
+                "description": "Control how large the arrow appears.",
+                "category": "basic_option",
+                "features": {
+                  "responsive": true,
+                  "hover": false,
+                  "sticky": false,
+                  "preset": [
+                    "script"
+                  ],
+                  "dynamicContent": {
+                    "type": "number"
+                  }
+                },
+                "component": {
+                  "type": "field",
+                  "name": "divi/range",
+                  "props": {
+                    "cssProperty": "margin",
+                    "defaultUnit": "px"
+                  }
+                }
+              }
+            }
+          }
+        },
+        "decoration": {
+          "animation": {},
+          "attributes": {},
+          "background": {},
+          "border": {},
+          "boxShadow": {},
+          "conditions": {},
+          "disabledOn": {},
+          "filters": {},
+          "interactions": {},
+          "layout": {},
+          "order": {},
+          "overflow": {},
+          "scroll": {},
+          "sizing": {},
+          "spacing": {},
+          "sticky": {},
+          "transform": {},
+          "transition": {},
+          "zIndex": {}
+        }
+      }
+    }
+  },
+  "defaults": {
+    "render": {
+      "_comment": "!!! THIS IS AN AUTOMATICALLY GENERATED FILE - DO NOT EDIT !!!",
+      "module": {
+        "meta": {
+          "adminLabel": {
+            "desktop": {
+              "value": "Tooltip"
+            }
+          }
+        },
+        "advanced": {
+          "tooltip": {
+            "desktop": {
+              "value": {
+                "trigger": "hover",
+                "positionMode": "anchored",
+                "placement": "outside top center",
+                "skid": "0px",
+                "distance": "8px",
+                "openDelay": 0,
+                "closeDelay": 0,
+                "showArrow": "off",
+                "arrowPlacement": "outside bottom center",
+                "arrowOffset": "0px",
+                "arrowSize": "6px"
+              }
+            }
+          }
+        }
+      }
+    },
+    "printedStyle": {
+      "_comment": "!!! THIS IS AN AUTOMATICALLY GENERATED FILE - DO NOT EDIT !!!",
+      "module": {
+        "decoration": {
+          "background": {
+            "desktop": {
+              "value": {
+                "color": "#000000"
+              }
+            }
+          },
+          "border": {
+            "desktop": {
+              "value": {
+                "radius": {
+                  "sync": "on",
+                  "topLeft": "3px",
+                  "topRight": "3px",
+                  "bottomRight": "3px",
+                  "bottomLeft": "3px"
+                }
+              }
+            }
+          },
+          "layout": {
+            "desktop": {
+              "value": {
+                "flexDirection": "column",
+                "alignItems": "stretch"
+              }
+            }
+          },
+          "spacing": {
+            "desktop": {
+              "value": {
+                "padding": {
+                  "top": "3px",
+                  "bottom": "3px",
+                  "left": "6px",
+                  "right": "6px"
+                }
+              }
+            }
+          },
+          "zIndex": {
+            "desktop": {
+              "value": "99999"
+            }
+          }
+        }
+      }
+    }
+  }
+}

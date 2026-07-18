@@ -1,0 +1,1110 @@
+{
+  "schemaVersion": 1,
+  "source": "comments/module.json",
+  "name": "divi/comments",
+  "slug": "comments",
+  "title": "Comments",
+  "titles": "Comments",
+  "category": "module",
+  "d4Shortcode": "et_pb_comments",
+  "childrenName": [],
+  "moduleClassName": "et_pb_comments_module",
+  "elements": [
+    "module",
+    "image",
+    "field",
+    "button",
+    "commentCount",
+    "formTitle",
+    "meta",
+    "commentText"
+  ],
+  "groups": [
+    {
+      "path": "module.advanced.elements",
+      "element": "module",
+      "area": "advanced",
+      "group": "elements",
+      "groupType": "group-item"
+    },
+    {
+      "path": "module.advanced.html",
+      "element": "module",
+      "area": "advanced",
+      "group": "html"
+    },
+    {
+      "path": "module.advanced.link",
+      "element": "module",
+      "area": "advanced",
+      "group": "link"
+    },
+    {
+      "path": "module.advanced.loop",
+      "element": "module",
+      "area": "advanced",
+      "group": "loop"
+    },
+    {
+      "path": "module.advanced.text",
+      "element": "module",
+      "area": "advanced",
+      "group": "text"
+    },
+    {
+      "path": "module.advanced.showReply",
+      "element": "module",
+      "area": "advanced",
+      "group": "showReply",
+      "groupType": "group-item"
+    },
+    {
+      "path": "module.decoration.animation",
+      "element": "module",
+      "area": "decoration",
+      "group": "animation"
+    },
+    {
+      "path": "module.decoration.attributes",
+      "element": "module",
+      "area": "decoration",
+      "group": "attributes"
+    },
+    {
+      "path": "module.decoration.background",
+      "element": "module",
+      "area": "decoration",
+      "group": "background"
+    },
+    {
+      "path": "module.decoration.border",
+      "element": "module",
+      "area": "decoration",
+      "group": "border"
+    },
+    {
+      "path": "module.decoration.boxShadow",
+      "element": "module",
+      "area": "decoration",
+      "group": "boxShadow"
+    },
+    {
+      "path": "module.decoration.conditions",
+      "element": "module",
+      "area": "decoration",
+      "group": "conditions"
+    },
+    {
+      "path": "module.decoration.disabledOn",
+      "element": "module",
+      "area": "decoration",
+      "group": "disabledOn"
+    },
+    {
+      "path": "module.decoration.filters",
+      "element": "module",
+      "area": "decoration",
+      "group": "filters"
+    },
+    {
+      "path": "module.decoration.interactions",
+      "element": "module",
+      "area": "decoration",
+      "group": "interactions"
+    },
+    {
+      "path": "module.decoration.layout",
+      "element": "module",
+      "area": "decoration",
+      "group": "layout"
+    },
+    {
+      "path": "module.decoration.overflow",
+      "element": "module",
+      "area": "decoration",
+      "group": "overflow"
+    },
+    {
+      "path": "module.decoration.order",
+      "element": "module",
+      "area": "decoration",
+      "group": "order"
+    },
+    {
+      "path": "module.decoration.position",
+      "element": "module",
+      "area": "decoration",
+      "group": "position"
+    },
+    {
+      "path": "module.decoration.scroll",
+      "element": "module",
+      "area": "decoration",
+      "group": "scroll"
+    },
+    {
+      "path": "module.decoration.sizing",
+      "element": "module",
+      "area": "decoration",
+      "group": "sizing"
+    },
+    {
+      "path": "module.decoration.spacing",
+      "element": "module",
+      "area": "decoration",
+      "group": "spacing"
+    },
+    {
+      "path": "module.decoration.sticky",
+      "element": "module",
+      "area": "decoration",
+      "group": "sticky"
+    },
+    {
+      "path": "module.decoration.transform",
+      "element": "module",
+      "area": "decoration",
+      "group": "transform"
+    },
+    {
+      "path": "module.decoration.transition",
+      "element": "module",
+      "area": "decoration",
+      "group": "transition"
+    },
+    {
+      "path": "module.decoration.zIndex",
+      "element": "module",
+      "area": "decoration",
+      "group": "zIndex"
+    },
+    {
+      "path": "module.meta.meta",
+      "element": "module",
+      "area": "meta",
+      "group": "meta"
+    },
+    {
+      "path": "image.advanced.showAvatar",
+      "element": "image",
+      "area": "advanced",
+      "group": "showAvatar",
+      "groupType": "group-item"
+    },
+    {
+      "path": "image.decoration.image",
+      "element": "image",
+      "area": "decoration",
+      "group": "image",
+      "groupType": "group",
+      "component": "divi/image"
+    },
+    {
+      "path": "button.decoration.background",
+      "element": "button",
+      "area": "decoration",
+      "group": "background"
+    },
+    {
+      "path": "button.decoration.border",
+      "element": "button",
+      "area": "decoration",
+      "group": "border"
+    },
+    {
+      "path": "button.decoration.boxShadow",
+      "element": "button",
+      "area": "decoration",
+      "group": "boxShadow"
+    },
+    {
+      "path": "button.decoration.button",
+      "element": "button",
+      "area": "decoration",
+      "group": "button"
+    },
+    {
+      "path": "button.decoration.font",
+      "element": "button",
+      "area": "decoration",
+      "group": "font"
+    },
+    {
+      "path": "button.decoration.sizing",
+      "element": "button",
+      "area": "decoration",
+      "group": "sizing"
+    },
+    {
+      "path": "button.decoration.spacing",
+      "element": "button",
+      "area": "decoration",
+      "group": "spacing"
+    },
+    {
+      "path": "commentCount.advanced.showCount",
+      "element": "commentCount",
+      "area": "advanced",
+      "group": "showCount",
+      "groupType": "group-item"
+    },
+    {
+      "path": "commentCount.decoration.font",
+      "element": "commentCount",
+      "area": "decoration",
+      "group": "font"
+    },
+    {
+      "path": "formTitle.decoration.font",
+      "element": "formTitle",
+      "area": "decoration",
+      "group": "font"
+    },
+    {
+      "path": "meta.advanced.showMeta",
+      "element": "meta",
+      "area": "advanced",
+      "group": "showMeta",
+      "groupType": "group-item"
+    },
+    {
+      "path": "meta.decoration.font",
+      "element": "meta",
+      "area": "decoration",
+      "group": "font"
+    },
+    {
+      "path": "commentText.decoration.font",
+      "element": "commentText",
+      "area": "decoration",
+      "group": "font"
+    }
+  ],
+  "fields": [
+    {
+      "path": "commentCount.advanced.showCount",
+      "attrName": "commentCount.advanced.showCount",
+      "traversalPath": "commentCount.settings.advanced.showCount.item",
+      "label": "Show Comment Count",
+      "description": "Disabling the comment count will remove the number of comments from the top of the module.",
+      "category": "configuration",
+      "groupSlug": "contentElements",
+      "component": "divi/toggle",
+      "componentType": "field",
+      "options": [
+        "off",
+        "on"
+      ],
+      "features": {
+        "sticky": false,
+        "preset": [
+          "html"
+        ]
+      },
+      "render": true,
+      "priority": 15
+    },
+    {
+      "path": "image",
+      "attrName": "image",
+      "traversalPath": "image.settings.decoration.image.component.props"
+    },
+    {
+      "path": "image.advanced.showAvatar",
+      "attrName": "image.advanced.showAvatar",
+      "traversalPath": "image.settings.advanced.showAvatar.item",
+      "label": "Show Author Avatar",
+      "description": "Disabling the author avatar will remove the profile picture from the module.",
+      "category": "configuration",
+      "groupSlug": "contentElements",
+      "component": "divi/toggle",
+      "componentType": "field",
+      "options": [
+        "off",
+        "on"
+      ],
+      "features": {
+        "sticky": false,
+        "preset": [
+          "html"
+        ]
+      },
+      "render": true,
+      "priority": 5
+    },
+    {
+      "path": "meta.advanced.showMeta",
+      "attrName": "meta.advanced.showMeta",
+      "traversalPath": "meta.settings.advanced.showMeta.item",
+      "label": "Show Meta",
+      "description": "Turn meta on or off.",
+      "category": "configuration",
+      "groupSlug": "contentElements",
+      "component": "divi/toggle",
+      "componentType": "field",
+      "options": [
+        "off",
+        "on"
+      ],
+      "features": {
+        "sticky": false,
+        "preset": [
+          "html"
+        ]
+      },
+      "render": true,
+      "priority": 20
+    },
+    {
+      "path": "module.advanced.showReply",
+      "attrName": "module.advanced.showReply",
+      "traversalPath": "module.settings.advanced.showReply.item",
+      "label": "Show Reply Button",
+      "description": "Disabling the reply button will prevent visitors from creating threaded comments.",
+      "category": "configuration",
+      "groupSlug": "contentElements",
+      "component": "divi/toggle",
+      "componentType": "field",
+      "options": [
+        "off",
+        "on"
+      ],
+      "features": {
+        "sticky": false,
+        "preset": [
+          "html"
+        ]
+      },
+      "render": true,
+      "priority": 10
+    }
+  ],
+  "attributeDefinitions": {
+    "module": {
+      "type": "object",
+      "selector": "{{selector}}",
+      "styleProps": {
+        "spacing": {
+          "important": true
+        },
+        "border": {
+          "important": true
+        },
+        "layout": {
+          "selector": "{{selector}}, {{selector}} #comment-wrap"
+        }
+      },
+      "settings": {
+        "meta": {
+          "meta": {}
+        },
+        "advanced": {
+          "elements": {
+            "groupType": "group-item",
+            "item": {
+              "groupSlug": "contentElements",
+              "priority": 5,
+              "render": true,
+              "component": {
+                "type": "group",
+                "name": "divi/elements",
+                "props": {
+                  "grouped": false
+                }
+              }
+            }
+          },
+          "html": {},
+          "link": {},
+          "loop": {},
+          "text": {},
+          "showReply": {
+            "groupType": "group-item",
+            "item": {
+              "groupSlug": "contentElements",
+              "priority": 10,
+              "render": true,
+              "attrName": "module.advanced.showReply",
+              "label": "Show Reply Button",
+              "description": "Disabling the reply button will prevent visitors from creating threaded comments.",
+              "category": "configuration",
+              "features": {
+                "sticky": false,
+                "preset": [
+                  "html"
+                ]
+              },
+              "component": {
+                "type": "field",
+                "name": "divi/toggle",
+                "props": {
+                  "options": {
+                    "off": "No",
+                    "on": "Yes"
+                  }
+                }
+              }
+            }
+          }
+        },
+        "decoration": {
+          "animation": {},
+          "attributes": {},
+          "background": {},
+          "border": {},
+          "boxShadow": {},
+          "conditions": {},
+          "disabledOn": {},
+          "filters": {},
+          "interactions": {},
+          "layout": {},
+          "overflow": {},
+          "order": {},
+          "position": {},
+          "scroll": {},
+          "sizing": {},
+          "spacing": {},
+          "sticky": {},
+          "transform": {},
+          "transition": {},
+          "zIndex": {}
+        }
+      }
+    },
+    "image": {
+      "type": "object",
+      "selector": "{{selector}} .commentlist img.avatar",
+      "elementType": "image",
+      "settings": {
+        "advanced": {
+          "showAvatar": {
+            "groupType": "group-item",
+            "item": {
+              "groupSlug": "contentElements",
+              "priority": 5,
+              "render": true,
+              "attrName": "image.advanced.showAvatar",
+              "label": "Show Author Avatar",
+              "description": "Disabling the author avatar will remove the profile picture from the module.",
+              "category": "configuration",
+              "features": {
+                "sticky": false,
+                "preset": [
+                  "html"
+                ]
+              },
+              "component": {
+                "type": "field",
+                "name": "divi/toggle",
+                "props": {
+                  "options": {
+                    "off": "No",
+                    "on": "Yes"
+                  }
+                }
+              }
+            }
+          }
+        },
+        "decoration": {
+          "image": {
+            "panel": "design",
+            "groupType": "group",
+            "groupName": "image",
+            "priority": 10,
+            "component": {
+              "type": "group",
+              "name": "divi/image",
+              "props": {
+                "attrName": "image",
+                "groupLabel": "Image",
+                "grouped": true,
+                "dynamicSubgroupHost": true,
+                "presetGroup": "divi/image"
+              }
+            }
+          }
+        }
+      },
+      "styleProps": {
+        "boxShadow": {
+          "selector": "{{selector}} .commentlist img.avatar"
+        },
+        "border": {
+          "propertySelectors": {
+            "desktop": {
+              "value": {
+                "border-radius": "{{selector}}.et_pb_comments_module .commentlist li img.avatar",
+                "border-style": "{{selector}}.et_pb_comments_module .commentlist li img.avatar"
+              }
+            }
+          }
+        }
+      }
+    },
+    "field": {
+      "type": "object",
+      "selector": "{{selector}} #commentform textarea, {{selector}} #commentform input[type='text'], {{selector}} #commentform input[type='email'], {{selector}} #commentform input[type='url']",
+      "elementType": "field",
+      "settings": {
+        "decoration": {},
+        "advanced": {}
+      },
+      "styleProps": {
+        "font": {
+          "important": true
+        },
+        "border": {
+          "important": true
+        },
+        "spacing": {
+          "propertySelectors": {
+            "desktop": {
+              "value": {
+                "margin": "{{selector}} #commentform .comment-form-comment, {{selector}} #commentform .comment-form-author, {{selector}} #commentform .comment-form-email, {{selector}} #commentform .comment-form-url"
+              }
+            }
+          }
+        },
+        "focus": {
+          "selector": "{{selector}} #commentform textarea:focus, {{selector}} #commentform input[type='text']:focus, {{selector}} #commentform input[type='email']:focus, {{selector}} #commentform input[type='url']:focus"
+        },
+        "placeholder": {
+          "selector": "{{selector}} #commentform textarea::-webkit-input-placeholder, {{selector}} #commentform textarea::-moz-placeholder, {{selector}} #commentform textarea:-ms-input-placeholder, {{selector}} #commentform input::-webkit-input-placeholder, {{selector}} #commentform input::-moz-placeholder, {{selector}} #commentform input:-ms-input-placeholder"
+        }
+      }
+    },
+    "button": {
+      "type": "object",
+      "selector": "",
+      "elementType": "button",
+      "settings": {
+        "decoration": {
+          "background": {},
+          "border": {},
+          "boxShadow": {},
+          "button": {
+            "component": {
+              "props": {
+                "dynamicSubgroupHost": true,
+                "fields": {
+                  "buttonIconGroup": {
+                    "component": {
+                      "props": {
+                        "fields": {
+                          "settings": {
+                            "features": {
+                              "responsive": true
+                            }
+                          }
+                        }
+                      }
+                    }
+                  },
+                  "fontGroup": {
+                    "component": {
+                      "props": {
+                        "fields": {
+                          "lineHeight": {
+                            "render": false
+                          },
+                          "textAlign": {
+                            "render": false
+                          }
+                        }
+                      }
+                    }
+                  },
+                  "alignment": {
+                    "visible": true
+                  }
+                }
+              }
+            }
+          },
+          "font": {},
+          "sizing": {},
+          "spacing": {}
+        }
+      },
+      "styleProps": {
+        "selector": "{{selector}}.et_pb_comments_module .et_pb_button",
+        "boxShadow": {
+          "selector": "{{selector}} .et_pb_button",
+          "propertySelectors": {
+            "desktop": {
+              "value": {
+                "box-shadow": "{{selector}} .et_pb_button"
+              }
+            }
+          }
+        },
+        "button": {
+          "propertySelectors": {
+            "desktop": {
+              "value": {
+                "text-align": "{{selector}} .form-submit"
+              }
+            }
+          }
+        },
+        "spacing": {
+          "important": true
+        }
+      }
+    },
+    "commentCount": {
+      "type": "object",
+      "selector": "",
+      "elementType": "heading",
+      "styleProps": {
+        "selector": "{{selector}} h1.page_title, {{selector}} h2.page_title, {{selector}} h3.page_title, {{selector}} h4.page_title, {{selector}} h5.page_title, {{selector}} h6.page_title",
+        "font": {
+          "important": {
+            "font": {
+              "desktop": {
+                "value": {
+                  "color": true
+                }
+              }
+            }
+          }
+        }
+      },
+      "settings": {
+        "advanced": {
+          "showCount": {
+            "groupType": "group-item",
+            "item": {
+              "groupSlug": "contentElements",
+              "priority": 15,
+              "render": true,
+              "attrName": "commentCount.advanced.showCount",
+              "label": "Show Comment Count",
+              "description": "Disabling the comment count will remove the number of comments from the top of the module.",
+              "category": "configuration",
+              "features": {
+                "sticky": false,
+                "preset": [
+                  "html"
+                ]
+              },
+              "component": {
+                "type": "field",
+                "name": "divi/toggle",
+                "props": {
+                  "options": {
+                    "off": "No",
+                    "on": "Yes"
+                  }
+                }
+              }
+            }
+          }
+        },
+        "decoration": {
+          "font": {
+            "priority": 10,
+            "component": {
+              "props": {
+                "groupLabel": "Comment Count Text",
+                "fieldLabel": "Comment Count",
+                "dynamicSubgroupHost": true
+              }
+            }
+          }
+        }
+      }
+    },
+    "formTitle": {
+      "type": "object",
+      "selector": "",
+      "elementType": "heading",
+      "settings": {
+        "decoration": {
+          "font": {
+            "priority": 10,
+            "component": {
+              "props": {
+                "groupLabel": "Form Title Text",
+                "fieldLabel": "Form Title",
+                "dynamicSubgroupHost": true,
+                "dynamicSubgroupHostLayoutStyle": "flex"
+              }
+            }
+          }
+        }
+      },
+      "styleProps": {
+        "selector": "{{selector}} .comment-reply-title"
+      }
+    },
+    "meta": {
+      "type": "object",
+      "selector": "",
+      "elementType": "element",
+      "styleProps": {
+        "selector": "{{selector}} .comment_postinfo span",
+        "font": {
+          "propertySelectors": {
+            "font": {
+              "desktop": {
+                "value": {
+                  "text-align": "{{selector}} .comment_postinfo"
+                }
+              }
+            }
+          },
+          "important": {
+            "desktop": {
+              "value": true
+            }
+          }
+        }
+      },
+      "settings": {
+        "advanced": {
+          "showMeta": {
+            "groupType": "group-item",
+            "item": {
+              "groupSlug": "contentElements",
+              "priority": 20,
+              "render": true,
+              "attrName": "meta.advanced.showMeta",
+              "label": "Show Meta",
+              "description": "Turn meta on or off.",
+              "category": "configuration",
+              "features": {
+                "sticky": false,
+                "preset": [
+                  "html"
+                ]
+              },
+              "component": {
+                "type": "field",
+                "name": "divi/toggle",
+                "props": {
+                  "options": {
+                    "off": "No",
+                    "on": "Yes"
+                  }
+                }
+              }
+            }
+          }
+        },
+        "decoration": {
+          "font": {
+            "priority": 10,
+            "component": {
+              "props": {
+                "groupLabel": "Meta Text",
+                "fieldLabel": "Meta",
+                "dynamicSubgroupHost": true
+              }
+            }
+          }
+        }
+      }
+    },
+    "commentText": {
+      "type": "object",
+      "selector": "",
+      "elementType": "content",
+      "settings": {
+        "decoration": {
+          "font": {
+            "priority": 10,
+            "component": {
+              "props": {
+                "groupLabel": "Comment Text",
+                "fieldLabel": "Comment",
+                "dynamicSubgroupHost": true
+              }
+            }
+          }
+        }
+      },
+      "styleProps": {
+        "selector": "{{selector}} .comment-content p",
+        "font": {
+          "important": {
+            "font": {
+              "desktop": {
+                "value": {
+                  "color": true
+                }
+              }
+            }
+          }
+        }
+      }
+    }
+  },
+  "defaults": {
+    "render": {
+      "_comment": "!!! THIS IS AN AUTOMATICALLY GENERATED FILE - DO NOT EDIT !!!",
+      "module": {
+        "meta": {
+          "adminLabel": {
+            "desktop": {
+              "value": "Comments"
+            }
+          }
+        },
+        "advanced": {
+          "showReply": {
+            "desktop": {
+              "value": "on"
+            }
+          },
+          "text": {
+            "text": {
+              "desktop": {
+                "value": {
+                  "color": "light"
+                }
+              }
+            }
+          }
+        }
+      },
+      "image": {
+        "advanced": {
+          "showAvatar": {
+            "desktop": {
+              "value": "on"
+            }
+          }
+        }
+      },
+      "field": {
+        "decoration": {
+          "border": {
+            "desktop": {
+              "value": {
+                "radius": {
+                  "sync": "on",
+                  "topLeft": "3px",
+                  "topRight": "3px",
+                  "bottomLeft": "3px",
+                  "bottomRight": "3px"
+                },
+                "styles": {
+                  "all": {
+                    "color": "",
+                    "style": "solid"
+                  }
+                }
+              }
+            }
+          }
+        },
+        "advanced": {
+          "focusUseBorder": {
+            "desktop": {
+              "value": "off"
+            }
+          },
+          "focus": {
+            "border": {
+              "desktop": {
+                "value": {
+                  "radius": {
+                    "sync": "on",
+                    "topLeft": "3px",
+                    "topRight": "3px",
+                    "bottomLeft": "3px",
+                    "bottomRight": "3px"
+                  },
+                  "styles": {
+                    "all": {
+                      "color": "",
+                      "style": "solid"
+                    }
+                  }
+                }
+              }
+            }
+          }
+        }
+      },
+      "button": {
+        "decoration": {
+          "button": {
+            "desktop": {
+              "value": {
+                "icon": {
+                  "enable": "on"
+                }
+              }
+            }
+          }
+        }
+      },
+      "commentCount": {
+        "decoration": {
+          "font": {
+            "font": {
+              "desktop": {
+                "value": {
+                  "headingLevel": "h1"
+                }
+              }
+            }
+          }
+        },
+        "advanced": {
+          "showCount": {
+            "desktop": {
+              "value": "on"
+            }
+          }
+        }
+      },
+      "formTitle": {
+        "decoration": {
+          "font": {
+            "font": {
+              "desktop": {
+                "value": {
+                  "headingLevel": "h3"
+                }
+              }
+            }
+          }
+        }
+      },
+      "meta": {
+        "advanced": {
+          "showMeta": {
+            "desktop": {
+              "value": "on"
+            }
+          }
+        }
+      }
+    },
+    "printedStyle": {
+      "_comment": "!!! THIS IS AN AUTOMATICALLY GENERATED FILE - DO NOT EDIT !!!",
+      "module": {
+        "advanced": {
+          "text": {
+            "text": {
+              "desktop": {
+                "value": {
+                  "color": "light"
+                }
+              }
+            }
+          }
+        },
+        "decoration": {
+          "layout": {
+            "desktop": {
+              "value": {
+                "flexDirection": "column"
+              }
+            }
+          }
+        }
+      },
+      "field": {
+        "decoration": {
+          "font": {
+            "font": {
+              "desktop": {
+                "value": {
+                  "lineHeight": "1em",
+                  "size": "18px",
+                  "letterSpacing": "0px"
+                }
+              }
+            }
+          }
+        }
+      },
+      "button": {
+        "decoration": {
+          "border": {
+            "desktop": {
+              "value": {
+                "styles": {
+                  "all": {
+                    "color": "",
+                    "style": "solid"
+                  }
+                }
+              }
+            }
+          },
+          "font": {
+            "font": {
+              "desktop": {
+                "value": {
+                  "color": ""
+                }
+              }
+            }
+          }
+        }
+      },
+      "commentCount": {
+        "decoration": {
+          "font": {
+            "font": {
+              "desktop": {
+                "value": {
+                  "lineHeight": "1em"
+                }
+              }
+            }
+          }
+        }
+      },
+      "formTitle": {
+        "decoration": {
+          "font": {
+            "font": {
+              "desktop": {
+                "value": {
+                  "lineHeight": "1em"
+                }
+              }
+            }
+          }
+        }
+      },
+      "meta": {
+        "decoration": {
+          "font": {
+            "font": {
+              "desktop": {
+                "value": {
+                  "lineHeight": "1em",
+                  "size": "14px",
+                  "letterSpacing": "0px"
+                }
+              }
+            }
+          }
+        }
+      },
+      "commentText": {
+        "decoration": {
+          "font": {
+            "font": {
+              "desktop": {
+                "value": {
+                  "lineHeight": "1em",
+                  "size": "14px",
+                  "letterSpacing": "0px"
+                }
+              }
+            }
+          }
+        }
+      }
+    }
+  }
+}

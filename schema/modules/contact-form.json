@@ -1,0 +1,1028 @@
+{
+  "schemaVersion": 1,
+  "source": "contact-form/module.json",
+  "name": "divi/contact-form",
+  "slug": "contact-form",
+  "title": "Contact Form",
+  "titles": "Contact Forms",
+  "category": "module",
+  "d4Shortcode": "et_pb_contact_form",
+  "childrenName": [
+    "divi/contact-field"
+  ],
+  "moduleClassName": "et_pb_contact_form_container",
+  "elements": [
+    "module",
+    "title",
+    "captcha",
+    "field",
+    "checkbox",
+    "radio",
+    "button",
+    "email",
+    "redirect"
+  ],
+  "groups": [
+    {
+      "path": "module.advanced.elements",
+      "element": "module",
+      "area": "advanced",
+      "group": "elements",
+      "groupType": "group-item"
+    },
+    {
+      "path": "module.advanced.html",
+      "element": "module",
+      "area": "advanced",
+      "group": "html"
+    },
+    {
+      "path": "module.advanced.link",
+      "element": "module",
+      "area": "advanced",
+      "group": "link"
+    },
+    {
+      "path": "module.advanced.loop",
+      "element": "module",
+      "area": "advanced",
+      "group": "loop"
+    },
+    {
+      "path": "module.advanced.text",
+      "element": "module",
+      "area": "advanced",
+      "group": "text"
+    },
+    {
+      "path": "module.advanced.successMessage",
+      "element": "module",
+      "area": "advanced",
+      "group": "successMessage",
+      "groupType": "group-item"
+    },
+    {
+      "path": "module.decoration.layout",
+      "element": "module",
+      "area": "decoration",
+      "group": "layout"
+    },
+    {
+      "path": "module.decoration.animation",
+      "element": "module",
+      "area": "decoration",
+      "group": "animation"
+    },
+    {
+      "path": "module.decoration.attributes",
+      "element": "module",
+      "area": "decoration",
+      "group": "attributes"
+    },
+    {
+      "path": "module.decoration.background",
+      "element": "module",
+      "area": "decoration",
+      "group": "background"
+    },
+    {
+      "path": "module.decoration.border",
+      "element": "module",
+      "area": "decoration",
+      "group": "border"
+    },
+    {
+      "path": "module.decoration.boxShadow",
+      "element": "module",
+      "area": "decoration",
+      "group": "boxShadow"
+    },
+    {
+      "path": "module.decoration.conditions",
+      "element": "module",
+      "area": "decoration",
+      "group": "conditions"
+    },
+    {
+      "path": "module.decoration.disabledOn",
+      "element": "module",
+      "area": "decoration",
+      "group": "disabledOn"
+    },
+    {
+      "path": "module.decoration.filters",
+      "element": "module",
+      "area": "decoration",
+      "group": "filters"
+    },
+    {
+      "path": "module.decoration.interactions",
+      "element": "module",
+      "area": "decoration",
+      "group": "interactions"
+    },
+    {
+      "path": "module.decoration.overflow",
+      "element": "module",
+      "area": "decoration",
+      "group": "overflow"
+    },
+    {
+      "path": "module.decoration.order",
+      "element": "module",
+      "area": "decoration",
+      "group": "order"
+    },
+    {
+      "path": "module.decoration.position",
+      "element": "module",
+      "area": "decoration",
+      "group": "position"
+    },
+    {
+      "path": "module.decoration.scroll",
+      "element": "module",
+      "area": "decoration",
+      "group": "scroll"
+    },
+    {
+      "path": "module.decoration.sizing",
+      "element": "module",
+      "area": "decoration",
+      "group": "sizing"
+    },
+    {
+      "path": "module.decoration.spacing",
+      "element": "module",
+      "area": "decoration",
+      "group": "spacing"
+    },
+    {
+      "path": "module.decoration.sticky",
+      "element": "module",
+      "area": "decoration",
+      "group": "sticky"
+    },
+    {
+      "path": "module.decoration.transform",
+      "element": "module",
+      "area": "decoration",
+      "group": "transform"
+    },
+    {
+      "path": "module.decoration.transition",
+      "element": "module",
+      "area": "decoration",
+      "group": "transition"
+    },
+    {
+      "path": "module.decoration.zIndex",
+      "element": "module",
+      "area": "decoration",
+      "group": "zIndex"
+    },
+    {
+      "path": "module.meta.meta",
+      "element": "module",
+      "area": "meta",
+      "group": "meta"
+    },
+    {
+      "path": "title.innerContent.groupType",
+      "element": "title",
+      "area": "innerContent",
+      "group": "groupType"
+    },
+    {
+      "path": "title.innerContent.item",
+      "element": "title",
+      "area": "innerContent",
+      "group": "item",
+      "component": "divi/text"
+    },
+    {
+      "path": "title.decoration.font",
+      "element": "title",
+      "area": "decoration",
+      "group": "font"
+    },
+    {
+      "path": "captcha.decoration.font",
+      "element": "captcha",
+      "area": "decoration",
+      "group": "font"
+    },
+    {
+      "path": "button.innerContent.groupType",
+      "element": "button",
+      "area": "innerContent",
+      "group": "groupType"
+    },
+    {
+      "path": "button.innerContent.item",
+      "element": "button",
+      "area": "innerContent",
+      "group": "item",
+      "component": "divi/text"
+    },
+    {
+      "path": "button.decoration.background",
+      "element": "button",
+      "area": "decoration",
+      "group": "background"
+    },
+    {
+      "path": "button.decoration.border",
+      "element": "button",
+      "area": "decoration",
+      "group": "border"
+    },
+    {
+      "path": "button.decoration.boxShadow",
+      "element": "button",
+      "area": "decoration",
+      "group": "boxShadow"
+    },
+    {
+      "path": "button.decoration.button",
+      "element": "button",
+      "area": "decoration",
+      "group": "button"
+    },
+    {
+      "path": "button.decoration.font",
+      "element": "button",
+      "area": "decoration",
+      "group": "font"
+    },
+    {
+      "path": "button.decoration.sizing",
+      "element": "button",
+      "area": "decoration",
+      "group": "sizing"
+    },
+    {
+      "path": "button.decoration.spacing",
+      "element": "button",
+      "area": "decoration",
+      "group": "spacing"
+    },
+    {
+      "path": "email.innerContent.groupType",
+      "element": "email",
+      "area": "innerContent",
+      "group": "groupType"
+    },
+    {
+      "path": "email.innerContent.item",
+      "element": "email",
+      "area": "innerContent",
+      "group": "item",
+      "component": "divi/textarea"
+    },
+    {
+      "path": "email.advanced.receiver",
+      "element": "email",
+      "area": "advanced",
+      "group": "receiver",
+      "groupType": "group-item"
+    },
+    {
+      "path": "redirect.innerContent.groupType",
+      "element": "redirect",
+      "area": "innerContent",
+      "group": "groupType"
+    },
+    {
+      "path": "redirect.innerContent.item",
+      "element": "redirect",
+      "area": "innerContent",
+      "group": "item",
+      "component": "divi/text"
+    },
+    {
+      "path": "redirect.advanced.useRedirect",
+      "element": "redirect",
+      "area": "advanced",
+      "group": "useRedirect",
+      "groupType": "group-item"
+    }
+  ],
+  "fields": [
+    {
+      "path": "button.innerContent.text",
+      "attrName": "button.innerContent",
+      "subName": "text",
+      "traversalPath": "button.settings.innerContent.item",
+      "label": "Submit Button",
+      "description": "Define the text of the form submit button.",
+      "category": "basic_option",
+      "groupSlug": "contentText",
+      "component": "divi/text",
+      "componentType": "field",
+      "features": {
+        "dynamicContent": {
+          "type": "text"
+        },
+        "sticky": false,
+        "preset": "content"
+      },
+      "render": true,
+      "priority": 20
+    },
+    {
+      "path": "email.advanced.receiver",
+      "attrName": "email.advanced.receiver",
+      "traversalPath": "email.settings.advanced.receiver.item",
+      "label": "Email Address",
+      "description": "Input the email address where messages should be sent.<br /><br /> Note: email delivery and spam prevention are complex processes. We recommend using a delivery service such as <a href=\"http://mandrill.com/\">Mandrill</a>, <a href=\"https://sendgrid.com/\">SendGrid</a>, or other similar service to ensure the deliverability of messages that are submitted through this form",
+      "category": "basic_option",
+      "groupSlug": "contentEmail",
+      "component": "divi/text",
+      "componentType": "field",
+      "features": {
+        "responsive": false,
+        "hover": false,
+        "sticky": false,
+        "preset": "content",
+        "dynamicContent": {
+          "type": "text"
+        }
+      },
+      "render": true,
+      "priority": 5
+    },
+    {
+      "path": "email.innerContent",
+      "attrName": "email.innerContent",
+      "traversalPath": "email.settings.innerContent.item",
+      "label": "Message Pattern",
+      "description": "Here you can define the custom pattern for the email Message. Fields should be included in following format - <strong>%%field_id%%</strong>. For example if you want to include the field with id = <strong>phone</strong> and field with id = <strong>message</strong>, then you can use the following pattern: <strong>My message is %%message%% and phone number is %%phone%%</strong>. Leave blank for default.",
+      "category": "configuration",
+      "groupSlug": "contentEmail",
+      "component": "divi/textarea",
+      "componentType": "field",
+      "features": {
+        "responsive": false,
+        "hover": false,
+        "sticky": false,
+        "preset": "content",
+        "dynamicContent": {
+          "type": "text"
+        }
+      },
+      "render": true,
+      "priority": 10
+    },
+    {
+      "path": "module.advanced.successMessage",
+      "attrName": "module.advanced.successMessage",
+      "traversalPath": "module.settings.advanced.successMessage.item",
+      "label": "Success Message",
+      "description": "Type the message you want to display after successful form submission. Leave blank for default",
+      "category": "configuration",
+      "groupSlug": "contentText",
+      "component": "divi/text",
+      "componentType": "field",
+      "features": {
+        "dynamicContent": {
+          "type": "text"
+        },
+        "sticky": false,
+        "responsive": false,
+        "hover": false,
+        "preset": "content"
+      },
+      "render": true,
+      "priority": 10
+    },
+    {
+      "path": "redirect.advanced.useRedirect",
+      "attrName": "redirect.advanced.useRedirect",
+      "traversalPath": "redirect.settings.advanced.useRedirect.item",
+      "label": "Enable Redirect URL",
+      "description": "Redirect users after successful form submission.",
+      "category": "configuration",
+      "groupSlug": "contentRedirect",
+      "component": "divi/toggle",
+      "componentType": "field",
+      "features": {
+        "responsive": false,
+        "hover": false,
+        "sticky": false,
+        "preset": "content"
+      },
+      "render": true,
+      "priority": 5
+    },
+    {
+      "path": "redirect.innerContent",
+      "attrName": "redirect.innerContent",
+      "traversalPath": "redirect.settings.innerContent.item",
+      "label": "Redirect URL",
+      "description": "Type the Redirect URL",
+      "category": "configuration",
+      "groupSlug": "contentRedirect",
+      "component": "divi/text",
+      "componentType": "field",
+      "features": {
+        "responsive": false,
+        "hover": false,
+        "sticky": false,
+        "preset": "content",
+        "dynamicContent": {
+          "type": "url"
+        }
+      },
+      "render": true,
+      "priority": 10
+    },
+    {
+      "path": "title.innerContent",
+      "attrName": "title.innerContent",
+      "traversalPath": "title.settings.innerContent.item",
+      "label": "Title",
+      "description": "Define a title for your contact form.",
+      "category": "basic_option",
+      "groupSlug": "contentText",
+      "component": "divi/text",
+      "componentType": "field",
+      "features": {
+        "dynamicContent": {
+          "type": "text"
+        },
+        "sticky": false,
+        "preset": "content"
+      },
+      "render": true,
+      "priority": 5
+    }
+  ],
+  "attributeDefinitions": {
+    "module": {
+      "type": "object",
+      "selector": "{{selector}}",
+      "elementType": "element",
+      "styleProps": {
+        "sizing": {
+          "propertySelectors": {
+            "desktop": {
+              "value": {
+                "margin-right": "{{selector}}.et_pb_contact_form_container.et_pb_module",
+                "margin-left": "{{selector}}.et_pb_contact_form_container.et_pb_module"
+              }
+            }
+          }
+        },
+        "spacing": {
+          "important": {
+            "desktop": {
+              "value": {
+                "margin": true
+              }
+            }
+          }
+        },
+        "border": {},
+        "boxShadow": {},
+        "layout": {
+          "selector": "{{selector}}, {{selector}} .et_pb_contact_form"
+        }
+      },
+      "settings": {
+        "meta": {
+          "meta": {}
+        },
+        "advanced": {
+          "elements": {
+            "groupType": "group-item",
+            "item": {
+              "groupSlug": "contentElements",
+              "priority": 5,
+              "render": true,
+              "component": {
+                "type": "group",
+                "name": "divi/elements",
+                "props": {
+                  "grouped": false
+                }
+              }
+            }
+          },
+          "html": {},
+          "link": {},
+          "loop": {},
+          "text": {
+            "component": {
+              "props": {
+                "fields": {
+                  "color": {
+                    "render": false
+                  }
+                }
+              }
+            }
+          },
+          "successMessage": {
+            "groupType": "group-item",
+            "item": {
+              "groupSlug": "contentText",
+              "priority": 10,
+              "render": true,
+              "attrName": "module.advanced.successMessage",
+              "label": "Success Message",
+              "description": "Type the message you want to display after successful form submission. Leave blank for default",
+              "category": "configuration",
+              "features": {
+                "dynamicContent": {
+                  "type": "text"
+                },
+                "sticky": false,
+                "responsive": false,
+                "hover": false,
+                "preset": "content"
+              },
+              "component": {
+                "name": "divi/text",
+                "type": "field"
+              }
+            }
+          }
+        },
+        "decoration": {
+          "layout": {},
+          "animation": {},
+          "attributes": {},
+          "background": {},
+          "border": {},
+          "boxShadow": {},
+          "conditions": {},
+          "disabledOn": {},
+          "filters": {},
+          "interactions": {},
+          "overflow": {},
+          "order": {},
+          "position": {},
+          "scroll": {},
+          "sizing": {},
+          "spacing": {},
+          "sticky": {},
+          "transform": {},
+          "transition": {},
+          "zIndex": {}
+        }
+      }
+    },
+    "title": {
+      "type": "object",
+      "selector": "{{selector}} h1, {{selector}} h2.et_pb_contact_main_title, {{selector}} h3.et_pb_contact_main_title, {{selector}} h4.et_pb_contact_main_title, {{selector}} h5.et_pb_contact_main_title, {{selector}} h6.et_pb_contact_main_title",
+      "supportsCustomAttributes": true,
+      "elementType": "heading",
+      "attributes": {
+        "class": "et_pb_contact_main_title"
+      },
+      "tagName": "h1",
+      "inlineEditor": "plainText",
+      "allowHtml": true,
+      "childrenSanitizer": "et_core_esc_previously",
+      "settings": {
+        "innerContent": {
+          "groupType": "group-item",
+          "item": {
+            "groupSlug": "contentText",
+            "priority": 5,
+            "render": true,
+            "attrName": "title.innerContent",
+            "label": "Title",
+            "description": "Define a title for your contact form.",
+            "category": "basic_option",
+            "features": {
+              "dynamicContent": {
+                "type": "text"
+              },
+              "sticky": false,
+              "preset": "content"
+            },
+            "component": {
+              "name": "divi/text",
+              "type": "field"
+            }
+          }
+        },
+        "decoration": {
+          "font": {
+            "priority": 10,
+            "component": {
+              "props": {
+                "groupLabel": "Title Text",
+                "fieldLabel": "Title",
+                "dynamicSubgroupHost": true,
+                "dynamicSubgroupHostLayoutStyle": "moduleLayout",
+                "fields": {
+                  "headingLevel": {
+                    "render": true
+                  }
+                }
+              }
+            }
+          }
+        }
+      },
+      "styleProps": {
+        "selector": "{{selector}}.et_pb_contact_form_container h1, {{selector}}.et_pb_contact_form_container h2.et_pb_contact_main_title, {{selector}}.et_pb_contact_form_container h3.et_pb_contact_main_title, {{selector}}.et_pb_contact_form_container h4.et_pb_contact_main_title, {{selector}}.et_pb_contact_form_container h5.et_pb_contact_main_title, {{selector}}.et_pb_contact_form_container h6.et_pb_contact_main_title"
+      }
+    },
+    "captcha": {
+      "type": "object",
+      "selector": "{{selector}}.et_pb_contact_form_container .et_pb_contact_right p",
+      "supportsCustomAttributes": true,
+      "attributes": {
+        "class": "et_pb_contact_right et_pb_contact_field"
+      },
+      "elementType": "element",
+      "styleProps": {
+        "selector": "{{selector}}.et_pb_contact_form_container .et_pb_contact_right p"
+      },
+      "settings": {
+        "decoration": {
+          "font": {
+            "priority": 15,
+            "component": {
+              "props": {
+                "groupLabel": "Captcha Text",
+                "fieldLabel": "Captcha",
+                "dynamicSubgroupHost": true,
+                "fields": {
+                  "textAlign": {
+                    "render": false
+                  }
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "field": {
+      "type": "object",
+      "elementType": "field",
+      "selector": "{{selector}} .input:not([type=checkbox]):not([type=radio])",
+      "styleProps": {
+        "selector": "{{selector}} .input:not([type=checkbox]):not([type=radio])",
+        "selectors": {
+          "desktop": {
+            "value": "{{selector}}.et_pb_contact_form_container .input:not([type=checkbox]):not([type=radio]), {{selector}}.et_pb_contact_form_container .input:not([type=checkbox]):not([type=radio])::placeholder, {{selector}}.et_pb_contact_form_container .input:not([type=checkbox]):not([type=radio])::-webkit-input-placeholder, {{selector}}.et_pb_contact_form_container .input:not([type=checkbox]):not([type=radio])::-moz-placeholder, {{selector}}.et_pb_contact_form_container .input:not([type=checkbox]):not([type=radio]):-ms-input-placeholder",
+            "hover": "{{selector}}.et_pb_contact_form_container .input:not([type=checkbox]):not([type=radio]):hover, {{selector}}.et_pb_contact_form_container .input:not([type=checkbox]):not([type=radio]):hover::placeholder, {{selector}}.et_pb_contact_form_container .input:not([type=checkbox]):not([type=radio]):hover::-webkit-input-placeholder, {{selector}}.et_pb_contact_form_container .input:not([type=checkbox]):not([type=radio]):hover::-moz-placeholder, {{selector}}.et_pb_contact_form_container .input:not([type=checkbox]):not([type=radio]):hover:-ms-input-placeholder"
+          }
+        }
+      },
+      "settings": {
+        "decoration": {},
+        "advanced": {}
+      }
+    },
+    "checkbox": {
+      "type": "object",
+      "elementType": "field",
+      "selector": "{{selector}} [type=checkbox]",
+      "styleProps": {
+        "selector": "{{selector}} [type=checkbox]",
+        "selectors": {
+          "desktop": {
+            "value": "{{selector}}.et_pb_contact_form_container .input[type=checkbox] + label i",
+            "hover": "{{selector}}.et_pb_contact_form_container .input[type=checkbox]:hover + label i"
+          }
+        }
+      },
+      "settings": {
+        "decoration": {},
+        "advanced": {}
+      }
+    },
+    "radio": {
+      "type": "object",
+      "elementType": "field",
+      "selector": "{{selector}} [type=radio]",
+      "styleProps": {
+        "selector": "{{selector}} [type=radio]",
+        "selectors": {
+          "desktop": {
+            "value": "{{selector}}.et_pb_contact_form_container .input[type=radio] + label i",
+            "hover": "{{selector}}.et_pb_contact_form_container .input[type=radio]:hover + label i"
+          }
+        }
+      },
+      "settings": {
+        "decoration": {},
+        "advanced": {}
+      }
+    },
+    "button": {
+      "type": "object",
+      "selector": "{{selector}} .et_pb_contact_submit.et_pb_button",
+      "supportsCustomAttributes": true,
+      "elementType": "button",
+      "tagName": "button",
+      "attributes": {
+        "type": "submit",
+        "name": "et_builder_submit_button",
+        "class": "et_pb_contact_submit"
+      },
+      "styleProps": {
+        "selector": "{{selector}}.et_pb_contact_form_container.et_pb_module .et_pb_button",
+        "button": {
+          "disableAlignmentStyles": true
+        },
+        "boxShadow": {
+          "selector": "{{selector}} .et_pb_contact_submit",
+          "propertySelectors": {
+            "desktop": {
+              "value": {
+                "box-shadow": "{{selector}} .et_pb_contact_submit"
+              }
+            }
+          }
+        },
+        "spacing": {
+          "important": true
+        }
+      },
+      "elementProps": {
+        "allowEmptyUrl": true,
+        "type": "button"
+      },
+      "settings": {
+        "innerContent": {
+          "groupType": "group-item",
+          "item": {
+            "groupSlug": "contentText",
+            "priority": 20,
+            "render": true,
+            "attrName": "button.innerContent",
+            "subName": "text",
+            "label": "Submit Button",
+            "description": "Define the text of the form submit button.",
+            "category": "basic_option",
+            "features": {
+              "dynamicContent": {
+                "type": "text"
+              },
+              "sticky": false,
+              "preset": "content"
+            },
+            "component": {
+              "name": "divi/text",
+              "type": "field"
+            }
+          }
+        },
+        "decoration": {
+          "background": {},
+          "border": {},
+          "boxShadow": {},
+          "button": {
+            "component": {
+              "props": {
+                "dynamicSubgroupHost": true
+              }
+            }
+          },
+          "font": {},
+          "sizing": {},
+          "spacing": {}
+        }
+      }
+    },
+    "email": {
+      "type": "object",
+      "settings": {
+        "advanced": {
+          "receiver": {
+            "groupType": "group-item",
+            "item": {
+              "groupSlug": "contentEmail",
+              "priority": 5,
+              "render": true,
+              "attrName": "email.advanced.receiver",
+              "label": "Email Address",
+              "description": "Input the email address where messages should be sent.<br /><br /> Note: email delivery and spam prevention are complex processes. We recommend using a delivery service such as <a href=\"http://mandrill.com/\">Mandrill</a>, <a href=\"https://sendgrid.com/\">SendGrid</a>, or other similar service to ensure the deliverability of messages that are submitted through this form",
+              "category": "basic_option",
+              "features": {
+                "responsive": false,
+                "hover": false,
+                "sticky": false,
+                "preset": "content",
+                "dynamicContent": {
+                  "type": "text"
+                }
+              },
+              "component": {
+                "name": "divi/text",
+                "type": "field"
+              }
+            }
+          }
+        },
+        "innerContent": {
+          "groupType": "group-item",
+          "item": {
+            "groupSlug": "contentEmail",
+            "priority": 10,
+            "render": true,
+            "attrName": "email.innerContent",
+            "label": "Message Pattern",
+            "description": "Here you can define the custom pattern for the email Message. Fields should be included in following format - <strong>%%field_id%%</strong>. For example if you want to include the field with id = <strong>phone</strong> and field with id = <strong>message</strong>, then you can use the following pattern: <strong>My message is %%message%% and phone number is %%phone%%</strong>. Leave blank for default.",
+            "category": "configuration",
+            "features": {
+              "responsive": false,
+              "hover": false,
+              "sticky": false,
+              "preset": "content",
+              "dynamicContent": {
+                "type": "text"
+              }
+            },
+            "component": {
+              "name": "divi/textarea",
+              "type": "field",
+              "props": {
+                "processing": "custom_message"
+              }
+            }
+          }
+        }
+      }
+    },
+    "redirect": {
+      "type": "object",
+      "settings": {
+        "advanced": {
+          "useRedirect": {
+            "groupType": "group-item",
+            "item": {
+              "groupSlug": "contentRedirect",
+              "priority": 5,
+              "render": true,
+              "attrName": "redirect.advanced.useRedirect",
+              "label": "Enable Redirect URL",
+              "description": "Redirect users after successful form submission.",
+              "category": "configuration",
+              "features": {
+                "responsive": false,
+                "hover": false,
+                "sticky": false,
+                "preset": "content"
+              },
+              "component": {
+                "name": "divi/toggle",
+                "type": "field"
+              }
+            }
+          }
+        },
+        "innerContent": {
+          "groupType": "group-item",
+          "item": {
+            "groupSlug": "contentRedirect",
+            "priority": 10,
+            "render": true,
+            "attrName": "redirect.innerContent",
+            "label": "Redirect URL",
+            "description": "Type the Redirect URL",
+            "category": "configuration",
+            "features": {
+              "responsive": false,
+              "hover": false,
+              "sticky": false,
+              "preset": "content",
+              "dynamicContent": {
+                "type": "url"
+              }
+            },
+            "component": {
+              "name": "divi/text",
+              "type": "field"
+            }
+          }
+        }
+      }
+    }
+  },
+  "defaults": {
+    "render": {
+      "_comment": "!!! THIS IS AN AUTOMATICALLY GENERATED FILE - DO NOT EDIT !!!",
+      "module": {
+        "meta": {
+          "adminLabel": {
+            "desktop": {
+              "value": "Contact Form"
+            }
+          }
+        },
+        "advanced": {
+          "spamProtection": {
+            "desktop": {
+              "value": {
+                "enabled": "off",
+                "useBasicCaptcha": "on"
+              }
+            }
+          }
+        }
+      },
+      "title": {
+        "decoration": {
+          "font": {
+            "font": {
+              "desktop": {
+                "value": {
+                  "headingLevel": "h1"
+                }
+              }
+            }
+          }
+        }
+      },
+      "button": {
+        "innerContent": {
+          "desktop": {
+            "value": {
+              "text": "Submit"
+            }
+          }
+        },
+        "decoration": {
+          "button": {
+            "desktop": {
+              "value": {
+                "icon": {
+                  "enable": "on"
+                }
+              }
+            }
+          },
+          "sizing": {
+            "desktop": {
+              "value": {
+                "alignment": "right"
+              }
+            }
+          }
+        }
+      },
+      "redirect": {
+        "advanced": {
+          "useRedirect": {
+            "desktop": {
+              "value": "off"
+            }
+          }
+        }
+      }
+    },
+    "printedStyle": {
+      "_comment": "!!! THIS IS AN AUTOMATICALLY GENERATED FILE - DO NOT EDIT !!!",
+      "module": {
+        "decoration": {
+          "layout": {
+            "desktop": {
+              "value": {
+                "columnGap": "15px",
+                "flexDirection": "row",
+                "flexWrap": "wrap",
+                "rowGap": "15px"
+              }
+            }
+          }
+        }
+      },
+      "title": {
+        "decoration": {
+          "font": {
+            "font": {
+              "desktop": {
+                "value": {
+                  "size": "26px",
+                  "lineHeight": "1em"
+                }
+              }
+            }
+          }
+        }
+      },
+      "captcha": {
+        "decoration": {
+          "font": {
+            "font": {
+              "desktop": {
+                "value": {
+                  "lineHeight": "1.7em"
+                }
+              }
+            }
+          }
+        }
+      }
+    }
+  }
+}

@@ -1,0 +1,465 @@
+{
+  "schemaVersion": 1,
+  "source": "lottie/module.json",
+  "name": "divi/lottie",
+  "slug": "lottie",
+  "title": "Lottie",
+  "titles": "Lottie Animations",
+  "category": "module",
+  "d4Shortcode": "et_pb_lottie",
+  "childrenName": [],
+  "moduleClassName": "et_pb_lottie",
+  "elements": [
+    "module",
+    "lottie"
+  ],
+  "groups": [
+    {
+      "path": "module.advanced.elements",
+      "element": "module",
+      "area": "advanced",
+      "group": "elements"
+    },
+    {
+      "path": "module.advanced.html",
+      "element": "module",
+      "area": "advanced",
+      "group": "html"
+    },
+    {
+      "path": "module.advanced.link",
+      "element": "module",
+      "area": "advanced",
+      "group": "link"
+    },
+    {
+      "path": "module.advanced.loop",
+      "element": "module",
+      "area": "advanced",
+      "group": "loop"
+    },
+    {
+      "path": "module.advanced.text",
+      "element": "module",
+      "area": "advanced",
+      "group": "text"
+    },
+    {
+      "path": "module.decoration.animation",
+      "element": "module",
+      "area": "decoration",
+      "group": "animation"
+    },
+    {
+      "path": "module.decoration.attributes",
+      "element": "module",
+      "area": "decoration",
+      "group": "attributes"
+    },
+    {
+      "path": "module.decoration.background",
+      "element": "module",
+      "area": "decoration",
+      "group": "background"
+    },
+    {
+      "path": "module.decoration.border",
+      "element": "module",
+      "area": "decoration",
+      "group": "border"
+    },
+    {
+      "path": "module.decoration.boxShadow",
+      "element": "module",
+      "area": "decoration",
+      "group": "boxShadow"
+    },
+    {
+      "path": "module.decoration.conditions",
+      "element": "module",
+      "area": "decoration",
+      "group": "conditions"
+    },
+    {
+      "path": "module.decoration.disabledOn",
+      "element": "module",
+      "area": "decoration",
+      "group": "disabledOn"
+    },
+    {
+      "path": "module.decoration.filters",
+      "element": "module",
+      "area": "decoration",
+      "group": "filters"
+    },
+    {
+      "path": "module.decoration.interactions",
+      "element": "module",
+      "area": "decoration",
+      "group": "interactions"
+    },
+    {
+      "path": "module.decoration.layout",
+      "element": "module",
+      "area": "decoration",
+      "group": "layout"
+    },
+    {
+      "path": "module.decoration.overflow",
+      "element": "module",
+      "area": "decoration",
+      "group": "overflow"
+    },
+    {
+      "path": "module.decoration.order",
+      "element": "module",
+      "area": "decoration",
+      "group": "order"
+    },
+    {
+      "path": "module.decoration.position",
+      "element": "module",
+      "area": "decoration",
+      "group": "position"
+    },
+    {
+      "path": "module.decoration.scroll",
+      "element": "module",
+      "area": "decoration",
+      "group": "scroll"
+    },
+    {
+      "path": "module.decoration.sizing",
+      "element": "module",
+      "area": "decoration",
+      "group": "sizing"
+    },
+    {
+      "path": "module.decoration.spacing",
+      "element": "module",
+      "area": "decoration",
+      "group": "spacing"
+    },
+    {
+      "path": "module.decoration.sticky",
+      "element": "module",
+      "area": "decoration",
+      "group": "sticky"
+    },
+    {
+      "path": "module.decoration.transform",
+      "element": "module",
+      "area": "decoration",
+      "group": "transform"
+    },
+    {
+      "path": "module.decoration.transition",
+      "element": "module",
+      "area": "decoration",
+      "group": "transition"
+    },
+    {
+      "path": "module.decoration.zIndex",
+      "element": "module",
+      "area": "decoration",
+      "group": "zIndex"
+    },
+    {
+      "path": "module.meta.meta",
+      "element": "module",
+      "area": "meta",
+      "group": "meta"
+    },
+    {
+      "path": "lottie.innerContent.groupType",
+      "element": "lottie",
+      "area": "innerContent",
+      "group": "groupType"
+    },
+    {
+      "path": "lottie.innerContent.items",
+      "element": "lottie",
+      "area": "innerContent",
+      "group": "items"
+    }
+  ],
+  "fields": [],
+  "attributeDefinitions": {
+    "module": {
+      "type": "object",
+      "selector": "{{selector}}",
+      "settings": {
+        "meta": {
+          "meta": {}
+        },
+        "advanced": {
+          "elements": {},
+          "html": {},
+          "link": {},
+          "loop": {},
+          "text": {
+            "priority": 15
+          }
+        },
+        "decoration": {
+          "animation": {},
+          "attributes": {},
+          "background": {},
+          "border": {},
+          "boxShadow": {},
+          "conditions": {},
+          "disabledOn": {},
+          "filters": {},
+          "interactions": {},
+          "layout": {},
+          "overflow": {},
+          "order": {},
+          "position": {},
+          "scroll": {},
+          "sizing": {},
+          "spacing": {},
+          "sticky": {},
+          "transform": {},
+          "transition": {},
+          "zIndex": {}
+        }
+      },
+      "styleProps": {
+        "spacing": {
+          "important": true
+        }
+      }
+    },
+    "lottie": {
+      "type": "object",
+      "selector": "{{selector}} .et_pb_lottie_animation",
+      "settings": {
+        "innerContent": {
+          "groupType": "group-items",
+          "items": {
+            "src": {
+              "groupSlug": "contentLottie",
+              "subName": "src",
+              "label": "Lottie Animation File",
+              "description": "Upload your Lottie JSON animation file.",
+              "features": {
+                "dynamicContent": {
+                  "type": "url"
+                },
+                "sticky": false,
+                "preset": "content"
+              },
+              "render": true,
+              "priority": 10,
+              "component": {
+                "type": "field",
+                "name": "divi/upload",
+                "props": {
+                  "chooseText": "Choose a Lottie JSON File",
+                  "uploadButtonText": "Upload a Lottie JSON File",
+                  "dataType": "json"
+                }
+              }
+            },
+            "uploadNotice": {
+              "groupSlug": "contentLottie",
+              "subName": "uploadNotice",
+              "label": "",
+              "description": "",
+              "render": true,
+              "priority": 12,
+              "features": {
+                "responsive": false,
+                "sticky": false,
+                "hover": false,
+                "preset": "content"
+              },
+              "component": {
+                "type": "field",
+                "name": "divi/warning",
+                "props": {
+                  "message": "You must <a href=\"https://help.elegantthemes.com/en/articles/11971717-how-to-enable-json-uploads-in-wordpress\" target=\"_blank\" rel=\"noopener\">enable JSON uploads</a> before uploading Lottie files."
+                }
+              }
+            },
+            "trigger": {
+              "groupSlug": "contentLottie",
+              "subName": "trigger",
+              "label": "Trigger Animation",
+              "description": "Choose when the animation should be triggered.",
+              "render": true,
+              "priority": 15,
+              "features": {
+                "preset": [
+                  "html"
+                ]
+              },
+              "component": {
+                "type": "field",
+                "name": "divi/select",
+                "props": {
+                  "options": {
+                    "onLoad": {
+                      "label": "On Load"
+                    },
+                    "onView": {
+                      "label": "On View"
+                    },
+                    "onHover": {
+                      "label": "On Hover"
+                    },
+                    "onClick": {
+                      "label": "On Click"
+                    },
+                    "onScroll": {
+                      "label": "Scroll To Animate"
+                    }
+                  }
+                }
+              }
+            },
+            "loop": {
+              "groupSlug": "contentLottie",
+              "subName": "loop",
+              "label": "Loop Animation",
+              "description": "Enable this to make the animation loop infinitely.",
+              "render": true,
+              "priority": 30,
+              "features": {
+                "preset": [
+                  "html"
+                ]
+              },
+              "component": {
+                "type": "field",
+                "name": "divi/toggle"
+              }
+            },
+            "speed": {
+              "groupSlug": "contentLottie",
+              "subName": "speed",
+              "label": "Animation Speed",
+              "description": "Control the playback speed of the animation.",
+              "render": true,
+              "priority": 40,
+              "features": {
+                "preset": [
+                  "html"
+                ]
+              },
+              "component": {
+                "type": "field",
+                "name": "divi/range",
+                "props": {
+                  "min": 0.1,
+                  "max": 3,
+                  "step": 0.1,
+                  "allowedUnits": [],
+                  "defaultUnit": ""
+                }
+              }
+            },
+            "direction": {
+              "groupSlug": "contentLottie",
+              "subName": "direction",
+              "label": "Direction",
+              "description": "Choose the playback direction of the animation.",
+              "render": true,
+              "priority": 50,
+              "features": {
+                "preset": [
+                  "html"
+                ]
+              },
+              "component": {
+                "type": "field",
+                "name": "divi/select",
+                "props": {
+                  "options": {
+                    "forward": {
+                      "label": "Forward"
+                    },
+                    "backward": {
+                      "label": "Backward"
+                    }
+                  }
+                }
+              }
+            },
+            "mode": {
+              "groupSlug": "contentLottie",
+              "subName": "mode",
+              "label": "Play Mode",
+              "description": "Choose how the animation should play.",
+              "render": true,
+              "priority": 60,
+              "features": {
+                "preset": [
+                  "html"
+                ]
+              },
+              "component": {
+                "type": "field",
+                "name": "divi/select",
+                "props": {
+                  "options": {
+                    "normal": {
+                      "label": "Normal"
+                    },
+                    "bounce": {
+                      "label": "Bounce"
+                    }
+                  }
+                }
+              }
+            }
+          }
+        }
+      }
+    }
+  },
+  "defaults": {
+    "render": {
+      "_comment": "!!! THIS IS AN AUTOMATICALLY GENERATED FILE - DO NOT EDIT !!!",
+      "module": {
+        "meta": {
+          "adminLabel": {
+            "desktop": {
+              "value": "Lottie Animation"
+            }
+          }
+        },
+        "advanced": {}
+      },
+      "lottie": {
+        "innerContent": {
+          "desktop": {
+            "value": {
+              "src": "",
+              "trigger": "onLoad",
+              "loop": "off",
+              "speed": 1,
+              "direction": "forward",
+              "mode": "normal"
+            }
+          }
+        }
+      }
+    },
+    "printedStyle": {
+      "_comment": "!!! THIS IS AN AUTOMATICALLY GENERATED FILE - DO NOT EDIT !!!",
+      "module": {
+        "decoration": {
+          "layout": {
+            "desktop": {
+              "value": {
+                "flexDirection": "column"
+              }
+            }
+          }
+        }
+      },
+      "lottie": {}
+    }
+  }
+}

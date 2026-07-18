@@ -1,0 +1,939 @@
+{
+  "schemaVersion": 1,
+  "source": "blurb/module.json",
+  "name": "divi/blurb",
+  "slug": "blurb",
+  "title": "Blurb",
+  "titles": "Blurbs",
+  "category": "module",
+  "d4Shortcode": "et_pb_blurb",
+  "childrenName": [],
+  "elements": [
+    "imageIcon",
+    "module",
+    "title",
+    "content",
+    "contentContainer"
+  ],
+  "groups": [
+    {
+      "path": "imageIcon.innerContent.groupType",
+      "element": "imageIcon",
+      "area": "innerContent",
+      "group": "groupType"
+    },
+    {
+      "path": "imageIcon.innerContent.items",
+      "element": "imageIcon",
+      "area": "innerContent",
+      "group": "items"
+    },
+    {
+      "path": "imageIcon.advanced.color",
+      "element": "imageIcon",
+      "area": "advanced",
+      "group": "color",
+      "groupType": "group-item"
+    },
+    {
+      "path": "imageIcon.advanced.placement",
+      "element": "imageIcon",
+      "area": "advanced",
+      "group": "placement",
+      "groupType": "group-item"
+    },
+    {
+      "path": "imageIcon.decoration.background",
+      "element": "imageIcon",
+      "area": "decoration",
+      "group": "background",
+      "groupType": "group-item"
+    },
+    {
+      "path": "imageIcon.decoration.spacing",
+      "element": "imageIcon",
+      "area": "decoration",
+      "group": "spacing",
+      "groupType": "group-item"
+    },
+    {
+      "path": "imageIcon.decoration.animation",
+      "element": "imageIcon",
+      "area": "decoration",
+      "group": "animation",
+      "groupType": "group-item"
+    },
+    {
+      "path": "module.advanced.elements",
+      "element": "module",
+      "area": "advanced",
+      "group": "elements"
+    },
+    {
+      "path": "module.advanced.html",
+      "element": "module",
+      "area": "advanced",
+      "group": "html"
+    },
+    {
+      "path": "module.advanced.link",
+      "element": "module",
+      "area": "advanced",
+      "group": "link"
+    },
+    {
+      "path": "module.advanced.loop",
+      "element": "module",
+      "area": "advanced",
+      "group": "loop"
+    },
+    {
+      "path": "module.advanced.text",
+      "element": "module",
+      "area": "advanced",
+      "group": "text"
+    },
+    {
+      "path": "module.decoration.animation",
+      "element": "module",
+      "area": "decoration",
+      "group": "animation",
+      "groupType": "group-item"
+    },
+    {
+      "path": "module.decoration.attributes",
+      "element": "module",
+      "area": "decoration",
+      "group": "attributes"
+    },
+    {
+      "path": "module.decoration.background",
+      "element": "module",
+      "area": "decoration",
+      "group": "background"
+    },
+    {
+      "path": "module.decoration.border",
+      "element": "module",
+      "area": "decoration",
+      "group": "border"
+    },
+    {
+      "path": "module.decoration.boxShadow",
+      "element": "module",
+      "area": "decoration",
+      "group": "boxShadow"
+    },
+    {
+      "path": "module.decoration.conditions",
+      "element": "module",
+      "area": "decoration",
+      "group": "conditions"
+    },
+    {
+      "path": "module.decoration.disabledOn",
+      "element": "module",
+      "area": "decoration",
+      "group": "disabledOn"
+    },
+    {
+      "path": "module.decoration.filters",
+      "element": "module",
+      "area": "decoration",
+      "group": "filters"
+    },
+    {
+      "path": "module.decoration.interactions",
+      "element": "module",
+      "area": "decoration",
+      "group": "interactions"
+    },
+    {
+      "path": "module.decoration.layout",
+      "element": "module",
+      "area": "decoration",
+      "group": "layout"
+    },
+    {
+      "path": "module.decoration.order",
+      "element": "module",
+      "area": "decoration",
+      "group": "order"
+    },
+    {
+      "path": "module.decoration.overflow",
+      "element": "module",
+      "area": "decoration",
+      "group": "overflow"
+    },
+    {
+      "path": "module.decoration.position",
+      "element": "module",
+      "area": "decoration",
+      "group": "position"
+    },
+    {
+      "path": "module.decoration.scroll",
+      "element": "module",
+      "area": "decoration",
+      "group": "scroll"
+    },
+    {
+      "path": "module.decoration.sizing",
+      "element": "module",
+      "area": "decoration",
+      "group": "sizing",
+      "groupType": "group-item"
+    },
+    {
+      "path": "module.decoration.spacing",
+      "element": "module",
+      "area": "decoration",
+      "group": "spacing"
+    },
+    {
+      "path": "module.decoration.sticky",
+      "element": "module",
+      "area": "decoration",
+      "group": "sticky"
+    },
+    {
+      "path": "module.decoration.transform",
+      "element": "module",
+      "area": "decoration",
+      "group": "transform"
+    },
+    {
+      "path": "module.decoration.transition",
+      "element": "module",
+      "area": "decoration",
+      "group": "transition"
+    },
+    {
+      "path": "module.decoration.zIndex",
+      "element": "module",
+      "area": "decoration",
+      "group": "zIndex"
+    },
+    {
+      "path": "module.meta.meta",
+      "element": "module",
+      "area": "meta",
+      "group": "meta"
+    },
+    {
+      "path": "title.decoration.font",
+      "element": "title",
+      "area": "decoration",
+      "group": "font"
+    },
+    {
+      "path": "content.innerContent.item",
+      "element": "content",
+      "area": "innerContent",
+      "group": "item"
+    },
+    {
+      "path": "content.decoration.bodyFont",
+      "element": "content",
+      "area": "decoration",
+      "group": "bodyFont"
+    },
+    {
+      "path": "contentContainer.decoration.sizing",
+      "element": "contentContainer",
+      "area": "decoration",
+      "group": "sizing",
+      "groupType": "group-items"
+    }
+  ],
+  "fields": [
+    {
+      "path": "contentContainer.decoration.sizing.maxWidth",
+      "attrName": "contentContainer.decoration.sizing",
+      "subName": "maxWidth",
+      "traversalPath": "contentContainer.settings.decoration.sizing.items.maxWidth",
+      "label": "Content Width",
+      "description": "Adjust the width of the content within the blurb.",
+      "category": "layout",
+      "groupSlug": "designSizing",
+      "component": "divi/range",
+      "componentType": "field",
+      "features": {
+        "dynamicContent": {
+          "type": "number"
+        }
+      },
+      "render": true,
+      "priority": 10
+    },
+    {
+      "path": "imageIcon.advanced.color",
+      "attrName": "imageIcon.advanced.color",
+      "traversalPath": "imageIcon.settings.advanced.color.item",
+      "label": "Icon Color",
+      "description": "Here you can define a custom color for your icon.",
+      "groupSlug": "designImageIcon",
+      "component": "divi/color-picker",
+      "componentType": "field",
+      "features": {
+        "dynamicContent": {
+          "type": "color"
+        }
+      },
+      "render": true,
+      "priority": 2
+    },
+    {
+      "path": "imageIcon.advanced.placement",
+      "attrName": "imageIcon.advanced.placement",
+      "traversalPath": "imageIcon.settings.advanced.placement.item",
+      "label": "Image/Icon Placement",
+      "description": "Here you can choose where to place the icon.",
+      "category": "layout",
+      "groupSlug": "designImageIcon",
+      "component": "divi/select",
+      "componentType": "field",
+      "options": [
+        "top",
+        "left"
+      ],
+      "features": {
+        "hover": false,
+        "sticky": false
+      },
+      "render": true,
+      "priority": 1
+    },
+    {
+      "path": "imageIcon.decoration.animation",
+      "attrName": "imageIcon.decoration.animation",
+      "traversalPath": "imageIcon.settings.decoration.animation.item.component.props"
+    },
+    {
+      "path": "imageIcon.decoration.background",
+      "attrName": "imageIcon.decoration.background",
+      "traversalPath": "imageIcon.settings.decoration.background.item.component.props"
+    },
+    {
+      "path": "imageIcon.innerContent.icon",
+      "attrName": "imageIcon.innerContent",
+      "subName": "icon",
+      "traversalPath": "imageIcon.settings.innerContent.items.icon",
+      "label": "Icon",
+      "description": "Choose an icon to display with your blurb.",
+      "category": "basic_option",
+      "groupSlug": "contentImageIcon",
+      "component": "divi/icon-picker",
+      "componentType": "field",
+      "features": {
+        "sticky": false,
+        "preset": "content"
+      },
+      "render": true,
+      "priority": 10
+    },
+    {
+      "path": "imageIcon.innerContent.src",
+      "attrName": "imageIcon.innerContent",
+      "subName": "src",
+      "traversalPath": "imageIcon.settings.innerContent.items.src",
+      "label": "Image",
+      "description": "Upload an image to display at the top of your blurb.",
+      "category": "basic_option",
+      "groupSlug": "contentImageIcon",
+      "component": "divi/upload",
+      "componentType": "field",
+      "features": {
+        "dynamicContent": {
+          "type": "image"
+        },
+        "sticky": false,
+        "responsive": true,
+        "hover": true,
+        "preset": "content"
+      },
+      "render": true,
+      "priority": 10
+    },
+    {
+      "path": "imageIcon.innerContent.useIcon",
+      "attrName": "imageIcon.innerContent",
+      "subName": "useIcon",
+      "traversalPath": "imageIcon.settings.innerContent.items.useIcon",
+      "label": "Use Icon",
+      "description": "Here you can choose whether icon set below should be used.",
+      "category": "basic_option",
+      "groupSlug": "contentImageIcon",
+      "component": "divi/toggle",
+      "componentType": "field",
+      "features": {
+        "hover": false,
+        "sticky": false,
+        "responsive": false,
+        "preset": "content"
+      },
+      "render": true,
+      "priority": 10
+    }
+  ],
+  "attributeDefinitions": {
+    "imageIcon": {
+      "type": "object",
+      "label": "Image or Icon",
+      "selector": "{{selector}} > .et_pb_blurb_content > .et_pb_main_blurb_image .et-pb-icon, {{selector}} > .et_pb_blurb_content > .et_pb_main_blurb_image img",
+      "supportsCustomAttributes": true,
+      "scriptDataProps": {
+        "animation": {
+          "selector": "{{selector}} > .et_pb_blurb_content > .et_pb_main_blurb_image"
+        }
+      },
+      "settings": {
+        "innerContent": {
+          "groupType": "group-items",
+          "items": {
+            "useIcon": {
+              "groupSlug": "contentImageIcon",
+              "attrName": "imageIcon.innerContent",
+              "subName": "useIcon",
+              "label": "Use Icon",
+              "description": "Here you can choose whether icon set below should be used.",
+              "category": "basic_option",
+              "features": {
+                "hover": false,
+                "sticky": false,
+                "responsive": false,
+                "preset": "content"
+              },
+              "render": true,
+              "priority": 10,
+              "component": {
+                "type": "field",
+                "name": "divi/toggle"
+              }
+            },
+            "icon": {
+              "groupSlug": "contentImageIcon",
+              "attrName": "imageIcon.innerContent",
+              "subName": "icon",
+              "label": "Icon",
+              "description": "Choose an icon to display with your blurb.",
+              "category": "basic_option",
+              "features": {
+                "sticky": false,
+                "preset": "content"
+              },
+              "render": true,
+              "priority": 10,
+              "component": {
+                "type": "field",
+                "name": "divi/icon-picker"
+              }
+            },
+            "src": {
+              "groupSlug": "contentImageIcon",
+              "attrName": "imageIcon.innerContent",
+              "subName": "src",
+              "label": "Image",
+              "description": "Upload an image to display at the top of your blurb.",
+              "category": "basic_option",
+              "features": {
+                "dynamicContent": {
+                  "type": "image"
+                },
+                "sticky": false,
+                "responsive": true,
+                "hover": true,
+                "preset": "content"
+              },
+              "render": true,
+              "priority": 10,
+              "component": {
+                "type": "field",
+                "name": "divi/upload",
+                "props": {
+                  "syncImageData": {
+                    "src": true,
+                    "id": true,
+                    "alt": true,
+                    "titleText": true
+                  }
+                }
+              }
+            }
+          }
+        },
+        "advanced": {
+          "color": {
+            "groupType": "group-item",
+            "item": {
+              "groupSlug": "designImageIcon",
+              "attrName": "imageIcon.advanced.color",
+              "label": "Icon Color",
+              "description": "Here you can define a custom color for your icon.",
+              "render": true,
+              "priority": 2,
+              "features": {
+                "dynamicContent": {
+                  "type": "color"
+                }
+              },
+              "component": {
+                "type": "field",
+                "name": "divi/color-picker"
+              }
+            }
+          },
+          "placement": {
+            "groupType": "group-item",
+            "item": {
+              "groupSlug": "designImageIcon",
+              "attrName": "imageIcon.advanced.placement",
+              "label": "Image/Icon Placement",
+              "description": "Here you can choose where to place the icon.",
+              "category": "layout",
+              "render": true,
+              "priority": 1,
+              "features": {
+                "hover": false,
+                "sticky": false
+              },
+              "component": {
+                "type": "field",
+                "name": "divi/select",
+                "props": {
+                  "options": {
+                    "top": {
+                      "label": "Top"
+                    },
+                    "left": {
+                      "label": "Left"
+                    }
+                  }
+                }
+              }
+            }
+          }
+        },
+        "decoration": {
+          "background": {
+            "groupType": "group-item",
+            "item": {
+              "groupSlug": "designImageIcon",
+              "priority": 55,
+              "render": true,
+              "component": {
+                "type": "group",
+                "name": "divi/background",
+                "props": {
+                  "attrName": "imageIcon.decoration.background",
+                  "grouped": true,
+                  "fieldLabel": "Image/Icon"
+                }
+              }
+            }
+          },
+          "spacing": {
+            "groupType": "group-item",
+            "item": {
+              "groupSlug": "designImageIcon",
+              "priority": 60,
+              "render": true,
+              "component": {
+                "type": "group",
+                "name": "divi/spacing",
+                "props": {
+                  "grouped": true,
+                  "fieldLabel": "Image/Icon"
+                }
+              }
+            }
+          },
+          "animation": {
+            "groupType": "group-item",
+            "item": {
+              "groupSlug": "designImageIcon",
+              "priority": 70,
+              "render": true,
+              "component": {
+                "type": "group",
+                "name": "divi/animation",
+                "props": {
+                  "attrName": "imageIcon.decoration.animation",
+                  "grouped": true,
+                  "fieldLabel": "Image/Icon"
+                }
+              }
+            }
+          }
+        }
+      },
+      "styleProps": {
+        "selector": "{{selector}} > .et_pb_blurb_content > .et_pb_main_blurb_image .et-pb-icon, {{selector}} > .et_pb_blurb_content > .et_pb_main_blurb_image .et_pb_image_wrap",
+        "fit": {
+          "selector": "{{selector}} > .et_pb_blurb_content > .et_pb_main_blurb_image img"
+        },
+        "spacing": {
+          "selector": "{{selector}} > .et_pb_blurb_content > .et_pb_main_blurb_image .et_pb_only_image_mode_wrap, {{selector}} > .et_pb_blurb_content > .et_pb_main_blurb_image .et-pb-icon",
+          "important": true
+        },
+        "boxShadow": {
+          "selector": "{{selector}} > .et_pb_blurb_content > .et_pb_main_blurb_image .et_pb_image_wrap.et_pb_only_image_mode_wrap",
+          "useOverlay": true
+        },
+        "filters": {
+          "selector": "{{selector}} > .et_pb_blurb_content > .et_pb_main_blurb_image",
+          "selectors": {
+            "desktop": {
+              "value": "{{selector}} > .et_pb_blurb_content > .et_pb_main_blurb_image",
+              "hover": "{{selector}}{{:hover}} > .et_pb_blurb_content > .et_pb_main_blurb_image"
+            }
+          }
+        },
+        "border": {
+          "selector": "{{selector}} > .et_pb_blurb_content > .et_pb_main_blurb_image .et_pb_only_image_mode_wrap, {{selector}} > .et_pb_blurb_content > .et_pb_main_blurb_image .et-pb-icon",
+          "selectors": {
+            "desktop": {
+              "value": "{{selector}} > .et_pb_blurb_content > .et_pb_main_blurb_image .et_pb_only_image_mode_wrap, {{selector}} > .et_pb_blurb_content > .et_pb_main_blurb_image .et-pb-icon",
+              "hover": "{{selector}}{{:hover}} > .et_pb_blurb_content > .et_pb_main_blurb_image .et_pb_only_image_mode_wrap, {{selector}}{{:hover}} > .et_pb_blurb_content > .et_pb_main_blurb_image .et-pb-icon"
+            }
+          }
+        },
+        "background": {
+          "selector": "{{selector}} > .et_pb_blurb_content > .et_pb_main_blurb_image .et_pb_only_image_mode_wrap, {{selector}} > .et_pb_blurb_content > .et_pb_main_blurb_image .et-pb-icon",
+          "selectors": {
+            "desktop": {
+              "value": "{{selector}} > .et_pb_blurb_content > .et_pb_main_blurb_image .et_pb_only_image_mode_wrap, {{selector}} > .et_pb_blurb_content > .et_pb_main_blurb_image .et-pb-icon",
+              "hover": "{{selector}}{{:hover}} > .et_pb_blurb_content > .et_pb_main_blurb_image .et_pb_only_image_mode_wrap, {{selector}}{{:hover}} > .et_pb_blurb_content > .et_pb_main_blurb_image .et-pb-icon"
+            }
+          }
+        },
+        "sizing": {
+          "selector": "{{selector}} > .et_pb_blurb_content > .et_pb_main_blurb_image .et_pb_only_image_mode_wrap, {{selector}} > .et_pb_blurb_content > .et_pb_main_blurb_image .et-pb-icon",
+          "disableAlignmentStyles": true,
+          "propertySelectors": {
+            "desktop": {
+              "value": {
+                "aspect-ratio": "{{selector}} > .et_pb_blurb_content > .et_pb_main_blurb_image img"
+              }
+            }
+          }
+        }
+      },
+      "styleComponentsProps": {
+        "background": false,
+        "boxShadow": {
+          "settings": {
+            "overlay": true
+          }
+        }
+      }
+    },
+    "module": {
+      "type": "object",
+      "selector": "{{selector}}",
+      "settings": {
+        "meta": {
+          "meta": {}
+        },
+        "advanced": {
+          "elements": {},
+          "html": {},
+          "link": {},
+          "loop": {},
+          "text": {}
+        },
+        "decoration": {
+          "animation": {
+            "groupType": "group-item",
+            "item": {
+              "groupSlug": "designAnimation",
+              "priority": 10,
+              "render": true,
+              "component": {
+                "type": "group",
+                "name": "divi/animation",
+                "props": {
+                  "grouped": false
+                }
+              }
+            }
+          },
+          "attributes": {},
+          "background": {},
+          "border": {},
+          "boxShadow": {},
+          "conditions": {},
+          "disabledOn": {},
+          "filters": {},
+          "interactions": {},
+          "layout": {},
+          "order": {},
+          "overflow": {},
+          "position": {},
+          "scroll": {},
+          "sizing": {
+            "groupType": "group-item",
+            "item": {
+              "groupSlug": "designSizing",
+              "priority": 20,
+              "render": true,
+              "component": {
+                "type": "group",
+                "name": "divi/sizing",
+                "props": {
+                  "grouped": false
+                }
+              }
+            }
+          },
+          "spacing": {},
+          "sticky": {},
+          "transform": {},
+          "transition": {},
+          "zIndex": {}
+        }
+      },
+      "styleProps": {
+        "spacing": {
+          "important": true
+        },
+        "layout": {
+          "selector": "{{selector}}, {{selector}} .et_pb_blurb_content"
+        }
+      }
+    },
+    "title": {
+      "type": "object",
+      "selector": "{{selector}} .et_pb_module_header",
+      "supportsCustomAttributes": true,
+      "settings": {
+        "innerContent": {},
+        "decoration": {
+          "font": {
+            "component": {
+              "props": {
+                "dynamicSubgroupHost": true,
+                "dynamicSubgroupHostLayoutStyle": "flex"
+              }
+            }
+          }
+        }
+      },
+      "attributes": {
+        "class": "et_pb_module_header"
+      },
+      "tagName": "h4",
+      "inlineEditor": "plainText",
+      "allowHtml": true,
+      "elementType": "headingLink",
+      "childrenSanitizer": "et_core_esc_previously",
+      "styleProps": {
+        "font": {
+          "selectors": {
+            "desktop": {
+              "value": "{{selector}} .et_pb_module_header",
+              "hover": "{{selector}}{{:hover}} .et_pb_module_header"
+            }
+          },
+          "important": {
+            "font": {
+              "desktop": {
+                "value": {
+                  "color": true
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "content": {
+      "type": "object",
+      "selector": "{{selector}} .et_pb_blurb_description",
+      "supportsCustomAttributes": true,
+      "elementType": "content",
+      "attributes": {
+        "class": "et_pb_blurb_description"
+      },
+      "settings": {
+        "innerContent": {
+          "item": {
+            "groupSlug": "contentText",
+            "category": "basic_option",
+            "features": {
+              "dynamicContent": {
+                "type": "text"
+              }
+            }
+          }
+        },
+        "decoration": {
+          "bodyFont": {
+            "component": {
+              "props": {
+                "dynamicSubgroupHost": true,
+                "dynamicSubgroupHostLayoutStyle": "flex"
+              }
+            }
+          }
+        }
+      },
+      "styleProps": {
+        "bodyFont": {
+          "selectors": {
+            "desktop": {
+              "value": "{{selector}} .et_pb_blurb_description",
+              "hover": "{{selector}}{{:hover}}, {{selector}}{{:hover}} .et_pb_blurb_description"
+            }
+          }
+        }
+      }
+    },
+    "contentContainer": {
+      "type": "object",
+      "selector": "{{selector}} .et_pb_blurb_content",
+      "elementType": "wrapper",
+      "attributes": {
+        "class": "et_pb_blurb_content"
+      },
+      "settings": {
+        "decoration": {
+          "sizing": {
+            "groupType": "group-items",
+            "items": {
+              "maxWidth": {
+                "groupSlug": "designSizing",
+                "attrName": "contentContainer.decoration.sizing",
+                "subName": "maxWidth",
+                "label": "Content Width",
+                "description": "Adjust the width of the content within the blurb.",
+                "category": "layout",
+                "priority": 10,
+                "render": true,
+                "component": {
+                  "type": "field",
+                  "name": "divi/range",
+                  "props": {
+                    "cssProperty": "width",
+                    "max": 1100
+                  }
+                },
+                "features": {
+                  "dynamicContent": {
+                    "type": "number"
+                  }
+                }
+              }
+            }
+          }
+        }
+      }
+    }
+  },
+  "defaults": {
+    "render": {
+      "_comment": "!!! THIS IS AN AUTOMATICALLY GENERATED FILE - DO NOT EDIT !!!",
+      "imageIcon": {
+        "innerContent": {
+          "desktop": {
+            "value": {
+              "useIcon": "off"
+            }
+          }
+        },
+        "advanced": {
+          "color": {
+            "desktop": {
+              "value": "$variable({\"type\":\"color\",\"value\":{\"name\":\"gcid-primary-color\",\"settings\":{}}})$"
+            }
+          },
+          "placement": {
+            "desktop": {
+              "value": "top"
+            }
+          }
+        }
+      },
+      "module": {
+        "meta": {
+          "adminLabel": {
+            "desktop": {
+              "value": "Blurb"
+            }
+          }
+        },
+        "advanced": {
+          "text": {
+            "text": {
+              "desktop": {
+                "value": {
+                  "color": "light"
+                }
+              }
+            }
+          }
+        }
+      },
+      "title": {
+        "decoration": {
+          "font": {
+            "font": {
+              "desktop": {
+                "value": {
+                  "headingLevel": "h4"
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "printedStyle": {
+      "_comment": "!!! THIS IS AN AUTOMATICALLY GENERATED FILE - DO NOT EDIT !!!",
+      "module": {
+        "decoration": {
+          "layout": {
+            "desktop": {
+              "value": {
+                "flexDirection": "column"
+              }
+            }
+          }
+        }
+      },
+      "imageIcon": {
+        "advanced": {
+          "width": {
+            "desktop": {
+              "value": {
+                "icon": "96px",
+                "image": "100%"
+              }
+            }
+          }
+        }
+      },
+      "title": {
+        "innerContent": {
+          "desktop": {
+            "value": {
+              "target": "off"
+            }
+          }
+        }
+      },
+      "contentContainer": {
+        "decoration": {
+          "sizing": {
+            "desktop": {
+              "value": {
+                "maxWidth": "550px"
+              }
+            }
+          }
+        }
+      }
+    }
+  }
+}

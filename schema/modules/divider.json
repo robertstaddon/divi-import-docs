@@ -1,0 +1,549 @@
+{
+  "schemaVersion": 1,
+  "source": "divider/module.json",
+  "name": "divi/divider",
+  "slug": "divider",
+  "title": "Divider",
+  "titles": "Dividers",
+  "category": "module",
+  "d4Shortcode": "et_pb_divider",
+  "childrenName": [],
+  "elements": [
+    "module",
+    "divider"
+  ],
+  "groups": [
+    {
+      "path": "module.advanced.html",
+      "element": "module",
+      "area": "advanced",
+      "group": "html"
+    },
+    {
+      "path": "module.advanced.link",
+      "element": "module",
+      "area": "advanced",
+      "group": "link"
+    },
+    {
+      "path": "module.advanced.loop",
+      "element": "module",
+      "area": "advanced",
+      "group": "loop"
+    },
+    {
+      "path": "module.decoration.animation",
+      "element": "module",
+      "area": "decoration",
+      "group": "animation"
+    },
+    {
+      "path": "module.decoration.attributes",
+      "element": "module",
+      "area": "decoration",
+      "group": "attributes"
+    },
+    {
+      "path": "module.decoration.background",
+      "element": "module",
+      "area": "decoration",
+      "group": "background"
+    },
+    {
+      "path": "module.decoration.border",
+      "element": "module",
+      "area": "decoration",
+      "group": "border"
+    },
+    {
+      "path": "module.decoration.boxShadow",
+      "element": "module",
+      "area": "decoration",
+      "group": "boxShadow"
+    },
+    {
+      "path": "module.decoration.conditions",
+      "element": "module",
+      "area": "decoration",
+      "group": "conditions"
+    },
+    {
+      "path": "module.decoration.disabledOn",
+      "element": "module",
+      "area": "decoration",
+      "group": "disabledOn"
+    },
+    {
+      "path": "module.decoration.filters",
+      "element": "module",
+      "area": "decoration",
+      "group": "filters"
+    },
+    {
+      "path": "module.decoration.interactions",
+      "element": "module",
+      "area": "decoration",
+      "group": "interactions"
+    },
+    {
+      "path": "module.decoration.overflow",
+      "element": "module",
+      "area": "decoration",
+      "group": "overflow"
+    },
+    {
+      "path": "module.decoration.order",
+      "element": "module",
+      "area": "decoration",
+      "group": "order"
+    },
+    {
+      "path": "module.decoration.position",
+      "element": "module",
+      "area": "decoration",
+      "group": "position"
+    },
+    {
+      "path": "module.decoration.scroll",
+      "element": "module",
+      "area": "decoration",
+      "group": "scroll"
+    },
+    {
+      "path": "module.decoration.sizing",
+      "element": "module",
+      "area": "decoration",
+      "group": "sizing",
+      "groupType": "group-item"
+    },
+    {
+      "path": "module.decoration.spacing",
+      "element": "module",
+      "area": "decoration",
+      "group": "spacing"
+    },
+    {
+      "path": "module.decoration.sticky",
+      "element": "module",
+      "area": "decoration",
+      "group": "sticky"
+    },
+    {
+      "path": "module.decoration.transform",
+      "element": "module",
+      "area": "decoration",
+      "group": "transform"
+    },
+    {
+      "path": "module.decoration.transition",
+      "element": "module",
+      "area": "decoration",
+      "group": "transition"
+    },
+    {
+      "path": "module.decoration.zIndex",
+      "element": "module",
+      "area": "decoration",
+      "group": "zIndex"
+    },
+    {
+      "path": "module.meta.meta",
+      "element": "module",
+      "area": "meta",
+      "group": "meta"
+    },
+    {
+      "path": "divider.advanced.line",
+      "element": "divider",
+      "area": "advanced",
+      "group": "line",
+      "groupType": "group-items"
+    }
+  ],
+  "fields": [
+    {
+      "path": "divider.advanced.line.color",
+      "attrName": "divider.advanced.line",
+      "subName": "color",
+      "traversalPath": "divider.settings.advanced.line.items.color",
+      "label": "Line Color",
+      "description": "This will adjust the color of the 1px divider line.",
+      "groupSlug": "designLine",
+      "component": "divi/color-picker",
+      "componentType": "field",
+      "features": {
+        "dynamicContent": {
+          "type": "color"
+        }
+      },
+      "render": true,
+      "priority": 10
+    },
+    {
+      "path": "divider.advanced.line.position",
+      "attrName": "divider.advanced.line",
+      "subName": "position",
+      "traversalPath": "divider.settings.advanced.line.items.position",
+      "label": "Line Position",
+      "description": "The dividing line can be placed either above, below or in the center of the module.",
+      "category": "layout",
+      "groupSlug": "designLine",
+      "component": "divi/select",
+      "componentType": "field",
+      "options": [
+        "top",
+        "center",
+        "bottom"
+      ],
+      "features": {
+        "sticky": false
+      },
+      "render": true,
+      "priority": 10
+    },
+    {
+      "path": "divider.advanced.line.show",
+      "attrName": "divider.advanced.line",
+      "subName": "show",
+      "traversalPath": "divider.settings.advanced.line.items.show",
+      "label": "Show Divider",
+      "description": "This settings turns on and off the 1px divider line, but does not affect the divider height.",
+      "category": "configuration",
+      "groupSlug": "contentVisibility",
+      "component": "divi/toggle",
+      "componentType": "field",
+      "features": {
+        "sticky": false,
+        "preset": "content"
+      },
+      "render": true,
+      "priority": 10
+    },
+    {
+      "path": "divider.advanced.line.style",
+      "attrName": "divider.advanced.line",
+      "subName": "style",
+      "traversalPath": "divider.settings.advanced.line.items.style",
+      "label": "Line Style",
+      "description": "Select the shape of the dividing line used for the divider.",
+      "category": "layout",
+      "groupSlug": "designLine",
+      "component": "divi/select",
+      "componentType": "field",
+      "options": [
+        "solid",
+        "dashed",
+        "dotted",
+        "double",
+        "groove",
+        "ridge",
+        "inset",
+        "outset",
+        "none"
+      ],
+      "render": true,
+      "priority": 10
+    },
+    {
+      "path": "divider.advanced.line.weight",
+      "attrName": "divider.advanced.line",
+      "subName": "weight",
+      "traversalPath": "divider.settings.advanced.line.items.weight",
+      "label": "Divider Weight",
+      "description": "Increasing the divider weight will increase the thickness of the dividing line.",
+      "category": "layout",
+      "groupSlug": "designSizing",
+      "component": "divi/range",
+      "componentType": "field",
+      "features": {
+        "sticky": false,
+        "dynamicContent": {
+          "type": "number"
+        }
+      },
+      "render": true,
+      "priority": 10
+    }
+  ],
+  "attributeDefinitions": {
+    "module": {
+      "type": "object",
+      "selector": "{{selector}}",
+      "settings": {
+        "meta": {
+          "meta": {}
+        },
+        "advanced": {
+          "html": {},
+          "link": {},
+          "loop": {}
+        },
+        "decoration": {
+          "animation": {},
+          "attributes": {},
+          "background": {},
+          "border": {},
+          "boxShadow": {},
+          "conditions": {},
+          "disabledOn": {},
+          "filters": {},
+          "interactions": {},
+          "overflow": {},
+          "order": {},
+          "position": {},
+          "scroll": {},
+          "sizing": {
+            "groupType": "group-item",
+            "item": {
+              "groupSlug": "designSizing",
+              "priority": 20,
+              "render": true,
+              "component": {
+                "type": "group",
+                "name": "divi/sizing",
+                "props": {
+                  "grouped": false
+                }
+              }
+            }
+          },
+          "spacing": {},
+          "sticky": {},
+          "transform": {},
+          "transition": {},
+          "zIndex": {}
+        }
+      },
+      "styleProps": {
+        "spacing": {
+          "important": {
+            "desktop": {
+              "value": {
+                "margin": true
+              }
+            }
+          }
+        },
+        "sizing": {
+          "propertySelectors": {
+            "desktop": {
+              "value": {
+                "margin-left": "{{selector}}.et_pb_module",
+                "margin-right": "{{selector}}.et_pb_module"
+              }
+            }
+          },
+          "important": {
+            "desktop": {
+              "value": {
+                "margin-left": true,
+                "margin-right": true,
+                "width": true
+              }
+            }
+          }
+        }
+      }
+    },
+    "divider": {
+      "type": "object",
+      "selector": "{{selector}}",
+      "settings": {
+        "advanced": {
+          "line": {
+            "groupType": "group-items",
+            "items": {
+              "show": {
+                "attrName": "divider.advanced.line",
+                "subName": "show",
+                "label": "Show Divider",
+                "description": "This settings turns on and off the 1px divider line, but does not affect the divider height.",
+                "category": "configuration",
+                "groupSlug": "contentVisibility",
+                "priority": 10,
+                "render": true,
+                "features": {
+                  "sticky": false,
+                  "preset": "content"
+                },
+                "component": {
+                  "name": "divi/toggle",
+                  "type": "field"
+                }
+              },
+              "color": {
+                "attrName": "divider.advanced.line",
+                "subName": "color",
+                "label": "Line Color",
+                "description": "This will adjust the color of the 1px divider line.",
+                "groupSlug": "designLine",
+                "priority": 10,
+                "render": true,
+                "features": {
+                  "dynamicContent": {
+                    "type": "color"
+                  }
+                },
+                "component": {
+                  "name": "divi/color-picker",
+                  "type": "field"
+                }
+              },
+              "style": {
+                "attrName": "divider.advanced.line",
+                "subName": "style",
+                "label": "Line Style",
+                "description": "Select the shape of the dividing line used for the divider.",
+                "category": "layout",
+                "groupSlug": "designLine",
+                "priority": 10,
+                "render": true,
+                "component": {
+                  "name": "divi/select",
+                  "type": "field",
+                  "props": {
+                    "options": {
+                      "solid": {
+                        "label": "Solid"
+                      },
+                      "dashed": {
+                        "label": "Dashed"
+                      },
+                      "dotted": {
+                        "label": "Dotted"
+                      },
+                      "double": {
+                        "label": "Double"
+                      },
+                      "groove": {
+                        "label": "Groove"
+                      },
+                      "ridge": {
+                        "label": "Ridge"
+                      },
+                      "inset": {
+                        "label": "Inset"
+                      },
+                      "outset": {
+                        "label": "Outset"
+                      },
+                      "none": {
+                        "label": "None"
+                      }
+                    }
+                  }
+                }
+              },
+              "position": {
+                "attrName": "divider.advanced.line",
+                "subName": "position",
+                "label": "Line Position",
+                "description": "The dividing line can be placed either above, below or in the center of the module.",
+                "category": "layout",
+                "groupSlug": "designLine",
+                "priority": 10,
+                "render": true,
+                "features": {
+                  "sticky": false
+                },
+                "component": {
+                  "name": "divi/select",
+                  "type": "field",
+                  "props": {
+                    "options": {
+                      "top": {
+                        "label": "Top"
+                      },
+                      "center": {
+                        "label": "Vertically Centered"
+                      },
+                      "bottom": {
+                        "label": "Bottom"
+                      }
+                    }
+                  }
+                }
+              },
+              "weight": {
+                "attrName": "divider.advanced.line",
+                "subName": "weight",
+                "label": "Divider Weight",
+                "description": "Increasing the divider weight will increase the thickness of the dividing line.",
+                "category": "layout",
+                "groupSlug": "designSizing",
+                "priority": 10,
+                "render": true,
+                "features": {
+                  "sticky": false,
+                  "dynamicContent": {
+                    "type": "number"
+                  }
+                },
+                "component": {
+                  "name": "divi/range",
+                  "type": "field",
+                  "props": {
+                    "cssProperty": "border-width",
+                    "defaultUnit": "px",
+                    "minLimit": 0,
+                    "max": 100
+                  }
+                }
+              }
+            }
+          }
+        }
+      }
+    }
+  },
+  "defaults": {
+    "render": {
+      "_comment": "!!! THIS IS AN AUTOMATICALLY GENERATED FILE - DO NOT EDIT !!!",
+      "module": {
+        "meta": {
+          "adminLabel": {
+            "desktop": {
+              "value": "Divider"
+            }
+          }
+        }
+      },
+      "divider": {
+        "advanced": {
+          "line": {
+            "desktop": {
+              "value": {
+                "show": "on",
+                "color": "$variable({\"type\":\"color\",\"value\":{\"name\":\"gcid-primary-color\",\"settings\":{}}})$",
+                "style": "solid",
+                "position": "top",
+                "weight": "1px"
+              }
+            }
+          }
+        }
+      }
+    },
+    "printedStyle": {
+      "_comment": "!!! THIS IS AN AUTOMATICALLY GENERATED FILE - DO NOT EDIT !!!",
+      "module": {
+        "decoration": {
+          "position": {
+            "desktop": {
+              "value": {
+                "mode": "relative",
+                "offset": {
+                  "horizontal": "0px",
+                  "vertical": "0px"
+                },
+                "origin": {
+                  "relative": "top left"
+                }
+              }
+            }
+          }
+        }
+      }
+    }
+  }
+}

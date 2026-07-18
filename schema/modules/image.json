@@ -1,0 +1,684 @@
+{
+  "schemaVersion": 1,
+  "source": "image/module.json",
+  "name": "divi/image",
+  "slug": "image",
+  "title": "Image",
+  "titles": "Images",
+  "category": "module",
+  "d4Shortcode": "et_pb_image",
+  "childrenName": [],
+  "elements": [
+    "module",
+    "image"
+  ],
+  "groups": [
+    {
+      "path": "module.advanced.elements",
+      "element": "module",
+      "area": "advanced",
+      "group": "elements"
+    },
+    {
+      "path": "module.advanced.html",
+      "element": "module",
+      "area": "advanced",
+      "group": "html"
+    },
+    {
+      "path": "module.advanced.loop",
+      "element": "module",
+      "area": "advanced",
+      "group": "loop"
+    },
+    {
+      "path": "module.advanced.align",
+      "element": "module",
+      "area": "advanced",
+      "group": "align",
+      "groupType": "group-item"
+    },
+    {
+      "path": "module.advanced.sizing",
+      "element": "module",
+      "area": "advanced",
+      "group": "sizing",
+      "groupType": "group-items"
+    },
+    {
+      "path": "module.advanced.spacing",
+      "element": "module",
+      "area": "advanced",
+      "group": "spacing",
+      "groupType": "group-items"
+    },
+    {
+      "path": "module.decoration.animation",
+      "element": "module",
+      "area": "decoration",
+      "group": "animation"
+    },
+    {
+      "path": "module.decoration.attributes",
+      "element": "module",
+      "area": "decoration",
+      "group": "attributes"
+    },
+    {
+      "path": "module.decoration.background",
+      "element": "module",
+      "area": "decoration",
+      "group": "background"
+    },
+    {
+      "path": "module.decoration.conditions",
+      "element": "module",
+      "area": "decoration",
+      "group": "conditions"
+    },
+    {
+      "path": "module.decoration.disabledOn",
+      "element": "module",
+      "area": "decoration",
+      "group": "disabledOn"
+    },
+    {
+      "path": "module.decoration.filters",
+      "element": "module",
+      "area": "decoration",
+      "group": "filters"
+    },
+    {
+      "path": "module.decoration.interactions",
+      "element": "module",
+      "area": "decoration",
+      "group": "interactions"
+    },
+    {
+      "path": "module.decoration.layout",
+      "element": "module",
+      "area": "decoration",
+      "group": "layout"
+    },
+    {
+      "path": "module.decoration.overflow",
+      "element": "module",
+      "area": "decoration",
+      "group": "overflow"
+    },
+    {
+      "path": "module.decoration.order",
+      "element": "module",
+      "area": "decoration",
+      "group": "order"
+    },
+    {
+      "path": "module.decoration.position",
+      "element": "module",
+      "area": "decoration",
+      "group": "position"
+    },
+    {
+      "path": "module.decoration.scroll",
+      "element": "module",
+      "area": "decoration",
+      "group": "scroll"
+    },
+    {
+      "path": "module.decoration.sticky",
+      "element": "module",
+      "area": "decoration",
+      "group": "sticky"
+    },
+    {
+      "path": "module.decoration.transform",
+      "element": "module",
+      "area": "decoration",
+      "group": "transform"
+    },
+    {
+      "path": "module.decoration.transition",
+      "element": "module",
+      "area": "decoration",
+      "group": "transition"
+    },
+    {
+      "path": "module.decoration.zIndex",
+      "element": "module",
+      "area": "decoration",
+      "group": "zIndex"
+    },
+    {
+      "path": "module.meta.meta",
+      "element": "module",
+      "area": "meta",
+      "group": "meta"
+    },
+    {
+      "path": "image.innerContent.groupType",
+      "element": "image",
+      "area": "innerContent",
+      "group": "groupType"
+    },
+    {
+      "path": "image.innerContent.items",
+      "element": "image",
+      "area": "innerContent",
+      "group": "items"
+    },
+    {
+      "path": "image.advanced.lightbox",
+      "element": "image",
+      "area": "advanced",
+      "group": "lightbox",
+      "groupType": "group-item"
+    },
+    {
+      "path": "image.advanced.overlay",
+      "element": "image",
+      "area": "advanced",
+      "group": "overlay",
+      "groupType": "group-items"
+    },
+    {
+      "path": "image.advanced.overlayIcon",
+      "element": "image",
+      "area": "advanced",
+      "group": "overlayIcon",
+      "groupType": "group-items"
+    },
+    {
+      "path": "image.decoration.fit",
+      "element": "image",
+      "area": "decoration",
+      "group": "fit"
+    },
+    {
+      "path": "image.decoration.border",
+      "element": "image",
+      "area": "decoration",
+      "group": "border"
+    },
+    {
+      "path": "image.decoration.boxShadow",
+      "element": "image",
+      "area": "decoration",
+      "group": "boxShadow"
+    }
+  ],
+  "fields": [
+    {
+      "path": "module.advanced.sizing.forceFullwidth",
+      "attrName": "module.advanced.sizing",
+      "subName": "forceFullwidth",
+      "traversalPath": "module.settings.advanced.sizing.items.forceFullwidth",
+      "label": "Force Fullwidth",
+      "description": "When enabled, this will force your image to extend 100% of the width of the column it's in.",
+      "category": "layout",
+      "groupSlug": "designSizing",
+      "component": "divi/toggle",
+      "componentType": "field",
+      "features": {
+        "hover": false,
+        "sticky": false
+      },
+      "render": true,
+      "priority": 100
+    }
+  ],
+  "attributeDefinitions": {
+    "module": {
+      "type": "object",
+      "selector": "{{selector}}",
+      "settings": {
+        "meta": {
+          "meta": {}
+        },
+        "advanced": {
+          "elements": {},
+          "html": {},
+          "loop": {},
+          "align": {
+            "groupType": "group-item",
+            "item": {
+              "groupSlug": "designImageAlignment",
+              "label": "Image Alignment",
+              "description": "Here you can choose the image alignment.",
+              "category": "layout",
+              "multipleChoices": false,
+              "onChangeParams": [
+                "multipleChoices"
+              ],
+              "render": true,
+              "priority": 50,
+              "features": {
+                "hover": false,
+                "sticky": false
+              },
+              "component": {
+                "type": "field",
+                "name": "divi/button-options",
+                "props": {
+                  "options": {
+                    "left": {
+                      "icon": "divi/align-left"
+                    },
+                    "center": {
+                      "icon": "divi/align-center"
+                    },
+                    "right": {
+                      "icon": "divi/align-right"
+                    }
+                  },
+                  "showLabel": false
+                }
+              }
+            }
+          },
+          "sizing": {
+            "groupType": "group-items",
+            "items": {
+              "forceFullwidth": {
+                "groupSlug": "designSizing",
+                "attrName": "module.advanced.sizing",
+                "subName": "forceFullwidth",
+                "label": "Force Fullwidth",
+                "description": "When enabled, this will force your image to extend 100% of the width of the column it's in.",
+                "category": "layout",
+                "render": true,
+                "priority": 100,
+                "features": {
+                  "hover": false,
+                  "sticky": false
+                },
+                "component": {
+                  "type": "field",
+                  "name": "divi/toggle"
+                }
+              },
+              "sizing": {
+                "groupSlug": "designSizing",
+                "priority": 110,
+                "render": true,
+                "component": {
+                  "type": "group",
+                  "name": "divi/sizing",
+                  "props": {
+                    "grouped": false
+                  }
+                }
+              }
+            }
+          },
+          "spacing": {
+            "groupType": "group-items",
+            "items": {
+              "showBottomSpace": {
+                "groupSlug": "designSpacing",
+                "subName": "showBottomSpace",
+                "label": "Show Space Below The Image",
+                "description": "Here you can choose whether or not the image should have a space below it.",
+                "category": "layout",
+                "render": true,
+                "priority": 120,
+                "features": {
+                  "preset": [
+                    "html"
+                  ]
+                },
+                "component": {
+                  "type": "field",
+                  "name": "divi/toggle"
+                }
+              },
+              "spacing": {
+                "groupSlug": "designSpacing",
+                "priority": 130,
+                "render": true,
+                "component": {
+                  "type": "group",
+                  "name": "divi/spacing",
+                  "props": {
+                    "grouped": false
+                  }
+                }
+              }
+            }
+          }
+        },
+        "decoration": {
+          "animation": {},
+          "attributes": {},
+          "background": {},
+          "conditions": {},
+          "disabledOn": {},
+          "filters": {},
+          "interactions": {},
+          "layout": {},
+          "overflow": {},
+          "order": {},
+          "position": {},
+          "scroll": {},
+          "sticky": {},
+          "transform": {},
+          "transition": {},
+          "zIndex": {}
+        }
+      },
+      "styleProps": {
+        "sizing": {
+          "important": {
+            "desktop": {
+              "value": {
+                "margin-left": true,
+                "margin-right": true
+              }
+            }
+          }
+        }
+      }
+    },
+    "image": {
+      "type": "object",
+      "selector": "{{selector}} img",
+      "elementType": "imageLink",
+      "supportsCustomAttributes": true,
+      "settings": {
+        "innerContent": {
+          "groupType": "group-items",
+          "items": {
+            "src": {
+              "groupSlug": "contentImage",
+              "subName": "src",
+              "label": "Image",
+              "description": "Upload an image.",
+              "category": "basic_option",
+              "features": {
+                "dynamicContent": {
+                  "type": "image"
+                },
+                "sticky": false,
+                "responsive": true,
+                "hover": true,
+                "preset": "content"
+              },
+              "render": true,
+              "priority": 10,
+              "component": {
+                "type": "field",
+                "name": "divi/upload",
+                "props": {
+                  "syncImageData": {
+                    "src": true,
+                    "id": true,
+                    "alt": true,
+                    "titleText": true
+                  }
+                }
+              }
+            },
+            "linkUrl": {
+              "groupSlug": "contentImageLink",
+              "subName": "linkUrl",
+              "label": "Image Link URL",
+              "description": "If you would like your image to be a link, input your destination URL here. No link will be created if this field is left blank.",
+              "category": "basic_option",
+              "features": {
+                "dynamicContent": {
+                  "type": "url"
+                },
+                "sticky": false,
+                "responsive": false,
+                "hover": false,
+                "preset": "content"
+              },
+              "render": true,
+              "priority": 20,
+              "component": {
+                "type": "field",
+                "name": "divi/text"
+              }
+            },
+            "linkTarget": {
+              "groupSlug": "contentImageLink",
+              "subName": "linkTarget",
+              "label": "Image Link Target",
+              "description": "Here you can choose whether or not your link opens in a new window.",
+              "category": "configuration",
+              "features": {
+                "responsive": false,
+                "hover": false,
+                "sticky": false,
+                "preset": "content"
+              },
+              "render": true,
+              "priority": 30,
+              "component": {
+                "type": "field",
+                "name": "divi/select",
+                "props": {
+                  "options": {
+                    "off": {
+                      "label": "In The Current Tab"
+                    },
+                    "on": {
+                      "label": "In A New Tab"
+                    }
+                  }
+                }
+              }
+            }
+          }
+        },
+        "advanced": {
+          "lightbox": {
+            "groupType": "group-item",
+            "item": {
+              "groupSlug": "contentImageLink",
+              "label": "Open in Lightbox",
+              "description": "Here you can choose whether or not the image should open in Lightbox. Note: if you select to open the image in Lightbox, url options below will be ignored.",
+              "category": "configuration",
+              "render": true,
+              "priority": 10,
+              "features": {
+                "hover": false,
+                "sticky": false,
+                "responsive": false,
+                "preset": "content"
+              },
+              "component": {
+                "type": "field",
+                "name": "divi/toggle"
+              }
+            }
+          },
+          "overlay": {
+            "groupType": "group-items",
+            "items": {
+              "use": {
+                "groupSlug": "designImageOverlay",
+                "subName": "use",
+                "label": "Image Overlay",
+                "description": "If enabled, an overlay color and icon will be displayed when a visitors hovers over the image",
+                "category": "layout",
+                "render": true,
+                "priority": 40,
+                "features": {
+                  "hover": false,
+                  "sticky": false,
+                  "responsive": false,
+                  "preset": [
+                    "style"
+                  ]
+                },
+                "component": {
+                  "type": "field",
+                  "name": "divi/toggle"
+                }
+              },
+              "backgroundColor": {
+                "groupSlug": "designImageOverlay",
+                "subName": "backgroundColor",
+                "label": "Hover Overlay Color",
+                "description": "Here you can define a custom color for the overlay",
+                "features": {
+                  "hover": false,
+                  "preset": [
+                    "style"
+                  ],
+                  "dynamicContent": {
+                    "type": "color"
+                  }
+                },
+                "render": true,
+                "priority": 60,
+                "component": {
+                  "type": "field",
+                  "name": "divi/color-picker"
+                }
+              }
+            }
+          },
+          "overlayIcon": {
+            "groupType": "group-items",
+            "items": {
+              "hoverIcon": {
+                "groupSlug": "designImageOverlay",
+                "subName": "hoverIcon",
+                "label": "Hover Icon Picker",
+                "description": "Here you can define a custom icon for the overlay.",
+                "category": "configuration",
+                "features": {
+                  "sticky": false,
+                  "hover": false,
+                  "preset": [
+                    "style"
+                  ]
+                },
+                "render": true,
+                "priority": 70,
+                "component": {
+                  "type": "field",
+                  "name": "divi/icon-picker"
+                }
+              },
+              "iconColor": {
+                "groupSlug": "designImageOverlay",
+                "subName": "iconColor",
+                "label": "Overlay Icon Color",
+                "description": "Here you can define a custom color for the overlay icon",
+                "render": true,
+                "priority": 50,
+                "features": {
+                  "hover": false,
+                  "preset": [
+                    "style"
+                  ],
+                  "dynamicContent": {
+                    "type": "color"
+                  }
+                },
+                "component": {
+                  "type": "field",
+                  "name": "divi/color-picker"
+                }
+              }
+            }
+          }
+        },
+        "decoration": {
+          "fit": {},
+          "border": {},
+          "boxShadow": {}
+        }
+      },
+      "styleProps": {
+        "selector": "{{selector}} img, {{selector}} .et_overlay",
+        "fit": {
+          "selector": "{{selector}} .et_pb_image_wrap img"
+        },
+        "border": {
+          "selector": "{{selector}} .et_pb_image_wrap"
+        },
+        "boxShadow": {
+          "selector": "{{selector}} .et_pb_image_wrap",
+          "useOverlay": true
+        }
+      },
+      "styleComponentsProps": {
+        "background": false,
+        "boxShadow": {
+          "settings": {
+            "overlay": true
+          }
+        }
+      }
+    }
+  },
+  "defaults": {
+    "render": {
+      "_comment": "!!! THIS IS AN AUTOMATICALLY GENERATED FILE - DO NOT EDIT !!!",
+      "module": {
+        "meta": {
+          "adminLabel": {
+            "desktop": {
+              "value": "Image"
+            }
+          }
+        },
+        "advanced": {
+          "spacing": {
+            "desktop": {
+              "value": {
+                "showBottomSpace": "on"
+              }
+            }
+          },
+          "forceFullwidth": {
+            "desktop": {
+              "value": "off"
+            }
+          }
+        }
+      },
+      "image": {
+        "innerContent": {
+          "desktop": {
+            "value": {
+              "linkTarget": "off"
+            }
+          }
+        },
+        "advanced": {
+          "lightbox": {
+            "desktop": {
+              "value": "off"
+            }
+          },
+          "overlay": {
+            "desktop": {
+              "value": {
+                "use": "off"
+              }
+            }
+          }
+        }
+      }
+    },
+    "printedStyle": {
+      "_comment": "!!! THIS IS AN AUTOMATICALLY GENERATED FILE - DO NOT EDIT !!!",
+      "image": {
+        "decoration": {
+          "fit": {
+            "desktop": {
+              "value": {
+                "objectFit": "fill",
+                "objectPosition": "center center"
+              }
+            }
+          }
+        }
+      }
+    }
+  }
+}
