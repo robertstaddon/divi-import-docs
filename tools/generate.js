@@ -5,7 +5,19 @@ const fs = require('fs');
 const path = require('path');
 
 const ROOT = path.resolve(__dirname, '..');
-const DEFAULT_DIVI = path.resolve(ROOT, '..', '..', 'Cursor Codebases', 'Divi');
+
+// Resolve the installed Divi source without hardcoding a personal path.
+// Order: DIVI_SOURCE env -> git-ignored `.divi-source` pointer file -> sibling `../Divi`.
+function resolveDefaultDivi() {
+  if (process.env.DIVI_SOURCE) return path.resolve(process.env.DIVI_SOURCE);
+  const pointer = path.join(ROOT, '.divi-source');
+  if (fs.existsSync(pointer)) {
+    const p = fs.readFileSync(pointer, 'utf8').trim();
+    if (p) return path.resolve(ROOT, p);
+  }
+  return path.resolve(ROOT, '..', 'Divi');
+}
+const DEFAULT_DIVI = resolveDefaultDivi();
 const DEEP_MODULES = new Set([
   'section', 'row', 'row-inner', 'column', 'column-inner', 'group',
   'text', 'heading', 'image', 'button', 'blurb', 'cta', 'divider', 'icon',
@@ -19,7 +31,7 @@ const DEEP_MODULES = new Set([
 ]);
 
 function parseArgs(argv) {
-  const out = { divi: process.env.DIVI_SOURCE || DEFAULT_DIVI };
+  const out = { divi: DEFAULT_DIVI };
   for (let i = 0; i < argv.length; i += 1) {
     if (argv[i] === '--divi') out.divi = path.resolve(argv[++i]);
     else if (argv[i] === '--validate') out.validate = path.resolve(argv[++i]);

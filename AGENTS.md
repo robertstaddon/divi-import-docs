@@ -36,6 +36,13 @@ At minimum collect:
 - Loaded fonts and exact weight/style files.
 - Colors, gradients, borders, radii, shadows, opacity, transforms, filters, backgrounds.
 - Image/video source URLs, intrinsic dimensions, crop behavior, focal position, responsive source sets.
+- **Asset completeness:** enumerate every rendered `<img>` (and meaningful CSS `background-image`) per section, then reconcile against emitted `divi/image` modules / background attrs. Silently dropping photos (e.g. a detail grid between two other blocks) is a fidelity failure — emit each or log it as skipped with a reason.
+- **Control metrics:** for buttons/CTAs, read computed `font-size`, `padding`, and `letter-spacing` from the actual control element (Tailwind `text-xs` is often `12px`, not body size).
+- **Button padding path:** for standalone `divi/button`, emit padding under `module.decoration.spacing` — **not** `button.decoration.spacing` (native 5.9 presets do this; wrong path is ignored and Divi falls back to `0.3em 1em`). Font/background/border stay on `button.decoration`. Contact-form submit uses `button.decoration.spacing` (button is a nested element of the form).
+- **Label typography:** capture `font-family` (mono vs sans), `text-transform`, and `letter-spacing` on roles, eyebrows, and definition-list keys. Map `text-transform: uppercase` → font value key `capitalization: "uppercase"`.
+- **Blockquotes / pull quotes:** map to `divi/text` with a per-side left border (`border.styles.left`, e.g. `4px solid #D80B0B`) + left padding. Keep attribution that sits inside the source `<blockquote>` in the same bordered module so the red line spans both. Preserve source DOM order for author photo/credentials (often at the bottom after long-form body, not under the quote).
+- **Definition-list / spec tables:** two-column `row` + `1_2` columns when source is `grid-cols-2`; key/value rows as styled paragraphs (mono uppercase keys, bold right-aligned values, row padding + border-bottom). Do not collapse into one full-width bold/float table.
+- **Centered constrained blocks:** when source uses `mx-auto` / auto side margins with a `max-width`, record that centering intent — Divi needs `sizing.alignment: "center"`.
 - Interactive states: hover, sticky, accordions, tabs, sliders, menus, forms, video controls.
 - Repeated component patterns and shared design tokens.
 
@@ -216,6 +223,14 @@ Fix the largest visual delta first. Repeat until remaining differences require u
 - [ ] Tailwind grid/flex utilities translated to Divi responsive layout (not copied as class names).
 - [ ] Composite modules used only where their behavior is required; appearance-only patterns are composed from simple modules.
 - [ ] Section-level grids use row/columns; groups only wrap clusters inside a column.
+- [ ] Uniform equal-column grids use CSS-grid groups (`display: grid` + `gridColumnCount` + `flexColumnStructure`) when appropriate.
+- [ ] Constrained-width modules/groups centered in the source carry `sizing.alignment: "center"`.
+- [ ] Buttons use computed control metrics (font-size / padding / letter-spacing from the real `<a>`/`<button>`).
+- [ ] Standalone `divi/button` padding is under `module.decoration.spacing` (not `button.decoration.spacing`).
+- [ ] Label/role/eyebrow typography captures mono family + `capitalization: "uppercase"` + letter-spacing when present on source.
+- [ ] Blockquotes use per-side left border; author photo/credentials follow source DOM order.
+- [ ] Definition-list / spec tables use two-column rows when source is multi-column.
+- [ ] Every source `<img>` is emitted as a module (or logged as skipped with a reason).
 - [ ] All source list items and body copy are present verbatim (no invented/condensed text).
 - [ ] Every image URL in content has a matching non-empty `images[url].encoded` record (validator warns `IMAGE_NOT_EMBEDDED` otherwise).
 - [ ] Validator returns `valid: true`.

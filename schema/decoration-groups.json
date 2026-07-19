@@ -3,8 +3,8 @@
   "title": "Divi 5 shared design (decoration) attribute value shapes",
   "purpose": "AI-consumable, authoritative reference for the exact value shapes of shared design option groups that appear under <element>.decoration.<group> on every Divi 5 module. Use this to construct or validate module attribute JSON for import.",
   "derivedFrom": {
-    "presetAttrMaps": "../../Cursor Codebases/Divi/includes/builder-5/server/Packages/Module/Options/<Group>/<Group>PresetAttrsMap.php (canonical subName lists)",
-    "styleDeclarations": "../../Cursor Codebases/Divi/includes/builder-5/server/Packages/StyleLibrary/Declarations/<Group>/<Group>.php (CSS mapping + value semantics)",
+    "presetAttrMaps": "<divi-source>/includes/builder-5/server/Packages/Module/Options/<Group>/<Group>PresetAttrsMap.php (canonical subName lists)",
+    "styleDeclarations": "<divi-source>/includes/builder-5/server/Packages/StyleLibrary/Declarations/<Group>/<Group>.php (CSS mapping + value semantics)",
     "moduleDefaults": "installed module.json defaults (real example values)"
   },
   "conventions": {

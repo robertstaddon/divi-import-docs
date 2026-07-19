@@ -36,7 +36,10 @@ Keep client-specific builders, reports, assets, and generated JSON under
 `client-projects/<client-or-project>/`. The entire `client-projects/` tree is
 ignored by Git and must not be used for public examples.
 
-The generator defaults to `D:\Robert\Documents\Cursor Codebases\Divi`. Override with `--divi` or `DIVI_SOURCE`.
+The generator reads the installed Divi source. Point it at your local copy with the
+`--divi` flag, the `DIVI_SOURCE` environment variable, or a git-ignored `.divi-source`
+file (one line: a path relative to the repo root, or absolute). It otherwise falls back
+to a `Divi` directory beside this repository.
 
 ## Accuracy boundary
 

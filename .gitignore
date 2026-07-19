@@ -5,3 +5,6 @@ Thumbs.db
 
 # Private client work. Keep generated layouts, builders, reports, and assets here.
 /client-projects/
+
+# Local, per-machine pointer to the installed Divi source (one line, path).
+.divi-source

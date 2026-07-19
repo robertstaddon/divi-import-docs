@@ -70,7 +70,7 @@ Map by **DOM tag**, not visual weight:
 Treat class strings as high-value layout metadata (see [Tailwind CSS docs](https://tailwindcss.com/docs/installation/using-vite)):
 
 1. Parse base utilities and breakpoint prefixes (`sm:`, `md:`, `lg:`, …) into a layout hypothesis: display (`grid`/`flex`), column counts, gaps, padding, max-width, alignment, borders, typography, responsive changes.
-2. Example: `grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-x-8 gap-y-4` → 1 column at base, 2 at `sm`, 3 at `lg`, 32px column gap, 16px row gap. Prefer `divi/row` + columns when the grid is a few large regions; use `divi/group` flex-wrap + per-breakpoint item widths only for many small items inside a column. Never hard-code a desktop-only grid.
+2. Example: `grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-x-8 gap-y-4` → 1 column at base, 2 at `sm`, 3 at `lg`, 32px column gap, 16px row gap. Prefer `divi/row` + columns when the grid is a few large regions. For many equal cells inside a column, prefer a CSS-grid `divi/group` (§4c pattern 5); use flex-wrap + per-item widths only when cell widths are irregular. Never hard-code a desktop-only grid.
 3. Example: `max-w-7xl mx-auto` → row `sizing.maxWidth: "1280px"` (confirm with computed `max-width`).
 4. **Never copy Tailwind class names into Divi** expecting them to style anything. Emit native Divi attrs only.
 5. **Computed CSS remains authoritative.** Tailwind default breakpoints (`sm=640`, `lg=1024`) differ from Divi's model, themes customize them, and classes can be overridden. Confirm every utility-derived hypothesis with `getComputedStyle()` and boxes at desktop/tablet/phone capture widths.
@@ -194,9 +194,12 @@ Evaluate top-to-bottom; first match wins. Names are exact `divi/*`.
 | `<ul>`/`<ol>` of plain feature lines (no card chrome) | Responsive bordered `divi/text` grid in a group (or `icon-list` only if icons are real) — one item per source `<li>`; **do not** collapse into fewer invented blurbs |
 | Two+ sibling CTAs on one line inside a column | `divi/group` (`layout.flexDirection: "row"`) wrapping `divi/button` modules |
 | Side-by-side hero (copy/CTAs \| media) | One `divi/row` with two columns (`1_2`/`1_2`), not stacked full-width rows |
-| `<a>`/`<button>` styled as a single CTA button | `divi/button` |
+| `<a>`/`<button>` styled as a single CTA button | `divi/button` — padding under `module.decoration.spacing` (see §5 control metrics) |
+| `<blockquote>` / pull quote with accent border | `divi/text` with `border.styles.left` + left padding; keep in-blockquote attribution in the same module |
+| Definition list / key-value spec table (`grid-cols-2`) | Two `1_2` columns; per-row flex paragraphs (mono uppercase key + bold value) |
 | `<img>` standalone (not decorative bg) | `divi/image` |
 | Icon/image + title + paragraph "feature card" cluster | Column (or group inside column) of `image` + `heading` + `text` (+ optional `button`). `divi/blurb` only if zero styling friction |
+| Icon + label + sub-label card (checkmark / FA icon chrome is real) | Legitimate `divi/blurb` use: `imageIcon.innerContent = { useIcon: "on", icon: { unicode, type: "fa", weight }, id: 0 }`, `imageIcon.advanced.placement` (`left`/`top`), `imageIcon.advanced.color`, `imageIcon.decoration.sizing.iconFontSize`. Prefer blurb over inventing an image asset for a glyph |
 | Title + body + CTA promotional block | Compose `heading` + `text` + `button` in column/group. Skip `divi/cta` unless its fixed chrome matches exactly |
 | Multiple `<img>` in a grid/lightbox set | `divi/gallery` when lightbox/behavior is needed; else row/columns or group of `divi/image` |
 | `<ul>` of icon+label lines | Prefer composed `icon`/`image` + `text` (or bordered text grid). `divi/icon-list` only when list semantics + icons match with no friction |
@@ -209,8 +212,8 @@ Evaluate top-to-bottom; first match wins. Names are exact `divi/*`.
 | Tabbed panels | `divi/tabs` + `divi/tab` |
 | Carousel/slideshow of full slides | `divi/slider` + `divi/slide` (fullwidth band → `divi/fullwidth-slider`) |
 | Pricing plan cards | Bordered `1_3` (or similar) columns: `heading`/`text` (title) + large price `text` + body `text` + optional `button`. Skip `divi/pricing-tables` unless feature-list chrome is required |
-| Testimonial/quote w/ author | Stack in column: quote `text` + portrait `image` + name/role `text` (optional surface bg/padding on modules or column). Skip `divi/testimonial` unless its markup matches |
-| Team/person card (photo+name+role) | Row of columns; each column: `image` + `heading` + `text` (role). Skip `divi/team-member` unless social networks behavior is needed |
+| Testimonial/quote w/ author | Follow source DOM order. Typical: eyebrow + heading + bordered quote `text` (attribution inside if source puts it in `<blockquote>`) + long-form body + bottom author row (`group`: photo + credentials). Skip `divi/testimonial` unless its markup matches |
+| Team/person card (photo+name+role) | Row of columns; each column: `image` + `heading` + `text` (role with mono/`capitalization`/`letterSpacing` when source uses them). Skip `divi/team-member` unless social networks behavior is needed |
 | Animated number / stat | Static `divi/text` or `divi/heading` by default. `divi/number-counter` / `circle-counter` / `counters` only when count-up animation is wanted |
 | Countdown to a date | `divi/countdown-timer` |
 | Social profile icon row | `divi/social-media-follow` + `divi/social-media-follow-network` |
@@ -243,18 +246,44 @@ Row children: N × `divi/column` with `module.advanced.type.desktop.value` = `"1
 ```
 Children: leaf `divi/button` (or other) modules. Parent must be `column`/`column-inner`/`group`.
 
-**3. Wrapped responsive grid inside a column** — chips, logos, many feature lines (Tailwind `grid-cols-1 sm:grid-cols-2 lg:grid-cols-3`):
+**3. Wrapped responsive flex grid inside a column** — irregular item widths, or mixed breakpoints that don't map cleanly to equal columns (e.g. feature lines with borders where each item sets its own width):
 
 ```json
-{"module":{"decoration":{"layout":{"desktop":{"value":{"display":"flex","flexDirection":"row","flexWrap":"wrap","columnGap":"32px","rowGap":"16px","alignItems":"stretch"}}},"sizing":{"desktop":{"value":{"width":"100%","maxWidth":"1024px"}}}}}}
+{"module":{"decoration":{"layout":{"desktop":{"value":{"display":"flex","flexDirection":"row","flexWrap":"wrap","columnGap":"32px","rowGap":"16px","alignItems":"stretch"}}},"sizing":{"desktop":{"value":{"width":"100%","maxWidth":"1024px","alignment":"center"}}}}}}
 ```
-Each child module sets responsive widths, e.g. `sizing`: desktop `calc(33.333% - 22px)`, tablet `calc(50% - 16px)`, phone `100%`. Prefer this over inventing 12+ Divi columns.
+Each child module sets responsive widths, e.g. `sizing`: desktop `calc(33.333% - 22px)`, tablet `calc(50% - 16px)`, phone `100%`. Prefer this over inventing 12+ Divi columns. For **uniform** equal-column Tailwind grids, prefer pattern 5 (CSS-grid group).
 
 **4. Constrained stack** — narrow copy block inside a wide row (no need if a dedicated column already owns the width):
 
 ```json
-{"module":{"decoration":{"layout":{"desktop":{"value":{"display":"flex","flexDirection":"column","rowGap":"16px","alignItems":"stretch"}}},"sizing":{"desktop":{"value":{"width":"100%","maxWidth":"768px"}}}}}}
+{"module":{"decoration":{"layout":{"desktop":{"value":{"display":"flex","flexDirection":"column","rowGap":"16px","alignItems":"stretch"}}},"sizing":{"desktop":{"value":{"width":"100%","maxWidth":"768px","alignment":"center"}}}}}}
 ```
+
+**Required:** any module/group with `maxWidth` narrower than its container that is centered in the source (`mx-auto` / `margin-inline: auto`) MUST emit `sizing.alignment: "center"`. Divi does **not** auto-center constrained blocks; omitting alignment leaves them left-aligned.
+
+**5. CSS-grid group** — preferred for uniform Tailwind `grid-cols-N` / `md:grid-cols-N` equal-column grids (logo strips, photo grids). Observed in Divi 5.9 exports:
+
+```json
+{
+  "module": {
+    "decoration": {
+      "layout": {
+        "desktop": {"value": {"display": "grid", "gridColumnWidths": "equal", "gridColumnCount": "4", "columnGap": "24px", "rowGap": "24px"}},
+        "phone": {"value": {"display": "grid", "gridColumnWidths": "equal", "gridColumnCount": "2", "columnGap": "16px", "rowGap": "16px"}}
+      },
+      "sizing": {"desktop": {"value": {"width": "100%", "maxWidth": "1280px", "alignment": "center"}}}
+    },
+    "advanced": {
+      "flexColumnStructure": {
+        "desktop": {"value": "css-grid-grids_6"},
+        "phone": {"value": "css-grid-grids_4"}
+      }
+    }
+  }
+}
+```
+
+`flexColumnStructure` tokens observed: `css-grid-grids_6` with `gridColumnCount: "4"`; `css-grid-grids_10` with count `"8"`; phone 4-col uses `css-grid-grids_6`. Pattern: token suffix ≈ count + 2. Prefer CSS-grid over flex-wrap + per-item widths when every cell is equal width.
 
 Plain vertical stacks of modules inside a column need **no** group — emit the modules as direct column children.
 
@@ -277,13 +306,16 @@ For the chosen element, translate computed CSS to the module's native groups. On
 | `background-image: linear/radial-gradient(...)` | `background.gradient` (`stops`, `type`, `enabled:"on"`) |
 | `background-image: url(...)` | `background.image` (`url`,`size`,`position`,`repeat`,`blend`) — register asset (§7) |
 | `color` (text) | text group: `module.advanced.text.text.<bp>.value.color` (or element `font.font…color`) |
-| `font-family/size/weight/style/line-height/letter-spacing/text-align/text-transform/text-decoration` | `<textElement>.decoration.font.font.<bp>.value.{family,size,weight,style,lineHeight,letterSpacing,textAlign,…}` |
+| `font-family/size/weight/style/line-height/letter-spacing/text-align/text-transform/text-decoration` | `<textElement>.decoration.font.font.<bp>.value.{family,size,weight,style,lineHeight,letterSpacing,textAlign,capitalization,…}` — map CSS `text-transform: uppercase` → `capitalization: "uppercase"` |
 | `padding-*` | `spacing.padding.{top,right,bottom,left}` (units preserved) |
+| `border-left` accent (blockquote) | `border.styles.left.{width,color,style}` (per-side; do not force `styles.all`) |
 | `margin-*` | `spacing.margin.{…}` |
 | `border-width/style/color/radius` | `border.styles.all.{width,style,color}` and `border.radius` |
 | `box-shadow` | `boxShadow` (`horizontal`,`vertical`,`blur`,`spread`,`color`,`position`) |
 | `width/max-width/min-height/height` | `sizing.{width,maxWidth,minHeight,height}` |
+| `margin-inline: auto` / centered constrained block (`mx-auto`) | `sizing.alignment: "left"\|"center"\|"right"` (required when `maxWidth` is set and source is centered) |
 | `display/flex-direction/justify-content/align-items/gap` | `layout.{display,flexDirection,justifyContent,alignItems,columnGap,rowGap}` |
+| `display: grid` + equal columns (`grid-cols-N`) | `layout.display: "grid"`, `gridColumnWidths: "equal"`, `gridColumnCount`, plus `module.advanced.flexColumnStructure` (§4c pattern 5) |
 | `opacity` | `filters.opacity` |
 | `filter: blur/brightness/…` | `filters.{blur,brightness,contrast,…}` |
 | `transform: translate/scale/rotate/skew` | `transform.{translate,scale,rotate,skew,origin}` |
@@ -294,6 +326,12 @@ For the chosen element, translate computed CSS to the module's native groups. On
 
 Mapping rules:
 - **Zoom/scale first:** before mapping any px length, multiply by `cumulativeScale(el)` from §0. Example: `font-size:72px` + `zoom:0.7` → emit `font.size: "50px"`. Never map CSS `zoom` to a Divi attribute.
+- **Control metrics:** for `divi/button` (and similar controls), capture `font-size`, `padding`, and `letter-spacing` from the **computed style of the actual `<a>`/`<button>` element** (e.g. Tailwind `text-xs` → `12px`, `tracking-widest` → `1.2px`, `px-7 py-4` → `28px`/`16px`). Never infer button type scale from surrounding heading/body text.
+- **Button spacing path (critical):** for standalone `divi/button`, put padding under `module.decoration.spacing.desktop.value.padding`. Native Divi 5.9 button presets do this. Putting spacing under `button.decoration.spacing` is ignored — the rendered control falls back to Divi's default `0.3em 1em`. Keep font / background / border on `button.decoration`. For `divi/contact-form` submit, use `button.decoration.spacing` (button is a nested element; schema exposes that path).
+- **Label / mono uppercase:** roles, eyebrows, and definition-list keys often use `font-mono` + `uppercase` + wide tracking. Emit `family` (e.g. `"JetBrains Mono"`), `capitalization: "uppercase"`, and the computed `letterSpacing`. Do not leave them as sentence-case Inter body text.
+- **Blockquote composition:** map `<blockquote class="border-l-4 …">` to a single `divi/text` with `border.styles.left` + matching left padding (no gray box unless source has one). If `<footer>` attribution is inside the blockquote, keep it in the same module so the accent line spans both. Author photo + full credentials that appear *after* the long-form body stay at the bottom (flex `group` with border-top) — do not invent a photo block under the quote.
+- **Definition-list / spec tables:** when source is `grid md:grid-cols-2`, emit a two-column row (`1_2`/`1_2`) with per-row flex key/value paragraphs (mono uppercase key, bold right-aligned value, `padding: 16px 0`, border-bottom). Do not flatten into one full-width bold/float column.
+- **Image sizing path:** native Divi 5.9 exports often place constrained image `maxWidth` at `module.advanced.sizing` (alongside `module.advanced.align`). `module.decoration.sizing` also appears for logos; prefer `advanced.sizing` for primary/constrained product images to match exports.
 - Colors: emit as authored hex/rgba unless promoted to a global color (§ presets/global colors in step below → use `$variable(...)$`).
 - Preserve original units (`px`,`%`,`em`,`rem`,`vw`). Do not convert (except baking zoom into the numeric px value).
 - If a paint comes from a CSS class the site relies on, you MAY additionally preserve the class via `module.decoration.attributes.<bp>.value.attributes:[{"id":"<11hex>","name":"class","value":"<class>","adminLabel":"CSS Class","targetElement":""}]` — but native attrs remain the primary carrier of the style.
