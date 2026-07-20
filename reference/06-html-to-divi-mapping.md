@@ -199,7 +199,7 @@ Evaluate top-to-bottom; first match wins. Names are exact `divi/*`.
 | Definition list / key-value spec table (`grid-cols-2`) | Two `1_2` columns; per-row flex paragraphs (mono uppercase key + bold value) |
 | `<img>` standalone (not decorative bg) | `divi/image` |
 | Icon/image + title + paragraph "feature card" cluster | Column (or group inside column) of `image` + `heading` + `text` (+ optional `button`). `divi/blurb` only if zero styling friction |
-| Icon + label + sub-label card (checkmark / FA icon chrome is real) | Legitimate `divi/blurb` use: `imageIcon.innerContent = { useIcon: "on", icon: { unicode, type: "fa", weight }, id: 0 }`, `imageIcon.advanced.placement` (`left`/`top`), `imageIcon.advanced.color`, `imageIcon.decoration.sizing.iconFontSize`. Prefer blurb over inventing an image asset for a glyph |
+| Icon + label + sub-label card (checkmark / icon chrome is real) | Prefer **source inline SVG** → `divi/svg` + `divi/text` in a bordered flex `group` (bake `stroke`/`fill` colors; `currentColor` will not resolve like on the source page). Avoids Font Awesome / ETmodules icon-font Dynamic Assets. Reserve FA `divi/blurb` (`imageIcon` with `useIcon: "on"`, `icon: { unicode, type: "fa", weight }`) only when the source itself uses FA chrome **and** Dynamic Icons / FA load is acceptable |
 | Title + body + CTA promotional block | Compose `heading` + `text` + `button` in column/group. Skip `divi/cta` unless its fixed chrome matches exactly |
 | Multiple `<img>` in a grid/lightbox set | `divi/gallery` when lightbox/behavior is needed; else row/columns or group of `divi/image` |
 | `<ul>` of icon+label lines | Prefer composed `icon`/`image` + `text` (or bordered text grid). `divi/icon-list` only when list semantics + icons match with no friction |
