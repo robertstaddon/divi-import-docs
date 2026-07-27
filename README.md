@@ -1,12 +1,38 @@
-# divi-json-import-skill
+# Divi 5 JSON Import Skill
 
-Portable **Agent Skill** for converting a rendered web page into Divi 5 Visual Builder portability JSON. Optimized for agentic coding tools (Cursor, Claude Code, and any agent that can load a `SKILL.md`), not sequential human reading.
+Turn a rendered web page into **Divi 5 Visual Builder portability JSON** — native modules, editable in the Builder, validated offline before import.
+
+This repository is an **Agent Skill** (`SKILL.md` + schemas + scripts). It is built for Cursor, Claude Code, and any agent that can load a skill folder — not for reading cover-to-cover like a book.
+
+**Goal:** highest visual and behavioral fidelity while keeping layouts natively editable in Divi 5.
+
+## What it includes
+
+| Area | Contents |
+|---|---|
+| Protocol | [`SKILL.md`](SKILL.md) — capture → map → serialize → validate → import checklist |
+| Schemas | `schema/` — envelope, decoration groups, and per-module field catalogs |
+| References | `reference/` — format, attributes, HTML→Divi mapping (load on demand) |
+| Scripts | `scripts/validate.js`, `embed-images.js`, optional `generate.js` |
+| Examples | Gold-standard native export + small landing-page sample |
+
+Client deliverables belong under gitignored `client-projects/` — never in public `examples/`.
+
+## Quick start for agents
+
+1. Install this skill (see below) or open the repo as a workspace.
+2. Read [`SKILL.md`](SKILL.md) first.
+3. Follow its file-routing table — open only the schema/reference files you need.
+4. Validate output:
+
+```bash
+node scripts/validate.js path/to/generated-layout.json
+node scripts/embed-images.js path/to/generated-layout.json   # Media Library embeds
+```
 
 ## Install
 
 ### Cursor
-
-Copy or clone this repository into your skills directory:
 
 ```bash
 # Personal (all projects)
@@ -16,44 +42,40 @@ git clone https://github.com/robertstaddon/divi-json-import-skill.git ~/.cursor/
 git clone https://github.com/robertstaddon/divi-json-import-skill.git .cursor/skills/divi-json-import-skill
 ```
 
-Cursor discovers `SKILL.md` automatically. Invoke when converting HTML/CSS into Divi 5 import JSON.
+Cursor discovers `SKILL.md` automatically. Use when converting HTML/CSS into Divi 5 import JSON, building `et_builder` layouts, or validating portability files.
 
 ### Claude Code / other agents
 
-Add this repo root to the agent’s skill path, or instruct the agent:
+Add this repo root to the agent’s skill path, or instruct:
 
 > Read `SKILL.md` in this repository first, then follow its file-routing table.
 
 ### Generic (any agent)
 
-1. Clone the repo next to your work (or open it as a workspace folder).
+1. Clone or open this repository.
 2. Tell the agent to follow [`SKILL.md`](SKILL.md).
-3. Run validators with Node 18+ from the skill root (no npm dependencies).
+3. Use Node 18+ from the skill root (no npm package dependencies).
 
-## Start here
+`AGENTS.md` is a short redirect for older bookmarks; the live protocol is in `SKILL.md`.
 
-Agents: read [`SKILL.md`](SKILL.md), then load only the files it routes you to.
+## Repository map
 
 | Path | Purpose |
 |---|---|
-| `SKILL.md` | Skill entrypoint — conversion procedure, invariants, completion checks |
+| [`SKILL.md`](SKILL.md) | Skill entrypoint — procedure, invariants, completion checks |
 | `schema/top-level.schema.json` | Import envelope schema |
-| `schema/decoration-groups.json` | Shared CSS/design value shapes |
-| `schema/modules-index.json` | Searchable index of all native modules |
-| `schema/modules/*.json` | Exact field/group/default catalog per module |
-| `reference/*.md` | Compact explanations for formats and conversion decisions |
-| `reference/modules/*.md` | Generated readable references for common modules |
-| `examples/gold-standard-export.json` | Unmodified native Divi 5 export used as ground truth |
-| `examples/landing-page.json` | Smaller generated and validated example |
-| `scripts/generate.js` | Regenerates catalogs from an installed Divi source tree (maintainer) |
-| `scripts/embed-images.js` | Downloads referenced image URLs and embeds base64 into `images` |
-| `scripts/validate.js` | Offline structural validator for generated imports |
-
-`AGENTS.md` is a short redirect stub for older bookmarks; the protocol lives in `SKILL.md`.
+| `schema/decoration-groups.json` | Shared CSS / design value shapes |
+| `schema/modules-index.json` | Index of native `divi/*` modules |
+| `schema/modules/*.json` | Per-module field / group / default catalog |
+| `reference/*.md` | Compact format and conversion notes |
+| `reference/modules/*.md` | Readable references for common modules |
+| `examples/gold-standard-export.json` | Unmodified native Divi 5 export (ground truth) |
+| `examples/landing-page.json` | Smaller generated, validated example |
+| `scripts/validate.js` | Offline structural validator |
+| `scripts/embed-images.js` | Download URLs and base64-embed into `images` |
+| `scripts/generate.js` | Regenerates catalogs from an installed Divi tree (maintainer) |
 
 ## Commands
-
-Node 18+; no package dependencies.
 
 ```bash
 npm run check
@@ -62,12 +84,8 @@ node scripts/generate.js --divi "D:\path\to\Divi"
 node scripts/validate.js path/to/generated-layout.json
 ```
 
-Keep client-specific builders, reports, assets, and generated JSON under
-`client-projects/<client-or-project>/`. The entire `client-projects/` tree is
-ignored by Git and must not be used for public examples.
-
-The catalog generator (`scripts/generate.js`) is **optional maintainer tooling**. Point it at your local Divi copy with `--divi`, the `DIVI_SOURCE` environment variable, or a git-ignored `.divi-source` file (one line: path relative to the skill root, or absolute). It otherwise falls back to a `Divi` directory beside this repository. Everyday conversions only need the checked-in `schema/` catalogs plus `validate` / `embed-images`.
+`scripts/generate.js` is **optional maintainer tooling**. Point it at a local Divi copy with `--divi`, `DIVI_SOURCE`, or a git-ignored `.divi-source` file. Everyday conversions use the checked-in `schema/` catalogs plus `validate` / `embed-images`.
 
 ## Accuracy boundary
 
-The catalogs are generated from an installed Divi build. The validator checks the portability envelope, block JSON, known module names, delimiter balance, and structural nesting. Only importing into the matching Divi 5 build and visually comparing all target viewport widths can prove render fidelity.
+Offline validation covers the portability envelope, block JSON, known module names, delimiter balance, and nesting. It cannot prove pixel fidelity. Always import into the matching Divi 5 build and compare desktop, tablet, and phone against the source page.
