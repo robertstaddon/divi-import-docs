@@ -370,7 +370,7 @@ function validateFile(file) {
 if (require.main === module) {
   const file = process.argv[2];
   if (!file) {
-    console.error('Usage: node tools/validate.js <layout.json>');
+    console.error('Usage: node scripts/validate.js <layout.json>');
     process.exitCode = 2;
   } else {
     validateFile(path.resolve(file));

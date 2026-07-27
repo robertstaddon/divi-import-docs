@@ -101,4 +101,4 @@ Each `images` key is the original absolute URL:
 
 The importer creates Media Library attachments from `encoded` via `media_handle_sideload`, then rewrites matching source URLs in `data` to the new attachment URLs. De-dupes by comparing decoded bytes to existing attachments.
 
-**Critical:** remote-URL-only modules with `images: {}` import as hot-links. Divi does **not** download those URLs into the Media Library. To get library uploads, every referenced image URL must have a matching `{encoded,url,id}` record. Use `node tools/embed-images.js <file.json>` after generation.
+**Critical:** remote-URL-only modules with `images: {}` import as hot-links. Divi does **not** download those URLs into the Media Library. To get library uploads, every referenced image URL must have a matching `{encoded,url,id}` record. Use `node scripts/embed-images.js <file.json>` after generation.

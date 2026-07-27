@@ -1,6 +1,6 @@
 {
   "$schema": "https://json-schema.org/draft/2020-12/schema",
-  "$id": "https://github.com/abundantdesigns/divi-import-docs/schema/top-level.schema.json",
+  "$id": "https://github.com/robertstaddon/divi-json-import-skill/schema/top-level.schema.json",
   "title": "Divi 5 Visual Builder portability import",
   "description": "Agent-oriented schema for a JSON file imported from Divi 5 Visual Builder > Portability. Keys observed in a native export are required so generated files match Divi output, although the PHP importer tolerates some omissions.",
   "type": "object",

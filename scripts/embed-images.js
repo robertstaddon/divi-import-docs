@@ -6,7 +6,7 @@
  * as base64 records in the top-level `images` map so Divi's importer can
  * sideload them into the WordPress media library.
  *
- * Usage: node tools/embed-images.js <layout.json> [--dry-run]
+ * Usage: node scripts/embed-images.js <layout.json> [--dry-run]
  */
 
 const fs = require('fs');
@@ -168,7 +168,7 @@ if (require.main === module) {
   const dryRun = args.includes('--dry-run');
   const file = args.find((arg) => !arg.startsWith('--'));
   if (!file) {
-    console.error('Usage: node tools/embed-images.js <layout.json> [--dry-run]');
+    console.error('Usage: node scripts/embed-images.js <layout.json> [--dry-run]');
     process.exitCode = 2;
   } else {
     embedImages(file, { dryRun })

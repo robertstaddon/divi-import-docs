@@ -1,6 +1,6 @@
 # Reference routing
 
-Do not read this directory sequentially. Start at `../AGENTS.md`, then load only the needed reference.
+Do not read this directory sequentially. Start at `../SKILL.md`, then load only the needed reference.
 
 | File | Load when |
 |---|---|

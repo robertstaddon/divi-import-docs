@@ -191,7 +191,7 @@ Import behavior (Divi `Portability::upload_images` / `replace_images_urls`):
 2. De-dupe against existing attachments by file content when allowed.
 3. Rewrite matching URLs in `data` to the new attachment URLs.
 
-`images: {}` with remote URLs in attrs = hot-links only; **no** Media Library upload. After generation run `node tools/embed-images.js OUTPUT.json`.
+`images: {}` with remote URLs in attrs = hot-links only; **no** Media Library upload. After generation run `node scripts/embed-images.js OUTPUT.json`.
 
 ## Caveats
 

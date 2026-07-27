@@ -276,7 +276,7 @@ function generate(diviRoot) {
 function main() {
   const args = parseArgs(process.argv.slice(2));
   if (args.help) {
-    console.log('Usage: node tools/generate.js [--divi <Divi theme root>] [--validate <layout.json>]');
+    console.log('Usage: node scripts/generate.js [--divi <Divi theme root>] [--validate <layout.json>]');
     return;
   }
   generate(path.resolve(args.divi));

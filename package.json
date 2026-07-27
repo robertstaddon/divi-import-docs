@@ -1,15 +1,15 @@
 {
-  "name": "divi-import-docs",
+  "name": "divi-json-import-skill",
   "version": "1.0.0",
   "private": true,
-  "description": "Agent-oriented Divi 5 portability JSON schemas, module catalogs, examples, and validation tools.",
+  "description": "Agent skill for converting rendered web pages into Divi 5 Visual Builder portability JSON — schemas, catalogs, examples, and validation scripts.",
   "scripts": {
-    "generate": "node tools/generate.js",
-    "build:example": "node tools/build-example.js",
-    "embed:images": "node tools/embed-images.js",
-    "validate:gold": "node tools/validate.js examples/gold-standard-export.json",
-    "validate:example": "node tools/validate.js examples/landing-page.json",
-    "check": "node tools/generate.js && node tools/build-example.js && node tools/validate.js examples/gold-standard-export.json && node tools/validate.js examples/landing-page.json"
+    "generate": "node scripts/generate.js",
+    "build:example": "node scripts/build-example.js",
+    "embed:images": "node scripts/embed-images.js",
+    "validate:gold": "node scripts/validate.js examples/gold-standard-export.json",
+    "validate:example": "node scripts/validate.js examples/landing-page.json",
+    "check": "node scripts/generate.js && node scripts/build-example.js && node scripts/validate.js examples/gold-standard-export.json && node scripts/validate.js examples/landing-page.json"
   },
   "engines": {
     "node": ">=18"

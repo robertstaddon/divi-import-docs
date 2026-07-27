@@ -1,6 +1,6 @@
 # Divi 5 block-content format
 
-> The value of each `data.<id>` entry. Gutenberg-style HTML comment blocks. Parser reference: `tools/validate.js` (`parseBlocks`).
+> The value of each `data.<id>` entry. Gutenberg-style HTML comment blocks. Parser reference: `scripts/validate.js` (`parseBlocks`).
 
 ## Delimiters
 

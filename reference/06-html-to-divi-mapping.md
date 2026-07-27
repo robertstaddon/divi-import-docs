@@ -1,7 +1,7 @@
 # 06 — HTML/CSS → Divi 5 Import Pipeline (agent runbook)
 
 > Audience: an AI agent, not humans. Deterministic procedure to convert a target web page (DOM + computed CSS + assets) into the closest **native Divi 5** JSON import.
-> Authoritative module list: `../schema/modules-index.json`. Per-module attr paths + defaults: `../reference/modules/<slug>.md` and `../schema/modules/<slug>.json`. Validate output with `node ../tools/validate.js <file.json>`.
+> Authoritative module list: `../schema/modules-index.json`. Per-module attr paths + defaults: `../reference/modules/<slug>.md` and `../schema/modules/<slug>.json`. Validate output with `node ../scripts/validate.js <file.json>`.
 > Rule of primacy: **behavioral native module (only when its runtime behavior is required) > composition of simple modules (`heading`/`text`/`image`/`button`/`icon`/`divider` in row/column/group) > safe rich HTML in `divi/text` > `divi/code` fallback**. Appearance-only composites (`blurb`, `testimonial`, `team-member`, `pricing-tables`, `cta`, `number-counter`, `icon-list`) are **not** preferred — compose primitives instead. Never emit custom CSS when a native attribute exists. Use only `divi/*` names exactly as spelled in `modules-index.json`.
 
 ---
@@ -423,7 +423,7 @@ Prefer native fidelity (editable in the builder) over visual pixel-perfection th
 ## 11. Final validation loop (repeat until clean)
 
 1. **Schema/name check**: every emitted `divi/*` name exists in `../schema/modules-index.json`; every attr `<element>.<area>.<group>` exists in that module's `reference/modules/<slug>.md` group paths. Fix unknowns.
-2. **Structural validator**: run `node ../tools/validate.js <out.json>`. Resolve all `errors` (BLOCK_*, INVALID_NESTING, PLACEHOLDER, CONTEXT, DATA_*). Reduce `warnings` (`NO_BUILDER_VERSION`, `NO_MODULE_PRESET`, `UNKNOWN_MODULE`) to zero where legitimate.
+2. **Structural validator**: run `node ../scripts/validate.js <out.json>`. Resolve all `errors` (BLOCK_*, INVALID_NESTING, PLACEHOLDER, CONTEXT, DATA_*). Reduce `warnings` (`NO_BUILDER_VERSION`, `NO_MODULE_PRESET`, `UNKNOWN_MODULE`) to zero where legitimate.
 3. **JSON integrity**: each block's `attrsJson` parses; entities escaped; single outer `divi/placeholder`; structural blocks paired.
 4. **Asset integrity**: every referenced image URL has an `images` entry (or a flagged reason); no orphan `images` entries.
 5. **Reference parity check**: mentally (or via screenshot diff if a render is available) compare output structure against §10 priorities at all three breakpoints. For each mismatch above the current fidelity floor, patch the responsible attr and re-run from step 1.

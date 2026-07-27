@@ -1,6 +1,6 @@
 # Divi 5 import file format
 
-> Evidence: Divi 5 export `Test Page.json` (builder 5.0.0-public-beta.1 / 5.3) + `includes/builder-5` source. Machine schema: `../schema/top-level.schema.json`. Parser/invariants mirror `tools/validate.js`.
+> Evidence: Divi 5 export `Test Page.json` (builder 5.0.0-public-beta.1 / 5.3) + `includes/builder-5` source. Machine schema: `../schema/top-level.schema.json`. Parser/invariants mirror `scripts/validate.js`.
 
 ## Root
 
