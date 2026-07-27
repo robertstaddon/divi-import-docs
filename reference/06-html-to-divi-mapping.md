@@ -10,10 +10,10 @@
 
 Collect per candidate page, using a real browser render (not raw HTML):
 
-1. `DOM` — final rendered DOM tree (post-JS), each node with tag, attributes, text, `role`, and source order. Capture **verbatim** text of headings, paragraphs, and every list/`li` item — never invent or condense body copy.
+1. `DOM` — final rendered DOM tree (post-JS), each node with tag, attributes, text, `role`, and source order. Capture **verbatim** text of headings, paragraphs, and every list/`li` item — never invent or condense body copy. Verbatim includes rich HTML (`<br>`, nested `<a>`) and exact `href` / `target` / `rel`.
 2. `CSS` — `getComputedStyle()` for every rendered element (desktop) **plus** re-render at tablet (`<=980px`, sample 782px) and phone (`<=767px`, sample 480px) to capture breakpoint deltas. **Must include `zoom` and `transform`** (Divi has no `zoom` control).
-3. `BOX` — bounding boxes (x, y, w, h) at all three widths for layout/columns/visibility inference.
-4. `ASSETS` — every `<img>`/`srcset`, CSS `background-image`, `<svg>`, `<video>`/`<source>`, icon-font glyphs, fonts.
+3. `BOX` — bounding boxes (x, y, w, h) at all three widths for layout/columns/visibility inference. Use tops/bottoms to detect **stacked bands** inside a section (header above grid vs title beside media).
+4. `ASSETS` — every `<img>`/`srcset`, CSS `background-image`, `<svg>`, `<video>`/`<source>`, icon-font glyphs, fonts. Do not invent radius/border chrome the source lacks.
 5. `META` — `document.title`, lang, canonical, viewport.
 6. `EFFECTIVE_PX` — for every length you will emit, bake cumulative zoom/scale (resolver below). Never emit raw `font-size`/`padding`/etc. when `zoom ≠ 1`.
 
@@ -159,11 +159,11 @@ Inner nesting: `divi/row-inner` (parent `divi/column`/`divi/group`) → `divi/co
 
 Deterministic segmentation:
 1. **Section** = each top-level full-bleed horizontal band (a direct child of `<body>`/`<main>` whose box spans ~100% viewport width, or a semantic `<section>`/`<header>`/`<footer>`). One visual band = one `divi/section`.
-2. **Row** = the centered max-width inner wrapper of a band (element with `max-width` + `margin-inline:auto`, or the first constrained descendant). If the band has none, synthesize one `divi/row` at `4_4`.
+2. **Row** = each distinct **visual band** inside that section — not only a single max-width wrapper. Common pattern: a centered header stack (`max-w-*` + `mx-auto` + `text-center`) **then** a content grid/flex → **two** `divi/row`s. If the band has no constrained wrapper, synthesize one `divi/row` at `4_4`. Geometry rule: when a title/eyebrow block's bottom sits above the media/content grid's top and the title is full-bleed or centered, it is its own row — do **not** fold it into a column of the grid below.
 3. **Column** = the row's flex/grid children. Map to Divi column ratios from box widths at desktop:
    - Sum children widths; snap each to nearest of `4_4`(100), `1_2`(50), `1_3`(33.3), `2_3`(66.6), `1_4`(25), `3_4`(75), `1_5`,`2_5`,`3_5`,`4_5`, `1_6`. Column type → `module.advanced.type.desktop.value`.
    - >6 columns or non-snappable → use nested `divi/row-inner`/`divi/column-inner`, or a `divi/group`.
-4. **Modules** = leaf content inside a column (§4). Prefer **side-by-side** when the source is two columns (e.g. copy+CTAs | image) — one `divi/row` with two `divi/column`s — over stacked full-width rows.
+4. **Modules** = leaf content inside a column (§4). Prefer **side-by-side** when *that band* is two columns (e.g. copy+CTAs | image) — one `divi/row` with two `divi/column`s — over stacking that band's halves as full-width rows. Side-by-side applies to the side-by-side band only; a stacked header above it stays a separate preceding row.
 5. **Layout-container precedence (row/column first):** for section-level grid/flex arrangements, use `divi/row` + `divi/column` first. Introduce `divi/group` only when the cluster lives *inside* a column (button pairs, chip grids, logo strips) or when row/column structure cannot express it. Never wrap a whole row's worth of columns in a group. Heuristic: few large regions → columns; many small repeating items or clusters within a column → group.
 6. **Inline clusters** (two+ buttons, icon+label pairs sitting on one line *inside* a column): wrap in `divi/group` with `module.decoration.layout.desktop.value.flexDirection: "row"` (and gap as needed). Do not invent extra columns for button pairs.
 
@@ -188,12 +188,13 @@ Evaluate top-to-bottom; first match wins. Names are exact `divi/*`.
 |---|---|
 | `<h1>`–`<h6>` standalone heading (incl. small mono eyebrows) | `divi/heading` (`headingLevel` from tag; **per-element** effective/post-zoom `font.size`) |
 | Display-sized `<p>` that looks like a title | `divi/text` with large weight/size — **not** `divi/heading` |
-| Rich body copy: `<p>`, lists, mixed inline formatting | `divi/text` (`content.innerContent`) — copy **verbatim** from DOM |
+| Rich body copy: `<p>`, lists, mixed inline formatting | `divi/text` (`content.innerContent`) — copy **verbatim** from DOM (preserve `<br>`, nested `<a href>` / `target` / `rel`; do not flatten multi-block copy or rewrite URLs) |
 | Section-level grid/flex of few large regions (cards, hero halves) | `divi/row` + `divi/column` ratios; confirm with computed CSS |
+| Centered eyebrow + display title **above** a two-column body\|media grid | Header `row` (`4_4`, centered constrained group) **then** content `row` (`1_2` \| `1_2`). Never put the title in the left column beside the image |
 | Many small repeating items inside a column (chips, logos, feature lines) | `divi/group` flex-wrap + per-breakpoint item widths (Tailwind `grid-cols-*` → widths); not 12+ columns |
 | `<ul>`/`<ol>` of plain feature lines (no card chrome) | Responsive bordered `divi/text` grid in a group (or `icon-list` only if icons are real) — one item per source `<li>`; **do not** collapse into fewer invented blurbs |
 | Two+ sibling CTAs on one line inside a column | `divi/group` (`layout.flexDirection: "row"`) wrapping `divi/button` modules |
-| Side-by-side hero (copy/CTAs \| media) | One `divi/row` with two columns (`1_2`/`1_2`), not stacked full-width rows |
+| Side-by-side hero (copy/CTAs \| media) | One `divi/row` with two columns (`1_2`/`1_2`) for **that band** only; a stacked section header above stays a separate preceding row |
 | `<a>`/`<button>` styled as a single CTA button | `divi/button` — padding under `module.decoration.spacing` (see §5 control metrics) |
 | `<blockquote>` / pull quote with accent border | `divi/text` with `border.styles.left` + left padding; keep in-blockquote attribution in the same module |
 | Definition list / key-value spec table (`grid-cols-2`) | Two `1_2` columns; per-row flex paragraphs (mono uppercase key + bold value) |
@@ -291,8 +292,10 @@ Selection tie-breakers:
 - **Compose primitives** for appearance-only patterns. Pick a composite only when its runtime behavior is needed (see §4a).
 - If a composite's fixed markup fights the source design, **decompose** into simple modules even if a composite exists.
 - **Row/columns before groups** for section-level arrangement. Groups only wrap clusters *inside* a column (or many-small-item grids where per-item columns are impractical).
+- **Multi-band before side-by-side:** if boxes show a full-width/centered header above a two-column grid, emit two rows. Folding the header into the left column is a structural fidelity failure.
 - If a cluster is ambiguous, prefer the composition whose leaf modules you can style independently to match the source.
 - **Never invent or paraphrase** body/list copy. If the DOM has 12 list items, emit 12 items. Summarizing into fewer modules is a fidelity failure.
+- **Verbatim = words + markup + links:** preserve `<br>` / paragraph structure and exact `href`/`target`/`rel`. Do not invent radius, borders, or padding the source lacks.
 
 ---
 
@@ -405,11 +408,11 @@ Never emit custom `<style>`/inline CSS to recreate something a native group alre
 
 Spend effort in this order; sacrifice lower items first when perfect parity is impossible:
 
-1. **Content & structure** — all text, images, links, and reading order present, correctly nested (section/row/column). Never lose content.
+1. **Content & structure** — all text, images, links (exact URLs), and reading order present, correctly nested (section/row/column). Multi-band sections keep stacked rows. Never lose or rewrite content.
 2. **Layout** — column ratios, spacing, alignment, and responsive stacking.
 3. **Typography** — font family/size/weight/line-height/color per breakpoint.
 4. **Color & background** — backgrounds, gradients, brand palette via global colors.
-5. **Borders/shadows/radius/sizing** — box treatment.
+5. **Borders/shadows/radius/sizing** — box treatment (only when present on source).
 6. **Interactions/animation** — hover, transitions, entrance effects.
 7. **Pixel-exact micro-details** — sub-pixel offsets, non-brand one-off tweaks.
 

@@ -26,16 +26,17 @@ Use this repository to convert a rendered web page into a Divi 5 Visual Builder 
 
 At minimum collect:
 
-- Full DOM after client-side rendering, with **verbatim** text for every heading, paragraph, and list item (never invent or condense copy).
+- Full DOM after client-side rendering, with **verbatim** text for every heading, paragraph, and list item (never invent or condense copy). Verbatim includes rich HTML structure (`<br>`, nested inline links, lists) and exact `href` / `target` / `rel` — do not retarget links to in-page anchors unless the source does.
 - Computed CSS for every visually relevant element at representative desktop, tablet, and phone widths — including **`zoom` and `transform`**.
 - **Effective (post-zoom) px lengths — resolve PER ELEMENT.** `getComputedStyle(el).fontSize` is the *specified* size and ignores `zoom`. Divi has no `zoom` control. Multiply every px length by that element's own cumulative `zoom`/`transform` scale (self + ancestors; see `reference/06-html-to-divi-mapping.md` §0). Do not assume a page-wide zoom factor: a site may zoom only `h1`–`h6` while display-styled `<p>` titles stay at zoom 1. Example: heading `72px` + `zoom:0.7` → `50px`; a sibling display `<p>` at `48px` + zoom 1 → keep `48px`.
 - **Source tag semantics:** map by real DOM tag, not visual size. An eyebrow `<h2>` (even if small/mono) stays `divi/heading`. A large display-styled `<p>` stays `divi/text` — never promote it to a heading just because it looks like one.
 - **Row / content widths:** measure each section's content container `max-width` (often Tailwind `max-w-7xl`/`6xl`/`3xl`/…) and emit that on the Divi row. Do not use one global row width for the whole page.
+- **Multi-band sections:** within one visual section, capture each stacked band separately (e.g. centered eyebrow+title, then a two-column body|media grid). Record bounding boxes so a full-width / centered header whose bottom sits above the media grid is not folded into a left column of that grid.
 - **Tailwind utility classes:** treat class strings as structural hypotheses (`grid`, `grid-cols-*`, `sm:`/`md:`/`lg:` breakpoints, `gap-*`, `max-w-*`, borders, padding). Translate intent into native Divi responsive attrs — never copy class names into Divi expecting them to work. Confirm with computed CSS because Tailwind breakpoints differ from Divi's and can be customized ([Tailwind docs](https://tailwindcss.com/docs/installation/using-vite)).
 - Element bounding rectangles, stacking order, display/flex/grid rules, gaps, widths, min/max sizes, padding, margins, and overflow.
 - Loaded fonts and exact weight/style files.
 - Colors, gradients, borders, radii, shadows, opacity, transforms, filters, backgrounds.
-- Image/video source URLs, intrinsic dimensions, crop behavior, focal position, responsive source sets.
+- Image/video source URLs, intrinsic dimensions, crop behavior, focal position, responsive source sets. Do **not** invent radius/border/padding the source does not have.
 - **Asset completeness:** enumerate every rendered `<img>` (and meaningful CSS `background-image`) per section, then reconcile against emitted `divi/image` modules / background attrs. Silently dropping photos (e.g. a detail grid between two other blocks) is a fidelity failure — emit each or log it as skipped with a reason.
 - **Control metrics:** for buttons/CTAs, read computed `font-size`, `padding`, and `letter-spacing` from the actual control element (Tailwind `text-xs` is often `12px`, not body size).
 - **Button padding path:** for standalone `divi/button`, emit padding under `module.decoration.spacing` — **not** `button.decoration.spacing` (native 5.9 presets do this; wrong path is ignored and Divi falls back to `0.3em 1em`). Font/background/border stay on `button.decoration`. Contact-form submit uses `button.decoration.spacing` (button is a nested element of the form).
@@ -58,12 +59,13 @@ page
   sections[]
     type: regular | fullwidth | specialty
     geometry/background
-    rows[]
+    rows[]          ← one entry per visual band (header stack, content grid, …)
+      role: header | content | footer | …
       columns[]: fraction + responsive behavior
       components[]: semantic role + content + styles + states
 ```
 
-Split sections at background, full-bleed, major spacing, or semantic boundaries. Merge wrapper elements that do not affect layout or styling.
+Split sections at background, full-bleed, major spacing, or semantic boundaries. Merge wrapper elements that do not affect layout or styling. **Within** a section, still emit multiple `rows[]` when the source stacks distinct bands (centered header above a two-column grid is two rows, not one).
 
 ### 3. Select native modules
 
@@ -72,7 +74,7 @@ Read `schema/modules-index.json`. For each component:
 1. **Behavioral composites only when behavior is required** — forms, sliders, accordions/tabs/toggles, video/audio, menus, maps, gallery lightbox, countdown, lottie, search, login, blog/shop. See the behavior classification table in `reference/06-html-to-divi-mapping.md` §4a.
 2. **Compose simple modules by default** for appearance-only patterns (cards, testimonials, team, pricing, stats, CTAs, feature lists): `heading` / `text` / `image` / `button` / `icon` / `divider` in columns or groups. Do **not** default to `blurb`, `testimonial`, `team-member`, `pricing-tables`, `cta`, or `number-counter`.
 3. **Container precedence:** section-level grids/flex → `divi/row` + `divi/column` first. Use `divi/group` only for clusters *inside* a column (button pairs, chip/logo grids) or when many small items make per-item columns impractical. Never wrap a whole row of columns in a group. Plain vertical stacks need no group.
-4. Prefer a two-column row for side-by-side heroes (copy/CTAs | image) over stacked full-width rows.
+4. Prefer a two-column row for a **side-by-side band** (copy/CTAs | image) over stacking that band's halves as separate full-width rows. This applies only to that band — do **not** fold a full-width / centered header that sits *above* the side-by-side band into the left column.
 5. For bulleted feature lists, emit one module/item per source `<li>` (bordered text grid or icon-list). Do **not** collapse a long list into fewer invented blurbs.
 6. Use `divi/code` only when native composition cannot reproduce required markup/behavior. Never put an entire page in one code module.
 
@@ -127,7 +129,8 @@ Rules:
 - Preserve CSS units (`px`, `%`, `em`, `rem`, `vw`, `vh`, `clamp(...)`) when supported by the field.
 - Translate CSS grid to Divi rows/columns or module flex layout unless the target requires exact grid semantics unsupported by that module.
 - Put HTML only in rich-content values, not between leaf block comments.
-- Sanitize rich HTML to WordPress-allowed markup; do not include scripts in rich text.
+- Sanitize rich HTML to WordPress-allowed markup; do not include scripts in rich text. Preserve source `<br>`, paragraph breaks, and inline `<a>` markup when present — flattening multi-block copy into one run-on paragraph is a fidelity failure.
+- Copy link `href` / `target` / `rel` exactly from the source. Do not rewrite PDF/external URLs to `#cta` or other in-page anchors unless the source uses that target.
 - Use `module.decoration.attributes.desktop.value.attributes` for CSS IDs/classes/ARIA/data attributes when necessary.
 - Keep custom CSS in `page_settings_meta._et_pb_custom_css` only for fidelity gaps that module attrs cannot express. Prefer attrs.
 
@@ -223,6 +226,7 @@ Fix the largest visual delta first. Repeat until remaining differences require u
 - [ ] Tailwind grid/flex utilities translated to Divi responsive layout (not copied as class names).
 - [ ] Composite modules used only where their behavior is required; appearance-only patterns are composed from simple modules.
 - [ ] Section-level grids use row/columns; groups only wrap clusters inside a column.
+- [ ] Multi-band sections use multiple Divi rows (centered header above a body|media grid is two rows — header not folded into a column).
 - [ ] Uniform equal-column grids use CSS-grid groups (`display: grid` + `gridColumnCount` + `flexColumnStructure`) when appropriate.
 - [ ] Constrained-width modules/groups centered in the source carry `sizing.alignment: "center"`.
 - [ ] Buttons use computed control metrics (font-size / padding / letter-spacing from the real `<a>`/`<button>`).
@@ -231,7 +235,9 @@ Fix the largest visual delta first. Repeat until remaining differences require u
 - [ ] Blockquotes use per-side left border; author photo/credentials follow source DOM order.
 - [ ] Definition-list / spec tables use two-column rows when source is multi-column.
 - [ ] Every source `<img>` is emitted as a module (or logged as skipped with a reason).
-- [ ] All source list items and body copy are present verbatim (no invented/condensed text).
+- [ ] No invented radius/border/padding on images or cards the source does not have.
+- [ ] All source list items and body copy are present verbatim (no invented/condensed text), including `<br>` breaks and inline link markup.
+- [ ] Link `href` / `target` / `rel` match the source (no rewritten URLs).
 - [ ] Every image URL in content has a matching non-empty `images[url].encoded` record (validator warns `IMAGE_NOT_EMBEDDED` otherwise).
 - [ ] Validator returns `valid: true`.
 - [ ] Imported render compared at desktop/tablet/phone.
